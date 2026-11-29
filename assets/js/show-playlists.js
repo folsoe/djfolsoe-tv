@@ -4,6 +4,7 @@ const mounts=[...document.querySelectorAll('[data-djf-playlists]')];if(!mounts.l
 const languages=['da','en','de'],accents={retro:'#f7cd7d',trance:'#9bf9ff',eurodance:'#eaff46'};
 const copy={
  spotifyOfficial:['Officiel Spotify-afspiller','Official Spotify player','Offizieller Spotify-Player'],
+ runningOrder:['Se spilleorden og sanghistorier ↓','See running order and track stories ↓','Spielreihenfolge und Geschichten ↓'],
  profileTitle:['DJ FOLSOE på Spotify','DJ FOLSOE on Spotify','DJ FOLSOE auf Spotify'],
  profileText:['Følg profilen og find ældre ugelister, MMRadio, 80’er-mix og Clubland.','Follow the profile for older weekly playlists, MMRadio, ’80s mixes and Clubland.','Folge dem Profil für ältere Wochenplaylists, MMRadio, 80er-Mixe und Clubland.'],
  profileLink:['Åbn DJ FOLSOE på Spotify ↗','Open DJ FOLSOE on Spotify ↗','DJ FOLSOE auf Spotify öffnen ↗'],
@@ -74,9 +75,19 @@ function build(mount,data){
   button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));button.textContent=tr(open?'close':'open');frame.hidden=!open;
    if(open){const iframe=document.createElement('iframe');iframe.title='Spotify · '+show.name;iframe.src='https://open.spotify.com/embed/playlist/'+show.id;iframe.width='100%';iframe.height='352';iframe.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';iframe.allowFullscreen=true;iframe.loading='lazy';frame.replaceChildren(iframe);}else frame.replaceChildren();
   });
-  actions.append(button,link);card.append(motif,node('p','eyebrow','DJ FOLSOE · SPOTIFY'),node('h3','',show.name));const schedule=show.schedule;if(days[schedule?.day]&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.start)&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.end)){const time=node('p','djf-playlist-time');time.dataset.playlistDay=schedule.day;time.dataset.playlistTime=schedule.start+'–'+schedule.end;card.append(time);}card.append(translated('p','',key),actions,disclosure,frame);grid.append(card);
+  actions.append(button,link);
+  if(selected){const order=translated('a','djf-playlist-order','runningOrder');order.href='#ugens-spilleliste';actions.append(order);}card.append(motif,node('p','eyebrow','DJ FOLSOE · SPOTIFY'),node('h3','',show.name));const schedule=show.schedule;if(days[schedule?.day]&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.start)&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.end)){const time=node('p','djf-playlist-time');time.dataset.playlistDay=schedule.day;time.dataset.playlistTime=schedule.start+'–'+schedule.end;card.append(time);}card.append(translated('p','',key),actions,disclosure,frame);grid.append(card);
  }
- if(!grid.children.length)throw Error('No valid playlists');mount.replaceChildren(heading,grid,translated('p','djf-playlist-help','help'));const profileCard=spotifyProfile(profile,selected);if(profileCard){if(selected)heading.after(profileCard);else mount.append(profileCard);}
+ if(!grid.children.length)throw Error('No valid playlists');const help=translated('p','djf-playlist-help','help');
+ const profileCard=spotifyProfile(profile,selected);
+ if(selected&&profileCard){
+  const deck=node('div','djf-playlist-deck');
+  deck.append(grid,profileCard);
+  mount.replaceChildren(deck,help);
+ }else{
+  mount.replaceChildren(heading,grid,help);
+  if(profileCard)mount.append(profileCard);
+ }
 }
 const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
 fetch('/assets/data/show-playlists.json',{credentials:'omit',cache:'no-cache',signal:controller.signal}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(data=>{if(data.schema!==1||!data.shows)throw Error('Invalid data');mounts.forEach(m=>build(m,data));refresh();const key=location.hash.slice(1);if(/^playlist-(retro|trance|eurodance)$/.test(key))document.getElementById(key)?.scrollIntoView({block:'start'});}).catch(()=>mounts.forEach(m=>m.replaceChildren(translated('p','djf-playlist-error','unavailable')))).finally(()=>clearTimeout(timeout));

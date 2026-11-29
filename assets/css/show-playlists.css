@@ -48,3 +48,12 @@
 .djf-spotify-profile-action{display:inline-flex;align-items:center;padding:.65rem .95rem;background:#13351f;color:#fff!important;border-radius:999px;font-weight:750;text-decoration:none!important}
 .djf-playlists-top .djf-spotify-profile{margin:.45rem 0 1rem}
 @media(max-width:550px){.djf-playlists-top .djf-playlist-actions{align-items:stretch;flex-direction:column}}
+
+.djf-playlists-top{padding-top:0;margin:1.1rem 0 1.5rem;border-top:0}
+.djf-playlist-deck{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1rem;align-items:stretch}
+.djf-playlist-deck .djf-spotify-profile{margin:0}
+.djf-playlist-deck .djf-playlist-card{padding:clamp(.9rem,2.4vw,1.65rem)}
+.djf-playlist-deck .djf-playlist-actions{margin-block:.8rem 0;gap:.5rem 1rem}
+.djf-playlist-deck .djf-playlist-disclosure,.djf-playlists-top .djf-playlist-help{margin-top:.65rem}
+.djf-playlist-order{font-weight:750}
+@media(max-width:740px){.djf-playlist-deck{grid-template-columns:minmax(0,1fr);gap:.75rem}.djf-playlist-deck .djf-spotify-profile{padding-block:.9rem}}

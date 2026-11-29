@@ -17,7 +17,8 @@
   section.className = 'djf-weekly-tracklist';
   section.hidden = true;
   section.setAttribute('aria-labelledby', 'ugens-spilleliste-titel');
-  playlists.after(section);
+  const showHeader = document.querySelector('.page-hero');
+  (showHeader || playlists).after(section);
 
   function node(tag, value, className) {
     const element = document.createElement(tag);
