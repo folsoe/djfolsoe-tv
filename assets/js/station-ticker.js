@@ -27,6 +27,7 @@
   const short = text => Array.from(String(text)).slice(0, 135).join('');
   const twitchUrl = login => 'https://www.twitch.tv/' + login;
   const safeUrl = value => {
+    if (typeof value !== 'string' || !value.trim()) return '';
     try {
       const url = new URL(value, location.origin);
       if (url.protocol !== 'https:') return '';
@@ -64,7 +65,7 @@
     for (const row of community) sequence.push(row);
     for (const row of (config.editorial || []).filter(timed)) sequence.push({...row,text:local(row.text)});
     if (safeUrl(config.facebook?.profile)) {
-      const posts = (config.facebook.posts || []).filter(timed);
+      const posts = (config.facebook?.posts || []).filter(timed);
       if (posts.length) for (const post of posts) sequence.push({...post,kind:'facebook',text:local(post.text)});
       else sequence.push({id:'facebook',kind:'facebook',href:config.facebook.profile,text:local(facebookText)});
     }
