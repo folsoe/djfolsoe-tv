@@ -122,6 +122,7 @@
     for (const [login, state] of partnerData) {
       if (state.live && now - state.checked < time.stale) community.push({id:'live-'+login,kind:'live',href:twitchUrl(login),text:state.name});
       if (state.video && now - state.videoAt < 2 * time.video) community.push({id:'vod-'+login,kind:'video',href:state.video.href,text:state.name + ' · ' + state.video.title});
+      else if (!(state.live && now - state.checked < time.stale)) community.push({id:'channel-'+login,kind:'community',href:twitchUrl(login),text:state.name + ' · Twitch'});
     }
   }
   async function refreshCommunity() {
@@ -139,7 +140,7 @@
         const base = 'https://decapi.me/twitch/';
         const responses = await Promise.allSettled([
           read(base+'uptime/'+p.login+'?offline_msg=offline', 'text'),
-          ...(newVideo ? [read(base+'videos/'+p.login+'?limit=1&broadcast_type=archive&video_format='+encodeURIComponent('${url}\t${title}'), 'text')] : [])
+          ...(newVideo ? [read(base+'videos/'+p.login+'?limit=1&broadcast_type=all&video_format='+encodeURIComponent('${url}\t${title}'), 'text')] : [])
         ]);
         const v = responses[0].value?.trim();
         if (v === 'offline' || /^(?:\d+\s+(?:days?|hours?|minutes?|seconds?)(?:[, ]+| and |$))+$/i.test(v || '')) {
