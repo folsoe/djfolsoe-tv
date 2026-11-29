@@ -1,0 +1,63 @@
+{
+  "week": "2026-W49",
+  "timezone": "Europe/Copenhagen",
+  "budget": {
+    "month": "2026-12",
+    "existingScheduled": 0,
+    "published": 0,
+    "planned": 4,
+    "limit": 20
+  },
+  "music": "No verified selected music; autoAddMusic false",
+  "iteration": "New show-specific first-image hooks; photo format retained. Latest analytics 258 views, watch/completion unavailable.",
+  "posts": [
+    {
+      "k": "trance",
+      "date": "2026-12-01T17:30:00",
+      "network": "tiktok",
+      "title": "Et break. Hele rummet.",
+      "text": "Det øjeblik, hvor beatet slipper — og melodien tager hele rummet. ✨\n\nTrance Tuesday i aften 18.30–21.30: lange opbygninger, melodiske rejser og uplifting energi. Ugens udvalg rummer bl.a. Sasha – Belfunk og Daniel Kandi – Breathe (Original Mix).\n\nKom med på twitch.tv/djfolsoe fra 18.30.\n\n#TranceTuesday #Trance #DJFolsoe",
+      "photographer": "ismail cem aycan",
+      "photo": "5610120",
+      "source": "https://www.pexels.com/photo/people-dancing-on-the-stage-5610120/",
+      "license": "https://www.pexels.com/license/",
+      "mediaPath": "assets/social/2026-W49/trance.jpg"
+    },
+    {
+      "k": "community",
+      "date": "2026-12-02T18:00:00",
+      "network": "facebook",
+      "title": "Bag hvert omkvæd: en historie.",
+      "text": "Nogle sange bliver hængende længe efter sidste beat. 🎧\n\nPå folsoetv.dk kan du gå på opdagelse i ugens musikfortællinger: fra Sasha og Daniel Kandi til Gat Decor og Elton John. Find også ugens Spotify-playlister og det show, der passer til din stemning.\n\nTag en musikalsk omvej: https://folsoetv.dk\n\n#DJFolsoe #Musikfortællinger",
+      "photographer": "Sound On",
+      "photo": "3394652",
+      "source": "https://www.pexels.com/photo/white-headphones-3394652/",
+      "license": "https://www.pexels.com/license/",
+      "mediaPath": "assets/social/2026-W49/community.jpg"
+    },
+    {
+      "k": "classic",
+      "date": "2026-12-03T18:00:00",
+      "network": "tiktok",
+      "title": "Mere klub. Mindre radioedit.",
+      "text": "Kan du mærke forskellen, når nummeret får lov at bygge op? 🔊\n\nClassic Dance #90 #00 i aften 19.00–21.00: 90’er-rødder, 00’er-klubenergi og plads til de lange versioner. Gat Decor – Passion i 12”-mix møder bl.a. Ultrabeat vs. Scott Brown – Elysium i extended-udgaven i ugens udvalg.\n\nFind dansegulvet på twitch.tv/djfolsoe kl. 19.\n\n#ClassicDance #Clubland #HandsUp",
+      "photographer": "Anna Pou",
+      "photo": "8132441",
+      "source": "https://www.pexels.com/photo/a-disco-mirror-ball-8132441/",
+      "license": "https://www.pexels.com/license/",
+      "mediaPath": "assets/social/2026-W49/classic.jpg"
+    },
+    {
+      "k": "retro",
+      "date": "2026-12-06T07:00:00",
+      "network": "tiktok",
+      "title": "Søndag med plader og juleglimt.",
+      "text": "Sæt kaffen over. Søndagens omkvæd er på vej. ☕🎄\n\nRetro Hits kl. 08.00–12.00: sen-70’ere, 80’ere og tidlige 90’ere med danske og internationale favoritter — og juleglimt undervejs. Ugens udvalg byder bl.a. på Peter Gabriel – Sledgehammer og Elton John – Step Into Christmas.\n\nLyt med på twitch.tv/djfolsoe fra kl. 08.\n\n#RetroHits #80erMusik #DJFolsoe",
+      "photographer": "Brett Jordan",
+      "photo": "4371576",
+      "source": "https://www.pexels.com/photo/a-vinyl-record-on-a-turntable-4371576/",
+      "license": "https://www.pexels.com/license/",
+      "mediaPath": "assets/social/2026-W49/retro.jpg"
+    }
+  ]
+}
