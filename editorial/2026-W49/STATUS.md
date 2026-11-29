@@ -1,11 +1,13 @@
-# Uge 49 · kontrol 29. november 2026
+# Uge 49 · DJ FOLSOE
 
-Uge 49 er ikke færdiggjort. Direkte søgning i DJ FOLSOEs Spotify-bibliotek efter Uge 49 gav ingen resultater. Kontoen er tilgængelig, så dette er ikke en loginblokering. Ingen nye lister er oprettet, og ingen nye playlistlinks er publiceret.
+Spilleorden, versioner og varigheder er kontrolleret på DJ FOLSOEs tre nye Spotify-playlister. De faste sendetider er grundlaget. Tidsbudgetterne angiver planlagt speak under musikken og nettotal efter speak, med vejledende cues. Læs nummerets årgang som den første udgivelse af titlen, hvor det er muligt, og ikke som datoen for en senere remaster.
 
-Hjemmesidens aktive show-playlists og weekly-show-notes står fortsat på uge 48. Feedet udløb 29. november kl. 19 dansk tid. Der er endnu ingen verificeret uge 49-spilleorden, tidsbudgetter eller komplette manuskripter.
+| Show | Spilleliste | Antal | Rå musik | Sendetid |
+| --- | --- | ---: | ---: | ---: |
+| Trance Tuesday | [Spotify](https://open.spotify.com/playlist/1ffjG4RGKK2Qqz8X447VGX) | 24 | 02:54:24 | 03:00:00 |
+| Classic Dance #90 #00 | [Spotify](https://open.spotify.com/playlist/3I6dyZsq5YpPeTZymerHFG) | 25 | 01:59:58 | 02:00:00 |
+| Retro Hits | [Spotify](https://open.spotify.com/playlist/1gNgdOTfke0M7Z0QQWllLe) | 53 | 03:52:37 | 04:00:00 |
 
-Planlagte datoer efter brugerens faste program er 1. december 18.30–21.30, 3. december 19–21 og 6. december 08–12. Retro skal have præcis ti nye julesange inden for fire timer, fordelt 2–3 pr. time og kontrolleret mod uge 48 samt den øvrige 365-dages historik. Historikken i repoet dækker uge 45–48, med ufuldstændig ældre dækning.
+Retro Hits har ti julesange fordelt 3/2/3/2 over fire timer. Historikken omfatter uge 45–49. Året før uge 45 er ufuldstændigt dækket.
 
-Julekalenderens offentlige JSON er hentet med HTTP 200 og Access-Control-Allow-Origin: *. 26 sammenhængende datoer 29. november–24. december, samt title/teaser/body DA/EN/DE er valideret. Den eksisterende episodes.js er fundet. Ingen aktive OBS-widgets er kontrolleret.
-
-Musikredaktionen var allerede opdateret 29. november. Armin van Buurens The Prophet og MORTENs London er efterkontrolleret hos henholdsvis artistens Bandcamp og Apple Music. Group Therapy World AIDS Day ’26 er bekræftet hos Resident Advisor, udgivelse 4. december med 22 numre. Nyhedens kind er rettet fra upcoming til schemaets release. Øvrige historier er bevaret.
+Den aktive datafil indeholder hver sangs titel, kunstner, år, historie på DA/EN/DE, seks udvalgte sanghistorier pr. show og dedikeret bundtickertekst for alle showprofiler. Tracklisten erstatter forrige uge i udgivelsesfilerne. Redaktionel musikhistorik og tidligere Spotify-udgaver arkiveres. Julekalenderens JSON og eksisterende showintegrationer blev bevaret. Direkte visning i produktions-OBS er ikke bekræftet.

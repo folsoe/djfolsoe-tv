@@ -2120,6 +2120,422 @@
           "seconds": 201
         }
       ]
+    },
+    "2026-W49": {
+      "trance": [
+        {
+          "artist": "Chicane",
+          "title": "Sunstroke - Extended Mix"
+        },
+        {
+          "artist": "BT",
+          "title": "Dreaming"
+        },
+        {
+          "artist": "Sasha",
+          "title": "Belfunk"
+        },
+        {
+          "artist": "Hybrid, deadmau5",
+          "title": "Finished Symphony - Deadmau5 Remix"
+        },
+        {
+          "artist": "Way Out West",
+          "title": "Mindcircus"
+        },
+        {
+          "artist": "Schiller",
+          "title": "Das Glockenspiel"
+        },
+        {
+          "artist": "Luminary, Andy Moor",
+          "title": "My World - Andy Moor Mix"
+        },
+        {
+          "artist": "Probspot",
+          "title": "Foreplay - Original Mix"
+        },
+        {
+          "artist": "Andrew Bayer",
+          "title": "Once Lydian - Original Mix"
+        },
+        {
+          "artist": "Andrew Bayer, Ilan Bluestone",
+          "title": "Destiny - Extended Mix"
+        },
+        {
+          "artist": "Oliver Smith",
+          "title": "Nimbus - Original Mix"
+        },
+        {
+          "artist": "Above & Beyond, OceanLab",
+          "title": "On A Good Day"
+        },
+        {
+          "artist": "Nitrous Oxide",
+          "title": "North Pole - Original Mix"
+        },
+        {
+          "artist": "Daniel Kandi",
+          "title": "Breathe - Original Mix"
+        },
+        {
+          "artist": "Aly & Fila",
+          "title": "Lost Language - Original Mix"
+        },
+        {
+          "artist": "Gareth Emery, Bo Bruce, Bryan Kearney",
+          "title": "U - Bryan Kearney Remix"
+        },
+        {
+          "artist": "Gareth Emery, Ashley Wallbridge",
+          "title": "Mansion - Extended Mix"
+        },
+        {
+          "artist": "Darren Tate, Jono Grant",
+          "title": "Nocturnal Creatures - Original Mix"
+        },
+        {
+          "artist": "Hemstock & Jennings, Lange",
+          "title": "Mirage (Of Hope) - Lange Extended Remix"
+        },
+        {
+          "artist": "Ferry Corsten",
+          "title": "Sweet Sorrow"
+        },
+        {
+          "artist": "Ralphie B",
+          "title": "Icarus - Original Mix"
+        },
+        {
+          "artist": "Tony De Vit",
+          "title": "The Dawn"
+        },
+        {
+          "artist": "DuMonde",
+          "title": "Tomorrow - Radio Mix"
+        },
+        {
+          "artist": "Cosmic Gate",
+          "title": "The Truth - 7” Mix"
+        }
+      ],
+      "eurodance": [
+        {
+          "artist": "Black Box",
+          "title": "Everybody Everybody"
+        },
+        {
+          "artist": "M People",
+          "title": "One Night in Heaven"
+        },
+        {
+          "artist": "Haddaway",
+          "title": "Life - 12\" Mix"
+        },
+        {
+          "artist": "Culture Beat",
+          "title": "Inside Out - Extended Version"
+        },
+        {
+          "artist": "La Bouche",
+          "title": "Sweet Dreams"
+        },
+        {
+          "artist": "Pharao",
+          "title": "There Is a Star - Radiostar Videomix"
+        },
+        {
+          "artist": "Captain Hollywood Project",
+          "title": "Flying High - Extended Mix"
+        },
+        {
+          "artist": "Masterboy",
+          "title": "Generation of love"
+        },
+        {
+          "artist": "DJ BoBo",
+          "title": "Somebody Dance with Me"
+        },
+        {
+          "artist": "U96",
+          "title": "Love Sees No Colour"
+        },
+        {
+          "artist": "JX",
+          "title": "Son of a Gun - Radio Edit"
+        },
+        {
+          "artist": "The Original, Walter Taieb",
+          "title": "I Luv U Baby - Edit"
+        },
+        {
+          "artist": "Gat Decor",
+          "title": "Passion (Of Your Passion) - 12\" Mix"
+        },
+        {
+          "artist": "Berri",
+          "title": "Sunshine After The Rain - Two Cowboys Club Mix"
+        },
+        {
+          "artist": "Ultrabeat, Scott Brown",
+          "title": "Elysium (I Go Crazy) - Ultrabeat Vs. Scott Brown / Extended Mix"
+        },
+        {
+          "artist": "Lasgo",
+          "title": "Pray - Extended Version"
+        },
+        {
+          "artist": "Kelly Llorenna",
+          "title": "Heart Of Gold"
+        },
+        {
+          "artist": "Flip & Fill",
+          "title": "Discoland"
+        },
+        {
+          "artist": "Milk Inc.",
+          "title": "Land of the Living - Radio Mix"
+        },
+        {
+          "artist": "Jan Wayne",
+          "title": "Because The Night (Club Mix)"
+        },
+        {
+          "artist": "Special D.",
+          "title": "Home Alone - Single Edit"
+        },
+        {
+          "artist": "Pulsedriver",
+          "title": "Cambodia - Extended Mix"
+        },
+        {
+          "artist": "Darude",
+          "title": "Feel the Beat"
+        },
+        {
+          "artist": "Public Domain",
+          "title": "Operation Blade (Bass In The Place) (12\" Mix)"
+        },
+        {
+          "artist": "System F",
+          "title": "Cry - Extended Mix"
+        }
+      ],
+      "retro": [
+        {
+          "artist": "The Alan Parsons Project",
+          "title": "Eye In The Sky"
+        },
+        {
+          "artist": "Steve Winwood",
+          "title": "While You See A Chance"
+        },
+        {
+          "artist": "Sade",
+          "title": "Hang on to Your Love"
+        },
+        {
+          "artist": "Elton John",
+          "title": "Step Into Christmas - Remastered 1995"
+        },
+        {
+          "artist": "Gerry Rafferty",
+          "title": "Right Down the Line"
+        },
+        {
+          "artist": "Fleetwood Mac",
+          "title": "Little Lies"
+        },
+        {
+          "artist": "Anne Linnet",
+          "title": "Forårsdag"
+        },
+        {
+          "artist": "Bryan Ferry",
+          "title": "Slave To Love"
+        },
+        {
+          "artist": "Paul McCartney",
+          "title": "Wonderful Christmastime - Edited Version / Remastered 2011"
+        },
+        {
+          "artist": "Lionel Richie",
+          "title": "Running With The Night"
+        },
+        {
+          "artist": "Roxy Music",
+          "title": "More Than This"
+        },
+        {
+          "artist": "ABC",
+          "title": "All Of My Heart"
+        },
+        {
+          "artist": "China Crisis",
+          "title": "Wishful Thinking"
+        },
+        {
+          "artist": "Pretenders",
+          "title": "2000 Miles"
+        },
+        {
+          "artist": "Duran Duran",
+          "title": "Save a Prayer"
+        },
+        {
+          "artist": "Tears For Fears",
+          "title": "Head Over Heels"
+        },
+        {
+          "artist": "Level 42",
+          "title": "Running In The Family - 7\" Version"
+        },
+        {
+          "artist": "Paul Young",
+          "title": "Come Back and Stay"
+        },
+        {
+          "artist": "The Waitresses",
+          "title": "Christmas Wrapping"
+        },
+        {
+          "artist": "Kim Larsen",
+          "title": "Pianomand"
+        },
+        {
+          "artist": "Dodo & the Dodos",
+          "title": "Sømand af Verden"
+        },
+        {
+          "artist": "Seal",
+          "title": "Crazy"
+        },
+        {
+          "artist": "Peter Gabriel",
+          "title": "Sledgehammer"
+        },
+        {
+          "artist": "Dan Hartman",
+          "title": "I Can Dream About You"
+        },
+        {
+          "artist": "Slade",
+          "title": "Merry Xmas Everybody"
+        },
+        {
+          "artist": "Huey Lewis & The News",
+          "title": "The Power Of Love"
+        },
+        {
+          "artist": "Gyllene Tider",
+          "title": "Sommartider"
+        },
+        {
+          "artist": "Cliff Richard",
+          "title": "Mistletoe and Wine"
+        },
+        {
+          "artist": "Roxette",
+          "title": "Joyride"
+        },
+        {
+          "artist": "Belinda Carlisle",
+          "title": "Leave a Light On"
+        },
+        {
+          "artist": "TOTO",
+          "title": "Stop Loving You"
+        },
+        {
+          "artist": "Rick Astley",
+          "title": "Whenever You Need Somebody"
+        },
+        {
+          "artist": "The Beach Boys",
+          "title": "Little Saint Nick"
+        },
+        {
+          "artist": "The Jacksons",
+          "title": "Can You Feel It"
+        },
+        {
+          "artist": "Odyssey",
+          "title": "Going Back To My Roots"
+        },
+        {
+          "artist": "CHIC",
+          "title": "Everybody Dance"
+        },
+        {
+          "artist": "Sister Sledge",
+          "title": "Lost In Music"
+        },
+        {
+          "artist": "Donna Summer",
+          "title": "Bad Girls"
+        },
+        {
+          "artist": "Bing Crosby, David Bowie",
+          "title": "Peace On Earth / Little Drummer Boy"
+        },
+        {
+          "artist": "George Michael",
+          "title": "Faith"
+        },
+        {
+          "artist": "Dan Hartman",
+          "title": "Relight My Fire - Single Version"
+        },
+        {
+          "artist": "Gwen McCrae",
+          "title": "Keep the Fire Burning"
+        },
+        {
+          "artist": "Kool & The Gang",
+          "title": "Celebration"
+        },
+        {
+          "artist": "Electric Light Orchestra",
+          "title": "Mr. Blue Sky"
+        },
+        {
+          "artist": "Paul Simon",
+          "title": "Graceland"
+        },
+        {
+          "artist": "News",
+          "title": "Jeg Elsker Dig"
+        },
+        {
+          "artist": "Chris de Burgh",
+          "title": "A Spaceman Came Travelling"
+        },
+        {
+          "artist": "Cyndi Lauper",
+          "title": "Time After Time"
+        },
+        {
+          "artist": "Squeeze",
+          "title": "Black Coffee In Bed"
+        },
+        {
+          "artist": "Fleetwood Mac",
+          "title": "Gypsy"
+        },
+        {
+          "artist": "The Ronettes",
+          "title": "Sleigh Ride"
+        },
+        {
+          "artist": "TV-2",
+          "title": "Rigtige Mænd"
+        },
+        {
+          "artist": "Prince",
+          "title": "Raspberry Beret"
+        }
+      ]
     }
   },
   "repeatPolicyDays": 365,

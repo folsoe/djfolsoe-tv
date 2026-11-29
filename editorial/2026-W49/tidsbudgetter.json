@@ -1,0 +1,26 @@
+{
+  "trance": {
+    "tracks": 24,
+    "music": "02:54:24",
+    "netSpeaks": "00:05:36",
+    "show": "03:00:00"
+  },
+  "eurodance": {
+    "tracks": 25,
+    "music": "01:59:58",
+    "netSpeaks": "00:00:02",
+    "show": "02:00:00"
+  },
+  "retro": {
+    "tracks": 53,
+    "music": "03:52:37",
+    "netSpeaks": "00:07:23",
+    "show": "04:00:00",
+    "christmasByHour": [
+      3,
+      2,
+      3,
+      2
+    ]
+  }
+}

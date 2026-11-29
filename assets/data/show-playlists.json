@@ -4,7 +4,7 @@
   "shows": {
     "retro": {
       "name": "Retro Hits",
-      "id": "5oznky7tUFQLClJtUlE2h4",
+      "id": "1gNgdOTfke0M7Z0QQWllLe",
       "path": "/shows/retro-hits/",
       "schedule": {
         "day": "SU",
@@ -18,7 +18,7 @@
     },
     "trance": {
       "name": "Trance Tuesday",
-      "id": "0eURg5urlKxaQKWwL1Kakg",
+      "id": "1ffjG4RGKK2Qqz8X447VGX",
       "path": "/shows/trance-tuesday/",
       "schedule": {
         "day": "TU",
@@ -32,7 +32,7 @@
     },
     "eurodance": {
       "name": "Classic Dance #90 #00",
-      "id": "3A26cKn8SHrYF7dDuOymKx",
+      "id": "3I6dyZsq5YpPeTZymerHFG",
       "path": "/shows/eurodance/",
       "schedule": {
         "day": "TH",
@@ -45,5 +45,39 @@
       }
     }
   },
-  "week": "2026-W48"
+  "week": "2026-W49",
+  "profile": {
+    "url": "https://open.spotify.com/user/31zkska3hvge6bxpu6mon3kova7m",
+    "archive": {
+      "week": "2026-W48",
+      "shows": {
+        "retro": {
+          "name": "Retro Hits",
+          "id": "5oznky7tUFQLClJtUlE2h4"
+        },
+        "trance": {
+          "name": "Trance Tuesday",
+          "id": "0eURg5urlKxaQKWwL1Kakg"
+        },
+        "eurodance": {
+          "name": "Classic Dance #90 #00",
+          "id": "3A26cKn8SHrYF7dDuOymKx"
+        }
+      }
+    },
+    "collections": [
+      {
+        "name": "MMRadio Party Classics",
+        "id": "3MAIggCeq9JQniokrGKnvi"
+      },
+      {
+        "name": "80s 12” Party Classics",
+        "id": "7KT2Pmoqf24pterk6SWB4F"
+      },
+      {
+        "name": "00s Extended Clubland & Hands Up",
+        "id": "1mbFM7Pemv8404vCmKuOew"
+      }
+    ]
+  }
 }

@@ -18,6 +18,7 @@
     life: ['Musikminder', 'Music memories', 'Musikerinnerungen'],
     humor: ['Fra studiet · fiktiv', 'From the studio · fiction', 'Aus dem Studio · fiktiv'],
   };
+  const evergreen = root.parentElement.querySelector('.home-editorial-grid');
   let bulletin;
   let playlists;
   const languageIndex = () => Math.max(0, languages.indexOf(document.documentElement.lang.split('-')[0]));
@@ -47,6 +48,7 @@
   function render() {
     if (!bulletin || Date.parse(bulletin.expiresAt) <= Date.now()) {
       root.hidden = true;
+      if (evergreen) evergreen.hidden = false;
       return;
     }
     const lang = languageIndex();
@@ -74,14 +76,17 @@
         );
         if (copy(story.questionText, lang)) article.append(node('p', copy(story.questionText, lang), 'djf-home-week-question'));
         if (source) article.append(link(words.source[lang], source));
+        if (typeof story.trackId === 'string' && /^[a-z]+-\d+$/.test(story.trackId)) {
+          article.append(link(['Se nummeret i spillelisten →', 'Find it in the running order →', 'Zum Track in der Reihenfolge →'][lang], path + '#nummer-' + story.trackId));
+        }
         card.append(article);
       }
-      const id = playlists?.week === bulletin.week ? playlists.shows?.[key]?.id : null;
+      const id = playlists?.week === bulletin.week && playlists.shows?.[key]?.id === bulletin.playlistIds?.[key] ? playlists.shows?.[key]?.id : null;
       const actions = node('div', '', 'djf-home-week-actions');
       if (/^[A-Za-z0-9]{22}$/.test(id || '')) {
         actions.append(link(words.spotify[lang], 'https://open.spotify.com/playlist/' + id));
       }
-      actions.append(link(words.show[lang], path));
+      actions.append(link(['Se den fulde spilleliste →', 'See the full running order →', 'Zur ganzen Spielreihenfolge →'][lang], path + '#ugens-spilleliste'));
       card.append(actions);
       grid.append(card);
     }
@@ -98,6 +103,7 @@
     if (columns.childElementCount) featured.append(columns);
     root.replaceChildren(featured);
     root.hidden = false;
+    if (evergreen) evergreen.hidden = true;
   }
 
   document.addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
@@ -110,6 +116,7 @@
   Promise.allSettled([json('/assets/data/weekly-show-notes.json'), json('/assets/data/show-playlists.json')])
     .then(([stories, lists]) => {
       const data = stories.value;
+      if (data?.playlistIds && (lists.value?.week !== data.week || shows.some(([show]) => lists.value.shows?.[show]?.id !== data.playlistIds[show]))) return;
       if (data?.schema !== 1 || data.status !== 'published' || !/^\d{4}-W\d{2}$/.test(data.week)) return;
       const now = Date.now(), from = Date.parse(data.publishedAt), until = Date.parse(data.expiresAt);
       if (!(from <= now && now < until && until - from <= 15 * 86400000)) return;

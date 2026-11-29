@@ -1,1815 +1,2714 @@
 {
   "schema": 1,
-  "week": "2026-W48",
+  "week": "2026-W49",
   "status": "published",
-  "publishedAt": "2026-11-22T11:00:00Z",
-  "expiresAt": "2026-11-29T18:00:00Z",
+  "publishedAt": "2026-11-29T18:00:00Z",
+  "expiresAt": "2026-12-06T18:00:00Z",
   "shows": {
     "trance": [
       {
-        "id": "2026-W48-trance-xpander",
-        "show": "trance",
+        "id": "2026-W49-trance-3",
         "artist": "Sasha",
-        "title": "Xpander",
+        "title": "Belfunk",
         "headline": [
-          "Én titel, to meget forskellige længder",
-          "One title, two very different lengths",
-          "Ein Titel, zwei sehr unterschiedliche Längen"
+          "På samme EP som Xpander",
+          "On the same EP as Xpander",
+          "Auf derselben EP wie Xpander"
         ],
         "text": [
-          "På EP’en fra 1999 varer Xpander 11:30. Det korte edit varer 3:22.",
-          "On the 1999 EP, Xpander runs 11:30. The short edit runs 3:22.",
-          "Auf der EP von 1999 dauert Xpander 11:30. Der kurze Edit läuft 3:22."
+          "Belfunk ligger på The Xpander E.P. og varer 11:08 i ugens udgave.",
+          "Belfunk appears on The Xpander E.P. and runs 11:08 in this week’s version.",
+          "Belfunk steht auf der Xpander E.P. und läuft diese Woche 11:08."
         ],
         "longText": [
-          "Deconstruction udgav EP’en i juli 1999. Spotify viser begge versioner side om side, og den lange er den, der ligger i ugens udgave. Der er mere end otte minutters forskel. Prøv at lytte efter, hvornår du først fornemmer, hvor melodien er på vej hen.",
-          "Deconstruction released the EP in July 1999. Spotify lists both versions together, and the long one is in this week’s playlist. The difference is more than eight minutes. Listen for the first moment you can sense where the melody is headed.",
-          "Deconstruction veröffentlichte die EP im Juli 1999. Spotify führt beide Fassungen nebeneinander. In der Wochenplaylist steht die lange. Der Unterschied beträgt mehr als acht Minuten. Achtet darauf, wann ihr zum ersten Mal spürt, wohin die Melodie führt."
+          "Belfunk ligger på The Xpander E.P. og varer 11:08 i ugens udgave. Hvornår opdager du første gang, at nummeret har skiftet retning?",
+          "Belfunk appears on The Xpander E.P. and runs 11:08 in this week’s version. Let the short changes under the pulse guide you through the long arrangement.",
+          "Belfunk steht auf der Xpander E.P. und läuft diese Woche 11:08. Lass dich von den kleinen Veränderungen unter dem Puls durch das lange Arrangement führen."
         ],
         "questionText": [
-          "Hvornår mærker du bedst opbygningen i et langt mix?",
-          "When do you really feel the build in a long mix?",
-          "Wann spürst du den Aufbau in einem langen Mix am stärksten?"
+          "Hvornår opdager du første gang, at nummeret har skiftet retning?",
+          "When do you first notice the track changing direction?",
+          "Wann merkst du zum ersten Mal, dass der Track die Richtung wechselt?"
         ],
         "sources": [
-          "https://open.spotify.com/album/2xnwMwLUMQOquTnjLOuh6Q"
+          "https://open.spotify.com/track/1dDUcPGc5vyFR3vvAGocdG"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-3",
+        "trackId": "trance-3",
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-sun-moon",
-        "show": "trance",
-        "artist": "Above & Beyond, Richard Bedford",
-        "title": "Sun & Moon",
+        "id": "2026-W49-trance-14",
+        "artist": "Daniel Kandi",
+        "title": "Breathe - Original Mix",
         "headline": [
-          "Fra Group Therapy til en ny, langsom version",
-          "From Group Therapy to a slower take",
-          "Von Group Therapy zur langsameren Fassung"
+          "To mixes, to vejrtrækninger",
+          "Two mixes, two ways to breathe",
+          "Zwei Mixe, zwei Arten zu atmen"
         ],
         "text": [
-          "Sun & Moon udkom på Group Therapy i 2011 med Richard Bedford på vokal.",
-          "Sun & Moon appeared on Group Therapy in 2011 with Richard Bedford on vocals.",
-          "Sun & Moon erschien 2011 auf Group Therapy mit Richard Bedford am Mikrofon."
+          "Anjunabeats udgav Breathe i 2006. Originalen varer 9:28 og Sunny Lax-remixet 8:41.",
+          "Anjunabeats released Breathe in 2006. The original runs 9:28 and the Sunny Lax remix 8:41.",
+          "Anjunabeats veröffentlichte Breathe 2006. Das Original läuft 9:28, der Sunny-Lax-Remix 8:41."
         ],
         "longText": [
-          "Anjunabeats fører sangen tilbage til Group Therapy fra 2011. I 2026 kom en downtempo-version med et ekstra vers fra trioens akustiske udgave. Ugens Spotify-liste har den korte version med Bedford. Det er oplagt at lytte efter, om ordene opleves forskelligt, når arrangementet får mindre fart.",
-          "Anjunabeats traces the track to 2011’s Group Therapy. A 2026 downtempo version adds a verse from the trio’s acoustic rendition. The weekly playlist has the short version with Bedford. Listen for how the words land when the arrangement slows down.",
-          "Anjunabeats verweist auf Group Therapy von 2011. Die Downtempo-Fassung von 2026 ergänzt eine Strophe aus der Akustikversion des Trios. Die Wochenplaylist enthält die kurze Fassung mit Bedford. Achtet darauf, wie der Text bei geringerem Tempo wirkt."
+          "Anjunabeats udgav Breathe i 2006. Originalen varer 9:28 og Sunny Lax-remixet 8:41. Gør det lange break nummeret mere intenst for dig?",
+          "Anjunabeats released Breathe in 2006. The original runs 9:28 and the Sunny Lax remix 8:41. Give the break a moment before the pulse comes back.",
+          "Anjunabeats veröffentlichte Breathe 2006. Das Original läuft 9:28, der Sunny-Lax-Remix 8:41. Gib dem Break etwas Zeit, bevor der Puls zurückkommt."
         ],
         "questionText": [
-          "Husker du først stemmen eller melodien?",
-          "Do you remember the voice or the melody first?",
-          "Erinnerst du dich zuerst an die Stimme oder an die Melodie?"
+          "Gør det lange break nummeret mere intenst for dig?",
+          "Does a long break make the track more intense for you?",
+          "Macht ein langes Break den Track für dich intensiver?"
         ],
         "sources": [
-          "https://anjunabeats.com/products/613107-sun-moon-downtempo-version"
+          "https://anjunabeats.com/products/80377-breathe",
+          "https://open.spotify.com/track/6lw1ER7ut1eMwuz9184yw8"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-14",
+        "trackId": "trance-14",
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-amsterdam-smith-pledger-remix",
-        "show": "trance",
-        "artist": "Luminary",
-        "title": "Amsterdam - Smith & Pledger Remix",
+        "id": "2026-W49-trance-4",
+        "artist": "Hybrid, deadmau5",
+        "title": "Finished Symphony - Deadmau5 Remix",
         "headline": [
-          "Amsterdam - Smith & Pledger Remix",
-          "Amsterdam - Smith & Pledger Remix",
-          "Amsterdam - Smith & Pledger Remix"
+          "Hybrid i deadmau5’ hænder",
+          "Hybrid in deadmau5’s hands",
+          "Hybrid in den Händen von deadmau5"
         ],
         "text": [
-          "Luminary · Amsterdam - Smith & Pledger Remix · Ugens Spotify-udgave varer 7:46.",
-          "Luminary · Amsterdam - Smith & Pledger Remix · This week’s Spotify version runs 7:46.",
-          "Luminary · Amsterdam - Smith & Pledger Remix · Die Spotify-Fassung dieser Woche läuft 7:46."
+          "Ugens Finished Symphony er deadmau5-remixet på 6:44.",
+          "This week’s Finished Symphony is the 6:44 deadmau5 remix.",
+          "Diese Woche läuft Finished Symphony im 6:44 langen deadmau5-Remix."
         ],
         "longText": [
-          "Luminary · Amsterdam - Smith & Pledger Remix · Ugens Spotify-udgave varer 7:46.",
-          "Luminary · Amsterdam - Smith & Pledger Remix · This week’s Spotify version runs 7:46.",
-          "Luminary · Amsterdam - Smith & Pledger Remix · Die Spotify-Fassung dieser Woche läuft 7:46."
+          "Ugens Finished Symphony er deadmau5-remixet på 6:44. Lyt efter, hvor længe remixet holder forventningen oppe.",
+          "This week’s Finished Symphony is the 6:44 deadmau5 remix. Listen for the point at which the remix finally releases the tension.",
+          "Diese Woche läuft Finished Symphony im 6:44 langen deadmau5-Remix. Höre, wann der Remix die Spannung auflöst."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Lyt efter, hvor længe remixet holder forventningen oppe.",
+          "Listen for how long the remix keeps you waiting.",
+          "Achte darauf, wie lange der Remix die Spannung hält."
         ],
         "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
+          "https://open.spotify.com/track/4YLrONgVRcgychWHYq5tE3"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-4",
+        "trackId": "trance-4",
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-high-on-love-extended-mix",
-        "show": "trance",
-        "artist": "Armin van Buuren, Anne Gudrun",
-        "title": "High On Love - Extended Mix",
+        "id": "2026-W49-trance-7",
+        "artist": "Luminary, Andy Moor",
+        "title": "My World - Andy Moor Mix",
         "headline": [
-          "High On Love - Extended Mix",
-          "High On Love - Extended Mix",
-          "High On Love - Extended Mix"
+          "Næsten ni minutter til My World",
+          "Nearly nine minutes for My World",
+          "Fast neun Minuten für My World"
         ],
         "text": [
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · Ugens Spotify-udgave varer 6:07.",
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · This week’s Spotify version runs 6:07.",
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · Die Spotify-Fassung dieser Woche läuft 6:07."
+          "Andy Moor står for My World-mixet på 8:59 i tirsdagens rækkefølge.",
+          "Andy Moor mixed the 8:59 version of My World in Tuesday’s running order.",
+          "Andy Moor lieferte den 8:59 langen Mix von My World für Dienstag."
         ],
         "longText": [
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · Ugens Spotify-udgave varer 6:07.",
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · This week’s Spotify version runs 6:07.",
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · Die Spotify-Fassung dieser Woche läuft 6:07."
+          "Andy Moor står for My World-mixet på 8:59 i tirsdagens rækkefølge. Hvad sker der med dit fokus, når vokalen får mere plads?",
+          "Andy Moor mixed the 8:59 version of My World in Tuesday’s running order. Listen to how the vocal uses the space Andy Moor leaves around it.",
+          "Andy Moor lieferte den 8:59 langen Mix von My World für Dienstag. Achte darauf, wie der Gesang den Raum in Andy Moors Mix nutzt."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvad sker der med dit fokus, når vokalen får mere plads?",
+          "What happens to your focus when the vocal gets more room?",
+          "Was passiert mit deiner Aufmerksamkeit, wenn der Gesang mehr Raum bekommt?"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
+          "https://open.spotify.com/track/3Bzsst4QkwocpVjsLMYECs"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-7",
+        "trackId": "trance-7",
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-via-infinita-extended-mix",
-        "show": "trance",
-        "artist": "Estiva",
-        "title": "Via Infinita - Extended Mix",
+        "id": "2026-W49-trance-10",
+        "artist": "Andrew Bayer, Ilan Bluestone",
+        "title": "Destiny - Extended Mix",
         "headline": [
-          "Via Infinita - Extended Mix",
-          "Via Infinita - Extended Mix",
-          "Via Infinita - Extended Mix"
+          "Fra solo til samarbejde",
+          "From solo to collaboration",
+          "Vom Solotrack zur Zusammenarbeit"
         ],
         "text": [
-          "Estiva · Via Infinita - Extended Mix · Ugens Spotify-udgave varer 6:46.",
-          "Estiva · Via Infinita - Extended Mix · This week’s Spotify version runs 6:46.",
-          "Estiva · Via Infinita - Extended Mix · Die Spotify-Fassung dieser Woche läuft 6:46."
+          "Once Lydian følges af Destiny, et samarbejde mellem Andrew Bayer og ilan Bluestone på Anjunabeats.",
+          "Once Lydian is followed by Destiny, Andrew Bayer and ilan Bluestone’s collaboration on Anjunabeats.",
+          "Auf Once Lydian folgt Destiny, eine Zusammenarbeit von Andrew Bayer und ilan Bluestone auf Anjunabeats."
         ],
         "longText": [
-          "Estiva · Via Infinita - Extended Mix · Ugens Spotify-udgave varer 6:46.",
-          "Estiva · Via Infinita - Extended Mix · This week’s Spotify version runs 6:46.",
-          "Estiva · Via Infinita - Extended Mix · Die Spotify-Fassung dieser Woche läuft 6:46."
+          "Once Lydian følges af Destiny, et samarbejde mellem Andrew Bayer og ilan Bluestone på Anjunabeats. Hvad ændrer sig i energien mellem de to numre?",
+          "Once Lydian is followed by Destiny, Andrew Bayer and ilan Bluestone’s collaboration on Anjunabeats. Compare what changes when ilan Bluestone joins Bayer.",
+          "Auf Once Lydian folgt Destiny, eine Zusammenarbeit von Andrew Bayer und ilan Bluestone auf Anjunabeats. Vergleiche, was sich ändert, wenn ilan Bluestone dazukommt."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvad ændrer sig i energien mellem de to numre?",
+          "How does the energy change between the two tracks?",
+          "Wie verändert sich die Energie zwischen den beiden Tracks?"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
+          "https://anjunabeats.com/gb/products/79435-destiny",
+          "https://open.spotify.com/track/3r41XwXw3fubxxnu08quCG"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-10",
+        "trackId": "trance-10",
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-massive",
-        "show": "trance",
-        "artist": "Ralphie B",
-        "title": "Massive",
+        "id": "2026-W49-trance-12",
+        "artist": "Above & Beyond, OceanLab",
+        "title": "On A Good Day",
         "headline": [
-          "Massive",
-          "Massive",
-          "Massive"
+          "Vokal fra Sirens of the Sea",
+          "A vocal from Sirens of the Sea",
+          "Gesang von Sirens of the Sea"
         ],
         "text": [
-          "Ralphie B · Massive · Ugens Spotify-udgave varer 9:19.",
-          "Ralphie B · Massive · This week’s Spotify version runs 9:19.",
-          "Ralphie B · Massive · Die Spotify-Fassung dieser Woche läuft 9:19."
+          "On A Good Day er fra OceanLabs Sirens of the Sea. Ugens udgave varer 5:57.",
+          "On A Good Day appears on OceanLab’s Sirens of the Sea. This week’s version runs 5:57.",
+          "On A Good Day steht auf OceanLabs Sirens of the Sea. Diese Fassung läuft 5:57."
         ],
         "longText": [
-          "Ralphie B · Massive · Ugens Spotify-udgave varer 9:19.",
-          "Ralphie B · Massive · This week’s Spotify version runs 9:19.",
-          "Ralphie B · Massive · Die Spotify-Fassung dieser Woche läuft 9:19."
+          "On A Good Day er fra OceanLabs Sirens of the Sea. Ugens udgave varer 5:57. Hvad genkender du først, stemmen eller melodien?",
+          "On A Good Day appears on OceanLab’s Sirens of the Sea. This week’s version runs 5:57. Decide whether you recognise the OceanLab voice or the melody first.",
+          "On A Good Day steht auf OceanLabs Sirens of the Sea. Diese Fassung läuft 5:57. Erkennst du zuerst OceanLabs Stimme oder die Melodie?"
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvad genkender du først, stemmen eller melodien?",
+          "What do you recognise first, the voice or the melody?",
+          "Was erkennst du zuerst, die Stimme oder die Melodie?"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
+          "https://anjunabeats.com/artists/57337-above-beyond-pres-oceanlab",
+          "https://open.spotify.com/track/3lYVyybiKTXdo0uMcdKeFB"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-12",
+        "trackId": "trance-12",
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "eurodance": [
       {
-        "id": "2026-W48-eurodance-let-me-be-your-fantasy",
-        "show": "eurodance",
-        "artist": "Baby D",
-        "title": "Let Me Be Your Fantasy",
+        "id": "2026-W49-eurodance-13",
+        "artist": "Gat Decor",
+        "title": "Passion (Of Your Passion) - 12\" Mix",
         "headline": [
-          "Baby D indtog førstepladsen",
-          "Baby D took the top spot",
-          "Baby D stand ganz oben"
+          "Passion på to britiske hitlisterunder",
+          "Two UK chart runs for Passion",
+          "Zwei britische Chartläufe für Passion"
         ],
         "text": [
-          "Baby D toppede den britiske singlehitliste i november 1994.",
-          "Baby D topped the UK singles chart in November 1994.",
-          "Baby D stand im November 1994 an der Spitze der britischen Singlecharts."
+          "Passion gik på den britiske singlehitliste i både 1992 og 1996. Vi spiller et 12-tommer-mix på 7:50.",
+          "Passion charted in the UK in both 1992 and 1996. We’re playing a 7:50 twelve-inch mix.",
+          "Passion stand 1992 und 1996 in den britischen Singlecharts. Wir spielen einen 7:50 langen 12-Zoll-Mix."
         ],
         "longText": [
-          "På Official Charts’ liste for 20. november 1994 ligger Baby D øverst. Nummeret dukkede op på listen igen i 2000. Ugens udgave fra Deliverance varer 7:50, så der er plads til både klaveret og vokalen, inden der mikses videre.",
-          "Official Charts lists Baby D at number one on 20 November 1994. The track charted again in 2000. This week’s recording from Deliverance runs 7:50, leaving plenty of room for the piano and vocals before the next mix.",
-          "In den Official Charts vom 20. November 1994 steht Baby D auf Platz eins. 2000 kam der Track erneut in die Charts. Die Wochenfassung von Deliverance läuft 7:50 und lässt dem Klavier und dem Gesang Zeit, bevor es weitergeht."
+          "Passion gik på den britiske singlehitliste i både 1992 og 1996. Vi spiller et 12-tommer-mix på 7:50. Hvor i mixet ville du lade næste plade komme ind?",
+          "Passion charted in the UK in both 1992 and 1996. We’re playing a 7:50 twelve-inch mix. Pick the point where you would bring another record into the long mix.",
+          "Passion stand 1992 und 1996 in den britischen Singlecharts. Wir spielen einen 7:50 langen 12-Zoll-Mix. Überleg, wo du in den langen Mix eine weitere Platte einblenden würdest."
         ],
         "questionText": [
-          "Husker du klaveret eller omkvædet bedst?",
-          "Do you remember the piano or the chorus best?",
-          "Was ist dir stärker im Kopf geblieben, das Klavier oder der Refrain?"
+          "Hvor i mixet ville du lade næste plade komme ind?",
+          "Where would you bring the next record into this mix?",
+          "An welcher Stelle würdest du die nächste Platte einblenden?"
         ],
         "sources": [
-          "https://www.officialcharts.com/charts/singles-chart/19941120/7501/"
+          "https://www.officialcharts.com/songs/gat-decor-passion/",
+          "https://open.spotify.com/track/3YEte8zWi9t9nsF3OK84VV"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-13",
+        "trackId": "eurodance-13",
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-sunchyme",
-        "show": "eurodance",
-        "artist": "Dario G",
-        "title": "Sunchyme",
+        "id": "2026-W49-eurodance-15",
+        "artist": "Ultrabeat, Scott Brown",
+        "title": "Elysium (I Go Crazy) - Ultrabeat Vs. Scott Brown / Extended Mix",
         "headline": [
-          "En lang tur på den britiske hitliste",
-          "A long run on the UK chart",
-          "Lange in den britischen Charts"
+          "Clubland møder Scott Brown",
+          "Clubland meets Scott Brown",
+          "Clubland trifft Scott Brown"
         ],
         "text": [
-          "Sunchyme nåede nummer to og havde 18 uger på den britiske singlehitliste.",
-          "Sunchyme reached number two and spent 18 weeks on the UK singles chart.",
-          "Sunchyme erreichte Platz zwei und stand 18 Wochen in den britischen Singlecharts."
+          "Elysium (I Go Crazy) står som Ultrabeat Vs. Scott Brown. Den lange udgave i programmet varer 6:10.",
+          "Elysium (I Go Crazy) is billed as Ultrabeat Vs. Scott Brown. The extended version in the show runs 6:10.",
+          "Elysium (I Go Crazy) läuft unter Ultrabeat Vs. Scott Brown. Die lange Fassung dauert 6:10."
         ],
         "longText": [
-          "Official Charts registrerer den første britiske hitlisteuge i september 1997. Syv af de 18 uger var i top ti. I vores udgave ligger nummeret hen mod slutningen, hvor det giver plads til at synge med før det sidste klubstræk.",
-          "Official Charts records its first UK chart week in September 1997. Seven of its 18 weeks were in the top ten. In our playlist it comes near the end, a chance to sing along before the final club stretch.",
-          "Official Charts nennt September 1997 als erste britische Chartwoche. Sieben der 18 Wochen lagen in den Top Ten. Bei uns kommt der Track gegen Ende und lädt vor dem letzten Clubabschnitt zum Mitsingen ein."
+          "Elysium (I Go Crazy) står som Ultrabeat Vs. Scott Brown. Den lange udgave i programmet varer 6:10. Hvilken vokal fik dig altid til at skrue op i Clubland-tiden?",
+          "Elysium (I Go Crazy) is billed as Ultrabeat Vs. Scott Brown. The extended version in the show runs 6:10. Notice how the Clubland block moves from a long build into a sing-along hook.",
+          "Elysium (I Go Crazy) läuft unter Ultrabeat Vs. Scott Brown. Die lange Fassung dauert 6:10. Höre, wie der Clubland-Block vom langen Aufbau in den Mitsing-Hook wechselt."
         ],
         "questionText": [
-          "Hvilket klubhit lyder stadig som sommer for dig?",
-          "Which club hit still sounds like summer to you?",
-          "Welcher Clubhit klingt für dich immer noch nach Sommer?"
+          "Hvilken vokal fik dig altid til at skrue op i Clubland-tiden?",
+          "Which vocal always made you turn it up in the Clubland years?",
+          "Bei welchem Gesang hast du in der Clubland-Zeit immer lauter gedreht?"
         ],
         "sources": [
-          "https://www.officialcharts.com/songs/dario-g-sunchyme/"
+          "https://open.spotify.com/track/6rpI4kvAiE1n36mbe2UkkP"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-15",
+        "trackId": "eurodance-15",
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-feelin-fine-extended-mix",
-        "show": "eurodance",
-        "artist": "Ultrabeat",
-        "title": "Feelin' Fine - Extended Mix",
+        "id": "2026-W49-eurodance-1",
+        "artist": "Black Box",
+        "title": "Everybody Everybody",
         "headline": [
-          "Feelin' Fine - Extended Mix",
-          "Feelin' Fine - Extended Mix",
-          "Feelin' Fine - Extended Mix"
+          "Åbning fra Dreamland",
+          "An opener from Dreamland",
+          "Ein Auftakt von Dreamland"
         ],
         "text": [
-          "Ultrabeat · Feelin' Fine - Extended Mix · Ugens Spotify-udgave varer 7:29.",
-          "Ultrabeat · Feelin' Fine - Extended Mix · This week’s Spotify version runs 7:29.",
-          "Ultrabeat · Feelin' Fine - Extended Mix · Die Spotify-Fassung dieser Woche läuft 7:29."
+          "Everybody Everybody åbner torsdagens show med 4:07 fra Black Box-albummet Dreamland.",
+          "Everybody Everybody opens Thursday’s show with 4:07 from Black Box’s Dreamland.",
+          "Everybody Everybody eröffnet den Donnerstag mit 4:07 von Black Box’ Album Dreamland."
         ],
         "longText": [
-          "Ultrabeat · Feelin' Fine - Extended Mix · Ugens Spotify-udgave varer 7:29.",
-          "Ultrabeat · Feelin' Fine - Extended Mix · This week’s Spotify version runs 7:29.",
-          "Ultrabeat · Feelin' Fine - Extended Mix · Die Spotify-Fassung dieser Woche läuft 7:29."
+          "Everybody Everybody åbner torsdagens show med 4:07 fra Black Box-albummet Dreamland. Vil du have vokalen i første hug eller lade groovet åbne gulvet?",
+          "Everybody Everybody opens Thursday’s show with 4:07 from Black Box’s Dreamland. Listen to how the groove opens the floor on this Dreamland recording.",
+          "Everybody Everybody eröffnet den Donnerstag mit 4:07 von Black Box’ Album Dreamland. Höre, wie der Groove auf dieser Aufnahme von Dreamland die Tanzfläche eröffnet."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Vil du have vokalen i første hug eller lade groovet åbne gulvet?",
+          "Do you want vocals right away, or should the groove open the floor?",
+          "Soll der Gesang sofort einsetzen oder der Groove die Tanzfläche eröffnen?"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
+          "https://open.spotify.com/track/6wBMTv8yTiNh50fqTkT0JC"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-1",
+        "trackId": "eurodance-1",
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-miracle-extended-mix",
-        "show": "eurodance",
-        "artist": "Cascada",
-        "title": "Miracle - Extended Mix",
+        "id": "2026-W49-eurodance-3",
+        "artist": "Haddaway",
+        "title": "Life - 12\" Mix",
         "headline": [
-          "Miracle - Extended Mix",
-          "Miracle - Extended Mix",
-          "Miracle - Extended Mix"
+          "Life på 12 tommer",
+          "Life on twelve-inch",
+          "Life auf zwölf Zoll"
         ],
         "text": [
-          "Cascada nåede nummer otte i Storbritannien med Miracle i 2007.",
-          "Cascada reached UK number eight with Miracle in 2007.",
-          "Cascada erreichte 2007 mit Miracle Platz acht in Großbritannien."
+          "Life kommer i 12-tommer-mixet på 5:54 fra The Hit Mixes.",
+          "Life appears here in its 5:54 twelve-inch mix from The Hit Mixes.",
+          "Life läuft hier im 5:54 langen 12-Zoll-Mix von The Hit Mixes."
         ],
         "longText": [
-          "Cascada nåede nummer otte i Storbritannien med Miracle i 2007.",
-          "Cascada reached UK number eight with Miracle in 2007.",
-          "Cascada erreichte 2007 mit Miracle Platz acht in Großbritannien."
+          "Life kommer i 12-tommer-mixet på 5:54 fra The Hit Mixes. Hvilket Haddaway-nummer har du kærest på dansegulvet?",
+          "Life appears here in its 5:54 twelve-inch mix from The Hit Mixes. The twelve-inch version gives the rhythm extra room to work.",
+          "Life läuft hier im 5:54 langen 12-Zoll-Mix von The Hit Mixes. Die 12-Zoll-Version gibt dem Rhythmus mehr Platz."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvilket Haddaway-nummer har du kærest på dansegulvet?",
+          "Which Haddaway track do you most love on a dance floor?",
+          "Welcher Haddaway-Track ist dein Favorit auf der Tanzfläche?"
         ],
         "sources": [
-          "https://www.officialcharts.com/songs/cascada-miracle/",
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
+          "https://open.spotify.com/track/6mhqLw2aYHXqZtImB97BjY"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-3",
+        "trackId": "eurodance-3",
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-make-the-world-go-round-deep-dish-round-the-world-remix",
-        "show": "eurodance",
-        "artist": "Sandy B, Deep Dish",
-        "title": "Make The World Go Round - Deep Dish Round The World Remix",
+        "id": "2026-W49-eurodance-4",
+        "artist": "Culture Beat",
+        "title": "Inside Out - Extended Version",
         "headline": [
-          "Make The World Go Round - Deep Dish Round The World Remix",
-          "Make The World Go Round - Deep Dish Round The World Remix",
-          "Make The World Go Round - Deep Dish Round The World Remix"
+          "Ekstra tid til Inside Out",
+          "Extra time for Inside Out",
+          "Mehr Zeit für Inside Out"
         ],
         "text": [
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · Ugens Spotify-udgave varer 9:20.",
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · This week’s Spotify version runs 9:20.",
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · Die Spotify-Fassung dieser Woche läuft 9:20."
+          "Vi spiller Culture Beats Extended Version af Inside Out. Den varer 5:57.",
+          "We’re playing Culture Beat’s Extended Version of Inside Out. It runs 5:57.",
+          "Wir spielen die 5:57 lange Extended Version von Culture Beats Inside Out."
         ],
         "longText": [
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · Ugens Spotify-udgave varer 9:20.",
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · This week’s Spotify version runs 9:20.",
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · Die Spotify-Fassung dieser Woche läuft 9:20."
+          "Vi spiller Culture Beats Extended Version af Inside Out. Den varer 5:57. Hvad gør den ekstra plads for omkvædet?",
+          "We’re playing Culture Beat’s Extended Version of Inside Out. It runs 5:57. Notice how the extended build changes the impact of the chorus.",
+          "Wir spielen die 5:57 lange Extended Version von Culture Beats Inside Out. Achte darauf, wie der lange Aufbau den Refrain verändert."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvad gør den ekstra plads for omkvædet?",
+          "What does the extra space do for the chorus?",
+          "Was macht der zusätzliche Raum mit dem Refrain?"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
+          "https://open.spotify.com/track/2bIQ091g6sHUmfQ2qTYHO8"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-4",
+        "trackId": "eurodance-4",
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-ecuador-original-12-mix",
-        "show": "eurodance",
-        "artist": "Sash!",
-        "title": "Ecuador - Original 12\" Mix",
+        "id": "2026-W49-eurodance-24",
+        "artist": "Public Domain",
+        "title": "Operation Blade (Bass In The Place) (12\" Mix)",
         "headline": [
-          "Ecuador - Original 12\" Mix",
-          "Ecuador - Original 12\" Mix",
-          "Ecuador - Original 12\" Mix"
+          "Otte minutter med Operation Blade",
+          "Eight minutes of Operation Blade",
+          "Acht Minuten Operation Blade"
         ],
         "text": [
-          "Sash! · Ecuador - Original 12\" Mix · Ugens Spotify-udgave varer 5:25.",
-          "Sash! · Ecuador - Original 12\" Mix · This week’s Spotify version runs 5:25.",
-          "Sash! · Ecuador - Original 12\" Mix · Die Spotify-Fassung dieser Woche läuft 5:25."
+          "Public Domains 12-tommer-mix af Operation Blade varer 8:22 i torsdagens finale.",
+          "Public Domain’s twelve-inch mix of Operation Blade runs 8:22 in Thursday’s finale.",
+          "Public Domains 12-Zoll-Mix von Operation Blade dauert im Donnerstagsfinale 8:22."
         ],
         "longText": [
-          "Sash! · Ecuador - Original 12\" Mix · Ugens Spotify-udgave varer 5:25.",
-          "Sash! · Ecuador - Original 12\" Mix · This week’s Spotify version runs 5:25.",
-          "Sash! · Ecuador - Original 12\" Mix · Die Spotify-Fassung dieser Woche läuft 5:25."
+          "Public Domains 12-tommer-mix af Operation Blade varer 8:22 i torsdagens finale. Hvilket klubnummer får den længste snor hjemme hos dig?",
+          "Public Domain’s twelve-inch mix of Operation Blade runs 8:22 in Thursday’s finale. The long twelve-inch mix gets most of the final stretch to itself.",
+          "Public Domains 12-Zoll-Mix von Operation Blade dauert im Donnerstagsfinale 8:22. Der lange 12-Zoll-Mix bekommt den größten Teil des vorletzten Abschnitts."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvilket klubnummer får den længste snor hjemme hos dig?",
+          "Which club track gets the most room at your place?",
+          "Welcher Clubtrack bekommt bei dir zu Hause am meisten Zeit?"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
+          "https://open.spotify.com/track/6CZ3nTQFq1Fjsm07738Erc"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-24",
+        "trackId": "eurodance-24",
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "retro": [
       {
-        "id": "2026-W48-retro-last-christmas",
-        "show": "retro",
-        "artist": "Wham!",
-        "title": "Last Christmas",
+        "id": "2026-W49-retro-4",
+        "artist": "Elton John",
+        "title": "Step Into Christmas - Remastered 1995",
         "headline": [
-          "Juleførsteplads to år i træk",
-          "Christmas number one two years running",
-          "Weihnachtsnummer eins in zwei Jahren"
+          "Elton på juletv i 1973",
+          "Elton on Christmas TV in 1973",
+          "Elton im Weihnachtsfernsehen 1973"
         ],
         "text": [
-          "Last Christmas blev britisk julenummer ét både i 2023 og 2024.",
-          "Last Christmas was UK Christmas number one in 2023 and 2024.",
-          "Last Christmas war 2023 und 2024 die britische Weihnachtsnummer eins."
+          "Elton Johns officielle arkiv viser Step Into Christmas fra Gilbert O’Sullivans tv-show i 1973.",
+          "Elton John’s official archive features Step Into Christmas from Gilbert O’Sullivan’s 1973 TV show.",
+          "Elton Johns offizielles Archiv zeigt Step Into Christmas aus Gilbert O’Sullivans Fernsehshow von 1973."
         ],
         "longText": [
-          "Official Charts registrerer, at Wham! med samme sang blev den første til at tage den britiske juleførsteplads to år i træk. Ugens indspilning varer 4:22. Hør efter, hvor hurtigt du genkender sangen, inden George Michael begynder at synge.",
-          "Official Charts records that Wham! became the first act to take the UK Christmas number one two years in a row with the same song. This week’s recording runs 4:22. See how quickly you recognise it before George Michael starts singing.",
-          "Laut Official Charts holten Wham! mit demselben Song als Erste zweimal in Folge die britische Weihnachtsnummer eins. Die Wochenfassung läuft 4:22. Wie schnell erkennt ihr sie, bevor George Michael zu singen beginnt?"
+          "Elton Johns officielle arkiv viser Step Into Christmas fra Gilbert O’Sullivans tv-show i 1973. Hvilken jule-tv-optræden ville du gerne se igen?",
+          "Elton John’s official archive features Step Into Christmas from Gilbert O’Sullivan’s 1973 TV show. Elton’s 1973 television appearance can still be seen in his official archive.",
+          "Elton Johns offizielles Archiv zeigt Step Into Christmas aus Gilbert O’Sullivans Fernsehshow von 1973. Eltons Fernsehauftritt von 1973 ist noch in seinem offiziellen Archiv zu sehen."
         ],
         "questionText": [
-          "Hvor mange sekunder behøver du for at genkende Last Christmas?",
-          "How many seconds do you need to recognise Last Christmas?",
-          "Nach wie vielen Sekunden erkennst du Last Christmas?"
+          "Hvilken jule-tv-optræden ville du gerne se igen?",
+          "Which Christmas TV performance would you like to see again?",
+          "Welchen Weihnachtsauftritt im Fernsehen würdest du gern wiedersehen?"
         ],
         "sources": [
-          "https://www.officialcharts.com/artist/19823/wham/"
+          "https://www.eltonjohn.com/stories/step-into-christmas-1973",
+          "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-4",
+        "trackId": "retro-4",
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-gnags-julesang",
-        "show": "retro",
-        "artist": "GNAGS",
-        "title": "Gnags' Julesang",
+        "id": "2026-W49-retro-23",
+        "artist": "Peter Gabriel",
+        "title": "Sledgehammer",
         "headline": [
-          "Jul på dansk i 1982",
-          "Christmas in Danish in 1982",
-          "Weihnachten auf Dänisch im Jahr 1982"
+          "Håndlavet Sledgehammer",
+          "Sledgehammer, animated by hand",
+          "Sledgehammer, von Hand animiert"
         ],
         "text": [
-          "Lex placerer Gnags’ Julesang i 1982 og regner den blandt de danske julehits.",
-          "Lex dates Gnags’ Julesang to 1982 and lists it among Danish Christmas hits.",
-          "Lex datiert Gnags’ Julesang auf 1982 und zählt sie zu den dänischen Weihnachtsklassikern."
+          "Sledgehammer er fra So fra 1986. Gabriel krediterer Aardman og animatorer som Nick Park for videoen.",
+          "Sledgehammer is from 1986’s So. Gabriel credits Aardman and animators including Nick Park for the video.",
+          "Sledgehammer stammt vom Album So von 1986. Gabriel nennt Aardman und unter anderem Nick Park im Videoabspann."
         ],
         "longText": [
-          "Musikforskeren Jens Hesselager nævner Gnags’ Julesang i Lex som en del af den danske julepoptradition. På samme liste finder du også Shu-bi-dua, MC Einar og Anne Linnet, som alle er med i Retro Hits denne uge. Lyt efter, hvor forskelligt de kan få julen til at lyde.",
-          "Music scholar Jens Hesselager includes Gnags’ Julesang in Lex’s account of Danish Christmas pop. The same list includes Shu-bi-dua, MC Einar and Anne Linnet, all on Retro Hits this week. Listen to how differently each of them makes Christmas sound.",
-          "Der Musikwissenschaftler Jens Hesselager nennt Gnags’ Julesang bei Lex als Beispiel für dänischen Weihnachtspop. Dort stehen auch Shu-bi-dua, MC Einar und Anne Linnet, die diese Woche ebenfalls bei Retro Hits zu hören sind. Achtet darauf, wie unterschiedlich Weihnachten bei ihnen klingt."
+          "Sledgehammer er fra So fra 1986. Gabriel krediterer Aardman og animatorer som Nick Park for videoen. Hvilken musikvideo ser du for dig, når du hører første takt?",
+          "Sledgehammer is from 1986’s So. Gabriel credits Aardman and animators including Nick Park for the video. If the music video comes to mind, listen this time for the horns.",
+          "Sledgehammer stammt vom Album So von 1986. Gabriel nennt Aardman und unter anderem Nick Park im Videoabspann. Wenn dir das Musikvideo einfällt, hör diesmal auf die Bläser."
         ],
         "questionText": [
-          "Hvilken dansk julesang lyder mest af hjemme hos dig?",
-          "Which Danish Christmas song sounds most like home?",
-          "Welches dänische Weihnachtslied klingt für dich am meisten nach Zuhause?"
+          "Hvilken musikvideo ser du for dig, når du hører første takt?",
+          "What music video comes to mind from the very first bar?",
+          "Welches Musikvideo siehst du beim ersten Takt sofort vor dir?"
         ],
         "sources": [
-          "https://lex.dk/julemusik"
+          "https://petergabriel.com/video/peter-gabriel-sledgehammer-hd-1080p/",
+          "https://open.spotify.com/track/029NqmIySn1kOY305AAhxT"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-23",
+        "trackId": "retro-23",
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-den-himmelbla",
-        "show": "retro",
-        "artist": "Shu-Bi-Dua",
-        "title": "Den Himmelblå",
+        "id": "2026-W49-retro-9",
+        "artist": "Paul McCartney",
+        "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
         "headline": [
-          "Den Himmelblå",
-          "Den Himmelblå",
-          "Den Himmelblå"
+          "McCartneys julebesøg",
+          "McCartney drops in for Christmas",
+          "McCartneys Weihnachtsbesuch"
         ],
         "text": [
-          "Lex daterer Shu-bi-duas Den Himmelblå til 1980.",
-          "Lex dates Den Himmelblå by Shu-bi-dua to 1980.",
-          "Lex datiert Den Himmelblå von Shu-bi-dua auf 1980."
+          "Wonderful Christmastime ligger som et 3:47-remaster på specialudgaven af McCartney II.",
+          "Wonderful Christmastime appears as a 3:47 remaster on the special edition of McCartney II.",
+          "Wonderful Christmastime steht als 3:47 langes Remaster auf der Sonderausgabe von McCartney II."
         ],
         "longText": [
-          "Lex daterer Shu-bi-duas Den Himmelblå til 1980.",
-          "Lex dates Den Himmelblå by Shu-bi-dua to 1980.",
-          "Lex datiert Den Himmelblå von Shu-bi-dua auf 1980."
+          "Wonderful Christmastime ligger som et 3:47-remaster på specialudgaven af McCartney II. Hvilken synthlyd forbinder du med december?",
+          "Wonderful Christmastime appears as a 3:47 remaster on the special edition of McCartney II. Decide whether the synthesizer sound alone is enough to announce December.",
+          "Wonderful Christmastime steht als 3:47 langes Remaster auf der Sonderausgabe von McCartney II. Reicht dieser Synthesizerklang für dich schon als Zeichen für Dezember?"
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvilken synthlyd forbinder du med december?",
+          "Which synth sound takes you straight to December?",
+          "Welcher Synthsound versetzt dich direkt in den Dezember?"
         ],
         "sources": [
-          "https://lex.dk/julemusik",
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
+          "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-9",
+        "trackId": "retro-9",
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-nar-sneen-falder",
-        "show": "retro",
-        "artist": "Thomas Helmig, Søs Fenger",
-        "title": "Når Sneen Falder",
+        "id": "2026-W49-retro-11",
+        "artist": "Roxy Music",
+        "title": "More Than This",
         "headline": [
-          "Når Sneen Falder",
-          "Når Sneen Falder",
-          "Når Sneen Falder"
+          "Bryan Ferry i to sammenhænge",
+          "Two sides of Bryan Ferry",
+          "Zwei Seiten von Bryan Ferry"
         ],
         "text": [
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · Ugens Spotify-udgave varer 4:21.",
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · This week’s Spotify version runs 4:21.",
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · Die Spotify-Fassung dieser Woche läuft 4:21."
+          "Efter Slave to Love som solist vender Bryan Ferry tilbage med Roxy Musics More Than This fra Avalon.",
+          "After his solo turn on Slave to Love, Bryan Ferry returns with Roxy Music’s More Than This from Avalon.",
+          "Nach Slave to Love als Solist kehrt Bryan Ferry mit Roxy Musics More Than This von Avalon zurück."
         ],
         "longText": [
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · Ugens Spotify-udgave varer 4:21.",
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · This week’s Spotify version runs 4:21.",
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · Die Spotify-Fassung dieser Woche läuft 4:21."
+          "Efter Slave to Love som solist vender Bryan Ferry tilbage med Roxy Musics More Than This fra Avalon. Hvilken af de to sange ville du spille først for en ny lytter?",
+          "After his solo turn on Slave to Love, Bryan Ferry returns with Roxy Music’s More Than This from Avalon. Compare Ferry with Roxy Music against the earlier solo track.",
+          "Nach Slave to Love als Solist kehrt Bryan Ferry mit Roxy Musics More Than This von Avalon zurück. Vergleiche Ferry bei Roxy Music mit seinem vorherigen Solostück."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvilken af de to sange ville du spille først for en ny lytter?",
+          "Which of these two songs would you play first for a new listener?",
+          "Welchen der beiden Songs würdest du zuerst jemandem vorspielen?"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
+          "https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-11",
+        "trackId": "retro-11",
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-lille-messias",
-        "show": "retro",
-        "artist": "Anne Linnet",
-        "title": "Lille Messias",
+        "id": "2026-W49-retro-19",
+        "artist": "The Waitresses",
+        "title": "Christmas Wrapping",
         "headline": [
-          "Lille Messias",
-          "Lille Messias",
-          "Lille Messias"
+          "Fem minutter til gavepapiret",
+          "Five minutes for the wrapping paper",
+          "Fünf Minuten fürs Geschenkpapier"
         ],
         "text": [
-          "Lex daterer Anne Linnets Lille Messias til 1989.",
-          "Lex dates Lille Messias by Anne Linnet to 1989.",
-          "Lex datiert Lille Messias von Anne Linnet auf 1989."
+          "The Waitresses får stå for Christmas Wrapping i 5:20 på søndagens spilleliste.",
+          "The Waitresses handle Christmas Wrapping for 5:20 on Sunday’s playlist.",
+          "The Waitresses übernehmen Christmas Wrapping für 5:20 auf der Sonntagsplaylist."
         ],
         "longText": [
-          "Lex daterer Anne Linnets Lille Messias til 1989.",
-          "Lex dates Lille Messias by Anne Linnet to 1989.",
-          "Lex datiert Lille Messias von Anne Linnet auf 1989."
+          "The Waitresses får stå for Christmas Wrapping i 5:20 på søndagens spilleliste. Hvad hører du helst, mens du pakker gaver ind?",
+          "The Waitresses handle Christmas Wrapping for 5:20 on Sunday’s playlist. These five minutes of Christmas Wrapping are good company for the wrapping paper.",
+          "The Waitresses übernehmen Christmas Wrapping für 5:20 auf der Sonntagsplaylist. Diese fünf Minuten Christmas Wrapping sind gute Gesellschaft beim Einpacken."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvad hører du helst, mens du pakker gaver ind?",
+          "What do you put on while wrapping presents?",
+          "Was hörst du beim Geschenkeeinpacken am liebsten?"
         ],
         "sources": [
-          "https://lex.dk/julemusik",
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
+          "https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-19",
+        "trackId": "retro-19",
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-jul-det-cool",
-        "show": "retro",
-        "artist": "Mc Einar",
-        "title": "Jul Det' Cool",
+        "id": "2026-W49-retro-39",
+        "artist": "Bing Crosby, David Bowie",
+        "title": "Peace On Earth / Little Drummer Boy",
         "headline": [
-          "Jul Det' Cool",
-          "Jul Det' Cool",
-          "Jul Det' Cool"
+          "To stemmer, én julesang",
+          "Two voices, one Christmas song",
+          "Zwei Stimmen, ein Weihnachtslied"
         ],
         "text": [
-          "Lex daterer MC Einars Jul Det' Cool til 1988.",
-          "Lex dates Jul Det' Cool by MC Einar to 1988.",
-          "Lex datiert Jul Det' Cool von MC Einar auf 1988."
+          "Peace On Earth / Little Drummer Boy krediterer Bing Crosby og David Bowie. Ugens udgave varer 2:35.",
+          "Peace On Earth / Little Drummer Boy credits Bing Crosby and David Bowie. This version runs 2:35.",
+          "Peace On Earth / Little Drummer Boy nennt Bing Crosby und David Bowie. Diese Fassung läuft 2:35."
         ],
         "longText": [
-          "Lex daterer MC Einars Jul Det' Cool til 1988.",
-          "Lex dates Jul Det' Cool by MC Einar to 1988.",
-          "Lex datiert Jul Det' Cool von MC Einar auf 1988."
+          "Peace On Earth / Little Drummer Boy krediterer Bing Crosby og David Bowie. Ugens udgave varer 2:35. Hvilken usædvanlig duo kunne du godt tænke dig at høre?",
+          "Peace On Earth / Little Drummer Boy credits Bing Crosby and David Bowie. This version runs 2:35. The two voices change the tone exactly when the disco stretch settles.",
+          "Peace On Earth / Little Drummer Boy nennt Bing Crosby und David Bowie. Diese Fassung läuft 2:35. Die beiden Stimmen ändern die Stimmung, sobald der Disco-Abschnitt zur Ruhe kommt."
         ],
         "questionText": [
-          "Hvad lægger du mærke til i denne udgave?",
-          "What stands out to you in this version?",
-          "Was fällt dir an dieser Version auf?"
+          "Hvilken usædvanlig duo kunne du godt tænke dig at høre?",
+          "What unlikely duet would you love to hear?",
+          "Welches ungewöhnliche Duett würdest du gern hören?"
         ],
         "sources": [
-          "https://lex.dk/julemusik",
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
+          "https://music.si.edu/node/1202",
+          "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-39",
+        "trackId": "retro-39",
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ]
   },
   "ticker": {
     "trance": [
       {
-        "id": "2026-W48-trance-01",
+        "id": "2026-W49-trance-3-fact",
+        "kind": "fact",
+        "text": [
+          "Belfunk ligger på The Xpander E.P. og varer 11:08 i ugens udgave. · folsoetv.dk",
+          "Belfunk appears on The Xpander E.P. and runs 11:08 in this week’s version. · folsoetv.dk",
+          "Belfunk steht auf der Xpander E.P. und läuft diese Woche 11:08. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/1dDUcPGc5vyFR3vvAGocdG"
+        ],
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-trance-3-question",
         "kind": "question",
         "text": [
-          "Hvor længe må et breakdown holde vejret?",
-          "How long can a breakdown hold its breath?",
-          "Wie lange darf ein Break die Luft anhalten?"
+          "Hvornår opdager du første gang, at nummeret har skiftet retning?",
+          "When do you first notice the track changing direction?",
+          "Wann merkst du zum ersten Mal, dass der Track die Richtung wechselt?"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-02",
+        "id": "2026-W49-trance-14-fact",
+        "kind": "fact",
+        "text": [
+          "Anjunabeats udgav Breathe i 2006. Originalen varer 9:28 og Sunny Lax-remixet 8:41. · folsoetv.dk",
+          "Anjunabeats released Breathe in 2006. The original runs 9:28 and the Sunny Lax remix 8:41. · folsoetv.dk",
+          "Anjunabeats veröffentlichte Breathe 2006. Das Original läuft 9:28, der Sunny-Lax-Remix 8:41. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://anjunabeats.com/products/80377-breathe",
+          "https://open.spotify.com/track/6lw1ER7ut1eMwuz9184yw8"
+        ],
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-trance-14-question",
         "kind": "question",
         "text": [
-          "Hvilket nummer ville du høre med lyset slukket?",
-          "What track would you hear with the lights out?",
-          "Welchen Track würdest du im Dunkeln hören?"
+          "Gør det lange break nummeret mere intenst for dig?",
+          "Does a long break make the track more intense for you?",
+          "Macht ein langes Break den Track für dich intensiver?"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-03",
-        "kind": "humour",
+        "id": "2026-W49-trance-4-fact",
+        "kind": "fact",
         "text": [
-          "Chatten er klar. Bassen finder først sit adgangskort.",
-          "Chat is ready. The bass is still looking for its pass.",
-          "Der Chat ist bereit. Der Bass sucht noch seinen Ausweis."
+          "Ugens Finished Symphony er deadmau5-remixet på 6:44. · folsoetv.dk",
+          "This week’s Finished Symphony is the 6:44 deadmau5 remix. · folsoetv.dk",
+          "Diese Woche läuft Finished Symphony im 6:44 langen deadmau5-Remix. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/4YLrONgVRcgychWHYq5tE3"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-04",
-        "kind": "humour",
-        "text": [
-          "Melodien gik en tur. Vi gav den elleve minutter.",
-          "The melody went for a walk. We gave it eleven minutes.",
-          "Die Melodie ist spazieren. Sie hat elf Minuten."
-        ],
-        "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-trance-05",
+        "id": "2026-W49-trance-4-question",
         "kind": "question",
         "text": [
-          "Hvad virker bedst i høretelefoner, vokaler eller synth?",
-          "What works best in headphones, vocals or synths?",
-          "Was klingt im Kopfhörer besser, Gesang oder Synths?"
+          "Lyt efter, hvor længe remixet holder forventningen oppe.",
+          "Listen for how long the remix keeps you waiting.",
+          "Achte darauf, wie lange der Remix die Spannung hält."
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-06",
+        "id": "2026-W49-trance-7-fact",
+        "kind": "fact",
+        "text": [
+          "Andy Moor står for My World-mixet på 8:59 i tirsdagens rækkefølge. · folsoetv.dk",
+          "Andy Moor mixed the 8:59 version of My World in Tuesday’s running order. · folsoetv.dk",
+          "Andy Moor lieferte den 8:59 langen Mix von My World für Dienstag. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/3Bzsst4QkwocpVjsLMYECs"
+        ],
+        "show": "trance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-trance-7-question",
         "kind": "question",
         "text": [
-          "Hvilket drop fik dig sidst til at glemme klokken?",
-          "Which drop last made you lose track of time?",
-          "Bei welchem Drop hast du zuletzt die Zeit vergessen?"
+          "Hvad sker der med dit fokus, når vokalen får mere plads?",
+          "What happens to your focus when the vocal gets more room?",
+          "Was passiert mit deiner Aufmerksamkeit, wenn der Gesang mehr Raum bekommt?"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-xpander-ticker",
+        "id": "2026-W49-trance-10-fact",
         "kind": "fact",
         "text": [
-          "På EP’en fra 1999 varer Xpander 11:30. Det korte edit varer 3:22. · Mere på folsoetv.dk",
-          "On the 1999 EP, Xpander runs 11:30. The short edit runs 3:22. · More at folsoetv.dk",
-          "Auf der EP von 1999 dauert Xpander 11:30. Der kurze Edit läuft 3:22. · Mehr auf folsoetv.dk"
+          "Once Lydian følges af Destiny, et samarbejde mellem Andrew Bayer og ilan Bluestone på Anjunabeats. · folsoetv.dk",
+          "Once Lydian is followed by Destiny, Andrew Bayer and ilan Bluestone’s collaboration on Anjunabeats. · folsoetv.dk",
+          "Auf Once Lydian folgt Destiny, eine Zusammenarbeit von Andrew Bayer und ilan Bluestone auf Anjunabeats. · folsoetv.dk"
         ],
         "sources": [
-          "https://open.spotify.com/album/2xnwMwLUMQOquTnjLOuh6Q"
+          "https://anjunabeats.com/gb/products/79435-destiny",
+          "https://open.spotify.com/track/3r41XwXw3fubxxnu08quCG"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-sun-moon-ticker",
-        "kind": "fact",
+        "id": "2026-W49-trance-10-question",
+        "kind": "question",
         "text": [
-          "Sun & Moon udkom på Group Therapy i 2011 med Richard Bedford på vokal. · Mere på folsoetv.dk",
-          "Sun & Moon appeared on Group Therapy in 2011 with Richard Bedford on vocals. · More at folsoetv.dk",
-          "Sun & Moon erschien 2011 auf Group Therapy mit Richard Bedford am Mikrofon. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://anjunabeats.com/products/613107-sun-moon-downtempo-version"
+          "Hvad ændrer sig i energien mellem de to numre?",
+          "How does the energy change between the two tracks?",
+          "Wie verändert sich die Energie zwischen den beiden Tracks?"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-amsterdam-smith-pledger-remix-ticker",
+        "id": "2026-W49-trance-12-fact",
         "kind": "fact",
         "text": [
-          "Luminary · Amsterdam - Smith & Pledger Remix · Ugens Spotify-udgave varer 7:46. · Mere på folsoetv.dk",
-          "Luminary · Amsterdam - Smith & Pledger Remix · This week’s Spotify version runs 7:46. · More at folsoetv.dk",
-          "Luminary · Amsterdam - Smith & Pledger Remix · Die Spotify-Fassung dieser Woche läuft 7:46. · Mehr auf folsoetv.dk"
+          "On A Good Day er fra OceanLabs Sirens of the Sea. Ugens udgave varer 5:57. · folsoetv.dk",
+          "On A Good Day appears on OceanLab’s Sirens of the Sea. This week’s version runs 5:57. · folsoetv.dk",
+          "On A Good Day steht auf OceanLabs Sirens of the Sea. Diese Fassung läuft 5:57. · folsoetv.dk"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
+          "https://anjunabeats.com/artists/57337-above-beyond-pres-oceanlab",
+          "https://open.spotify.com/track/3lYVyybiKTXdo0uMcdKeFB"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-trance-high-on-love-extended-mix-ticker",
-        "kind": "fact",
+        "id": "2026-W49-trance-12-question",
+        "kind": "question",
         "text": [
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · Ugens Spotify-udgave varer 6:07. · Mere på folsoetv.dk",
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · This week’s Spotify version runs 6:07. · More at folsoetv.dk",
-          "Armin van Buuren, Anne Gudrun · High On Love - Extended Mix · Die Spotify-Fassung dieser Woche läuft 6:07. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
+          "Hvad genkender du først, stemmen eller melodien?",
+          "What do you recognise first, the voice or the melody?",
+          "Was erkennst du zuerst, die Stimme oder die Melodie?"
         ],
         "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-trance-via-infinita-extended-mix-ticker",
-        "kind": "fact",
-        "text": [
-          "Estiva · Via Infinita - Extended Mix · Ugens Spotify-udgave varer 6:46. · Mere på folsoetv.dk",
-          "Estiva · Via Infinita - Extended Mix · This week’s Spotify version runs 6:46. · More at folsoetv.dk",
-          "Estiva · Via Infinita - Extended Mix · Die Spotify-Fassung dieser Woche läuft 6:46. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
-        ],
-        "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-trance-massive-ticker",
-        "kind": "fact",
-        "text": [
-          "Ralphie B · Massive · Ugens Spotify-udgave varer 9:19. · Mere på folsoetv.dk",
-          "Ralphie B · Massive · This week’s Spotify version runs 9:19. · More at folsoetv.dk",
-          "Ralphie B · Massive · Die Spotify-Fassung dieser Woche läuft 9:19. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://open.spotify.com/playlist/0eURg5urlKxaQKWwL1Kakg"
-        ],
-        "show": "trance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "eurodance": [
       {
-        "id": "2026-W48-eurodance-01",
+        "id": "2026-W49-eurodance-13-fact",
+        "kind": "fact",
+        "text": [
+          "Passion gik på den britiske singlehitliste i både 1992 og 1996. Vi spiller et 12-tommer-mix på 7:50. · folsoetv.dk",
+          "Passion charted in the UK in both 1992 and 1996. We’re playing a 7:50 twelve-inch mix. · folsoetv.dk",
+          "Passion stand 1992 und 1996 in den britischen Singlecharts. Wir spielen einen 7:50 langen 12-Zoll-Mix. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://www.officialcharts.com/songs/gat-decor-passion/",
+          "https://open.spotify.com/track/3YEte8zWi9t9nsF3OK84VV"
+        ],
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-eurodance-13-question",
         "kind": "question",
         "text": [
-          "Hvilket klubnummer kan du genkende gennem en lukket dør?",
-          "Which club track could you recognise through a closed door?",
-          "Welchen Clubtrack erkennst du durch eine geschlossene Tür?"
+          "Hvor i mixet ville du lade næste plade komme ind?",
+          "Where would you bring the next record into this mix?",
+          "An welcher Stelle würdest du die nächste Platte einblenden?"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-02",
-        "kind": "humour",
+        "id": "2026-W49-eurodance-15-fact",
+        "kind": "fact",
         "text": [
-          "Dansegulvet åbnede. Jakken blev væk i første omkvæd.",
-          "The floor opened. The coat vanished by the first chorus.",
-          "Die Tanzfläche ist offen. Die Jacke war beim ersten Refrain weg."
+          "Elysium (I Go Crazy) står som Ultrabeat Vs. Scott Brown. Den lange udgave i programmet varer 6:10. · folsoetv.dk",
+          "Elysium (I Go Crazy) is billed as Ultrabeat Vs. Scott Brown. The extended version in the show runs 6:10. · folsoetv.dk",
+          "Elysium (I Go Crazy) läuft unter Ultrabeat Vs. Scott Brown. Die lange Fassung dauert 6:10. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6rpI4kvAiE1n36mbe2UkkP"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-03",
+        "id": "2026-W49-eurodance-15-question",
         "kind": "question",
         "text": [
-          "Hvilken klub husker du for anlægget?",
-          "Which club do you remember for its sound system?",
-          "Welcher Club ist dir wegen seiner Anlage im Kopf geblieben?"
+          "Hvilken vokal fik dig altid til at skrue op i Clubland-tiden?",
+          "Which vocal always made you turn it up in the Clubland years?",
+          "Bei welchem Gesang hast du in der Clubland-Zeit immer lauter gedreht?"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-04",
+        "id": "2026-W49-eurodance-1-fact",
+        "kind": "fact",
+        "text": [
+          "Everybody Everybody åbner torsdagens show med 4:07 fra Black Box-albummet Dreamland. · folsoetv.dk",
+          "Everybody Everybody opens Thursday’s show with 4:07 from Black Box’s Dreamland. · folsoetv.dk",
+          "Everybody Everybody eröffnet den Donnerstag mit 4:07 von Black Box’ Album Dreamland. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6wBMTv8yTiNh50fqTkT0JC"
+        ],
+        "show": "eurodance",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-eurodance-1-question",
         "kind": "question",
         "text": [
-          "Klubmix eller radioedit, hvad gemte du på cd?",
-          "Club mix or radio edit, which did you keep on CD?",
-          "Clubmix oder Radioedit, was hast du auf CD behalten?"
+          "Vil du have vokalen i første hug eller lade groovet åbne gulvet?",
+          "Do you want vocals right away, or should the groove open the floor?",
+          "Soll der Gesang sofort einsetzen oder der Groove die Tanzfläche eröffnen?"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-05",
-        "kind": "humour",
+        "id": "2026-W49-eurodance-3-fact",
+        "kind": "fact",
         "text": [
-          "Stroboskopet blinkede to gange. Det tæller som en velkomst.",
-          "The strobe flashed twice. That counts as a welcome.",
-          "Das Strobo hat zweimal geblitzt. Das gilt als Begrüßung."
+          "Life kommer i 12-tommer-mixet på 5:54 fra The Hit Mixes. · folsoetv.dk",
+          "Life appears here in its 5:54 twelve-inch mix from The Hit Mixes. · folsoetv.dk",
+          "Life läuft hier im 5:54 langen 12-Zoll-Mix von The Hit Mixes. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6mhqLw2aYHXqZtImB97BjY"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-06",
+        "id": "2026-W49-eurodance-3-question",
         "kind": "question",
         "text": [
-          "Hvilket nummer fortjener en tur tilbage på gulvet?",
-          "Which track deserves another spin on the floor?",
-          "Welcher Track gehört zurück auf die Tanzfläche?"
+          "Hvilket Haddaway-nummer har du kærest på dansegulvet?",
+          "Which Haddaway track do you most love on a dance floor?",
+          "Welcher Haddaway-Track ist dein Favorit auf der Tanzfläche?"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-let-me-be-your-fantasy-ticker",
+        "id": "2026-W49-eurodance-4-fact",
         "kind": "fact",
         "text": [
-          "Baby D toppede den britiske singlehitliste i november 1994. · Mere på folsoetv.dk",
-          "Baby D topped the UK singles chart in November 1994. · More at folsoetv.dk",
-          "Baby D stand im November 1994 an der Spitze der britischen Singlecharts. · Mehr auf folsoetv.dk"
+          "Vi spiller Culture Beats Extended Version af Inside Out. Den varer 5:57. · folsoetv.dk",
+          "We’re playing Culture Beat’s Extended Version of Inside Out. It runs 5:57. · folsoetv.dk",
+          "Wir spielen die 5:57 lange Extended Version von Culture Beats Inside Out. · folsoetv.dk"
         ],
         "sources": [
-          "https://www.officialcharts.com/charts/singles-chart/19941120/7501/"
+          "https://open.spotify.com/track/2bIQ091g6sHUmfQ2qTYHO8"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-sunchyme-ticker",
-        "kind": "fact",
+        "id": "2026-W49-eurodance-4-question",
+        "kind": "question",
         "text": [
-          "Sunchyme nåede nummer to og havde 18 uger på den britiske singlehitliste. · Mere på folsoetv.dk",
-          "Sunchyme reached number two and spent 18 weeks on the UK singles chart. · More at folsoetv.dk",
-          "Sunchyme erreichte Platz zwei und stand 18 Wochen in den britischen Singlecharts. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/dario-g-sunchyme/"
+          "Hvad gør den ekstra plads for omkvædet?",
+          "What does the extra space do for the chorus?",
+          "Was macht der zusätzliche Raum mit dem Refrain?"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-feelin-fine-extended-mix-ticker",
+        "id": "2026-W49-eurodance-24-fact",
         "kind": "fact",
         "text": [
-          "Ultrabeat · Feelin' Fine - Extended Mix · Ugens Spotify-udgave varer 7:29. · Mere på folsoetv.dk",
-          "Ultrabeat · Feelin' Fine - Extended Mix · This week’s Spotify version runs 7:29. · More at folsoetv.dk",
-          "Ultrabeat · Feelin' Fine - Extended Mix · Die Spotify-Fassung dieser Woche läuft 7:29. · Mehr auf folsoetv.dk"
+          "Public Domains 12-tommer-mix af Operation Blade varer 8:22 i torsdagens finale. · folsoetv.dk",
+          "Public Domain’s twelve-inch mix of Operation Blade runs 8:22 in Thursday’s finale. · folsoetv.dk",
+          "Public Domains 12-Zoll-Mix von Operation Blade dauert im Donnerstagsfinale 8:22. · folsoetv.dk"
         ],
         "sources": [
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
+          "https://open.spotify.com/track/6CZ3nTQFq1Fjsm07738Erc"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-eurodance-miracle-extended-mix-ticker",
-        "kind": "fact",
+        "id": "2026-W49-eurodance-24-question",
+        "kind": "question",
         "text": [
-          "Cascada nåede nummer otte i Storbritannien med Miracle i 2007. · Mere på folsoetv.dk",
-          "Cascada reached UK number eight with Miracle in 2007. · More at folsoetv.dk",
-          "Cascada erreichte 2007 mit Miracle Platz acht in Großbritannien. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/cascada-miracle/",
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
+          "Hvilket klubnummer får den længste snor hjemme hos dig?",
+          "Which club track gets the most room at your place?",
+          "Welcher Clubtrack bekommt bei dir zu Hause am meisten Zeit?"
         ],
         "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-eurodance-make-the-world-go-round-deep-dish-round-the-world-remix-ticker",
-        "kind": "fact",
-        "text": [
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · Ugens Spotify-udgave varer 9:20. · Mere på folsoetv.dk",
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · This week’s Spotify version runs 9:20. · More at folsoetv.dk",
-          "Sandy B, Deep Dish · Make The World Go Round - Deep Dish Round The World Remix · Die Spotify-Fassung dieser Woche läuft 9:20. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
-        ],
-        "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-eurodance-ecuador-original-12-mix-ticker",
-        "kind": "fact",
-        "text": [
-          "Sash! · Ecuador - Original 12\" Mix · Ugens Spotify-udgave varer 5:25. · Mere på folsoetv.dk",
-          "Sash! · Ecuador - Original 12\" Mix · This week’s Spotify version runs 5:25. · More at folsoetv.dk",
-          "Sash! · Ecuador - Original 12\" Mix · Die Spotify-Fassung dieser Woche läuft 5:25. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://open.spotify.com/playlist/3A26cKn8SHrYF7dDuOymKx"
-        ],
-        "show": "eurodance",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "retro": [
       {
-        "id": "2026-W48-retro-01",
+        "id": "2026-W49-retro-4-fact",
+        "kind": "fact",
+        "text": [
+          "Elton Johns officielle arkiv viser Step Into Christmas fra Gilbert O’Sullivans tv-show i 1973. · folsoetv.dk",
+          "Elton John’s official archive features Step Into Christmas from Gilbert O’Sullivan’s 1973 TV show. · folsoetv.dk",
+          "Elton Johns offizielles Archiv zeigt Step Into Christmas aus Gilbert O’Sullivans Fernsehshow von 1973. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://www.eltonjohn.com/stories/step-into-christmas-1973",
+          "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
+        ],
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-retro-4-question",
         "kind": "question",
         "text": [
-          "Hvilken julesang markerer din første decembermorgen?",
-          "Which song marks your first December morning?",
-          "Welcher Song eröffnet für dich den Dezember?"
+          "Hvilken jule-tv-optræden ville du gerne se igen?",
+          "Which Christmas TV performance would you like to see again?",
+          "Welchen Weihnachtsauftritt im Fernsehen würdest du gern wiedersehen?"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-02",
-        "kind": "humour",
+        "id": "2026-W49-retro-23-fact",
+        "kind": "fact",
         "text": [
-          "Knas har indført krummeregnskab. Bøje har spist bilagene.",
-          "Knas is counting the crumbs. Bøje ate the receipts.",
-          "Knas zählt die Krümel. Bøje hat die Belege gegessen."
+          "Sledgehammer er fra So fra 1986. Gabriel krediterer Aardman og animatorer som Nick Park for videoen. · folsoetv.dk",
+          "Sledgehammer is from 1986’s So. Gabriel credits Aardman and animators including Nick Park for the video. · folsoetv.dk",
+          "Sledgehammer stammt vom Album So von 1986. Gabriel nennt Aardman und unter anderem Nick Park im Videoabspann. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://petergabriel.com/video/peter-gabriel-sledgehammer-hd-1080p/",
+          "https://open.spotify.com/track/029NqmIySn1kOY305AAhxT"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-03",
-        "kind": "humour",
-        "text": [
-          "Første advent. Kaffen er varm, og småkagedåsen har vagt.",
-          "First Advent. Coffee is hot and the biscuit tin is guarded.",
-          "Erster Advent. Der Kaffee ist heiß, und die Keksdose wird bewacht."
-        ],
-        "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-retro-04",
+        "id": "2026-W49-retro-23-question",
         "kind": "question",
         "text": [
-          "Hvilken julesang ville du redde fra en ridset cd?",
-          "Which Christmas song would you rescue from a scratched CD?",
-          "Welches Weihnachtslied würdest du von einer zerkratzten CD retten?"
+          "Hvilken musikvideo ser du for dig, når du hører første takt?",
+          "What music video comes to mind from the very first bar?",
+          "Welches Musikvideo siehst du beim ersten Takt sofort vor dir?"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-05",
+        "id": "2026-W49-retro-9-fact",
+        "kind": "fact",
+        "text": [
+          "Wonderful Christmastime ligger som et 3:47-remaster på specialudgaven af McCartney II. · folsoetv.dk",
+          "Wonderful Christmastime appears as a 3:47 remaster on the special edition of McCartney II. · folsoetv.dk",
+          "Wonderful Christmastime steht als 3:47 langes Remaster auf der Sonderausgabe von McCartney II. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
+        ],
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-retro-9-question",
         "kind": "question",
         "text": [
-          "Hører du julen mest på dansk eller engelsk?",
-          "Do you hear Christmas mostly in Danish or English?",
-          "Klingt Weihnachten für dich eher dänisch oder englisch?"
+          "Hvilken synthlyd forbinder du med december?",
+          "Which synth sound takes you straight to December?",
+          "Welcher Synthsound versetzt dich direkt in den Dezember?"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-06",
+        "id": "2026-W49-retro-11-fact",
+        "kind": "fact",
+        "text": [
+          "Efter Slave to Love som solist vender Bryan Ferry tilbage med Roxy Musics More Than This fra Avalon. · folsoetv.dk",
+          "After his solo turn on Slave to Love, Bryan Ferry returns with Roxy Music’s More Than This from Avalon. · folsoetv.dk",
+          "Nach Slave to Love als Solist kehrt Bryan Ferry mit Roxy Musics More Than This von Avalon zurück. · folsoetv.dk"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185"
+        ],
+        "show": "retro",
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
+      },
+      {
+        "id": "2026-W49-retro-11-question",
         "kind": "question",
         "text": [
-          "Har du et gammelt radiohit, der lugter af gran og kaffe?",
-          "Got an old radio hit that smells of pine and coffee?",
-          "Welcher Radiohit riecht für dich nach Tanne und Kaffee?"
+          "Hvilken af de to sange ville du spille først for en ny lytter?",
+          "Which of these two songs would you play first for a new listener?",
+          "Welchen der beiden Songs würdest du zuerst jemandem vorspielen?"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-last-christmas-ticker",
+        "id": "2026-W49-retro-19-fact",
         "kind": "fact",
         "text": [
-          "Last Christmas blev britisk julenummer ét både i 2023 og 2024. · Mere på folsoetv.dk",
-          "Last Christmas was UK Christmas number one in 2023 and 2024. · More at folsoetv.dk",
-          "Last Christmas war 2023 und 2024 die britische Weihnachtsnummer eins. · Mehr auf folsoetv.dk"
+          "The Waitresses får stå for Christmas Wrapping i 5:20 på søndagens spilleliste. · folsoetv.dk",
+          "The Waitresses handle Christmas Wrapping for 5:20 on Sunday’s playlist. · folsoetv.dk",
+          "The Waitresses übernehmen Christmas Wrapping für 5:20 auf der Sonntagsplaylist. · folsoetv.dk"
         ],
         "sources": [
-          "https://www.officialcharts.com/artist/19823/wham/"
+          "https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-gnags-julesang-ticker",
-        "kind": "fact",
+        "id": "2026-W49-retro-19-question",
+        "kind": "question",
         "text": [
-          "Lex placerer Gnags’ Julesang i 1982 og regner den blandt de danske julehits. · Mere på folsoetv.dk",
-          "Lex dates Gnags’ Julesang to 1982 and lists it among Danish Christmas hits. · More at folsoetv.dk",
-          "Lex datiert Gnags’ Julesang auf 1982 und zählt sie zu den dänischen Weihnachtsklassikern. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://lex.dk/julemusik"
+          "Hvad hører du helst, mens du pakker gaver ind?",
+          "What do you put on while wrapping presents?",
+          "Was hörst du beim Geschenkeeinpacken am liebsten?"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-den-himmelbla-ticker",
+        "id": "2026-W49-retro-39-fact",
         "kind": "fact",
         "text": [
-          "Lex daterer Shu-bi-duas Den Himmelblå til 1980. · Mere på folsoetv.dk",
-          "Lex dates Den Himmelblå by Shu-bi-dua to 1980. · More at folsoetv.dk",
-          "Lex datiert Den Himmelblå von Shu-bi-dua auf 1980. · Mehr auf folsoetv.dk"
+          "Peace On Earth / Little Drummer Boy krediterer Bing Crosby og David Bowie. Ugens udgave varer 2:35. · folsoetv.dk",
+          "Peace On Earth / Little Drummer Boy credits Bing Crosby and David Bowie. This version runs 2:35. · folsoetv.dk",
+          "Peace On Earth / Little Drummer Boy nennt Bing Crosby und David Bowie. Diese Fassung läuft 2:35. · folsoetv.dk"
         ],
         "sources": [
-          "https://lex.dk/julemusik",
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
+          "https://music.si.edu/node/1202",
+          "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-retro-nar-sneen-falder-ticker",
-        "kind": "fact",
+        "id": "2026-W49-retro-39-question",
+        "kind": "question",
         "text": [
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · Ugens Spotify-udgave varer 4:21. · Mere på folsoetv.dk",
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · This week’s Spotify version runs 4:21. · More at folsoetv.dk",
-          "Thomas Helmig, Søs Fenger · Når Sneen Falder · Die Spotify-Fassung dieser Woche läuft 4:21. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
+          "Hvilken usædvanlig duo kunne du godt tænke dig at høre?",
+          "What unlikely duet would you love to hear?",
+          "Welches ungewöhnliche Duett würdest du gern hören?"
         ],
         "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-retro-lille-messias-ticker",
-        "kind": "fact",
-        "text": [
-          "Lex daterer Anne Linnets Lille Messias til 1989. · Mere på folsoetv.dk",
-          "Lex dates Lille Messias by Anne Linnet to 1989. · More at folsoetv.dk",
-          "Lex datiert Lille Messias von Anne Linnet auf 1989. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://lex.dk/julemusik",
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
-        ],
-        "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-retro-jul-det-cool-ticker",
-        "kind": "fact",
-        "text": [
-          "Lex daterer MC Einars Jul Det' Cool til 1988. · Mere på folsoetv.dk",
-          "Lex dates Jul Det' Cool by MC Einar to 1988. · More at folsoetv.dk",
-          "Lex datiert Jul Det' Cool von MC Einar auf 1988. · Mehr auf folsoetv.dk"
-        ],
-        "sources": [
-          "https://lex.dk/julemusik",
-          "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
-        ],
-        "show": "retro",
-        "week": "2026-W48",
-        "validFrom": "2026-11-29T00:00:00+01:00",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "morning": [
       {
-        "id": "2026-W48-morning-01",
-        "kind": "humour",
-        "text": [
-          "Kaffen fik første ønske. Den bad om en ny kop.",
-          "Coffee got the first request. It asked for another cup.",
-          "Der Kaffee durfte zuerst wünschen. Er wollte noch eine Tasse."
-        ],
-        "show": "morning",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-morning-02",
+        "id": "2026-W49-morning-1",
         "kind": "question",
         "text": [
-          "Hvad er det første, du spiller på en fri morgen?",
-          "What do you play first on a morning off?",
-          "Was legst du an einem freien Morgen zuerst auf?"
+          "Hvilket nummer sætter du på, før du tænder for kedlen?",
+          "Which track do you put on before the kettle?",
+          "Welchen Track legst du vor dem Einschalten des Wasserkochers auf?"
         ],
         "show": "morning",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-morning-03",
+        "id": "2026-W49-morning-2",
         "kind": "humour",
         "text": [
-          "Toasten er poppet. Studiet fulgte efter.",
-          "The toast popped. So did the studio.",
-          "Der Toast ist hochgesprungen. Das Studio gleich mit."
+          "Kaffen er klar. Studiet mangler stadig sin ene sok.",
+          "Coffee is ready. The studio is still missing one sock.",
+          "Der Kaffee ist fertig. Dem Studio fehlt noch eine Socke."
         ],
         "show": "morning",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-morning-04",
-        "kind": "humour",
-        "text": [
-          "Morgenradio med plads til folk, der stadig leder efter sokker.",
-          "Morning radio for anyone still looking for their socks.",
-          "Morgenradio für alle, die noch ihre Socken suchen."
-        ],
-        "show": "morning",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-morning-05",
-        "kind": "question",
-        "text": [
-          "Byder din morgen på havregrød eller gårsdagens pizza?",
-          "Oats or yesterday’s pizza for breakfast?",
-          "Haferbrei oder Pizza von gestern zum Frühstück?"
-        ],
-        "show": "morning",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-morning-06",
-        "kind": "question",
-        "text": [
-          "Første kop var opvarmning. Hvad skal anden kop høre?",
-          "Cup one was the warm-up. What should cup two hear?",
-          "Tasse eins war zum Aufwärmen. Was hört Tasse zwei?"
-        ],
-        "show": "morning",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "fredagsbar": [
       {
-        "id": "2026-W48-fredagsbar-01",
+        "id": "2026-W49-fredagsbar-1",
         "kind": "question",
         "text": [
-          "Hvilken sang hører til det øjeblik, du lukker arbejdscomputeren?",
-          "What song goes with shutting your work laptop?",
-          "Welcher Song passt zum Zuklappen des Arbeitslaptops?"
+          "Hvilket omkvæd skal have første runde?",
+          "Which chorus gets the first round?",
+          "Welcher Refrain bekommt die erste Runde?"
         ],
         "show": "fredagsbar",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-fredagsbar-02",
+        "id": "2026-W49-fredagsbar-2",
         "kind": "humour",
         "text": [
-          "Baren fører to slags is. Terninger og den fra fryseren.",
-          "The bar serves two kinds of ice. Cubes and dessert.",
-          "Die Bar hat zwei Sorten Eis. Würfel und Nachtisch."
+          "Værten bestilte en lille omkvædsdrink. Der kom en extended.",
+          "The host ordered a short chorus and got an extended mix.",
+          "Der Moderator bestellte einen kurzen Refrain und bekam einen Extended Mix."
         ],
         "show": "fredagsbar",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-fredagsbar-03",
-        "kind": "question",
-        "text": [
-          "Hvad bestiller du først, en sang eller noget at drikke?",
-          "What do you order first, a song or a drink?",
-          "Was bestellst du zuerst, einen Song oder ein Getränk?"
-        ],
-        "show": "fredagsbar",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-fredagsbar-04",
-        "kind": "humour",
-        "text": [
-          "Dagens tilbud er et omkvæd, du kan uden at øve dig.",
-          "Today’s special is a chorus you already know.",
-          "Heute gibt’s einen Refrain, den du längst kannst."
-        ],
-        "show": "fredagsbar",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-fredagsbar-05",
-        "kind": "humour",
-        "text": [
-          "Fredagsbaren er åben. Dørmanden er en karklud.",
-          "The Friday bar is open. A dishcloth is on the door.",
-          "Die Freitagsbar ist offen. Ein Spültuch macht den Einlass."
-        ],
-        "show": "fredagsbar",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-fredagsbar-06",
-        "kind": "humour",
-        "text": [
-          "Send et fredagshit til én, der stadig svarer på mails.",
-          "Send a Friday tune to someone still answering email.",
-          "Schick einen Freitagshit an jemanden, der noch Mails beantwortet."
-        ],
-        "show": "fredagsbar",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "weekend": [
       {
-        "id": "2026-W48-weekend-01",
+        "id": "2026-W49-weekend-1",
         "kind": "question",
         "text": [
-          "Er det sofa, køkken eller dansegulv hos dig i dag?",
-          "Sofa, kitchen or dance floor today?",
-          "Heute Sofa, Küche oder Tanzfläche?"
+          "Hvad passer til din weekend lige nu, soul, pop eller klub?",
+          "What fits your weekend right now, soul, pop or club?",
+          "Was passt jetzt zu deinem Wochenende, Soul, Pop oder Club?"
         ],
         "show": "weekend",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-weekend-02",
+        "id": "2026-W49-weekend-2",
         "kind": "humour",
         "text": [
-          "Weekendplanen har ét punkt. Musik på.",
-          "One thing on the weekend agenda. Music on.",
-          "Ein Punkt auf dem Wochenendplan. Musik an."
+          "Weekenden skifter gear. Du må gerne blive i sofaen.",
+          "The weekend is changing gears. You can stay on the sofa.",
+          "Das Wochenende schaltet hoch. Du darfst auf dem Sofa bleiben."
         ],
         "show": "weekend",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-weekend-03",
-        "kind": "question",
-        "text": [
-          "Hvilken sang fungerer både til brunch og på vej hjem sent?",
-          "Which song works at brunch and on a late ride home?",
-          "Welcher Song passt zum Brunch und zur späten Heimfahrt?"
-        ],
-        "show": "weekend",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-weekend-04",
-        "kind": "humour",
-        "text": [
-          "Weekenden er åben. Du behøver ingen anledning.",
-          "The weekend is open. No occasion required.",
-          "Das Wochenende ist offen. Einen Anlass brauchst du nicht."
-        ],
-        "show": "weekend",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-weekend-05",
-        "kind": "question",
-        "text": [
-          "Hvad skal vi spille, mens maden er i ovnen?",
-          "What should we play while dinner’s in the oven?",
-          "Was spielen wir, während das Essen im Ofen ist?"
-        ],
-        "show": "weekend",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-weekend-06",
-        "kind": "humour",
-        "text": [
-          "Kom for et nummer. Bliv til opvasken er færdig.",
-          "Come for a song. Stay until the dishes are done.",
-          "Komm für einen Song. Bleib bis nach dem Abwasch."
-        ],
-        "show": "weekend",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "popup": [
       {
-        "id": "2026-W48-popup-01",
-        "kind": "humour",
-        "text": [
-          "Studiet åbnede, fordi nogen kom til at lægge en plade på.",
-          "The studio opened when someone put a record on.",
-          "Das Studio ist offen, weil jemand eine Platte aufgelegt hat."
-        ],
-        "show": "popup",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-popup-02",
+        "id": "2026-W49-popup-1",
         "kind": "question",
         "text": [
-          "Hvad spiller du, hvis du får ét spontant ønske?",
-          "You get one spontaneous request. What is it?",
-          "Du hast einen spontanen Musikwunsch. Welchen?"
+          "Hvilket musikønske dukkede lige op i hovedet på dig?",
+          "Which request just popped into your head?",
+          "Welcher Musikwunsch ist dir gerade eingefallen?"
         ],
         "show": "popup",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-popup-03",
+        "id": "2026-W49-popup-2",
         "kind": "humour",
         "text": [
-          "Vi har ingen dresscode. Høretelefoner tæller som pynt.",
-          "No dress code. Headphones count as accessories.",
-          "Kein Dresscode. Kopfhörer zählen als Schmuck."
+          "Lampen blev tændt. Programchefen læste det lige i chatten.",
+          "The light went on. The station manager just heard it in chat.",
+          "Die Lampe ging an. Die Programmleitung hat es gerade im Chat erfahren."
         ],
         "show": "popup",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-popup-04",
-        "kind": "question",
-        "text": [
-          "Hvis du lige kom ind, hvad fik dig til at blive?",
-          "If you just dropped in, what made you stay?",
-          "Wenn du gerade reingekommen bist, was hält dich hier?"
-        ],
-        "show": "popup",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-popup-05",
-        "kind": "humour",
-        "text": [
-          "Pop Up Live. Kalenderen fandt først ud af det nu.",
-          "Pop Up Live. The calendar only just found out.",
-          "Pop Up Live. Der Kalender hat’s gerade erst erfahren."
-        ],
-        "show": "popup",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-popup-06",
-        "kind": "humour",
-        "text": [
-          "Et hurtigt hej i chatten tæller som entré.",
-          "A quick hello in chat gets you in.",
-          "Ein kurzes Hallo im Chat ist deine Eintrittskarte."
-        ],
-        "show": "popup",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "nudisco": [
       {
-        "id": "2026-W48-nudisco-01",
+        "id": "2026-W49-nudisco-1",
         "kind": "question",
         "text": [
-          "Hvilken basgang kan få dig til at danse ved komfuret?",
-          "Which bassline gets you dancing by the stove?",
-          "Bei welcher Bassline tanzt du am Herd?"
+          "Hvilken baslinje skal en ny discoedit beholde?",
+          "Which bassline should a fresh disco edit keep?",
+          "Welche Bassline sollte ein neuer Disco-Edit behalten?"
         ],
         "show": "nudisco",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-nudisco-02",
+        "id": "2026-W49-nudisco-2",
         "kind": "humour",
         "text": [
-          "Spejlkuglen har taget refleksvest på.",
-          "The mirror ball is wearing a hi-vis vest.",
-          "Die Discokugel trägt jetzt Warnweste."
+          "Spejlkuglen får ni minutter. Den er stadig ved første omgang.",
+          "The mirror ball gets nine minutes. It is still on its first spin.",
+          "Die Discokugel bekommt neun Minuten. Sie ist noch bei der ersten Drehung."
         ],
         "show": "nudisco",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-nudisco-03",
-        "kind": "humour",
-        "text": [
-          "Find trommen. Bassen skal nok finde dig.",
-          "Find the drum. The bass will find you.",
-          "Such das Schlagzeug. Der Bass findet dich."
-        ],
-        "show": "nudisco",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-nudisco-04",
-        "kind": "question",
-        "text": [
-          "Hvilken gammel discoplade fortjener et nyt edit?",
-          "Which old disco record deserves a fresh edit?",
-          "Welche alte Discoplatte verdient einen neuen Edit?"
-        ],
-        "show": "nudisco",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-nudisco-05",
-        "kind": "humour",
-        "text": [
-          "Glitter kommer med hjem. Det står i musikkens købsbetingelser.",
-          "Glitter follows you home. It’s in the terms.",
-          "Glitzer kommt mit nach Hause. Steht im Kleingedruckten."
-        ],
-        "show": "nudisco",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-nudisco-06",
-        "kind": "question",
-        "text": [
-          "Foretrækker du strygere eller en sprød guitar i dit disco?",
-          "Strings or a crisp guitar in your disco?",
-          "Streicher oder knackige Gitarre zum Disco?"
-        ],
-        "show": "nudisco",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "chart": [
       {
-        "id": "2026-W48-chart-01",
+        "id": "2026-W49-chart-1",
         "kind": "question",
         "text": [
-          "Hvilken placering ville overraske dig mest?",
-          "Which chart position would surprise you most?",
-          "Welche Platzierung würde dich am meisten überraschen?"
+          "Hvilket nummer ville du flytte fem pladser op?",
+          "Which song would you move up five places?",
+          "Welchen Song würdest du fünf Plätze hochschieben?"
         ],
         "show": "chart",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-chart-02",
-        "kind": "question",
-        "text": [
-          "Hvad vil du sende fra nummer tyve til top tre?",
-          "What would you move from number twenty into the top three?",
-          "Wen würdest du von Platz zwanzig in die Top drei schicken?"
-        ],
-        "show": "chart",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-chart-03",
+        "id": "2026-W49-chart-2",
         "kind": "humour",
         "text": [
-          "Kurven går op. Værtens blyant kan ikke følge med.",
-          "The chart is climbing faster than the host’s pencil.",
-          "Die Kurve steigt schneller, als der Stift mitschreiben kann."
+          "Nedtællingen tager trappen. Toppen er ikke ret langt væk.",
+          "The countdown takes the stairs. The top is close.",
+          "Der Countdown nimmt die Treppe. Die Spitze ist schon nah."
         ],
         "show": "chart",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-chart-04",
-        "kind": "question",
-        "text": [
-          "Har du en outsider til ugens Top 20?",
-          "Got a dark horse for this week’s Top 20?",
-          "Hast du einen Geheimtipp für die Top 20 dieser Woche?"
-        ],
-        "show": "chart",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-chart-05",
-        "kind": "question",
-        "text": [
-          "Hvilket hit ville holde længst på din egen liste?",
-          "Which hit would last longest on your own chart?",
-          "Welcher Hit hielte sich am längsten in deinen Charts?"
-        ],
-        "show": "chart",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-chart-06",
-        "kind": "humour",
-        "text": [
-          "Nedtællingen starter. Nummer ét holder pokerfjæs.",
-          "The countdown starts. Number one keeps a poker face.",
-          "Der Countdown läuft. Platz eins verzieht keine Miene."
-        ],
-        "show": "chart",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "danske": [
       {
-        "id": "2026-W48-danske-01",
+        "id": "2026-W49-danske-1",
         "kind": "question",
         "text": [
-          "Hvilket dansk omkvæd kunne dit bord synge uden hjælp?",
-          "Which Danish chorus could your table sing unaided?",
-          "Welchen dänischen Refrain könnte euer Tisch auswendig singen?"
+          "Hvilken dansk tekst fik dig til at ringe til en ven?",
+          "Which Danish lyric made you call a friend?",
+          "Bei welcher dänischen Textzeile hast du einen Freund angerufen?"
         ],
         "show": "danske",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-danske-02",
+        "id": "2026-W49-danske-2",
         "kind": "humour",
         "text": [
-          "Den danske udtale har fået sit eget studiepopfilter.",
-          "Danish pronunciation has its own studio pop filter.",
-          "Die dänische Aussprache hat ihren eigenen Popschutz."
+          "Dansk på pulten. Dialekter må gerne komme ind fra siden.",
+          "Danish on the deck. All dialects welcome.",
+          "Dänisch am Pult. Alle Dialekte sind willkommen."
         ],
         "show": "danske",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-danske-03",
-        "kind": "question",
-        "text": [
-          "Hvilket dansk nummer har stadig din foretrukne guitarintro?",
-          "Which Danish song still has your favourite guitar intro?",
-          "Welcher dänische Song hat dein Lieblings-Gitarrenintro?"
-        ],
-        "show": "danske",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-danske-04",
-        "kind": "humour",
-        "text": [
-          "Tag et nummer med fra din del af Danmark.",
-          "Bring a song from your corner of Denmark.",
-          "Bring einen Song aus deiner Ecke Dänemarks mit."
-        ],
-        "show": "danske",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-danske-05",
-        "kind": "humour",
-        "text": [
-          "Danske hits. Også dem, der blev væk i handskerummet.",
-          "Danish hits, including the ones lost in the glove box.",
-          "Dänische Hits, auch die aus dem Handschuhfach."
-        ],
-        "show": "danske",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-danske-06",
-        "kind": "question",
-        "text": [
-          "Hvem sang du med på, før du forstod hele teksten?",
-          "Who did you sing along to before you knew what it meant?",
-          "Bei wem hast du mitgesungen, bevor du den Text verstanden hast?"
-        ],
-        "show": "danske",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ],
     "summer": [
       {
-        "id": "2026-W48-summer-01",
+        "id": "2026-W49-summer-1",
         "kind": "question",
         "text": [
-          "Hvilket hit lyder som en åben bilrude?",
-          "Which hit sounds like an open car window?",
-          "Welcher Hit klingt nach offenem Autofenster?"
+          "Hvilken sang vil du gemme til den første varme dag?",
+          "Which song are you saving for the first warm day?",
+          "Welchen Song hebst du dir für den ersten warmen Tag auf?"
         ],
         "show": "summer",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       },
       {
-        "id": "2026-W48-summer-02",
+        "id": "2026-W49-summer-2",
         "kind": "humour",
         "text": [
-          "Solstolen har meldt sig til ekstranummeret.",
-          "The deckchair signed up for the encore.",
-          "Der Liegestuhl hat sich für die Zugabe gemeldet."
+          "Solcremen er væk. Sommersangene overlevede.",
+          "The sunscreen is gone. The summer songs survived.",
+          "Die Sonnencreme ist weg. Die Sommersongs haben überlebt."
         ],
         "show": "summer",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-summer-03",
-        "kind": "question",
-        "text": [
-          "Hvilket omkvæd vil du høre på en færge?",
-          "Which chorus would you play on a ferry?",
-          "Welchen Refrain willst du auf einer Fähre hören?"
-        ],
-        "show": "summer",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-summer-04",
-        "kind": "humour",
-        "text": [
-          "Picnic-tæppet er ledigt. Det er højttaleren også.",
-          "The picnic blanket is free. So is the speaker.",
-          "Die Picknickdecke ist frei. Der Lautsprecher auch."
-        ],
-        "show": "summer",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-summer-05",
-        "kind": "question",
-        "text": [
-          "Hvad skal vi spille, når grillen endelig er varm?",
-          "What should we play when the barbecue finally heats up?",
-          "Was spielen wir, wenn der Grill endlich heiß ist?"
-        ],
-        "show": "summer",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
-      },
-      {
-        "id": "2026-W48-summer-06",
-        "kind": "question",
-        "text": [
-          "Sand i skoene, musik i hovedet. Hvilket nummer?",
-          "Sand in your shoes, music in your head. Which track?",
-          "Sand in den Schuhen, Musik im Kopf. Welcher Track?"
-        ],
-        "show": "summer",
-        "week": "2026-W48",
-        "validFrom": "2026-11-22T11:00:00Z",
-        "validUntil": "2026-11-29T18:00:00Z"
+        "week": "2026-W49",
+        "validFrom": "2026-11-29T18:00:00Z",
+        "validUntil": "2026-12-06T18:00:00Z"
       }
     ]
   },
   "columns": [
     {
-      "kind": "life",
-      "title": [
-        "Da albummet skulle vendes",
-        "When the record needed turning over",
-        "Als die Platte gewendet werden musste"
-      ],
-      "text": [
-        "Tænk på en søndag, hvor pladespilleren klikker, og ingen vil rejse sig for at vende pladen. Så opdager du, at sangen på den anden side er den, alle egentlig ventede på. Hvilken B-side ville få dig op af stolen?",
-        "Picture a Sunday when the record player clicks and nobody wants to get up to flip the record. Then you remember the song on the other side is the one everyone was waiting for. Which B-side would get you out of the chair?",
-        "Stellt euch einen Sonntag vor. Der Plattenspieler klickt, und niemand will zum Umdrehen aufstehen. Dann fällt euch ein, dass auf Seite B der Song ist, auf den alle warten. Welche B-Seite würde euch aus dem Sessel holen?"
-      ]
-    },
-    {
       "kind": "humor",
       "title": [
-        "Knas fører krummeregnskab",
-        "Knas counts the crumbs",
-        "Knas zählt die Krümel"
+        "Gavepapir ved mixeren",
+        "Wrapping paper by the mixer",
+        "Geschenkpapier am Mischpult"
       ],
       "text": [
-        "Fiktivt fra studiet. Knas indførte lagerstyring for Karen Volf-småkager. Bøje oplyste, at beholdningen var overført til en ekstern partner. Partneren viste sig at være hans overkrop. Sagen er sendt til chatten, hvor den allerede har tre meninger og ingen vidner.",
-        "Fiction from the studio. Knas started tracking the Karen Volf biscuits. Bøje said the stock had been transferred to an outside partner. The partner turned out to be his torso. The matter went to chat, where there are already three opinions and no witnesses.",
-        "Fiktion aus dem Studio. Knas führte eine Bestandsliste für Karen-Volf-Kekse ein. Bøje meldete, der Vorrat sei an einen externen Partner gegangen. Gemeint war sein eigener Oberkörper. Der Fall liegt jetzt im Chat. Drei Meinungen, keine Zeugen."
+        "Fiktivt fra studiet. Knas ville bruge gavepapiret som lydisolering. Efter to numre kunne ingen høre Bøje, men alle kunne høre, hvilken side af tapen der klistrede.",
+        "Fiction from the studio. Knas tried to soundproof the mixer with wrapping paper. Two tracks later nobody could hear Bøje, but everyone knew which side of the tape was sticky.",
+        "Fiktion aus dem Studio. Knas wollte das Mischpult mit Geschenkpapier schalldämmen. Nach zwei Tracks hörte niemand Bøje mehr. Alle wussten aber, welche Seite vom Klebeband klebt."
       ]
     }
-  ]
+  ],
+  "tracks": {
+    "trance": [
+      {
+        "id": "trance-1",
+        "artist": "Chicane",
+        "title": "Sunstroke - Extended Mix",
+        "year": 1997,
+        "story": [
+          "Lad det første mix få plads. Find den lille puls under de lange flader, og lad den sætte tempoet for tirsdagen.",
+          "Follow the small pulse beneath the long opening textures.",
+          "Folge dem leisen Puls unter den langen Flächen des Intros."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/2rcHTA7tJ15E5EvfR6zHoU"
+        ]
+      },
+      {
+        "id": "trance-2",
+        "artist": "BT",
+        "title": "Dreaming",
+        "year": 1999,
+        "story": [
+          "Det her er til dem, der først opdager, hvor langt de er væk, når de ser ned på kaffekoppen. Lyt efter stemmen undervejs.",
+          "Listen for the voice emerging as BT stretches the track out.",
+          "Achte darauf, wie sich die Stimme in BTs langem Aufbau herausschält."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-3",
+        "artist": "Sasha",
+        "title": "Belfunk",
+        "year": 1999,
+        "story": [
+          "Belfunk ligger på The Xpander E.P. og varer 11:08 i ugens udgave. Hvornår opdager du første gang, at nummeret har skiftet retning?",
+          "Belfunk appears on The Xpander E.P. and runs 11:08 in this week’s version. Let the short changes under the pulse guide you through the long arrangement.",
+          "Belfunk steht auf der Xpander E.P. und läuft diese Woche 11:08. Lass dich von den kleinen Veränderungen unter dem Puls durch das lange Arrangement führen."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/1dDUcPGc5vyFR3vvAGocdG"
+        ]
+      },
+      {
+        "id": "trance-4",
+        "artist": "Hybrid, deadmau5",
+        "title": "Finished Symphony - Deadmau5 Remix",
+        "year": 1999,
+        "story": [
+          "Ugens Finished Symphony er deadmau5-remixet på 6:44. Lyt efter, hvor længe remixet holder forventningen oppe.",
+          "This week’s Finished Symphony is the 6:44 deadmau5 remix. Listen for the point at which the remix finally releases the tension.",
+          "Diese Woche läuft Finished Symphony im 6:44 langen deadmau5-Remix. Höre, wann der Remix die Spannung auflöst."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/4YLrONgVRcgychWHYq5tE3"
+        ]
+      },
+      {
+        "id": "trance-5",
+        "artist": "Way Out West",
+        "title": "Mindcircus",
+        "year": 2001,
+        "story": [
+          "Nu får vi en vokal at holde fast i. Sæt kaffen fra dig, hvis du kender den. Jeg vil helst have den væk fra mixeren.",
+          "Notice how the vocal gives the mix a point of focus after Hybrid.",
+          "Achte darauf, wie der Gesang nach Hybrid den Mix bündelt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-6",
+        "artist": "Schiller",
+        "title": "Das Glockenspiel",
+        "year": 1999,
+        "story": [
+          "Når man kalder en sang Das Glockenspiel, får man ikke lov at gemme klokken i baggrunden. Prøv at høre, hvor den sidder i lydbilledet.",
+          "Can you place the bell sound inside the arrangement?",
+          "Wo hörst du den Glockenklang im Arrangement?"
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-7",
+        "artist": "Luminary, Andy Moor",
+        "title": "My World - Andy Moor Mix",
+        "year": 2006,
+        "story": [
+          "Andy Moor står for My World-mixet på 8:59 i tirsdagens rækkefølge. Hvad sker der med dit fokus, når vokalen får mere plads?",
+          "Andy Moor mixed the 8:59 version of My World in Tuesday’s running order. Listen to how the vocal uses the space Andy Moor leaves around it.",
+          "Andy Moor lieferte den 8:59 langen Mix von My World für Dienstag. Achte darauf, wie der Gesang den Raum in Andy Moors Mix nutzt."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/3Bzsst4QkwocpVjsLMYECs"
+        ]
+      },
+      {
+        "id": "trance-8",
+        "artist": "Probspot",
+        "title": "Foreplay - Original Mix",
+        "year": 2004,
+        "story": [
+          "En ti minutters original lige før næste gear. Bliver du fanget af rytmen først eller af det, der lægger sig ovenpå?",
+          "See whether the rhythm or the layers above it draw you in first.",
+          "Hörst du zuerst den Rhythmus oder die Schichten darüber?"
+        ],
+        "sources": [
+          "https://lostlanguagerecords.bandcamp.com/album/foreplay-ep",
+          "https://open.spotify.com/track/0FtJYTtDVbfcz8daR7zP1R"
+        ]
+      },
+      {
+        "id": "trance-9",
+        "artist": "Andrew Bayer",
+        "title": "Once Lydian - Original Mix",
+        "year": 2014,
+        "story": [
+          "Nu begynder melodierne at kræve lidt mere gulvplads. Andrew Bayer får den første plads, og bagefter får han selskab.",
+          "This is the first of two Andrew Bayer tracks in succession.",
+          "Das ist der erste von zwei Andrew-Bayer-Tracks direkt hintereinander."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-10",
+        "artist": "Andrew Bayer, Ilan Bluestone",
+        "title": "Destiny - Extended Mix",
+        "year": 2017,
+        "story": [
+          "Once Lydian følges af Destiny, et samarbejde mellem Andrew Bayer og ilan Bluestone på Anjunabeats. Hvad ændrer sig i energien mellem de to numre?",
+          "Once Lydian is followed by Destiny, Andrew Bayer and ilan Bluestone’s collaboration on Anjunabeats. Compare what changes when ilan Bluestone joins Bayer.",
+          "Auf Once Lydian folgt Destiny, eine Zusammenarbeit von Andrew Bayer und ilan Bluestone auf Anjunabeats. Vergleiche, was sich ändert, wenn ilan Bluestone dazukommt."
+        ],
+        "sources": [
+          "https://anjunabeats.com/gb/products/79435-destiny",
+          "https://open.spotify.com/track/3r41XwXw3fubxxnu08quCG"
+        ]
+      },
+      {
+        "id": "trance-11",
+        "artist": "Oliver Smith",
+        "title": "Nimbus - Original Mix",
+        "year": 2006,
+        "story": [
+          "Nu tager Oliver Smith over. Hvis du har siddet stille indtil nu, må du gerne lade som om det bare er stolen, der flytter sig.",
+          "Listen for the rhythm moving under the melody as Oliver Smith takes over.",
+          "Achte auf den Rhythmus unter der Melodie, wenn Oliver Smith übernimmt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-12",
+        "artist": "Above & Beyond, OceanLab",
+        "title": "On A Good Day",
+        "year": 2008,
+        "story": [
+          "On A Good Day er fra OceanLabs Sirens of the Sea. Ugens udgave varer 5:57. Hvad genkender du først, stemmen eller melodien?",
+          "On A Good Day appears on OceanLab’s Sirens of the Sea. This week’s version runs 5:57. Decide whether you recognise the OceanLab voice or the melody first.",
+          "On A Good Day steht auf OceanLabs Sirens of the Sea. Diese Fassung läuft 5:57. Erkennst du zuerst OceanLabs Stimme oder die Melodie?"
+        ],
+        "sources": [
+          "https://anjunabeats.com/artists/57337-above-beyond-pres-oceanlab",
+          "https://open.spotify.com/track/3lYVyybiKTXdo0uMcdKeFB"
+        ]
+      },
+      {
+        "id": "trance-13",
+        "artist": "Nitrous Oxide",
+        "title": "North Pole - Original Mix",
+        "year": 2006,
+        "story": [
+          "Vi tager mod nord med Nitrous Oxide. Den eneste nordpolstur, hvor jeg anbefaler høretelefoner før termoundertøj.",
+          "Follow the long build before moving into Daniel Kandi’s Breathe.",
+          "Folge dem langen Aufbau vor Daniel Kandis Breathe."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-14",
+        "artist": "Daniel Kandi",
+        "title": "Breathe - Original Mix",
+        "year": 2006,
+        "story": [
+          "Anjunabeats udgav Breathe i 2006. Originalen varer 9:28 og Sunny Lax-remixet 8:41. Gør det lange break nummeret mere intenst for dig?",
+          "Anjunabeats released Breathe in 2006. The original runs 9:28 and the Sunny Lax remix 8:41. Give the break a moment before the pulse comes back.",
+          "Anjunabeats veröffentlichte Breathe 2006. Das Original läuft 9:28, der Sunny-Lax-Remix 8:41. Gib dem Break etwas Zeit, bevor der Puls zurückkommt."
+        ],
+        "sources": [
+          "https://anjunabeats.com/products/80377-breathe",
+          "https://open.spotify.com/track/6lw1ER7ut1eMwuz9184yw8"
+        ]
+      },
+      {
+        "id": "trance-15",
+        "artist": "Aly & Fila",
+        "title": "Lost Language - Original Mix",
+        "year": 2008,
+        "story": [
+          "Vi holder fast i de lange linjer. Hvis du skal række efter volumeknappen i det her nummer, så gør det før det bygger sig op.",
+          "Follow how Aly & Fila maintain the energy over the full original mix.",
+          "Achte darauf, wie Aly & Fila die Energie im langen Original halten."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-16",
+        "artist": "Gareth Emery, Bo Bruce, Bryan Kearney",
+        "title": "U - Bryan Kearney Remix",
+        "year": 2014,
+        "story": [
+          "Bo Bruce kommer frem i billedet, og Bryan Kearney står for remixet. Hør hvor hurtigt det her stykke skifter retning efter de lange originals.",
+          "Listen for Bo Bruce as the shorter remix changes pace after the long originals.",
+          "Achte auf Bo Bruce, wenn der kürzere Remix nach den langen Originalen das Tempo wechselt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-17",
+        "artist": "Gareth Emery, Ashley Wallbridge",
+        "title": "Mansion - Extended Mix",
+        "year": 2012,
+        "story": [
+          "Fra en vokal i front til mere plads til synth. Gareth Emery er stadig med, nu sammen med Ashley Wallbridge.",
+          "Compare the space in this mix with the previous vocal-led Gareth Emery selection.",
+          "Vergleiche den Raum in diesem Mix mit Gareth Emerys vorherigem Stück mit Gesang."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-18",
+        "artist": "Darren Tate, Jono Grant",
+        "title": "Nocturnal Creatures - Original Mix",
+        "year": 2003,
+        "story": [
+          "Nu er det den del af aftenen, hvor jeg ville skrue ned for studielampen. Darren Tate og Jono Grant kan klare resten selv.",
+          "Notice how the feel of the set darkens as Tate and Grant come in.",
+          "Achte darauf, wie das Set mit Tate und Grant dunkler klingt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-19",
+        "artist": "Hemstock & Jennings, Lange",
+        "title": "Mirage (Of Hope) - Lange Extended Remix",
+        "year": 2001,
+        "story": [
+          "Lange har remixet den næste. Hold et øre på, hvad der sker i den korte passage, hvor rytmen giver melodien førstepladsen.",
+          "Listen for the stretch in which the rhythm leaves the melody in front.",
+          "Achte auf den Abschnitt, in dem der Rhythmus der Melodie den Vortritt lässt."
+        ],
+        "sources": [
+          "https://www.beatport.com/track/mirage-of-hope/28221528"
+        ]
+      },
+      {
+        "id": "trance-20",
+        "artist": "Ferry Corsten",
+        "title": "Sweet Sorrow",
+        "year": 2004,
+        "story": [
+          "Sweet Sorrow er en titel med to humører på én gang. Hvilket hører du mest i Ferry Corstens melodi?",
+          "Does Ferry Corsten’s melody sound sweeter or more sorrowful to you?",
+          "Klingt Ferry Corstens Melodie für dich eher süß oder traurig?"
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-21",
+        "artist": "Ralphie B",
+        "title": "Icarus - Original Mix",
+        "year": 2012,
+        "story": [
+          "Vi er på vej ind i det sidste stræk. Med Icarus skal melodien have lov at ligge højt, uden at jeg prøver at tale den ned.",
+          "Let the melody sit high for the last long stretch of the show.",
+          "Lass die Melodie im letzten langen Abschnitt oben stehen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-22",
+        "artist": "Tony De Vit",
+        "title": "The Dawn",
+        "year": 1998,
+        "story": [
+          "Nu kalder titlen på daggry, selv om vi nærmer os aftenens slutning. Jeg lader Tony De Vit tage den lange tur.",
+          "Let Tony De Vit’s long mix finish building before the shorter closing records.",
+          "Lass Tony De Vits langen Mix vor den kürzeren Schlussplatten ausbauen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-23",
+        "artist": "DuMonde",
+        "title": "Tomorrow - Radio Mix",
+        "year": 1999,
+        "story": [
+          "Et kortere mix giver os lige plads til at kigge op. Tak til jer, der har været i chatten og jer, der blot har lyttet med.",
+          "The radio mix quickens the handover to the last track.",
+          "Der Radio-Mix beschleunigt den Übergang zum letzten Track."
+        ],
+        "sources": []
+      },
+      {
+        "id": "trance-24",
+        "artist": "Cosmic Gate",
+        "title": "The Truth - 7” Mix",
+        "year": 2002,
+        "story": [
+          "Sidste nummer er Cosmic Gate. Du finder hele rækkefølgen på folsoetv.dk. Tak for tre timers trance, vi ses igen på Twitch.",
+          "The 7-inch mix is the short closing statement of the set.",
+          "Der 7-Zoll-Mix ist der kurze Schlusspunkt des Sets."
+        ],
+        "sources": []
+      }
+    ],
+    "eurodance": [
+      {
+        "id": "eurodance-1",
+        "artist": "Black Box",
+        "title": "Everybody Everybody",
+        "year": 1990,
+        "story": [
+          "Everybody Everybody åbner torsdagens show med 4:07 fra Black Box-albummet Dreamland. Vil du have vokalen i første hug eller lade groovet åbne gulvet?",
+          "Everybody Everybody opens Thursday’s show with 4:07 from Black Box’s Dreamland. Listen to how the groove opens the floor on this Dreamland recording.",
+          "Everybody Everybody eröffnet den Donnerstag mit 4:07 von Black Box’ Album Dreamland. Höre, wie der Groove auf dieser Aufnahme von Dreamland die Tanzfläche eröffnet."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6wBMTv8yTiNh50fqTkT0JC"
+        ]
+      },
+      {
+        "id": "eurodance-2",
+        "artist": "M People",
+        "title": "One Night in Heaven",
+        "year": 1993,
+        "story": [
+          "M People giver os en vokal der kan ses fra garderoben. Hvilket omkvæd kunne lokke dig tilbage fra en tur i baren?",
+          "Follow the big vocal as the opening house block gets underway.",
+          "Folge dem großen Gesang, während der House-Block anläuft."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/2uY8Y0CCNMpid8qgX2TWKb"
+        ]
+      },
+      {
+        "id": "eurodance-3",
+        "artist": "Haddaway",
+        "title": "Life - 12\" Mix",
+        "year": 1993,
+        "story": [
+          "Life kommer i 12-tommer-mixet på 5:54 fra The Hit Mixes. Hvilket Haddaway-nummer har du kærest på dansegulvet?",
+          "Life appears here in its 5:54 twelve-inch mix from The Hit Mixes. The twelve-inch version gives the rhythm extra room to work.",
+          "Life läuft hier im 5:54 langen 12-Zoll-Mix von The Hit Mixes. Die 12-Zoll-Version gibt dem Rhythmus mehr Platz."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6mhqLw2aYHXqZtImB97BjY"
+        ]
+      },
+      {
+        "id": "eurodance-4",
+        "artist": "Culture Beat",
+        "title": "Inside Out - Extended Version",
+        "year": 1995,
+        "story": [
+          "Vi spiller Culture Beats Extended Version af Inside Out. Den varer 5:57. Hvad gør den ekstra plads for omkvædet?",
+          "We’re playing Culture Beat’s Extended Version of Inside Out. It runs 5:57. Notice how the extended build changes the impact of the chorus.",
+          "Wir spielen die 5:57 lange Extended Version von Culture Beats Inside Out. Achte darauf, wie der lange Aufbau den Refrain verändert."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/2bIQ091g6sHUmfQ2qTYHO8"
+        ]
+      },
+      {
+        "id": "eurodance-5",
+        "artist": "La Bouche",
+        "title": "Sweet Dreams",
+        "year": 1994,
+        "story": [
+          "Nu skærer vi ind til det korte omkvæd med La Bouche. Hvis du har begge hænder på tastaturet, så er den ene allerede i overtal.",
+          "The shorter chorus makes a sharp change after two longer mixes.",
+          "Der kurze Refrain setzt nach zwei längeren Mixen einen deutlichen Kontrast."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-6",
+        "artist": "Pharao",
+        "title": "There Is a Star - Radiostar Videomix",
+        "year": 1994,
+        "story": [
+          "Pharao tager næste omgang. Titlen nævner én stjerne, men jeg vil gerne vide, hvem der egentlig ser på himlen, når omkvædet rammer.",
+          "Listen for how the chorus lifts above the driving backing.",
+          "Höre, wie sich der Refrain über den treibenden Hintergrund hebt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-7",
+        "artist": "Captain Hollywood Project",
+        "title": "Flying High - Extended Mix",
+        "year": 1994,
+        "story": [
+          "Her kommer næsten syv minutter med Captain Hollywood. Læg mærke til, hvor meget luft den lange version giver overgangen.",
+          "The extended mix leaves room to hear the transition take shape.",
+          "Der Extended Mix lässt Raum, um den Übergang nachzuvollziehen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-8",
+        "artist": "Masterboy",
+        "title": "Generation of love",
+        "year": 1995,
+        "story": [
+          "Masterboy ind midt i det tyske stræk. Har du en gammel opsamlings-cd med den her, så skriv gerne hvor du fandt den.",
+          "Think back to the compilation CD where you might have first heard this one.",
+          "Denk an die Compilation-CD, auf der du den Track zuerst gehört haben könntest."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-9",
+        "artist": "DJ BoBo",
+        "title": "Somebody Dance with Me",
+        "year": 1992,
+        "story": [
+          "DJ BoBo stiller i grunden et meget rimeligt spørgsmål. Kan nogen danse med, også hvis de sidder med vasketøjet i skødet?",
+          "See how quickly the vocal turns the title into an invitation.",
+          "Höre, wie schnell der Gesang den Titel zur Einladung macht."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-10",
+        "artist": "U96",
+        "title": "Love Sees No Colour",
+        "year": 1993,
+        "story": [
+          "U96 giver os en ny klang under vokalen. Prøv at lytte efter det lille skift i stemning fra de foregående numre.",
+          "Compare the colours underneath U96’s vocal with the preceding tracks.",
+          "Vergleiche die Klangfarben unter U96s Gesang mit den vorherigen Tracks."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-11",
+        "artist": "JX",
+        "title": "Son of a Gun - Radio Edit",
+        "year": 1994,
+        "story": [
+          "Nu kommer vi tættere på den britiske klublyd. JX får radioedittens korte plads, så omkvædet har travlt på den gode måde.",
+          "The radio edit makes the hook arrive with very little waiting.",
+          "Im Radio Edit lässt der Hook kaum auf sich warten."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-12",
+        "artist": "The Original, Walter Taieb",
+        "title": "I Luv U Baby - Edit",
+        "year": 1994,
+        "story": [
+          "The Original tager næste sving. Det er den slags titel, man kan skrive på en CD-R selv med en tusch der næsten er tør.",
+          "The edit keeps the floor moving between JX and the longer Gat Decor mix.",
+          "Der Edit hält die Tanzfläche zwischen JX und dem längeren Gat-Decor-Mix in Bewegung."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-13",
+        "artist": "Gat Decor",
+        "title": "Passion (Of Your Passion) - 12\" Mix",
+        "year": 1992,
+        "story": [
+          "Passion gik på den britiske singlehitliste i både 1992 og 1996. Vi spiller et 12-tommer-mix på 7:50. Hvor i mixet ville du lade næste plade komme ind?",
+          "Passion charted in the UK in both 1992 and 1996. We’re playing a 7:50 twelve-inch mix. Pick the point where you would bring another record into the long mix.",
+          "Passion stand 1992 und 1996 in den britischen Singlecharts. Wir spielen einen 7:50 langen 12-Zoll-Mix. Überleg, wo du in den langen Mix eine weitere Platte einblenden würdest."
+        ],
+        "sources": [
+          "https://www.officialcharts.com/songs/gat-decor-passion/",
+          "https://open.spotify.com/track/3YEte8zWi9t9nsF3OK84VV"
+        ]
+      },
+      {
+        "id": "eurodance-14",
+        "artist": "Berri",
+        "title": "Sunshine After The Rain - Two Cowboys Club Mix",
+        "year": 1994,
+        "story": [
+          "Nu hopper vi fra mørkt diskotek til sol efter regn uden at skifte lokale. Berri står ved døren med Two Cowboys-mixet.",
+          "Listen for the shift in mood in the Two Cowboys mix.",
+          "Achte auf den Stimmungswechsel im Mix von Two Cowboys."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-15",
+        "artist": "Ultrabeat, Scott Brown",
+        "title": "Elysium (I Go Crazy) - Ultrabeat Vs. Scott Brown / Extended Mix",
+        "year": 2006,
+        "story": [
+          "Elysium (I Go Crazy) står som Ultrabeat Vs. Scott Brown. Den lange udgave i programmet varer 6:10. Hvilken vokal fik dig altid til at skrue op i Clubland-tiden?",
+          "Elysium (I Go Crazy) is billed as Ultrabeat Vs. Scott Brown. The extended version in the show runs 6:10. Notice how the Clubland block moves from a long build into a sing-along hook.",
+          "Elysium (I Go Crazy) läuft unter Ultrabeat Vs. Scott Brown. Die lange Fassung dauert 6:10. Höre, wie der Clubland-Block vom langen Aufbau in den Mitsing-Hook wechselt."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6rpI4kvAiE1n36mbe2UkkP"
+        ]
+      },
+      {
+        "id": "eurodance-16",
+        "artist": "Lasgo",
+        "title": "Pray - Extended Version",
+        "year": 2003,
+        "story": [
+          "Lasgo får lov at trække vokalen ind over gulvet igen. Hvis du først kom for omkvædet, har vi gjort plads ved siden af højttaleren.",
+          "Listen to how the longer Lasgo version introduces the vocal over the groove.",
+          "Höre, wie Lasgos längere Fassung den Gesang über dem Groove einführt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-17",
+        "artist": "Kelly Llorenna",
+        "title": "Heart Of Gold",
+        "year": 2002,
+        "story": [
+          "En kort, sangbar omgang med Kelly Llorenna. Kommer naboen til at kunne høre dit omkvæd, så håber jeg, de kan teksten.",
+          "The short Kelly Llorenna selection gives the vocal centre stage.",
+          "Die kurze Kelly-Llorenna-Fassung rückt den Gesang in die Mitte."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-18",
+        "artist": "Flip & Fill",
+        "title": "Discoland",
+        "year": 2004,
+        "story": [
+          "Vi beholder den britiske Clubland-stemning lidt endnu. Flip & Fill tager os med til Discoland, hvor turen heldigvis er kortere end køen udenfor.",
+          "Flip & Fill keep the UK Clubland thread going through the middle of hour two.",
+          "Flip & Fill führen den britischen Clubland-Faden in der zweiten Stunde weiter."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-19",
+        "artist": "Milk Inc.",
+        "title": "Land of the Living - Radio Mix",
+        "year": 2001,
+        "story": [
+          "Nu skifter vi til belgisk dance med Milk Inc. Hvad var den udgave du husker, radioen i bilen eller den lange på dansegulvet?",
+          "Compare the pace of the radio mix with the longer mixes around it.",
+          "Vergleiche den Radio-Mix mit den längeren Fassungen davor und danach."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-20",
+        "artist": "Jan Wayne",
+        "title": "Because The Night (Club Mix)",
+        "year": 2002,
+        "story": [
+          "Jan Wayne tager omkvædet ind i et klubmix på over seks minutter. Giv det den tid en radioudgave ville have sparet.",
+          "Follow how the chorus lands when Jan Wayne gives it over six minutes.",
+          "Höre, wie der Refrain wirkt, wenn Jan Wayne ihm mehr als sechs Minuten gibt."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/0ytjXsLJOm2SNK3eJ0D6MT"
+        ]
+      },
+      {
+        "id": "eurodance-21",
+        "artist": "Special D.",
+        "title": "Home Alone - Single Edit",
+        "year": 2004,
+        "story": [
+          "Special D. løfter tempo-fornemmelsen igen. Er du Home Alone, har du til gengæld hele dansegulvet for dig selv.",
+          "The single edit brings the high-energy stretch up another notch.",
+          "Der Single Edit schiebt den schnellen Abschnitt noch etwas weiter an."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-22",
+        "artist": "Pulsedriver",
+        "title": "Cambodia - Extended Mix",
+        "year": 2001,
+        "story": [
+          "En længere Pulsedriver, før vi går helt frem i den sidste blok. Hør efter, hvornår melodien får lov at tage føringen.",
+          "Pulsedriver’s cover of the Kim Wilde song gives the melody a longer dance arrangement.",
+          "Pulsedrivers Cover des Kim-Wilde-Songs setzt die Melodie in ein längeres Dance-Arrangement."
+        ],
+        "sources": [
+          "https://www.roba.com/roba-creator/pulsedriver/"
+        ]
+      },
+      {
+        "id": "eurodance-23",
+        "artist": "Darude",
+        "title": "Feel the Beat",
+        "year": 2000,
+        "story": [
+          "Darude tager os videre. Den, der kun kender ét Darude-nummer, har fire minutter til at udvide pensum.",
+          "Listen to how Darude prepares the transition into the hardest stretch of the show.",
+          "Höre, wie Darude den Übergang zum härtesten Abschnitt vorbereitet."
+        ],
+        "sources": []
+      },
+      {
+        "id": "eurodance-24",
+        "artist": "Public Domain",
+        "title": "Operation Blade (Bass In The Place) (12\" Mix)",
+        "year": 2000,
+        "story": [
+          "Public Domains 12-tommer-mix af Operation Blade varer 8:22 i torsdagens finale. Hvilket klubnummer får den længste snor hjemme hos dig?",
+          "Public Domain’s twelve-inch mix of Operation Blade runs 8:22 in Thursday’s finale. The long twelve-inch mix gets most of the final stretch to itself.",
+          "Public Domains 12-Zoll-Mix von Operation Blade dauert im Donnerstagsfinale 8:22. Der lange 12-Zoll-Mix bekommt den größten Teil des vorletzten Abschnitts."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6CZ3nTQFq1Fjsm07738Erc"
+        ]
+      },
+      {
+        "id": "eurodance-25",
+        "artist": "System F",
+        "title": "Cry - Extended Mix",
+        "year": 2000,
+        "story": [
+          "Vi lukker med System F. Tak for to timer fra italiensk house og eurodance til Clubland. Hele udvalget er samlet på folsoetv.dk.",
+          "System F closes with the extended mix, giving the set a long melodic exit.",
+          "System F schließt mit dem Extended Mix und einem langen melodischen Ausklang."
+        ],
+        "sources": []
+      }
+    ],
+    "retro": [
+      {
+        "id": "retro-1",
+        "artist": "The Alan Parsons Project",
+        "title": "Eye In The Sky",
+        "year": 1982,
+        "story": [
+          "Godmorgen til en retro-søndag med kaffe, pop og ti juleindslag. Vi åbner med Eye in the Sky, mens resten af huset vågner.",
+          "The measured opening leaves room for the early Sunday audience to settle in.",
+          "Der ruhige Auftakt lässt dem frühen Sonntagspublikum Zeit zum Ankommen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-2",
+        "artist": "Steve Winwood",
+        "title": "While You See A Chance",
+        "year": 1980,
+        "story": [
+          "Steve Winwood tager den næste. Giv introen et øjeblik, før du går tilbage til kaffen. Den er værd at blive stående til.",
+          "Give Winwood’s opening a moment before you return to the coffee.",
+          "Gib Winwoods Intro einen Moment, bevor du zum Kaffee zurückgehst."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-3",
+        "artist": "Sade",
+        "title": "Hang on to Your Love",
+        "year": 1984,
+        "story": [
+          "Sade får rummet til at falde til ro. Det passer ret godt til den del af søndagen, hvor selv elkedlen lyder for begejstret.",
+          "Follow how Sade pulls the room back to a quieter volume.",
+          "Höre, wie Sade den Raum leiser werden lässt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-4",
+        "artist": "Elton John",
+        "title": "Step Into Christmas - Remastered 1995",
+        "year": 1973,
+        "story": [
+          "Elton Johns officielle arkiv viser Step Into Christmas fra Gilbert O’Sullivans tv-show i 1973. Hvilken jule-tv-optræden ville du gerne se igen?",
+          "Elton John’s official archive features Step Into Christmas from Gilbert O’Sullivan’s 1973 TV show. Elton’s 1973 television appearance can still be seen in his official archive.",
+          "Elton Johns offizielles Archiv zeigt Step Into Christmas aus Gilbert O’Sullivans Fernsehshow von 1973. Eltons Fernsehauftritt von 1973 ist noch in seinem offiziellen Archiv zu sehen."
+        ],
+        "sources": [
+          "https://www.eltonjohn.com/stories/step-into-christmas-1973",
+          "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
+        ]
+      },
+      {
+        "id": "retro-5",
+        "artist": "Gerry Rafferty",
+        "title": "Right Down the Line",
+        "year": 1978,
+        "story": [
+          "Tilbage til Gerry Rafferty. Jeg kan godt lide et nummer, der kan få julens første småkage til at vare lidt længere.",
+          "The guitar eases the show back into the Sunday groove after Elton.",
+          "Die Gitarre führt die Show nach Elton zurück in den Sonntagsgroove."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-6",
+        "artist": "Fleetwood Mac",
+        "title": "Little Lies",
+        "year": 1987,
+        "story": [
+          "Nu Fleetwood Mac. Kom gerne med den første sang fra dem, du husker. Der er plads til mere end den, der altid bliver bedt om.",
+          "Pick a different Fleetwood Mac chorus you would play alongside this one.",
+          "Welchen anderen Fleetwood-Mac-Refrain würdest du daneben spielen?"
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-7",
+        "artist": "Anne Linnet",
+        "title": "Forårsdag",
+        "year": 1988,
+        "story": [
+          "Vi tager en dansk sang ind midt i december. Anne Linnet må gerne låne os titlens forår, mens vejret udenfor bestemmer sit eget.",
+          "Linnet brings a Danish spring day into a December morning.",
+          "Linnet bringt einen dänischen Frühlingstag in den Dezembermorgen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-8",
+        "artist": "Bryan Ferry",
+        "title": "Slave To Love",
+        "year": 1985,
+        "story": [
+          "Bryan Ferry kommer ind på den bløde side af showet. Jeg havde tænkt at fylde mere på, men den her begyndelse får lov selv.",
+          "Listen to Ferry’s solo recording now and compare it later with Roxy Music.",
+          "Hör Ferrys Soloaufnahme und vergleiche sie später mit Roxy Music."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-9",
+        "artist": "Paul McCartney",
+        "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+        "year": 1979,
+        "story": [
+          "Wonderful Christmastime ligger som et 3:47-remaster på specialudgaven af McCartney II. Hvilken synthlyd forbinder du med december?",
+          "Wonderful Christmastime appears as a 3:47 remaster on the special edition of McCartney II. Decide whether the synthesizer sound alone is enough to announce December.",
+          "Wonderful Christmastime steht als 3:47 langes Remaster auf der Sonderausgabe von McCartney II. Reicht dieser Synthesizerklang für dich schon als Zeichen für Dezember?"
+        ],
+        "sources": [
+          "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
+        ]
+      },
+      {
+        "id": "retro-10",
+        "artist": "Lionel Richie",
+        "title": "Running With The Night",
+        "year": 1983,
+        "story": [
+          "Lionel Richie løfter tempoet. På en søndag morgen er Running With the Night efter min mening en glimrende plan for dem, der stadig er vågne fra i går.",
+          "Richie raises the pace just as the opening hour gets moving.",
+          "Richie zieht das Tempo an, als die erste Stunde in Schwung kommt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-11",
+        "artist": "Roxy Music",
+        "title": "More Than This",
+        "year": 1982,
+        "story": [
+          "Efter Slave to Love som solist vender Bryan Ferry tilbage med Roxy Musics More Than This fra Avalon. Hvilken af de to sange ville du spille først for en ny lytter?",
+          "After his solo turn on Slave to Love, Bryan Ferry returns with Roxy Music’s More Than This from Avalon. Compare Ferry with Roxy Music against the earlier solo track.",
+          "Nach Slave to Love als Solist kehrt Bryan Ferry mit Roxy Musics More Than This von Avalon zurück. Vergleiche Ferry bei Roxy Music mit seinem vorherigen Solostück."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185"
+        ]
+      },
+      {
+        "id": "retro-12",
+        "artist": "ABC",
+        "title": "All Of My Heart",
+        "year": 1982,
+        "story": [
+          "ABC lægger et større arrangement ind i rummet. Det er dér, hvor jeg ville brede armene ud, hvis der ikke stod en mixer lige foran.",
+          "Notice how much space the arrangement gives the chorus.",
+          "Achte darauf, wie viel Raum das Arrangement dem Refrain gibt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-13",
+        "artist": "China Crisis",
+        "title": "Wishful Thinking",
+        "year": 1983,
+        "story": [
+          "China Crisis får lov at komme ind med et mere afdæmpet nummer. Skriv den sang, du selv gerne ville høre igen på en stille morgen.",
+          "This quieter track leaves a pause before the travel-home Christmas story.",
+          "Der ruhigere Track lässt eine Pause vor der weihnachtlichen Heimreise."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-14",
+        "artist": "Pretenders",
+        "title": "2000 Miles",
+        "year": 1983,
+        "story": [
+          "Nu er vi på vej ind i næste time med Pretenders. Hvilken julesang forbinder du mest med turen hjem?",
+          "Think of the Christmas record you always associate with going home.",
+          "Denk an die Weihnachtsplatte, die du immer mit dem Heimweg verbindest."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6yAFbVqLLB4CHLMr73Nq2n"
+        ]
+      },
+      {
+        "id": "retro-15",
+        "artist": "Duran Duran",
+        "title": "Save a Prayer",
+        "year": 1982,
+        "story": [
+          "Duran Duran tager over, og her bliver vi hos synth og roligere bevægelser. Hvilken gammel musikvideo kan du stadig se for dig?",
+          "Let the synth textures remind you of a music video that stayed with you.",
+          "Denk bei den Synthesizerflächen an ein Musikvideo, das dir im Kopf geblieben ist."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-16",
+        "artist": "Tears For Fears",
+        "title": "Head Over Heels",
+        "year": 1985,
+        "story": [
+          "Tears for Fears får plads til at bygge omkvædet frem. Ingen hast, selv hvis der er nogen, der allerede har stillet tallerkenerne frem til frokost.",
+          "Follow the slow build into the line you remember singing.",
+          "Folge dem Aufbau bis zu der Zeile, die du noch mitsingen kannst."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-17",
+        "artist": "Level 42",
+        "title": "Running In The Family - 7\" Version",
+        "year": 1987,
+        "story": [
+          "Det er 7-tommerudgaven af Level 42. Lyt efter bassen, og prøv at sidde stille gennem hele indløbet.",
+          "The 7-inch version is a good place to follow the bass through the opening.",
+          "In der 7-Zoll-Fassung lässt sich der Bass im Intro gut verfolgen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-18",
+        "artist": "Paul Young",
+        "title": "Come Back and Stay",
+        "year": 1983,
+        "story": [
+          "Paul Young har næste plads. Vokalen får første ord, og jeg satser på, at toasten bliver i brødristeren lidt endnu.",
+          "Follow Paul Young’s vocal as the second hour gets underway.",
+          "Folge Paul Youngs Gesang, während die zweite Stunde anläuft."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-19",
+        "artist": "The Waitresses",
+        "title": "Christmas Wrapping",
+        "year": 1981,
+        "story": [
+          "The Waitresses får stå for Christmas Wrapping i 5:20 på søndagens spilleliste. Hvad hører du helst, mens du pakker gaver ind?",
+          "The Waitresses handle Christmas Wrapping for 5:20 on Sunday’s playlist. These five minutes of Christmas Wrapping are good company for the wrapping paper.",
+          "The Waitresses übernehmen Christmas Wrapping für 5:20 auf der Sonntagsplaylist. Diese fünf Minuten Christmas Wrapping sind gute Gesellschaft beim Einpacken."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl"
+        ]
+      },
+      {
+        "id": "retro-20",
+        "artist": "Kim Larsen",
+        "title": "Pianomand",
+        "year": 1986,
+        "story": [
+          "Kim Larsen skifter sproget tilbage til dansk. Giv gerne et praj i chatten, hvis der står et klaver et sted i din egen familiehistorie.",
+          "Think of the piano you remember hearing in someone’s home.",
+          "Denk an das Klavier, das du früher bei jemandem zu Hause gehört hast."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-21",
+        "artist": "Dodo & the Dodos",
+        "title": "Sømand af Verden",
+        "year": 1988,
+        "story": [
+          "Nu får vi Dodo og Sømand af Verden. Det er et af de omkvæd, hvor man gerne må synge med, uanset hvad den øvrige husstand har stemt.",
+          "The Danish chorus carries the second-hour sing-along.",
+          "Der dänische Refrain trägt das Mitsingen in der zweiten Stunde."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-22",
+        "artist": "Seal",
+        "title": "Crazy",
+        "year": 1990,
+        "story": [
+          "Seal åbner lidt op for 90’erne. Hør hvordan vokalen ligger over pulsen, og hvor stor en forskel det gør, når den træder frem.",
+          "Seal takes the show into the early ’90s, with a vocal set against a clear pulse.",
+          "Seal führt die Show in die frühen 90er, mit Gesang über einem klaren Puls."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-23",
+        "artist": "Peter Gabriel",
+        "title": "Sledgehammer",
+        "year": 1986,
+        "story": [
+          "Sledgehammer er fra So fra 1986. Gabriel krediterer Aardman og animatorer som Nick Park for videoen. Hvilken musikvideo ser du for dig, når du hører første takt?",
+          "Sledgehammer is from 1986’s So. Gabriel credits Aardman and animators including Nick Park for the video. If the music video comes to mind, listen this time for the horns.",
+          "Sledgehammer stammt vom Album So von 1986. Gabriel nennt Aardman und unter anderem Nick Park im Videoabspann. Wenn dir das Musikvideo einfällt, hör diesmal auf die Bläser."
+        ],
+        "sources": [
+          "https://petergabriel.com/video/peter-gabriel-sledgehammer-hd-1080p/",
+          "https://open.spotify.com/track/029NqmIySn1kOY305AAhxT"
+        ]
+      },
+      {
+        "id": "retro-24",
+        "artist": "Dan Hartman",
+        "title": "I Can Dream About You",
+        "year": 1984,
+        "story": [
+          "Dan Hartman tager os frem mod næste time. Skriv musik fra en film, du husker bedre end selve handlingen.",
+          "The Streets of Fire selection is a reminder of songs remembered better than their films.",
+          "Der Track aus Streets of Fire erinnert an Songs, die man besser kennt als den Film."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-25",
+        "artist": "Slade",
+        "title": "Merry Xmas Everybody",
+        "year": 1973,
+        "story": [
+          "Slade har den julehilsen, der kan høres helt nede i kælderen. Hvilken julesang fik altid lov at overdøve opvasken hjemme hos jer?",
+          "Think back to the Christmas chorus that used to drown out the washing-up.",
+          "Denk an den Weihnachtsrefrain, der früher den Abwasch übertönt hat."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p"
+        ]
+      },
+      {
+        "id": "retro-26",
+        "artist": "Huey Lewis & The News",
+        "title": "The Power Of Love",
+        "year": 1985,
+        "story": [
+          "Huey Lewis og The News holder dampen oppe. Hvis din kaffekop viser tegn på tidsrejse, så er det måske bedst at fylde den op igen.",
+          "Take a moment to remember the film or party you link to this chorus.",
+          "Denk kurz an den Film oder die Feier, mit der du den Refrain verbindest."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-27",
+        "artist": "Gyllene Tider",
+        "title": "Sommartider",
+        "year": 1982,
+        "story": [
+          "Svensk sommer midt i december. Jeg har bedt studiet finde solcremen, men indtil videre har vi kun fundet kanel.",
+          "Gyllene Tider bring a Swedish summer into the December programme.",
+          "Gyllene Tider bringen einen schwedischen Sommer ins Dezemberprogramm."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-28",
+        "artist": "Cliff Richard",
+        "title": "Mistletoe and Wine",
+        "year": 1988,
+        "story": [
+          "Tid til Cliff Richard. Det er muligt at få ro i et julemix, selv hvis nogen har startet en debat om småkagefordeling i chatten.",
+          "Cliff Richard slows the pace of the Christmas rotation before Roxette.",
+          "Cliff Richard bremst die Weihnachtsrotation vor Roxette etwas ab."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-29",
+        "artist": "Roxette",
+        "title": "Joyride",
+        "year": 1991,
+        "story": [
+          "Roxette tager os tilbage på vejen. Hvilken sang spillede I, da der endelig var plads til alle i bilen?",
+          "Think of the pop track that always played when the whole car was full.",
+          "Welcher Popsong lief, wenn im Auto alle Plätze besetzt waren?"
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-30",
+        "artist": "Belinda Carlisle",
+        "title": "Leave a Light On",
+        "year": 1989,
+        "story": [
+          "Belinda Carlisle tager det næste omkvæd. Lad gerne lyset være tændt, til den sidste lytter har fundet vej ind i chatten.",
+          "Belinda Carlisle keeps the pop strand going with a chorus made to carry.",
+          "Belinda Carlisle hält den Pop-Faden mit einem tragenden Refrain fest."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-31",
+        "artist": "TOTO",
+        "title": "Stop Loving You",
+        "year": 1988,
+        "story": [
+          "TOTO får os videre. Prøv et øjeblik at følge trommerne i stedet for at synge med, hvis det overhovedet kan lade sig gøre.",
+          "Try following the drums through this one instead of the vocal.",
+          "Versuch diesmal, dem Schlagzeug statt dem Gesang zu folgen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-32",
+        "artist": "Rick Astley",
+        "title": "Whenever You Need Somebody",
+        "year": 1987,
+        "story": [
+          "Rick Astley tager en anden tur ind end den, links på internettet normalt lover. Den her har plads til hele omkvædet.",
+          "Here is a different Rick Astley chorus to remember from the 1980s.",
+          "Hier ist ein anderer Rick-Astley-Refrain aus den 80ern zum Wiederentdecken."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-33",
+        "artist": "The Beach Boys",
+        "title": "Little Saint Nick",
+        "year": 1963,
+        "story": [
+          "En kort julestop med The Beach Boys. Vi har sendt surfbrættet i vinterhi og lagt Little Saint Nick på i stedet.",
+          "The Beach Boys take their harmonies on a two-minute Christmas detour.",
+          "Die Beach Boys machen mit ihren Harmonien einen zweiminütigen Weihnachtsabstecher."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-34",
+        "artist": "The Jacksons",
+        "title": "Can You Feel It",
+        "year": 1980,
+        "story": [
+          "Vi går direkte fra kanetur til The Jacksons. Her er et helt andet spørgsmål til chatten. Kan I stadig mærke bassen, hvis I går ud i køkkenet?",
+          "The switch from seasonal pop to The Jacksons opens the disco run.",
+          "Der Wechsel von Weihnachtspop zu The Jacksons eröffnet den Disco-Block."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-35",
+        "artist": "Odyssey",
+        "title": "Going Back To My Roots",
+        "year": 1981,
+        "story": [
+          "Odyssey lukker os ind i discoblokken. Lyt efter det gentagne mønster i starten, og hør hvad vokalen gør, når den kommer ovenpå.",
+          "Listen to how the voice enters over the repeating opening figure.",
+          "Achte darauf, wie der Gesang über der wiederholten Introfigur einsetzt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-36",
+        "artist": "CHIC",
+        "title": "Everybody Dance",
+        "year": 1978,
+        "story": [
+          "CHIC får vel lov at stille ét enkelt krav. Det kan opfyldes med en hæl under bordet, hvis du stadig sidder med morgenmaden.",
+          "The first bars bring the floor up to speed without waiting for the title.",
+          "Die ersten Takte bringen die Tanzfläche in Schwung, bevor der Titel erklingt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-37",
+        "artist": "Sister Sledge",
+        "title": "Lost In Music",
+        "year": 1979,
+        "story": [
+          "Sister Sledge fra We Are Family. Vi tager omkvædet direkte ud på gulvet. Hvilken anden discoplade ville du stille ved siden af?",
+          "Pick the record you would put next to this cut from We Are Family.",
+          "Welche Platte würdest du neben diesen Track von We Are Family stellen?"
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-38",
+        "artist": "Donna Summer",
+        "title": "Bad Girls",
+        "year": 1979,
+        "story": [
+          "Donna Summer giver discoblokken et sidste skub. Jeg venter lige med at tale over den, til rytmen har gjort sig selv færdig.",
+          "Let Donna Summer’s rhythm have the last word before the next seasonal swing.",
+          "Lass Donna Summers Rhythmus vor dem nächsten Weihnachtsschwenk das letzte Wort."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-39",
+        "artist": "Bing Crosby, David Bowie",
+        "title": "Peace On Earth / Little Drummer Boy",
+        "year": 1982,
+        "story": [
+          "Peace On Earth / Little Drummer Boy krediterer Bing Crosby og David Bowie. Ugens udgave varer 2:35. Hvilken usædvanlig duo kunne du godt tænke dig at høre?",
+          "Peace On Earth / Little Drummer Boy credits Bing Crosby and David Bowie. This version runs 2:35. The two voices change the tone exactly when the disco stretch settles.",
+          "Peace On Earth / Little Drummer Boy nennt Bing Crosby und David Bowie. Diese Fassung läuft 2:35. Die beiden Stimmen ändern die Stimmung, sobald der Disco-Abschnitt zur Ruhe kommt."
+        ],
+        "sources": [
+          "https://music.si.edu/node/1202",
+          "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe"
+        ]
+      },
+      {
+        "id": "retro-40",
+        "artist": "George Michael",
+        "title": "Faith",
+        "year": 1987,
+        "story": [
+          "George Michael bringer guitaren frem. Læg mærke til, hvor hurtigt det nummer får en søndag til at bevæge sig igen.",
+          "Notice how the guitar brings the pace straight back up.",
+          "Achte darauf, wie die Gitarre sofort wieder Schwung bringt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-41",
+        "artist": "Dan Hartman",
+        "title": "Relight My Fire - Single Version",
+        "year": 1979,
+        "story": [
+          "Dan Hartman får endnu et besøg i en helt anden stil. Den korte singleversion går hurtigt til sagen.",
+          "The single version is a short, direct way back into the dance block.",
+          "Die Single-Version führt kurz und direkt zurück zum Dance-Block."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-42",
+        "artist": "Gwen McCrae",
+        "title": "Keep the Fire Burning",
+        "year": 1982,
+        "story": [
+          "Vi beholder ilden hos Gwen McCrae. Et kærligt vink til jer, der har danset med siden første kop uden at sige et ord.",
+          "Gwen McCrae keeps the late-morning soul and disco stretch moving.",
+          "Gwen McCrae hält den späten Soul- und Disco-Abschnitt in Bewegung."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-43",
+        "artist": "Kool & The Gang",
+        "title": "Celebration",
+        "year": 1980,
+        "story": [
+          "Kool & The Gang til dem, der gerne vil have én anledning mere til at danse. Det er stadig søndag, og det må gerne være nok.",
+          "The chorus gives Sunday morning a reason of its own to celebrate.",
+          "Der Refrain gibt dem Sonntagmorgen einen eigenen Grund zum Feiern."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-44",
+        "artist": "Electric Light Orchestra",
+        "title": "Mr. Blue Sky",
+        "year": 1977,
+        "story": [
+          "Electric Light Orchestra står for vejret i de næste fem minutter. Det er en musikalsk prognose, så Sindal må gerne være uenig.",
+          "Let the bright arrangement set the studio’s weather for five minutes.",
+          "Lass das helle Arrangement fünf Minuten lang das Studiowetter bestimmen."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-45",
+        "artist": "Paul Simon",
+        "title": "Graceland",
+        "year": 1986,
+        "story": [
+          "Paul Simon tager os et andet sted hen. Lyt til rytmen under historien, mens vi kan se den sidste time ende.",
+          "Follow the rhythm underneath the story as the last hour draws to a close.",
+          "Folge dem Rhythmus unter der Geschichte, während die letzte Stunde ausklingt."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-46",
+        "artist": "News",
+        "title": "Jeg Elsker Dig",
+        "year": 1983,
+        "story": [
+          "Vi tager to danske stop tæt på finalen. Først News. Hvem hørte du den sammen med første gang?",
+          "News bring the last stretch back to Danish pop and a first-listen memory.",
+          "News bringt den Schluss zurück zum dänischen Pop und zur Erinnerung ans erste Hören."
+        ],
+        "sources": [
+          "https://lex.dk/News"
+        ]
+      },
+      {
+        "id": "retro-47",
+        "artist": "Chris de Burgh",
+        "title": "A Spaceman Came Travelling",
+        "year": 1975,
+        "story": [
+          "Vi holder fast i himmelretningen til julens sidste gæst. Chris de Burgh får den tiende juleplads med A Spaceman Came Travelling.",
+          "The seasonal track takes the show off the ground for a moment.",
+          "Das Weihnachtsstück hebt die Show für einen Moment vom Boden ab."
+        ],
+        "sources": [
+          "https://open.spotify.com/track/6JRVgGubYFxk9zHPSlZtrL"
+        ]
+      },
+      {
+        "id": "retro-48",
+        "artist": "Cyndi Lauper",
+        "title": "Time After Time",
+        "year": 1983,
+        "story": [
+          "Cyndi Lauper får lov at sænke tempoet. Hvis du først kom ind nu, ligger alle sangene på folsoetv.dk, også de ti til december.",
+          "Cyndi Lauper slows the pace and leaves room for the voice.",
+          "Cyndi Lauper nimmt Tempo heraus und lässt der Stimme Raum."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-49",
+        "artist": "Squeeze",
+        "title": "Black Coffee In Bed",
+        "year": 1982,
+        "story": [
+          "Squeeze har et meget brugbart søndagstip allerede i titlen. Jeg anbefaler dog koppen inden for rækkevidde af sengen, ikke helt nede i den.",
+          "The sequence returns to the morning’s coffee with the original Squeeze recording.",
+          "Die Originalaufnahme von Squeeze führt noch einmal zum Morgenkaffee zurück."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-50",
+        "artist": "Fleetwood Mac",
+        "title": "Gypsy",
+        "year": 1982,
+        "story": [
+          "Vi tager Fleetwood Mac en sidste gang inden finalen. Lad omkvædet ligge lidt endnu, hvis du allerede er på vej ud ad døren.",
+          "Compare this Fleetwood Mac track with Little Lies from the first hour.",
+          "Vergleiche diesen Fleetwood-Mac-Track mit Little Lies aus der ersten Stunde."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-51",
+        "artist": "The Ronettes",
+        "title": "Sleigh Ride",
+        "year": 1963,
+        "story": [
+          "The Ronettes får lov at køre den sidste kanetur. Lyt efter de små lyde i arrangementet, før Prince tager den sidste dans.",
+          "The Ronettes give the final block its last Christmas turn before Prince closes.",
+          "Die Ronettes geben dem Schlussblock die letzte Weihnachtsrunde vor Prince."
+        ],
+        "sources": []
+      },
+      {
+        "id": "retro-52",
+        "artist": "TV-2",
+        "title": "Rigtige Mænd",
+        "year": 1985,
+        "story": [
+          "TV-2 runder danskblokken af med titelnummeret fra albummet fra 1985. Hvilken plade kunne din familie blive uenig om ved søndagsbordet?",
+          "The title track from TV-2’s 1985 album brings Danish pop into the finale.",
+          "Der Titelsong von TV-2s Album von 1985 bringt dänischen Pop ins Finale."
+        ],
+        "sources": [
+          "https://www.tv-2.dk/albums/cd05.html",
+          "https://open.spotify.com/track/2MN8KhqTnx2EGjqm7Ui4cQ"
+        ]
+      },
+      {
+        "id": "retro-53",
+        "artist": "Prince",
+        "title": "Raspberry Beret",
+        "year": 1985,
+        "story": [
+          "Prince lukker dagen. Tak for fire timer med søndagskaffe og julesange. Hav en rigtig god søndag, og find ugens historier på folsoetv.dk.",
+          "Prince closes the four-hour trip with a track from Around the World in a Day.",
+          "Prince beendet die vierstündige Reise mit einem Track von Around the World in a Day."
+        ],
+        "sources": []
+      }
+    ]
+  },
+  "playlistIds": {
+    "retro": "1gNgdOTfke0M7Z0QQWllLe",
+    "trance": "1ffjG4RGKK2Qqz8X447VGX",
+    "eurodance": "3I6dyZsq5YpPeTZymerHFG"
+  }
 }

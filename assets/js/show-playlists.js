@@ -3,6 +3,12 @@
 const mounts=[...document.querySelectorAll('[data-djf-playlists]')];if(!mounts.length)return;
 const languages=['da','en','de'],accents={retro:'#f7cd7d',trance:'#9bf9ff',eurodance:'#eaff46'};
 const copy={
+ spotifyOfficial:['Officiel Spotify-afspiller','Official Spotify player','Offizieller Spotify-Player'],
+ profileTitle:['DJ FOLSOE på Spotify','DJ FOLSOE on Spotify','DJ FOLSOE auf Spotify'],
+ profileText:['Følg profilen og find ældre ugelister, MMRadio, 80’er-mix og Clubland.','Follow the profile for older weekly playlists, MMRadio, ’80s mixes and Clubland.','Folge dem Profil für ältere Wochenplaylists, MMRadio, 80er-Mixe und Clubland.'],
+ profileLink:['Åbn DJ FOLSOE på Spotify ↗','Open DJ FOLSOE on Spotify ↗','DJ FOLSOE auf Spotify öffnen ↗'],
+ archive:['Forrige uges playlister','Last week’s playlists','Playlists der letzten Woche'],
+ collections:['Flere playlister fra DJ FOLSOE','More playlists by DJ FOLSOE','Weitere Playlists von DJ FOLSOE'],
  tag:['MUSIKKEN FORTSÆTTER','KEEP THE MUSIC GOING','DIE MUSIK GEHT WEITER'],
  heading:['Ugens playlister','This week’s playlists','Die Playlists der Woche'],
  lead:['Find nye favoritter fra Retro Hits, Trance Tuesday og Classic Dance. Hvert show har sin egen Spotify-playliste.','Discover favourites from Retro Hits, Trance Tuesday and Classic Dance. Each show has its own Spotify playlist.','Entdecke Lieblingssongs aus Retro Hits, Trance Tuesday und Classic Dance. Jede Show hat ihre eigene Spotify-Playlist.'],
@@ -25,7 +31,31 @@ function renderTimes(){document.querySelectorAll('[data-playlist-day]').forEach(
 function node(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
 function translated(tag,cls,key){const n=node(tag,cls,tr(key));n.dataset.playlistCopy=key;return n;}
 function refresh(){document.querySelectorAll('[data-playlist-copy]').forEach(n=>n.textContent=tr(n.dataset.playlistCopy));document.querySelectorAll('[data-playlist-toggle]').forEach(b=>{b.textContent=tr(b.getAttribute('aria-expanded')==='true'?'close':'open');});renderTimes();}
-function build(mount,shows){
+function spotifyLink(url,text){
+ const link=node('a','',text);link.href=url;link.target='_blank';link.rel='noopener noreferrer';return link;
+}
+function spotifyProfile(profile,selected){
+ if(!/^https:\/\/open\.spotify\.com\/user\/[A-Za-z0-9]+$/.test(profile?.url||''))return null;
+ const panel=node('aside','djf-spotify-profile');
+ const profileLink=spotifyLink(profile.url,tr('profileLink'));
+ profileLink.dataset.playlistCopy='profileLink';
+ panel.append(translated('p','eyebrow','spotifyOfficial'),translated('h3','','profileTitle'),translated('p','','profileText'),profileLink);
+ const archive=Object.entries(profile.archive?.shows||{}).filter(([key])=>!selected||key===selected).map(([,item])=>item);
+ for(const [heading,items] of [['archive',archive],['collections',profile.collections||[]]]){
+  const entries=items.filter(item=>typeof item?.name==='string'&&/^[A-Za-z0-9]{22}$/.test(item.id));
+  if(!entries.length)continue;
+  const list=node('ul');
+  for(const item of entries){
+   const entry=node('li');
+   entry.append(spotifyLink('https://open.spotify.com/playlist/'+item.id,item.name));
+   list.append(entry);
+  }
+  panel.append(translated('h4','',heading),list);
+ }
+ return panel;
+}
+function build(mount,data){
+ const {shows,profile}=data;
  const selected=mount.dataset.playlistShow,keys=selected?[selected]:['retro','trance','eurodance'];
  const heading=node('div','djf-playlist-heading'),intro=node('div');intro.append(translated('p','eyebrow','tag'),translated('h2','','heading'),translated('p','',selected?'showLead':'lead'));heading.append(intro);
  const grid=node('div','djf-playlist-grid');
@@ -41,9 +71,9 @@ function build(mount,shows){
   });
   actions.append(button,link);card.append(motif,node('p','eyebrow','DJ FOLSOE · SPOTIFY'),node('h3','',show.name));const schedule=show.schedule;if(days[schedule?.day]&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.start)&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.end)){const time=node('p','djf-playlist-time');time.dataset.playlistDay=schedule.day;time.dataset.playlistTime=schedule.start+'–'+schedule.end;card.append(time);}card.append(translated('p','',key),actions,disclosure,frame);grid.append(card);
  }
- if(!grid.children.length)throw Error('No valid playlists');mount.replaceChildren(heading,grid,translated('p','djf-playlist-help','help'));
+ if(!grid.children.length)throw Error('No valid playlists');mount.replaceChildren(heading,grid,translated('p','djf-playlist-help','help'));const profileCard=spotifyProfile(profile,selected);if(profileCard)mount.append(profileCard);
 }
 const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
-fetch('/assets/data/show-playlists.json',{credentials:'omit',signal:controller.signal}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(data=>{if(data.schema!==1||!data.shows)throw Error('Invalid data');mounts.forEach(m=>build(m,data.shows));refresh();const key=location.hash.slice(1);if(/^playlist-(retro|trance|eurodance)$/.test(key))document.getElementById(key)?.scrollIntoView({block:'start'});}).catch(()=>mounts.forEach(m=>m.replaceChildren(translated('p','djf-playlist-error','unavailable')))).finally(()=>clearTimeout(timeout));
+fetch('/assets/data/show-playlists.json',{credentials:'omit',cache:'no-cache',signal:controller.signal}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(data=>{if(data.schema!==1||!data.shows)throw Error('Invalid data');mounts.forEach(m=>build(m,data));refresh();const key=location.hash.slice(1);if(/^playlist-(retro|trance|eurodance)$/.test(key))document.getElementById(key)?.scrollIntoView({block:'start'});}).catch(()=>mounts.forEach(m=>m.replaceChildren(translated('p','djf-playlist-error','unavailable')))).finally(()=>clearTimeout(timeout));
 window.addEventListener('djf:languagechange',refresh);new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
