@@ -17,6 +17,16 @@
   },
   "editorial": [
     {
+      "id": "cosmo-twitch-kanaltrailer",
+      "kind": "video",
+      "href": "https://www.twitch.tv/videos/2347932724",
+      "text": [
+        "DJ Cosmo · Kanaltrailer på Twitch",
+        "DJ Cosmo · Twitch channel trailer",
+        "DJ Cosmo · Kanaltrailer auf Twitch"
+      ]
+    },
+    {
       "id": "cosmo-jul-2026",
       "kind": "community",
       "href": "https://djcosmo.dk/juleshow-2026/",

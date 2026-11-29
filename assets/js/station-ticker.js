@@ -63,7 +63,9 @@
     sequence.push({id:'playlists',kind:'playlists',href:'#show-playlists',text:local(listText)});
     sequence.push({id:'news',kind:'newest',href:'#musiknyheder',text:news && copy(news.title) ? local(news.title) : local(siteText)});
     for (const row of community) sequence.push(row);
-    for (const row of (config.editorial || []).filter(timed)) sequence.push({...row,text:local(row.text)});
+    for (const row of (config.editorial || []).filter(timed)) {
+      if (!sequence.some(entry => entry.href === row.href)) sequence.push({...row,text:local(row.text)});
+    }
     if (safeUrl(config.facebook?.profile)) {
       const posts = (config.facebook?.posts || []).filter(timed);
       if (posts.length) for (const post of posts) sequence.push({...post,kind:'facebook',text:local(post.text)});
