@@ -29,3 +29,8 @@
 .djf-jul-forside a{display:inline-block;margin-top:.35rem;padding:.5rem .72rem;color:#21121b;background:#ffce83;text-decoration:none}
 html.djf-jul-live body{background:radial-gradient(ellipse at 85% 0%,#4a282f 0%,#211820 37%,#16141a 74%)}
 html.djf-jul-live body>header{box-shadow:inset 0 -2px #daa36a96,0 4px 25px #2e171885}
+
+.station-cosmo-poster-link{display:block;min-width:0}
+.station-cosmo-poster-link img{display:block;width:100%;height:auto}
+.station-cosmo-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}
+.station-cosmo-actions a{max-width:100%}

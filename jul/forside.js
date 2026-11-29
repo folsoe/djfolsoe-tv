@@ -55,18 +55,32 @@
   const cosmo = node('section','station-christmas-cosmo');
   cosmo.id = 'station-cosmo-show';
   const poster = node('img');
-  poster.src = '/assets/img/cosmo-juleshow-banner-2026.webp';
-  poster.width = 1284;
-  poster.height = 439;
+  poster.src = 'https://djcosmo.dk/assets/juleshow-2026-art.jpg?v=20261124f';
+  poster.width = 2172;
+  poster.height = 724;
+  poster.loading = 'lazy';
+  const posterLink = node('a','station-cosmo-poster-link');
+  posterLink.href = 'https://djcosmo.dk/juleshow-2026/';
+  posterLink.append(poster);
+  poster.addEventListener('error', () => {
+    poster.src = '/assets/img/cosmo-juleshow-banner-2026.webp';
+  }, {once:true});
   const cosmoCopy = node('div','station-christmas-cosmo-copy');
   const cosmoTitle = node('h2');
   cosmoTitle.id = 'station-cosmo-title';
   cosmo.setAttribute('aria-labelledby',cosmoTitle.id);
   const cosmoTime = node('p');
+  const cosmoDescription = node('p');
+  const cosmoActions = node('div','station-cosmo-actions');
+  const cosmoProgram = node('a');
+  cosmoProgram.href = 'https://djcosmo.dk/juleshow-2026/';
+  const cosmoRules = node('a');
+  cosmoRules.href = 'https://djcosmo.dk/juleshow-2026/#konkurrencevilkaar';
   const cosmoLink = node('a');
   cosmoLink.href = 'https://www.twitch.tv/djcosmodk';
-  cosmoCopy.append(cosmoTitle,cosmoTime,cosmoLink);
-  cosmo.append(poster,cosmoCopy);
+  cosmoActions.append(cosmoProgram,cosmoLink,cosmoRules);
+  cosmoCopy.append(cosmoTitle,cosmoTime,cosmoDescription,cosmoActions);
+  cosmo.append(posterLink,cosmoCopy);
   ownTab.setAttribute('aria-controls',panel.id);
   cosmoTab.setAttribute('aria-controls',cosmo.id);
   for (const button of [ownTab,cosmoTab,pause]) button.type = 'button';
@@ -119,8 +133,16 @@
     if (wrapper.hidden || rendered === day + locale) return;
     ownTab.textContent = ['DJ FOLSOEs julekalender','DJ FOLSOE Christmas calendar','DJ FOLSOEs Adventskalender'][index];
     cosmoTab.textContent = ['DJ Cosmos juleshow','DJ Cosmo’s Christmas shows','DJ Cosmos Weihnachtsshows'][index];
-    cosmoTitle.textContent = ['Jul hos DJCOSMODK','Christmas with DJCOSMODK','Weihnachten bei DJCOSMODK'][index];
-    cosmoTime.textContent = ['Hver dag 1.–24. december fra kl. 16.00 dansk tid','Daily, 1–24 December from 16:00 Copenhagen time','Täglich, 1.–24. Dezember ab 16:00 Uhr Kopenhagener Zeit'][index];
+    cosmoTitle.textContent = ['24 dage med jul, musik og gaver!','24 days of Christmas, music and gifts!','24 Tage mit Weihnachten, Musik und Geschenken!'][index];
+    cosmoTime.textContent = ['1.–24. december 2026 · hver dag kl. 16.00–18.00 dansk tid','1–24 December 2026 · daily, 16:00–18:00 Copenhagen time','1.–24. Dezember 2026 · täglich 16:00–18:00 Uhr Kopenhagener Zeit'][index];
+    cosmoDescription.textContent = [
+      'DJ Cosmo inviterer til julemusik, hygge og det store gavehjul. Når en runde åbner, kan du deltage gratis ved at skrive !deltag i Twitch-chatten.',
+      'Join DJ Cosmo for festive music and the prize wheel. When a round opens, enter for free by typing !deltag in Twitch chat.',
+      'DJ Cosmo lädt zu Weihnachtsmusik und zum großen Glücksrad ein. Sobald eine Runde startet, kannst du mit !deltag im Twitch-Chat kostenlos teilnehmen.'
+    ][index];
+    cosmoProgram.textContent = ['Program hos DJ Cosmo','DJ Cosmo’s programme','Programm bei DJ Cosmo'][index];
+    cosmoRules.textContent = ['Konkurrencevilkår','Competition rules','Teilnahmebedingungen'][index];
+    posterLink.setAttribute('aria-label',cosmoProgram.textContent);
     cosmoLink.textContent = ['Se DJCOSMODK på Twitch','Watch DJCOSMODK on Twitch','DJCOSMODK auf Twitch ansehen'][index];
     poster.alt = ['DJ Cosmos julebanner med julefigurer og gavehjul','DJ Cosmo Christmas banner with festive characters and a prize wheel','DJ Cosmos Weihnachtsbanner mit Weihnachtsfiguren und Glücksrad'][index];
     rendered = day + locale;
