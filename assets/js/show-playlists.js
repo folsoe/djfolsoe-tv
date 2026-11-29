@@ -37,9 +37,14 @@ function spotifyLink(url,text){
 function spotifyProfile(profile,selected){
  if(!/^https:\/\/open\.spotify\.com\/user\/[A-Za-z0-9]+$/.test(profile?.url||''))return null;
  const panel=node('aside','djf-spotify-profile');
+ const logo=document.createElement('img');
+ logo.src='https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Full_Logo_RGB_Black.png';
+ logo.alt='Spotify';logo.width=112;logo.height=32;logo.referrerPolicy='no-referrer';
+ logo.addEventListener('error',()=>{logo.hidden=true;},{once:true});
+ const brand=node('div','djf-spotify-profile-brand');brand.append(logo);
  const profileLink=spotifyLink(profile.url,tr('profileLink'));
- profileLink.dataset.playlistCopy='profileLink';
- panel.append(translated('p','eyebrow','spotifyOfficial'),translated('h3','','profileTitle'),translated('p','','profileText'),profileLink);
+ profileLink.dataset.playlistCopy='profileLink';profileLink.className='djf-spotify-profile-action';
+ panel.append(brand,translated('p','eyebrow','spotifyOfficial'),translated('h3','','profileTitle'),translated('p','','profileText'),profileLink);
  const archive=Object.entries(profile.archive?.shows||{}).filter(([key])=>!selected||key===selected).map(([,item])=>item);
  for(const [heading,items] of [['archive',archive],['collections',profile.collections||[]]]){
   const entries=items.filter(item=>typeof item?.name==='string'&&/^[A-Za-z0-9]{22}$/.test(item.id));
@@ -71,7 +76,7 @@ function build(mount,data){
   });
   actions.append(button,link);card.append(motif,node('p','eyebrow','DJ FOLSOE · SPOTIFY'),node('h3','',show.name));const schedule=show.schedule;if(days[schedule?.day]&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.start)&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.end)){const time=node('p','djf-playlist-time');time.dataset.playlistDay=schedule.day;time.dataset.playlistTime=schedule.start+'–'+schedule.end;card.append(time);}card.append(translated('p','',key),actions,disclosure,frame);grid.append(card);
  }
- if(!grid.children.length)throw Error('No valid playlists');mount.replaceChildren(heading,grid,translated('p','djf-playlist-help','help'));const profileCard=spotifyProfile(profile,selected);if(profileCard)mount.append(profileCard);
+ if(!grid.children.length)throw Error('No valid playlists');mount.replaceChildren(heading,grid,translated('p','djf-playlist-help','help'));const profileCard=spotifyProfile(profile,selected);if(profileCard){if(selected)heading.after(profileCard);else mount.append(profileCard);}
 }
 const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
 fetch('/assets/data/show-playlists.json',{credentials:'omit',cache:'no-cache',signal:controller.signal}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(data=>{if(data.schema!==1||!data.shows)throw Error('Invalid data');mounts.forEach(m=>build(m,data));refresh();const key=location.hash.slice(1);if(/^playlist-(retro|trance|eurodance)$/.test(key))document.getElementById(key)?.scrollIntoView({block:'start'});}).catch(()=>mounts.forEach(m=>m.replaceChildren(translated('p','djf-playlist-error','unavailable')))).finally(()=>clearTimeout(timeout));

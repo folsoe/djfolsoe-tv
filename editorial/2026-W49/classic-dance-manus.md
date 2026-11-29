@@ -81,7 +81,7 @@ Musik 01:59:58 · speak uden musik 00:00:02 · samlet sendetid 02:00:00. Speak-t
 
 
 ### 19:48:31 · 12. The Original, Walter Taieb – I Luv U Baby - Edit
-1994 · 3:33 · Speak ca. 12 sek. (12 sek. over musik)
+1995 · 3:33 · Speak ca. 12 sek. (12 sek. over musik)
 
 > The Original tager næste sving. Det er den slags titel, man kan skrive på en CD-R selv med en tusch der næsten er tør.
 
@@ -111,7 +111,7 @@ Musik 01:59:58 · speak uden musik 00:00:02 · samlet sendetid 02:00:00. Speak-t
 
 
 ### 20:10:32 · 16. Lasgo – Pray - Extended Version
-2003 · 5:29 · Speak ca. 12 sek. (12 sek. over musik)
+2002 · 5:29 · Speak ca. 12 sek. (12 sek. over musik)
 
 > Lasgo får lov at trække vokalen ind over gulvet igen. Hvis du først kom for omkvædet, har vi gjort plads ved siden af højttaleren.
 

@@ -10,4 +10,4 @@ Spilleorden, versioner og varigheder er kontrolleret på DJ FOLSOEs tre nye Spot
 
 Retro Hits har ti julesange fordelt 3/2/3/2 over fire timer. Historikken omfatter uge 45–49. Året før uge 45 er ufuldstændigt dækket.
 
-Den aktive datafil indeholder hver sangs titel, kunstner, år, historie på DA/EN/DE, seks udvalgte sanghistorier pr. show og dedikeret bundtickertekst for alle showprofiler. Tracklisten erstatter forrige uge i udgivelsesfilerne. Redaktionel musikhistorik og tidligere Spotify-udgaver arkiveres. Julekalenderens JSON og eksisterende showintegrationer blev bevaret. Direkte visning i produktions-OBS er ikke bekræftet.
+Den aktive datafil indeholder hver sangs titel, kunstner, år, kildebelagt sang- eller kunstnerhistorie på DA/EN/DE, seks udvalgte sanghistorier pr. show og dedikeret bundtickertekst for alle showprofiler. Tracklisten erstatter forrige uge i udgivelsesfilerne. Redaktionel musikhistorik og tidligere Spotify-udgaver arkiveres. Julekalenderens JSON og eksisterende showintegrationer blev bevaret. Direkte visning i produktions-OBS er ikke bekræftet.

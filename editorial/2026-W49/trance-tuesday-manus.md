@@ -43,7 +43,7 @@ Musik 02:54:24 · speak uden musik 00:05:36 · samlet sendetid 03:00:00. Speak-t
 
 
 ### 19:10:22 · 6. Schiller – Das Glockenspiel
-1999 · 3:52 · Speak ca. 14 sek. (0 sek. over musik)
+1998 · 3:52 · Speak ca. 14 sek. (0 sek. over musik)
 
 > Når man kalder en sang Das Glockenspiel, får man ikke lov at gemme klokken i baggrunden. Prøv at høre, hvor den sidder i lydbilledet.
 
@@ -81,7 +81,7 @@ Musik 02:54:24 · speak uden musik 00:05:36 · samlet sendetid 03:00:00. Speak-t
 
 
 ### 19:48:32 · 11. Oliver Smith – Nimbus - Original Mix
-2006 · 7:17 · Speak ca. 14 sek. (0 sek. over musik)
+2007 · 7:17 · Speak ca. 14 sek. (0 sek. over musik)
 
 > Nu tager Oliver Smith over. Hvis du har siddet stille indtil nu, må du gerne lade som om det bare er stolen, der flytter sig.
 
@@ -161,7 +161,7 @@ Musik 02:54:24 · speak uden musik 00:05:36 · samlet sendetid 03:00:00. Speak-t
 
 
 ### 21:22:24 · 23. DuMonde – Tomorrow - Radio Mix
-1999 · 3:33 · Speak ca. 14 sek. (0 sek. over musik)
+1998 · 3:33 · Speak ca. 14 sek. (0 sek. over musik)
 
 > Et kortere mix giver os lige plads til at kigge op. Tak til jer, der har været i chatten og jer, der blot har lyttet med.
 

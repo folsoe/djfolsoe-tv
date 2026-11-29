@@ -28,3 +28,23 @@
 @media(max-width:699px){
  .djf-track-year{display:block;margin-block:.15rem .45rem}
 }
+
+.djf-playlists-top{padding-top:1.25rem;margin-block:1.25rem 0}
+.djf-playlists-top .djf-playlist-heading{margin-bottom:.85rem}
+.djf-playlists-top .djf-playlist-card{max-width:none!important}
+.djf-playlists-top .djf-playlist-motif{display:none}
+.djf-playlists-top .djf-playlist-card .eyebrow{margin-bottom:.45rem}
+.djf-playlists-top .djf-playlist-card h3{margin-bottom:.65rem}
+.djf-playlists-top .djf-playlist-actions{flex-direction:row;flex-wrap:wrap;align-items:center}
+.djf-spotify-profile{position:relative;overflow:hidden;isolation:isolate;color:#102718;background:linear-gradient(113deg,#fff 0%,#f2fcf4 50%,#c5f4d2 100%);border:1px solid #9be4ad;border-radius:1rem;padding:clamp(1rem,3vw,1.65rem)}
+.djf-spotify-profile::before,.djf-spotify-profile::after{content:"";position:absolute;z-index:-1;width:22rem;height:22rem;right:-7rem;top:-12rem;border:1px solid #42884a40;border-radius:50%;box-shadow:0 0 0 16px #2bad4910,0 0 0 38px #2bad490e,0 0 0 60px #2bad490c}
+.djf-spotify-profile::after{right:2rem;top:-19rem}
+.djf-spotify-profile-brand{margin-bottom:.65rem}
+.djf-spotify-profile-brand img{display:block;width:112px;height:auto;aspect-ratio:112/32;object-fit:contain;object-position:left}
+.djf-spotify-profile-brand img[hidden]{display:none}
+.djf-spotify-profile .eyebrow{color:#17522e}
+.djf-spotify-profile p{max-width:42rem}
+.djf-spotify-profile a{color:#143820}
+.djf-spotify-profile-action{display:inline-flex;align-items:center;padding:.65rem .95rem;background:#13351f;color:#fff!important;border-radius:999px;font-weight:750;text-decoration:none!important}
+.djf-playlists-top .djf-spotify-profile{margin:.45rem 0 1rem}
+@media(max-width:550px){.djf-playlists-top .djf-playlist-actions{align-items:stretch;flex-direction:column}}

@@ -133,7 +133,7 @@ Musik 03:52:37 · speak uden musik 00:07:23 · samlet sendetid 04:00:00. Speak-t
 
 
 ### 09:27:58 · 20. Kim Larsen – Pianomand
-1986 · 3:27 · Speak ca. 12 sek. (4 sek. over musik)
+1989 · 3:27 · Speak ca. 12 sek. (4 sek. over musik)
 
 > Kim Larsen skifter sproget tilbage til dansk. Giv gerne et praj i chatten, hvis der står et klaver et sted i din egen familiehistorie.
 

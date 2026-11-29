@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "partners": [
+    {
+      "login": "djcosmodk",
+      "name": "DJ Cosmo",
+      "site": "https://djcosmo.dk/"
+    },
+    {
+      "login": "djkessedk",
+      "name": "DJ Kesse DK"
+    }
+  ],
+  "facebook": {
+    "profile": "https://www.facebook.com/profile.php?id=61550472850742",
+    "posts": []
+  },
+  "editorial": [
+    {
+      "id": "cosmo-jul-2026",
+      "kind": "community",
+      "href": "https://djcosmo.dk/juleshow-2026/",
+      "until": "2026-12-24T18:00:00+01:00",
+      "text": [
+        "DJ Cosmos Juleshow · hver dag 1.–24. december kl. 16.00–18.00",
+        "DJ Cosmo’s Christmas show · daily, 1–24 December, 16:00–18:00 Danish time",
+        "DJ Cosmos Weihnachtsshow · täglich 1.–24. Dezember, 16:00–18:00 Uhr dänischer Zeit"
+      ]
+    }
+  ],
+  "breaking": [
+    {
+      "id": "cosmo-jul-premiere-2026",
+      "href": "https://djcosmo.dk/juleshow-2026/",
+      "from": "2026-12-01T16:00:00+01:00",
+      "until": "2026-12-01T16:05:00+01:00",
+      "text": [
+        "Juleshow-premiere hos DJ Cosmo · se med på Twitch",
+        "DJ Cosmo’s Christmas show premiere · watch on Twitch",
+        "Premiere von DJ Cosmos Weihnachtsshow · auf Twitch ansehen"
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "title": "Trance Tuesday",
+      "at": "2026-12-01T18:30:00+01:00"
+    },
+    {
+      "title": "Classic Dance #90 #00",
+      "at": "2026-12-03T19:00:00+01:00"
+    },
+    {
+      "title": "Retro Hits",
+      "at": "2026-12-06T08:00:00+01:00"
+    }
+  ]
+}
