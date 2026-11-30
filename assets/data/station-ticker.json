@@ -74,6 +74,39 @@
         "DJ Kesse DK · check the Twitch schedule",
         "DJ Kesse DK · Twitch-Sendeplan ansehen"
       ]
+    },
+    {
+      "id": "daily-2026-11-30-kesse",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djkessedk",
+      "until": "2026-12-01T12:00:00+01:00",
+      "text": [
+        "DJ Kesse DK · fra nordjyske klubber og radio til Twitch",
+        "DJ Kesse DK · from clubs and radio in northern Denmark to Twitch",
+        "DJ Kesse DK · von norddänischen Clubs und Radio zu Twitch"
+      ]
+    },
+    {
+      "id": "daily-2026-11-30-elle",
+      "kind": "community",
+      "href": "https://www.twitch.tv/dj_elle",
+      "until": "2026-12-01T12:00:00+01:00",
+      "text": [
+        "DJ Elle · fra diskotekerne i 90’erne og 00’erne til Twitch",
+        "DJ Elle · from ’90s and ’00s clubs to Twitch",
+        "DJ Elle · von Clubs der 90er und 00er zu Twitch"
+      ]
+    },
+    {
+      "id": "daily-2026-11-30-cosmo",
+      "kind": "community",
+      "href": "https://djcosmo.dk/",
+      "until": "2026-12-01T12:00:00+01:00",
+      "text": [
+        "DJ Cosmo · gå på opdagelse i den danske megamixers univers",
+        "DJ Cosmo · explore the Danish megamixer’s world",
+        "DJ Cosmo · entdecke die Welt des dänischen Megamixers"
+      ]
     }
   ],
   "breaking": [
