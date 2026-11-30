@@ -49,3 +49,19 @@ html[data-djf-station][data-station-network] #main .music-hub {
   #musikunivers .music-hub-heading {padding-bottom:1rem}
   #musikunivers .music-hub-nav a {font-size:.84rem}
 }
+
+/* Carry the same photo framing across show, playlist and guide cards. */
+#main#main #musikunivers :is(.show-card,.djf-playlist-card,.station-explore-card) > img.station-picture {
+  display:block;
+  width:100%;
+  height:auto !important;
+  min-height:0;
+  max-height:none !important;
+  aspect-ratio:16/7;
+  object-fit:cover;
+  object-position:center;
+  border-radius:8px;
+  margin:0 0 .75rem;
+}
+#main#main #musikunivers .show-card[href*="trance-tuesday"] > img {object-position:center 42%}
+#main#main #musikunivers #playlist-eurodance > img {object-position:center 38%}
