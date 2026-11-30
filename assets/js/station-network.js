@@ -231,7 +231,7 @@
   grid.className = 'station-explore-grid';
   section.append(title, grid);
   const stories = document.getElementById('musikfortaellinger');
-  (stories || news).after(section);
+  (news || stories).after(section);
 
   // Keep the station and schedule first, then present the seasonal stories together.
   for (const id of ['jul-teaser-2026','jul-2026']) {
