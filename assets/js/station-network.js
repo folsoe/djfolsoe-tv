@@ -224,6 +224,7 @@
   ];
   const section = document.createElement('section');
   section.className = 'station-explore';
+  section.id = 'lytteguider';
   section.setAttribute('aria-labelledby', 'station-explore-title');
   const title = document.createElement('h2');
   title.id = 'station-explore-title';
@@ -231,12 +232,13 @@
   grid.className = 'station-explore-grid';
   section.append(title, grid);
   const stories = document.getElementById('musikfortaellinger');
-  (news || stories).after(section);
+  const hub = document.getElementById('musikunivers');
+  if (hub) hub.append(section); else (news || stories).after(section);
 
   // Keep the station and schedule first, then present the seasonal stories together.
   for (const id of ['jul-teaser-2026','jul-2026']) {
     const seasonal = document.getElementById(id);
-    if (seasonal) section.before(seasonal);
+    if (seasonal) (hub || section).before(seasonal);
   }
 
   const welcome = document.querySelector('#main > .welcome');
@@ -257,7 +259,17 @@
 
   function localize() {
     const language = Math.max(0, ['da','en','de'].indexOf(document.documentElement.lang.slice(0, 2)));
-    title.textContent = ['Lyt videre, og kom tættere på musikken', 'Keep listening, get closer to the music', 'Weiterhören und die Musik entdecken'][language];
+    const hubCopy = {
+      title:['Fra sendefladen til dine højttalere','From the show to your speakers','Von der Sendung zu deinen Lautsprechern'],
+      intro:['Find dit show, tag ugens musik med på Spotify, og gå bag om lyden.','Find your show, take this week’s music to Spotify and explore the sound.','Finde deine Show, nimm die Musik der Woche mit auf Spotify und entdecke den Sound.'],
+      shows:['Vælg dit show','Choose your show','Wähle deine Show'],
+      playlists:['Ugens playlister','This week’s playlists','Playlists der Woche'],
+      guides:['Lytteguider','Listening guides','Hörtipps']
+    };
+    hub?.querySelectorAll('[data-hub-copy]').forEach(node => {
+      node.textContent = hubCopy[node.dataset.hubCopy][language];
+    });
+    title.textContent = hubCopy.guides[language];
     for (const {path, heading, description, link} of labels) {
       heading.textContent = path.title[language];
       description.textContent = path.description[language];

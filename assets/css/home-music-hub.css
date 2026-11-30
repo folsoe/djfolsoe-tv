@@ -1,0 +1,51 @@
+
+html[data-djf-station][data-station-network] #main .music-hub {
+  background:radial-gradient(ellipse at 87% 2%,#64359a 0%,transparent 38%),linear-gradient(145deg,#170e25,#2d1841);
+  border:1px solid #6b488e;
+  border-radius:22px;
+  padding:clamp(16px,3vw,42px);
+  margin-block:clamp(16px,3vw,36px);
+  color:#faf0ff;
+}
+#musikunivers .music-hub-heading h2 {
+  max-width:18ch;
+  font-size:clamp(2rem,4.6vw,4.6rem);
+  line-height:1;
+  letter-spacing:-.05em;
+  text-wrap:balance;
+}
+#main#main #musikunivers .music-hub-heading :is(h2,p),
+#main#main #musikunivers :is(#shows > h3,#shows > .intro,#show-playlists .djf-playlist-heading h2,#show-playlists .djf-playlist-heading p,#lytteguider > h2,#show-playlists .djf-playlist-help) {color:#faf0ff !important}
+#musikunivers .music-hub-heading {padding-bottom:1.35rem}
+#musikunivers .music-hub-nav {display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+#main#main #musikunivers .music-hub-nav a {
+  display:inline-flex;border:1px solid #c3a9dc;border-radius:999px;
+  background:#251635;color:#fff !important;padding:.55rem .85rem;font-weight:750;
+}
+#main#main #musikunivers .music-hub-nav a:first-child {background:#ddfa7b;color:#1c1128 !important;border-color:#ddfa7b}
+#main#main #musikunivers > :is(#shows,#show-playlists,#lytteguider) {
+  background:none !important;
+  border:0 !important;
+  border-top:1px solid #a68bbb7a !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  margin:0 !important;
+  padding:clamp(16px,2.4vw,27px) 0 !important;
+  scroll-margin-top:1rem;
+}
+#musikunivers #shows > h3 {font-size:clamp(1.45rem,3vw,2.4rem);margin-bottom:.55rem}
+#musikunivers #shows > .intro {max-width:65ch;margin-bottom:.75rem}
+#musikunivers .show-card {min-height:0;padding:1rem}
+#musikunivers .show-card h3 {font-size:clamp(1rem,1.8vw,1.45rem)}
+#musikunivers .show-card img {width:100%;aspect-ratio:16/7;object-fit:cover}
+#musikunivers .station-explore-card {min-height:0;padding:1rem}
+#musikunivers .station-explore-card img {width:100%;aspect-ratio:16/7;object-fit:cover}
+#musikunivers .djf-playlist-card {padding:clamp(.65rem,1.5vw,1.1rem);min-height:0}
+#musikunivers .djf-playlist-card .eyebrow {margin-bottom:.45rem}
+#musikunivers .djf-playlist-card h3 {min-height:0;margin-bottom:.55rem}
+#musikunivers .djf-playlist-actions {margin-top:.65rem}
+#musikunivers .djf-spotify-profile {margin-top:1rem}
+@media(max-width:600px){
+  #musikunivers .music-hub-heading {padding-bottom:1rem}
+  #musikunivers .music-hub-nav a {font-size:.84rem}
+}
