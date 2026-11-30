@@ -10,7 +10,7 @@
   const labels = {
     nav: ['Musiknyheder', 'Music news', 'Musiknews'],
     kicker: ['DJ FOLSOE · MUSIKREDAKTION', 'DJ FOLSOE · MUSIC DESK', 'DJ FOLSOE · MUSIKREDAKTION'],
-    title: ['Nyt fra musikkens verden', 'What’s new in music', 'Neues aus der Musikwelt'],
+    title: ['Nyhedscenter Live','Music News Live','Musiknews Live'],
     intro: ['Nye udgivelser, lange DJ-sæt og historier om musikken, der finder vej tilbage til dansegulvet.', 'New releases, extended DJ sets and stories about music finding its way back to the dance floor.', 'Neue Veröffentlichungen, lange DJ-Sets und Geschichten über Musik, die den Weg zurück auf die Tanzfläche findet.'],
     detail: ['Læs historien', 'Read the story', 'Geschichte lesen'],
     sources: ['Kilder og lytning', 'Sources and listening', 'Quellen und Hörtipps'],
@@ -50,7 +50,7 @@
     upcoming: ['popup', '/shows/']
   };
   const storyPhotos = {
-    'tiesto-reflekt-2026':'tiesto', 'morten-london':'morten', 'group-therapy-compilation':'copenhagen',
+    'tiesto-reflekt-2026':'tiesto', 'morten-london':'morten',
     'anna-lunoe-everything':'anna', washa:'club', 'sidney-bret':'set', 'andy-replica':'headphones',
     'northern-exposure':'sasha'
   };
@@ -84,13 +84,23 @@
       const card = node('article', '', 'djf-desk-story');
       const [, href] = listening[story.kind];
       const photoKey = storyPhotos[story.id];
-      if (photoKey && window.djfEditorialPhoto) {
-        const figure = node('figure', '', position === 0 ? 'djf-desk-photo station-news-photo' : 'station-news-photo');
-        const photo = window.djfEditorialPhoto(photoKey);
-        figure.append(photo, node('figcaption', photo.alt));
-        card.append(figure);
-        if (position === 0) card.classList.add('djf-desk-lead');
-      }
+      const figure = node('figure', '', 'news-live-media station-news-photo');
+      const displayTitle = story.title[index];
+      const illustration = () => figure.replaceChildren(node('span', displayTitle, 'news-live-illustration'));
+      let photo;
+      if (validLink({url:story.image?.url,label:''})) {
+        photo = node('img');photo.src = story.image.url;photo.alt = story.image.caption || '';
+        photo.referrerPolicy = 'no-referrer';photo.loading = 'lazy';
+      } else if (photoKey && window.djfEditorialPhoto) photo = window.djfEditorialPhoto(photoKey);
+      if (photo) {
+        photo.addEventListener('error', illustration, {once:true});
+        const caption = node('figcaption', photo.alt);
+        if (validLink({url:story.image?.credit,label:''})) {
+          const credit = node('a', photo.alt + ' ↗');credit.href = story.image.credit;caption.replaceChildren(credit);
+        }
+        figure.append(photo, caption);
+      } else illustration();
+      card.append(figure);
       card.dataset.kind = story.kind;
       const metadata = node('div', '', 'djf-desk-meta');
       const time = node('time', dates.format(new Date(story.date + 'T12:00:00Z')));
@@ -132,7 +142,7 @@
       if (data.schema !== 1 || !Array.isArray(data.stories)) throw Error('Invalid feed');
       const valid = data.stories.filter(item => item && typeof item.id === 'string' && ['release','set','ep','archive','upcoming'].includes(item.kind)
         && dateOk(item.date) && [item.title,item.intro,item.story].every(validText)
-        && Array.isArray(item.sources) && item.sources.length && item.sources.every(validLink)).slice(0, 12);
+        && Array.isArray(item.sources) && item.sources.length && item.sources.every(validLink)).sort((a,b) => b.date.localeCompare(a.date)).slice(0, 6);
       if (!valid.length) throw Error('Empty feed');
       const stamp = dateOk(data.updated) ? data.updated : '';
       const signature = JSON.stringify([stamp, valid]);

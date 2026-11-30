@@ -40,7 +40,21 @@
         "show": "trance",
         "week": "2026-W49",
         "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "validUntil": "2026-12-06T18:00:00Z",
+        "editorial": [
+          [
+            "Deconstruction udgav Xpander EP i 1999. På dobbeltvinylen ligger Belfunk som A2 lige efter titelnummeret. Pladens kreditering placerer Sasha og Charlie May sammen både som sangskrivere og producere på Belfunk. De to øvrige numre har en anden producentkreditering.",
+            "Placeringen er en god grund til at høre siden samlet. Efter titelnummerets lange forløb får man endnu et stykke på over elleve minutter. På den måde viser A-siden, hvor meget plads udgivelsen gav til at lade en idé udvikle sig."
+          ],
+          [
+            "Deconstruction released the Xpander EP in 1999. On the double vinyl, Belfunk follows the title track as A2. The sleeve credits Sasha and Charlie May as both writers and producers, while the two other tracks have different production credits.",
+            "The sequence makes a case for hearing the whole side. The long title track is followed by another piece lasting more than eleven minutes, giving each idea space to develop."
+          ],
+          [
+            "Deconstruction veröffentlichte die Xpander EP 1999. Auf der Doppel-LP folgt Belfunk als A2 auf das Titelstück. Sasha und Charlie May sind als Autoren und Produzenten genannt. Die übrigen Titel haben andere Produktionscredits.",
+            "Die Reihenfolge lädt dazu ein, die ganze Seite zu hören. Auf das lange Titelstück folgt ein weiterer Track von über elf Minuten, mit viel Zeit für seine Entwicklung."
+          ]
+        ]
       },
       {
         "id": "2026-W49-trance-14",
@@ -76,7 +90,26 @@
         "show": "trance",
         "week": "2026-W49",
         "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "validUntil": "2026-12-06T18:00:00Z",
+        "editorial": [
+          [
+            "Anjunabeats udgav Daniel Kandis Breathe den 24. juli 2006. Katalognummer ANJ065D samler originalmixet på 9:28 og Sunny Lax’ remix på 8:41. De to versioner udkom altså som del af samme udgivelse.",
+            "De 47 sekunders forskel er et godt udgangspunkt for en sammenligning. Hør, hvornår pulsen får plads igen efter pausen i hver version. Varigheden fortæller kun en del af historien om, hvor forskelligt to producere kan disponere det samme materiale."
+          ],
+          [
+            "Anjunabeats released Daniel Kandi’s Breathe on 24 July 2006. Catalogue number ANJ065D pairs the 9:28 original with Sunny Lax’s 8:41 remix on the same release.",
+            "The 47-second difference gives you a way into the comparison. Listen for when the pulse comes back after the break in each version. Duration tells only part of the story of how two producers shape the same material."
+          ],
+          [
+            "Anjunabeats veröffentlichte Daniel Kandis Breathe am 24. Juli 2006. Unter ANJ065D stehen das 9:28 lange Original und Sunny Lax’ Remix mit 8:41 auf derselben Veröffentlichung.",
+            "Die 47 Sekunden Unterschied bieten einen Einstieg in den Vergleich. Achte darauf, wann nach dem Break der Puls zurückkehrt. Die Laufzeit erzählt nur einen Teil davon, wie zwei Produzenten dasselbe Material gestalten."
+          ]
+        ],
+        "image": {
+          "url": "https://i.ebayimg.com/images/g/eU4AAOSwssxmaCPy/s-l1200.jpg",
+          "credit": "https://www.ebay.co.uk/itm/176581946472",
+          "caption": "Daniel Kandi · Breathe"
+        }
       },
       {
         "id": "2026-W49-trance-4",
@@ -257,7 +290,26 @@
         "show": "eurodance",
         "week": "2026-W49",
         "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "validUntil": "2026-12-06T18:00:00Z",
+        "editorial": [
+          [
+            "Official Charts registrerer to britiske hitlisteforløb for Passion, i 1992 og igen i 1996. Fire år mellem forløbene gør nummeret til et eksempel på, hvor længe en klubplade kan finde nyt publikum efter sin første tur på listen.",
+            "Ugens spilleliste bruger det lange 12-tommer-mix. Sæt det på fra begyndelsen og hør, hvordan gentagelserne bygger forventning. Den detaljerede hitlistehistorik giver et andet tidsmål end selve mixet, nemlig nummerets liv uden for den enkelte klubaften."
+          ],
+          [
+            "Official Charts records two UK chart runs for Passion, in 1992 and again in 1996. Four years between appearances shows how far a club record can travel beyond its first chart run.",
+            "This week’s playlist uses the long twelve-inch mix. Listen from the beginning for how repetition builds anticipation. The chart history measures a different kind of time, the record’s life beyond a single night out."
+          ],
+          [
+            "Official Charts verzeichnet zwei britische Chartläufe für Passion, 1992 und erneut 1996. Der Abstand von vier Jahren zeigt, wie lange eine Clubplatte nach dem ersten Charterfolg noch Publikum finden kann.",
+            "Diese Woche läuft der lange 12-Zoll-Mix. Achte von Anfang an darauf, wie Wiederholungen Spannung erzeugen. Die Chartgeschichte misst eine andere Zeit, das Leben der Platte über eine einzelne Clubnacht hinaus."
+          ]
+        ],
+        "image": {
+          "url": "https://geo-media.beatsource.com/image_size/1400x1400/b/d/6/bd6b9df9-8216-4d6e-b047-9fc9a78c6b30.jpg",
+          "credit": "https://www.beatsource.com/release/passion/462487",
+          "caption": "Gat Décor · Passion"
+        }
       },
       {
         "id": "2026-W49-eurodance-15",
@@ -284,6 +336,7 @@
           "Bei welchem Gesang hast du in der Clubland-Zeit immer lauter gedreht?"
         ],
         "sources": [
+          "https://www.officialcharts.com/songs/ultrabeat-vs-scott-brown-elysium-i-go-crazy/",
           "https://www.youtube.com/watch?v=7Lj9NOU-35k",
           "https://open.spotify.com/track/6rpI4kvAiE1n36mbe2UkkP"
         ],
@@ -292,7 +345,26 @@
         "show": "eurodance",
         "week": "2026-W49",
         "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "validUntil": "2026-12-06T18:00:00Z",
+        "editorial": [
+          [
+            "Da Elysium (I Go Crazy) kom på den britiske singlehitliste i maj 2006, stod begge navne i krediteringen, Ultrabeat og Scott Brown. Nummeret kom året efter med på Ultrabeats debutalbum.",
+            "Ugens lange mix giver plads til at høre, hvorfor vokalen gør så meget for pladens karakter. Prøv først at følge melodien i baggrunden, og læg mærke til, hvad der ændrer sig, når omkvædet overtager. Det er en konkret måde at høre, hvordan et nummer kan fungere både som klubplade og som fællessang."
+          ],
+          [
+            "When Elysium (I Go Crazy) hit the UK singles chart in May 2006, both Ultrabeat and Scott Brown shared the billing. It appeared on Ultrabeat’s debut album the following year.",
+            "This week’s extended mix leaves room to hear how much the vocal shapes the record. Follow the melody first, then notice what changes when the chorus takes over. The same record makes room for both a club floor and a singalong."
+          ],
+          [
+            "Als Elysium (I Go Crazy) im Mai 2006 in die britischen Singlecharts kam, standen Ultrabeat und Scott Brown gemeinsam in den Credits. Im Folgejahr erschien der Titel auf Ultrabeats Debütalbum.",
+            "Der lange Mix dieser Woche macht hörbar, wie stark der Gesang die Platte prägt. Folge zuerst der Melodie und achte darauf, was sich ändert, wenn der Refrain übernimmt. So lässt sich hören, wie der Track auf der Tanzfläche und zum Mitsingen funktioniert."
+          ]
+        ],
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d0000b27301af714b38ae918b13ad86d2",
+          "credit": "https://open.spotify.com/album/6i7Vqxo9TuVs7Uawpz9cAw",
+          "caption": "Ultrabeat vs Scott Brown · Elysium"
+        }
       },
       {
         "id": "2026-W49-eurodance-1",
@@ -470,7 +542,26 @@
         "show": "retro",
         "week": "2026-W49",
         "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "validUntil": "2026-12-06T18:00:00Z",
+        "editorial": [
+          [
+            "Elton John sang Step Into Christmas i Gilbert O’Sullivans tv-show i 1973, året singlen udkom. Optagelsen forsvandt derefter i ITV’s arkiver. Da Elton Johns officielle side offentliggjorde den i 2018, kunne man igen se en optræden fra sangens første jul.",
+            "Det gør videoen til mere end et gensyn med et velkendt julehit. Optagelsen viser, hvordan sangen blev præsenteret i datidens tv-underholdning, længe før den blev en fast del af sæsonens radioprogrammer og playlister."
+          ],
+          [
+            "Elton John performed Step Into Christmas on Gilbert O’Sullivan’s TV show in 1973, the year the single came out. The footage then disappeared into ITV’s archive. Elton’s official site shared the recording in 2018, returning a performance from the song’s first Christmas to viewers.",
+            "That makes the video more than a replay of a familiar Christmas hit. It shows how the song was presented on television long before it became a fixture on seasonal radio and playlists."
+          ],
+          [
+            "Elton John sang Step Into Christmas 1973 in Gilbert O’Sullivans Fernsehshow, im Jahr der Single-Veröffentlichung. Die Aufnahme verschwand danach im ITV-Archiv. 2018 veröffentlichte Eltons offizielle Website den Auftritt aus dem ersten Weihnachtsjahr des Songs.",
+            "Das Video ist mehr als ein Wiedersehen mit einem Weihnachtsklassiker. Es zeigt, wie der Song im damaligen Fernsehen präsentiert wurde, lange bevor er zum festen Teil saisonaler Radioprogramme und Playlists wurde."
+          ]
+        ],
+        "image": {
+          "url": "https://iscale.iheart.com/catalog/album/65791717",
+          "credit": "https://www.iheart.com/artist/elton-john-5041/albums/step-into-christmas-65791717/",
+          "caption": "Elton John · Step Into Christmas"
+        }
       },
       {
         "id": "2026-W49-retro-23",
@@ -497,6 +588,7 @@
           "Welches Musikvideo siehst du beim ersten Takt sofort vor dir?"
         ],
         "sources": [
+          "https://petergabriel.com/release/sledgehammer/",
           "https://petergabriel.com/video/peter-gabriel-sledgehammer-hd-1080p/",
           "https://petergabriel.com/release/sledgehammer/",
           "https://open.spotify.com/track/029NqmIySn1kOY305AAhxT"
@@ -506,7 +598,26 @@
         "show": "retro",
         "week": "2026-W49",
         "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "validUntil": "2026-12-06T18:00:00Z",
+        "editorial": [
+          [
+            "Sledgehammer udkom 21. april 1986 som første single fra So. Peter Gabriel har forklaret, at nummeret var en hilsen til den soul og blues, han voksede op med. Indspilningen gav ham mulighed for at arbejde med blæsere, der havde spillet med Otis Redding. Gabriel producerede sammen med Daniel Lanois.",
+            "Stopmotion-videoen med Aardman er én indgang til historien. En anden er at høre sangen uden billeder og lægge mærke til, hvordan blæserne svarer på vokalen. Det gør forbindelsen til den musik, Gabriel selv pegede på, konkret."
+          ],
+          [
+            "Sledgehammer came out on 21 April 1986 as the first single from So. Peter Gabriel described it as a nod to the soul and blues he grew up with. The session let him work with horn players who had played with Otis Redding. Gabriel produced it with Daniel Lanois.",
+            "The stop-motion video made with Aardman offers one way into the story. Another is to listen without the pictures and hear how the brass answers the voice. That makes the connection to Gabriel’s own influences audible."
+          ],
+          [
+            "Sledgehammer erschien am 21. April 1986 als erste Single aus So. Peter Gabriel beschrieb den Song als Verbeugung vor dem Soul und Blues seiner Jugend. Bei der Aufnahme arbeitete er mit Bläsern, die mit Otis Redding gespielt hatten. Gabriel produzierte mit Daniel Lanois.",
+            "Das mit Aardman entstandene Stop-Motion-Video bietet einen Zugang. Ein anderer ist, ohne Bilder zu hören, wie die Bläser dem Gesang antworten. So wird die Verbindung zu Gabriels Vorbildern hörbar."
+          ]
+        ],
+        "image": {
+          "url": "https://devinylhunter-records.de/cdn/shop/files/scan118_042156ee-6bf1-4414-935c-183f44e4e10b.jpg?v=1716508413",
+          "credit": "https://devinylhunter-records.de/products/peter-gabriel-sledgehammer-vinyl-12-maxi",
+          "caption": "Peter Gabriel · Sledgehammer"
+        }
       },
       {
         "id": "2026-W49-retro-9",
