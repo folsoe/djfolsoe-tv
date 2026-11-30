@@ -137,7 +137,7 @@
   }
 
   const news = document.querySelector('#musiknyheder');
-  mountStationDirectory(Boolean(news));
+  if (!news) mountStationDirectory(false);
   if (!news) return;
 
   for (const card of document.querySelectorAll('#shows .show-card[href]')) {
