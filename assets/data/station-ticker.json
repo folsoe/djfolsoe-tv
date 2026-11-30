@@ -9,6 +9,14 @@
     {
       "login": "djkessedk",
       "name": "DJ Kesse DK"
+    },
+    {
+      "login": "djzagi",
+      "name": "DJ Zagi"
+    },
+    {
+      "login": "dj_elle",
+      "name": "DJ Elle"
     }
   ],
   "facebook": {
@@ -35,6 +43,36 @@
         "DJ Cosmos Juleshow · hver dag 1.–24. december kl. 16.00–18.00",
         "DJ Cosmo’s Christmas show · daily, 1–24 December, 16:00–18:00 Danish time",
         "DJ Cosmos Weihnachtsshow · täglich 1.–24. Dezember, 16:00–18:00 Uhr dänischer Zeit"
+      ]
+    },
+    {
+      "id": "twitch-dj-discovery",
+      "kind": "community",
+      "href": "https://www.twitch.tv/directory/category/djs",
+      "text": [
+        "Opdag flere DJ-sæt i Twitchs DJ-kategori",
+        "Discover more DJ sets in the Twitch DJs category",
+        "Entdecke weitere DJ-Sets in der Twitch-Kategorie DJs"
+      ]
+    },
+    {
+      "id": "danish-dj-guide",
+      "kind": "community",
+      "href": "/dj-denmark/",
+      "text": [
+        "Dansk DJ på Twitch · se, hvad DJ FOLSOE spiller",
+        "Danish DJ on Twitch · explore DJ FOLSOE’s shows",
+        "Dänischer DJ auf Twitch · entdecke DJ FOLSOEs Shows"
+      ]
+    },
+    {
+      "id": "danish-dj-kesse-schedule",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djkessedk/schedule",
+      "text": [
+        "DJ Kesse DK · se sendeplanen på Twitch",
+        "DJ Kesse DK · check the Twitch schedule",
+        "DJ Kesse DK · Twitch-Sendeplan ansehen"
       ]
     }
   ],
