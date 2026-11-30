@@ -264,3 +264,36 @@ html[data-djf-station] body>footer p{color:#4f4361}
 
 html[data-djf-station] body>header .brand{background:#211632;padding:2px 11px;border-left:3px solid #b4d220}
 html[data-djf-station] a:focus-visible,html[data-djf-station] button:focus-visible,html[data-djf-station] input:focus-visible,html[data-djf-station] summary:focus-visible{outline-color:#6f38bb}
+
+/* Compact homepage introduction */
+html[data-djf-station] #main .hero.hero-compact {
+  min-height:0;
+  grid-template-columns:minmax(0,1fr) clamp(215px,24vw,310px);
+  align-items:center;
+  gap:clamp(16px,3vw,40px);
+  padding:clamp(18px,2.7vw,36px);
+}
+html[data-djf-station] #main .hero-compact .eyebrow {margin:0 0 .65rem}
+html[data-djf-station] #main .hero-compact h1 {
+  font-size:clamp(2rem,4.6vw,4.4rem);
+  line-height:1;
+  max-width:none;
+  margin:0 0 .65rem;
+}
+html[data-djf-station] #main .hero-compact .lead {max-width:62ch;margin:0 0 .9rem;font-size:clamp(.95rem,1.35vw,1.12rem)}
+html[data-djf-station] #main .hero-compact .actions {margin:0}
+html[data-djf-station] #main .hero-compact nav {margin:.75rem 0 0;padding:0;border:0}
+html[data-djf-station] #main .hero-compact .hero-art {
+  width:100%;
+  aspect-ratio:4/3;
+  background:#251935;
+  border-radius:14px;
+  box-shadow:none;
+}
+html[data-djf-station] #main .hero-compact .hero-art img {object-position:50% 34%}
+html[data-djf-station] #main .hero-compact .hero-art::after {background:none}
+@media (max-width:640px) {
+  html[data-djf-station] #main .hero.hero-compact {grid-template-columns:1fr;gap:14px;padding:16px}
+  html[data-djf-station] #main .hero-compact .hero-art {height:clamp(130px,38vw,180px);aspect-ratio:auto}
+  html[data-djf-station] #main .hero-compact .hero-art img {object-position:50% 30%}
+}
