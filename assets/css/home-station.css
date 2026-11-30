@@ -357,15 +357,15 @@ html[data-djf-station] #main .hero.hero-music-tv figcaption {
 }
 
 /* The station-wide palette also applies to the hero, so set its local theme explicitly. */
-html[data-djf-station][data-station-network] #main > .hero.hero-music-tv {
+html[data-djf-station][data-station-network] #main#main > .hero.hero-music-tv {
   background:radial-gradient(ellipse at 83% 18%,#6536a8 0%,transparent 49%),linear-gradient(112deg,#170f24,#24143e) !important;
   padding:clamp(18px,2.7vw,36px) !important;
 }
-html[data-djf-station][data-station-network] #main > .hero.hero-music-tv h1 {color:#fff !important}
-html[data-djf-station][data-station-network] #main > .hero.hero-music-tv .eyebrow {color:#dcfb78 !important}
-html[data-djf-station][data-station-network] #main > .hero.hero-music-tv .lead {color:#f0e2ff !important}
-html[data-djf-station][data-station-network] #main > .hero.hero-music-tv .actions .primary {background:#dfff77 !important;color:#1b1721 !important;border-color:#dfff77 !important}
-html[data-djf-station][data-station-network] #main > .hero.hero-music-tv .actions .secondary {background:#1b1229 !important;color:#fff !important;border-color:#a88dc6 !important}
+html[data-djf-station][data-station-network] #main#main > .hero.hero-music-tv h1 {color:#fff !important}
+html[data-djf-station][data-station-network] #main#main > .hero.hero-music-tv .eyebrow {color:#dcfb78 !important}
+html[data-djf-station][data-station-network] #main#main > .hero.hero-music-tv .lead {color:#f0e2ff !important}
+html[data-djf-station][data-station-network] #main#main > .hero.hero-music-tv .actions .primary {background:#dfff77 !important;color:#1b1721 !important;border-color:#dfff77 !important}
+html[data-djf-station][data-station-network] #main#main > .hero.hero-music-tv .actions .secondary {background:#1b1229 !important;color:#fff !important;border-color:#a88dc6 !important}
 @media (max-width:640px) {
-  html[data-djf-station][data-station-network] #main > .hero.hero-music-tv {padding:16px !important}
+  html[data-djf-station][data-station-network] #main#main > .hero.hero-music-tv {padding:16px !important}
 }
