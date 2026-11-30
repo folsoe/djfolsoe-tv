@@ -1,0 +1,106 @@
+/* Palette and typography shared by the homepage only. */
+html[data-djf-home] {
+  --home-canvas:#140f20;
+  --home-panel:#241735;
+  --home-panel-end:#32204b;
+  --home-on-dark:#fff8ff;
+  --home-muted-dark:#e1d2ef;
+  --home-card:#fff9f3;
+  --home-card-quiet:#f4edf8;
+  --home-ink:#211631;
+  --home-muted:#514160;
+  --home-link:#4b2579;
+  --home-accent:#dcfb78;
+  --home-line:#715889;
+  --home-card-line:#d8c8e5;
+  --home-radius:18px;
+}
+html[data-djf-home][data-station-network] body {
+  background:var(--home-canvas) !important;
+  color:var(--home-on-dark);
+}
+html[data-djf-home][data-station-network] body > :is(header.station-home-nav,footer) {
+  background:var(--home-panel) !important;
+  color:var(--home-on-dark) !important;
+  border-color:var(--home-line) !important;
+}
+html[data-djf-home][data-station-network] body > header.station-home-nav :is(a,button),
+html[data-djf-home][data-station-network] body > footer :is(h2,p,a,small) {color:var(--home-on-dark) !important}
+html[data-djf-home][data-station-network] body > header.station-home-nav button {
+  background:#36234c !important;border-color:var(--home-line) !important;
+}
+html[data-djf-home][data-station-network] body > header.station-home-nav button[aria-pressed="true"] {
+  background:var(--home-accent) !important;color:var(--home-ink) !important;
+}
+html[data-djf-home] #station-ticker {
+  --ticker-bg:var(--home-canvas);
+  --ticker-ink:var(--home-on-dark);
+  --ticker-accent:var(--home-accent);
+}
+html[data-djf-home] #station-ticker[data-mode="breaking"] {
+  --ticker-bg:#ffdb43;
+  --ticker-ink:#231700;
+  --ticker-accent:#231700;
+}
+html[data-djf-home] #main {color:var(--home-on-dark)}
+html[data-djf-home] #main#main > :is(.hero-music-tv,#musiknyheder,#musikunivers,.signal,.home-live) {
+  border-radius:var(--home-radius) !important;
+  border-color:var(--home-line) !important;
+}
+html[data-djf-home] #main#main > :is(#musiknyheder,#musikunivers,.signal) {
+  background:linear-gradient(145deg,var(--home-panel),var(--home-panel-end)) !important;
+}
+html[data-djf-home] #main#main > .signal :is(p,small),
+html[data-djf-home] #main#main .hero-music-tv .lead,
+html[data-djf-home] #main#main :is(#musiknyheder .djf-desk-head,#musikunivers .music-hub-heading) p {color:var(--home-muted-dark) !important}
+html[data-djf-home] #main#main :is(#musiknyheder,#musikunivers) > header h2 {
+  color:var(--home-on-dark) !important;
+  font-size:clamp(2rem,4.4vw,4.25rem) !important;
+  line-height:1.04;
+  letter-spacing:-.05em;
+  text-wrap:balance;
+}
+html[data-djf-home] #main#main :is(.hero-music-tv .eyebrow,#musiknyheder .djf-desk-head .eyebrow,#musikfortaellinger .djf-home-week > .djf-home-week-label,#show-playlists .djf-playlist-heading .eyebrow) {
+  color:var(--home-accent) !important;
+}
+html[data-djf-home] #main#main :is(#musiknyheder,#musikunivers) :is(.djf-desk-story,.news-live-week-card,.show-card,.djf-playlist-card,.station-explore-card) {
+  background:var(--home-card) !important;
+  color:var(--home-ink) !important;
+  border-color:var(--home-card-line) !important;
+  border-radius:12px !important;
+  box-shadow:none !important;
+}
+html[data-djf-home] #main#main :is(.djf-desk-story,.news-live-week-card,.show-card,.djf-playlist-card,.station-explore-card) :is(h3,h4,summary) {
+  color:var(--home-ink) !important;
+  line-height:1.14;
+}
+html[data-djf-home] #main#main :is(.djf-desk-story,.news-live-week-card,.show-card,.djf-playlist-card,.station-explore-card) :is(p,time,.djf-desk-meta) {color:var(--home-muted) !important}
+html[data-djf-home] #main#main :is(.djf-desk-story,.news-live-week-card,.show-card,.djf-playlist-card,.station-explore-card) :is(a,.show-card-link) {color:var(--home-link) !important}
+html[data-djf-home] #main#main .news-live-media figcaption,
+html[data-djf-home] #main#main .news-live-media figcaption a {color:var(--home-on-dark) !important}
+html[data-djf-home] #main#main :is(.djf-desk-story,.news-live-week-card) details {
+  background:var(--home-card-quiet);
+  border-color:var(--home-card-line);
+  border-radius:8px;
+}
+html[data-djf-home] #main#main :is(.hero-music-tv .primary,.signal > button,.music-hub-nav > a:first-child,.djf-playlist-actions button) {
+  background:var(--home-accent) !important;color:var(--home-ink) !important;border:1px solid var(--home-accent) !important;
+  border-radius:8px;
+}
+html[data-djf-home] #main#main .djf-playlist-actions button {border-color:#a6bc5a !important}
+html[data-djf-home] #main#main :is(.hero-music-tv .secondary,.music-hub-nav > a:not(:first-child)) {
+  background:#291b3d !important;color:var(--home-on-dark) !important;border-color:var(--home-line) !important;
+}
+html[data-djf-home] #main#main .djf-spotify-profile :is(h3,h4,p,a) {color:#143923 !important}
+html[data-djf-home] #main#main .djf-spotify-profile .djf-spotify-profile-action {background:#123b25 !important;color:#fff !important}
+html[data-djf-home] #main#main #djf-jul-historie .station-christmas-own-details {
+  color:var(--home-ink);
+  background:var(--home-card);
+}
+html[data-djf-home] :is(#main,footer,.station-home-nav) :is(a,button,summary,input):focus-visible {
+  outline:2px solid #9a6fd1 !important;
+  outline-offset:3px;
+}
+@media (hover:hover) {
+  html[data-djf-home] #main#main :is(.show-card,.station-explore-card):hover {border-color:#a178c9 !important}
+}
