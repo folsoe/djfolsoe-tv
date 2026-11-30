@@ -22,8 +22,8 @@
     ep: ['Ny EP', 'New EP', 'Neue EP'],
     archive: ['Fra arkivet', 'From the archive', 'Aus dem Archiv'],
     station: ['DJ FOLSOE PÅ TWITCH', 'DJ FOLSOE ON TWITCH', 'DJ FOLSOE AUF TWITCH'],
-    hero: ['Musik på sendefladen', 'Music on the air', 'Musik auf Sendung'],
-    lead: ['Se DJ FOLSOE live på Twitch. Mellem udsendelserne finder du nye udgivelser, musikhistorier og næste show på samme kanal.', 'Watch DJ FOLSOE live on Twitch. Between broadcasts, find new releases, music stories and the next show on the same channel.', 'Sieh DJ FOLSOE live auf Twitch. Zwischen den Sendungen findest du hier neue Musik, Geschichten und das nächste Showdatum.'],
+    hero: ["Skru op for næste nummer.","Turn up the next track.","Dreh den nächsten Track auf."],
+    lead: ["Fra trance, der bygger sig op, til klubhits, hele chatten synger med på. Find næste show, lyt til ugens udvalg, og få historien bag numrene.","From slow-building trance to club hits the whole chat sings along to. Find the next show, hear this week’s picks and read the stories behind the tracks.","Von Trance mit langen Spannungsbögen bis zu Clubhits, bei denen der ganze Chat mitsingt. Finde die nächste Show, hör die Auswahl der Woche und lies die Geschichten hinter den Tracks."],
     program: ['Se sendeplanen', 'See the schedule', 'Zum Sendeplan'],
     stories: ['Læs musiknyheder', 'Read music news', 'Musiknews lesen'],
     unavailable: ['Musiknyhederne kunne ikke hentes lige nu.', 'Music news is temporarily unavailable.', 'Musiknews sind gerade nicht verfügbar.']
