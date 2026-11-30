@@ -1,7 +1,7 @@
-#station-ticker{--ticker-bg:#171222;--ticker-ink:#f8f6fa;--ticker-accent:#d5f476;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:stretch;min-height:72px;color:var(--ticker-ink);background:var(--ticker-bg);border-bottom:2px solid var(--ticker-accent)}
+#station-ticker{--ticker-bg:#171222;--ticker-ink:#f8f6fa;--ticker-accent:#d5f476;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:stretch;width:100%;min-height:104px;color:var(--ticker-ink);background:var(--ticker-bg);border-bottom:2px solid var(--ticker-accent)}
 #station-ticker[data-mode="breaking"]{--ticker-bg:#ffdb43;--ticker-ink:#231700;--ticker-accent:#231700}
-#station-ticker .station-ticker-logo{display:grid;place-items:center;width:clamp(112px,17vw,242px);padding:.38rem clamp(.35rem,1.3vw,1.1rem);background:#221832;border-inline-end:1px solid #ffffff25}
-.station-ticker-logo img{display:block;width:100%;height:auto;max-height:58px;object-fit:contain}
+#station-ticker .station-ticker-logo{display:grid;place-items:center;width:clamp(120px,19vw,286px);padding:.65rem clamp(.35rem,1.3vw,1.1rem);background:#221832;border-inline-end:1px solid #ffffff25}
+.station-ticker-logo img{display:block;width:100%;height:auto;max-height:74px;object-fit:contain}
 #station-ticker .station-ticker-item{display:flex;align-items:center;gap:clamp(.45rem,2vw,1.2rem);min-width:0;padding:.5rem clamp(.5rem,2.1vw,1.55rem);color:var(--ticker-ink);text-decoration:none}
 #station-ticker .station-ticker-item[href]:hover .station-ticker-message{text-decoration:underline;text-underline-offset:3px}
 .station-ticker-tag{flex:none;padding:.32rem .55rem;border:1px solid var(--ticker-accent);border-radius:.2rem;color:var(--ticker-accent);font-size:clamp(.56rem,1.1vw,.76rem);line-height:1.15;font-weight:850;letter-spacing:.07em}
@@ -15,8 +15,8 @@
 #station-ticker a:focus-visible{outline:2px solid var(--ticker-accent);outline-offset:-3px}
 html[data-djf-station] body>header.station-home-nav{min-height:0;gap:.5rem 1rem}
 @media(max-width:620px){
- #station-ticker{min-height:62px}
- #station-ticker .station-ticker-logo{width:clamp(88px,24vw,128px)}
+ #station-ticker{min-height:82px}
+ #station-ticker .station-ticker-logo{width:clamp(96px,25vw,140px)}
  #station-ticker .station-ticker-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.18rem .3rem}
  .station-ticker-tag{justify-self:start;grid-column:1;padding:.12rem .27rem;white-space:normal}
  .station-ticker-message{grid-column:1}
