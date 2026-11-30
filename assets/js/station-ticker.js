@@ -5,8 +5,9 @@
   const item = root.querySelector('[data-ticker-item]');
   const tag = root.querySelector('[data-ticker-tag]');
   const message = root.querySelector('[data-ticker-message]');
-  const pause = root.querySelector('[data-ticker-pause]');
-  const next = root.querySelector('[data-ticker-next]');
+  const dayLabel = root.querySelector('[data-ticker-date]');
+  const clock = root.querySelector('[data-ticker-time]');
+  const arrow = root.querySelector('.station-ticker-arrow');
   const languages = ['da', 'en', 'de'];
   const labels = {
     schedule: ['SENDEPLAN','SCHEDULE','SENDEPLAN'],
@@ -15,6 +16,9 @@
     playlists: ['SPOTIFY','SPOTIFY','SPOTIFY'],
     community: ['DANSKE DJS','DANISH DJS','DÄNISCHE DJS'],
     video: ['TWITCH-VIDEO','TWITCH VIDEO','TWITCH-VIDEO'],
+    channel: ['TWITCH','TWITCH','TWITCH'],
+    support: ['VIPPS / MOBILEPAY','VIPPS / MOBILEPAY','VIPPS / MOBILEPAY'],
+    social: ['SOCIALE MEDIER','SOCIAL MEDIA','SOCIAL MEDIA'],
     facebook: ['FACEBOOK','FACEBOOK','FACEBOOK'],
     breaking: ['BREAKING','BREAKING','BREAKING']
   };
@@ -31,7 +35,7 @@
     try {
       const url = new URL(value, location.origin);
       if (url.protocol !== 'https:') return '';
-      const allowed = url.origin === location.origin || /^(?:(?:www\.)?twitch\.tv|(?:www\.)?facebook\.com|djcosmo\.dk|open\.spotify\.com)$/.test(url.hostname);
+      const allowed = url.origin === location.origin || /^(?:(?:www\.)?twitch\.tv|(?:www\.)?facebook\.com|djcosmo\.dk|www\.tiktok\.com|www\.instagram\.com|open\.spotify\.com)$/.test(url.hostname);
       return allowed ? url.href : '';
     } catch { return ''; }
   };
@@ -47,7 +51,7 @@
   };
 
   let config = {}, news = null, own = {}, community = [];
-  let activeId = '', breaking = null, breakTimer = 0, rotationTimer = 0, isPaused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let activeId = '', breaking = null, breakTimer = 0, rotationTimer = 0;
   let partnerBusy = false, lastPoll = 0, lastVideoPoll = 0;
   const seen = new Set();
   const partnerData = new Map();
@@ -58,7 +62,11 @@
     const nextShow = confirmed ? confirmed.title + ' · ' + dateFormat.format(new Date(confirmed.at)) :
       window.DJF_BRIDGE?.next(lang()) || local(['Tirsdag 18.30 · torsdag 19.00 · søndag 08.00','Tuesday 18:30 · Thursday 19:00 · Sunday 08:00','Dienstag 18:30 · Donnerstag 19:00 · Sonntag 08:00']);
     const sequence = [];
-    if (own.live) sequence.push({id:'own-live',kind:'live',href:twitchUrl('djfolsoe'),text:own.title ? 'DJ FOLSOE · '+own.title : 'DJ FOLSOE'});
+    if (own.live && Date.now() - own.received < 120000) sequence.push({id:'own-live',kind:'live',href:twitchUrl('djfolsoe'),text:own.title ? 'DJ FOLSOE · '+own.title : 'DJ FOLSOE'});
+    const fresh = Date.now() - own.received < 120000;
+    const number = new Intl.NumberFormat(local(['da-DK','en-GB','de-DE']));
+    if (fresh && own.live && Number.isInteger(own.viewers) && own.viewers >= 0) sequence.push({id:'viewers',kind:'channel',href:twitchUrl('djfolsoe'),text:number.format(own.viewers)+' '+local(['seere lige nu','watching now','schauen gerade zu'])});
+    if (fresh && Number.isInteger(own.followers) && own.followers >= 0) sequence.push({id:'followers',kind:'channel',href:twitchUrl('djfolsoe'),text:number.format(own.followers)+' '+local(['følgere på Twitch','Twitch followers','Twitch-Follower'])});
     if (nextShow) sequence.push({id:'schedule',kind:'schedule',href:'https://www.twitch.tv/djfolsoe/schedule',text:nextShow});
     sequence.push({id:'playlists',kind:'playlists',href:'#show-playlists',text:local(listText)});
     sequence.push({id:'news',kind:'newest',href:'#musiknyheder',text:news && copy(news.title) ? local(news.title) : local(siteText)});
@@ -71,6 +79,11 @@
       if (posts.length) for (const post of posts) sequence.push({...post,kind:'facebook',text:local(post.text)});
       else sequence.push({id:'facebook',kind:'facebook',href:config.facebook.profile,text:local(facebookText)});
     }
+    sequence.push(
+      {id:'support',kind:'support',text:local(['Støt streamen · 1267PN','Support the stream · 1267PN','Stream unterstützen · 1267PN'])},
+      {id:'tiktok',kind:'social',href:'https://www.tiktok.com/@folsoesune',text:'TikTok · @folsoesune'},
+      {id:'instagram',kind:'social',href:'https://www.instagram.com/folsoesune/',text:'Instagram · @folsoesune'}
+    );
     return sequence;
   }
   function render(step = false) {
@@ -85,12 +98,11 @@
       root.dataset.mode = row.kind;
       tag.textContent = labels[row.kind]?.[lang()] || labels.newest[lang()];
       message.textContent = short(row.text);
-      item.href = safeUrl(row.href) || '#show-playlists';
+      const href = safeUrl(row.href);
+      if (href) item.href = href;
+      else item.removeAttribute('href');
+      arrow.hidden = !href;
     }
-    pause.textContent = isPaused ? '▶' : 'Ⅱ';
-    pause.setAttribute('aria-label', isPaused ? local(['Start skift','Start rotation','Wechsel starten']) : local(['Sæt på pause','Pause rotation','Wechsel pausieren']));
-    pause.setAttribute('aria-pressed', String(isPaused));
-    next.setAttribute('aria-label', local(['Næste besked','Next item','Nächste Meldung']));
   }
   function once(id) {
     if (seen.has(id)) return false;
@@ -114,8 +126,8 @@
     rotationTimer = setInterval(() => {
       if (document.hidden) return;
       const urgent = (config.breaking || []).find(row => timed(row) && row.from && row.until);
-      if (urgent && !isPaused && !root.matches(':hover')) announce({...urgent,text:local(urgent.text)});
-      if (!isPaused && !root.matches(':hover') && !root.contains(document.activeElement)) render(true);
+      if (urgent) announce({...urgent,text:local(urgent.text)});
+      if (!root.contains(document.activeElement)) render(true);
     }, time.rotation);
   }
   function updateCommunity() {
@@ -169,19 +181,28 @@
     const previouslyOffline = own.status === 'offline';
     const stream = Array.isArray(payload?.data) ? payload.data[0] : payload?.data?.stream || payload?.data || payload?.stream || payload;
     const title = typeof stream?.title === 'string' ? stream.title.trim() : '';
-    own = {status,live:status === 'live',title};
-    if (own.live && previouslyOffline && !isPaused) {
+    own = {status,live:status === 'live',title,received:Date.now(),viewers:stream?.viewer_count ?? payload?.viewerCount ?? payload?.viewers,followers:payload?.followerCount ?? payload?.followers};
+    if (own.live && previouslyOffline) {
       const stamp = stream?.started_at || stream?.startedAt || new Date().toISOString().slice(0,10);
       announce({id:'on-air-'+stamp,href:twitchUrl('djfolsoe'),text:'DJ FOLSOE · ' + (title || local(['Vi er live','We are live','Wir sind live']))});
     }
     if (!root.contains(document.activeElement)) render();
   });
   window.addEventListener('djf:bridge', () => render());
-  window.addEventListener('djf:languagechange', () => render());
-  pause.addEventListener('click', () => { isPaused = !isPaused; render(); restart(); });
-  next.addEventListener('click', () => { if (breaking) { breaking = null; clearTimeout(breakTimer); } render(true); restart(); });
+  window.addEventListener('djf:languagechange', () => { render(); renderClock(); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { updateCommunity(); render(); refreshCommunity(); } });
 
+  function renderClock() {
+    const now = new Date();
+    const locale = local(['da-DK','en-GB','de-DE']);
+    const timeZone = 'Europe/Copenhagen';
+    clock.dateTime = now.toISOString();
+    clock.textContent = new Intl.DateTimeFormat(locale, {timeZone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(now);
+    dayLabel.textContent = new Intl.DateTimeFormat(locale, {timeZone,weekday:'short',day:'numeric',month:'short'}).format(now);
+  }
+
+  renderClock();
+  setInterval(() => { if (!document.hidden) renderClock(); }, 15000);
   render();
   restart();
   read('/assets/data/station-ticker.json').then(data => {
