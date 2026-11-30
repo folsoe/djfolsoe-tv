@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "stories": [
+    {
+      "id": "pawsa-worldwide-2026",
+      "kind": "release",
+      "date": "2026-11-30",
+      "title": [
+        "PAWSA giver WORLDWIDE fem minutter til at sætte sig",
+        "PAWSA gives WORLDWIDE room to stretch out",
+        "PAWSA lässt sich bei WORLDWIDE Zeit"
+      ],
+      "intro": [
+        "PAWSA udgav WORLDWIDE den 27. november på PAWZ. Beatport fører en extended mix på 5:41 ved 131 BPM.",
+        "PAWSA released WORLDWIDE on PAWZ on 27 November. Beatport lists a 5:41 extended mix at 131 BPM.",
+        "PAWSA veröffentlichte WORLDWIDE am 27. November auf PAWZ. Beatport listet einen 5:41 Minuten langen Extended Mix mit 131 BPM."
+      ],
+      "story": [
+        "Prøv den lange version som overgang i et weekend-sæt. Lyt efter, hvornår du selv ville lade bassen fra det foregående nummer slippe. Ville du give de to numre otte takter sammen eller vente seksten?",
+        "Try the extended mix as a transition in a weekend set. Listen for the point where you’d pull the bass from the previous track. Would you let the two tracks overlap for eight bars or wait sixteen?",
+        "Probier den Extended Mix als Übergang in einem Wochenendset aus. Hör darauf, wann du den Bass des vorherigen Tracks herausnehmen würdest. Würdest du beide Tracks acht oder sechzehn Takte überlappen lassen?"
+      ],
+      "sources": [
+        {
+          "label": "Beatport · Extended Mix",
+          "url": "https://www.beatport.com/release/worldwide/7690004"
+        },
+        {
+          "label": "Apple Music · PAWSA",
+          "url": "https://music.apple.com/us/artist/pawsa/805731630"
+        }
+      ]
+    },
     {
       "id": "armin-the-prophet-2026",
       "kind": "release",
