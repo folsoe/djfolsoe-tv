@@ -42,7 +42,8 @@
 
   const key = pageCovers[location.pathname];
   const header = document.querySelector('body > header, body > nav.seo-nav, main > header');
-  if (!header?.querySelector('img[src*="/brand/"]')) {
+  const hasTickerLogo = document.querySelector('#station-ticker .station-ticker-logo img');
+  if (!hasTickerLogo && !header?.querySelector('img[src*="/brand/"]')) {
     const brand = header?.querySelector('a.brand[href="/"]') || document.createElement('a');
     brand.href = '/';
     brand.classList.add('station-brand-link');
