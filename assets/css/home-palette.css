@@ -32,6 +32,18 @@ html[data-djf-home][data-station-network] body > header.station-home-nav button 
 html[data-djf-home][data-station-network] body > header.station-home-nav button[aria-pressed="true"] {
   background:var(--home-accent) !important;color:var(--home-ink) !important;
 }
+html[data-djf-home] body > :is(#station-ticker,header.station-home-nav) {
+  box-sizing:border-box;
+  width:calc(min(100%, 1440px) - 2 * clamp(15px,4vw,58px));
+  margin-inline:auto;
+}
+html[data-djf-home] body > header.station-home-nav {
+  padding-inline:clamp(10px,2vw,24px);
+}
+html[data-djf-home] #station-ticker .station-ticker-message,
+html[data-djf-home] #station-ticker .station-ticker-clock {
+  color:var(--ticker-ink);
+}
 html[data-djf-home] #station-ticker {
   --ticker-bg:var(--home-canvas);
   --ticker-ink:var(--home-on-dark);
