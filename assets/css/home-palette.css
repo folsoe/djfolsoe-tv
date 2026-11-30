@@ -25,20 +25,55 @@ html[data-djf-home][data-station-network] body > :is(header.station-home-nav,foo
   border-color:var(--home-line) !important;
 }
 html[data-djf-home][data-station-network] body > header.station-home-nav :is(a,button),
-html[data-djf-home][data-station-network] body > footer :is(h2,p,a,small) {color:var(--home-on-dark) !important}
+html[data-djf-home][data-station-network] body > footer :is(h2,p,small) {color:var(--home-on-dark) !important}
 html[data-djf-home][data-station-network] body > header.station-home-nav button {
   background:#36234c !important;border-color:var(--home-line) !important;
 }
 html[data-djf-home][data-station-network] body > header.station-home-nav button[aria-pressed="true"] {
   background:var(--home-accent) !important;color:var(--home-ink) !important;
 }
-html[data-djf-home] body > :is(#station-ticker,header.station-home-nav) {
+html[data-djf-home] body > :is(#station-ticker,header.station-home-nav,footer) {
   box-sizing:border-box;
   width:calc(min(100%, 1440px) - 2 * clamp(15px,4vw,58px));
   margin-inline:auto;
 }
 html[data-djf-home] body > header.station-home-nav {
   padding-inline:clamp(10px,2vw,24px);
+}
+html[data-djf-home][data-station-network] body > footer {
+  padding:clamp(20px,4vw,48px);
+  border:1px solid var(--home-line);
+  border-radius:var(--home-radius);
+  background:linear-gradient(125deg,var(--home-panel),var(--home-panel-end)) !important;
+}
+html[data-djf-home] body > footer > div {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.65rem;
+}
+html[data-djf-home][data-station-network] body > footer > div > a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:.55rem .95rem;
+  border:1px solid #a48abf !important;
+  border-radius:999px;
+  background:#392650 !important;
+  color:var(--home-on-dark) !important;
+  font-weight:750;
+  text-decoration:none;
+}
+html[data-djf-home][data-station-network] body > footer > div > a:is(:first-child,:hover,:focus-visible) {
+  background:var(--home-accent) !important;
+  border-color:var(--home-accent) !important;
+  color:var(--home-ink) !important;
+}
+html[data-djf-home][data-station-network] body > footer > div > a:first-child:is(:hover,:focus-visible) {
+  background:#f0ffb3 !important;
+}
+html[data-djf-home] body > a.station-photo-credits {
+  color:var(--home-muted-dark) !important;
+  text-underline-offset:.2em;
 }
 html[data-djf-home] #station-ticker .station-ticker-message,
 html[data-djf-home] #station-ticker .station-ticker-clock {
