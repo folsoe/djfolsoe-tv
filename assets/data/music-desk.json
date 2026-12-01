@@ -1,7 +1,42 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "stories": [
+    {
+      "id": "charlotte-de-witte-avalon-gms-the-portal-2026",
+      "kind": "ep",
+      "date": "2026-12-01",
+      "title": [
+        "Charlotte de Witte, Avalon og GMS åbner The Portal i tre versioner",
+        "Charlotte de Witte, Avalon and GMS open The Portal three ways",
+        "Charlotte de Witte, Avalon und GMS öffnen The Portal in drei Versionen"
+      ],
+      "intro": [
+        "The Portal EP udkom digitalt 26. november på KNTXT. Charlotte de Witte, Avalon og GMS giver titelnummeret tre udgaver: originalmixet, en technoversion og en psytranceversion.",
+        "The Portal EP came out digitally on KNTXT on 26 November. Charlotte de Witte, Avalon and GMS present the title track in three forms: the original mix, a techno version and a psytrance version.",
+        "The Portal EP erschien am 26. November digital bei KNTXT. Charlotte de Witte, Avalon und GMS präsentieren das Titelstück in drei Fassungen: als Originalmix, als Techno- und als Psytrance-Version."
+      ],
+      "story": [
+        "Start med techno- og psytranceversionen. Lyt til, hvordan kick og bas driver nummeret frem i hver udgave. Hvilken ville du bruge til at give et Trance Tuesday-sæt ekstra energi? Slut med EP’ens fjerde nummer, Age of Acids remix af Charlotte de Wittes How You Move.",
+        "Start with the techno and psytrance versions. Listen to how the kick and bass drive each one, then pick the version you’d use to give a Trance Tuesday set an extra push. Finish with the EP’s fourth track, Age of Acid’s remix of Charlotte de Witte’s How You Move.",
+        "Beginne mit der Techno- und der Psytrance-Version. Hör darauf, wie Kick und Bass beide Fassungen antreiben, und entscheide, welche einem Trance-Tuesday-Set mehr Schub geben würde. Zum Schluss folgt der vierte Track der EP: der Age-of-Acid-Remix von Charlotte de Wittes How You Move."
+      ],
+      "sources": [
+        {
+          "label": "Charlotte de Witte · Bandcamp",
+          "url": "https://charlottedewittemusic.bandcamp.com/album/the-portal-ep"
+        },
+        {
+          "label": "KNTXT · Tracklist",
+          "url": "https://kntxt.shop/products/the-portal-ep"
+        }
+      ],
+      "image": {
+        "url": "https://kntxt.shop/cdn/shop/files/KNTXT-036-DIGITAL.jpg?v=1794477186",
+        "credit": "https://kntxt.shop/products/the-portal-ep",
+        "caption": "The Portal EP · KNTXT"
+      }
+    },
     {
       "id": "pawsa-worldwide-2026",
       "kind": "release",
@@ -67,8 +102,9 @@
         }
       ],
       "image": {
-        "url": "https://cdn.prod.website-files.com/66f67d6cb220a8dd07d0bd20/672108c4272c9b922d807373_Armin%20Van%20Buuren.jpg",
-        "caption": "Armin van Buuren"
+        "url": "https://f4.bcbits.com/img/a1610655708_5.jpg",
+        "credit": "https://arminvanbuuren.bandcamp.com/album/the-prophet-2",
+        "caption": "Armin van Buuren · The Prophet"
       }
     },
     {
@@ -99,7 +135,12 @@
           "label": "Amazon Music",
           "url": "https://music.amazon.com/albums/B0HRTX9CZY"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/a0/d4/fda0d4c3-8e4d-09d3-7387-d06af4ff17ce/8718274973235.png/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/need-to-feel-loved-feat-delline-bass-single/6829677224",
+        "caption": "Tiësto & Reflekt feat. Delline Bass · Need to Feel Loved"
+      }
     },
     {
       "id": "morten-london",
@@ -129,7 +170,12 @@
           "label": "EDM House Network",
           "url": "https://edmhousenetwork.com/new-edm-friday-nov-27-tiesto-david-guetta-more/"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/3c/ca/a3/3ccaa320-9e4c-7d4c-b3ae-37eb83e4f34c/ami-identity-984c6b98341cd60f6cf7b8d800f11f06-2025-08-18T22-17-14.853Z_cropped.png/1200x630cw.png",
+        "credit": "https://music.apple.com/us/artist/morten/155798079",
+        "caption": "MORTEN · Apple Music"
+      }
     },
     {
       "id": "group-therapy-compilation",
@@ -155,33 +201,12 @@
           "label": "Resident Advisor",
           "url": "https://ra.co/news/86493"
         }
-      ]
-    },
-    {
-      "id": "anna-lunoe-everything",
-      "kind": "release",
-      "date": "2026-11-28",
-      "title": [
-        "Anna Lunoe på ugens udgivelsesliste med Everything",
-        "Anna Lunoe appears on this week’s release list with Everything",
-        "Anna Lunoe steht mit Everything auf der Release-Liste der Woche"
       ],
-      "intro": [
-        "Everything står blandt ugens nye singler i Official Charts’ oversigt for 27. november.",
-        "Everything appears among the new singles in Official Charts’ round-up for 27 November.",
-        "Everything gehört laut der Übersicht von Official Charts für den 27. November zu den neuen Singles."
-      ],
-      "story": [
-        "Det er et sted at begynde, hvis du vil prøve en ny udgivelse uden at kende nummeret på forhånd. Hør den én gang uden at tænke i genrer. Hvilket øjeblik ville få dig til at lægge nummeret i en kasse til et DJ-sæt?",
-        "It is a starting point if you want to try a new release without knowing the track first. Listen once without thinking in genres. Which moment would make you put it in a crate for a DJ set?",
-        "Ein Einstieg für alle, die eine Neuerscheinung unvoreingenommen hören möchten. Hör einmal, ohne an Genres zu denken. Welcher Moment würde dich dazu bringen, den Track für ein DJ-Set einzuplanen?"
-      ],
-      "sources": [
-        {
-          "label": "Official Charts",
-          "url": "https://www.officialcharts.com/chart-news/new-music-friday-november-27-songs-album-releases/"
-        }
-      ]
+      "image": {
+        "url": "https://f4.bcbits.com/img/a2407523057_2.jpg",
+        "credit": "https://grouptherapycph.bandcamp.com/album/group-therapy-world-aids-day-26",
+        "caption": "Group Therapy World AIDS Day ’26"
+      }
     }
   ]
 }
