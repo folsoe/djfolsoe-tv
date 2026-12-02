@@ -1,7 +1,42 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "stories": [
+    {
+      "id": "rocketman-tai-woffinden-access-2026",
+      "kind": "upcoming",
+      "date": "2026-12-02",
+      "title": [
+        "The Rocketman og Tai Woffinden giver Access nyt liv ved 150 BPM",
+        "The Rocketman and Tai Woffinden rebuild Access at 150 BPM",
+        "The Rocketman und Tai Woffinden bringen Access mit 150 BPM zurück"
+      ],
+      "intro": [
+        "Armada Music har sat The Rocketman og Tai Woffindens nye version af DJ Misjah og DJ Tims Access til 11. december. Beatport angiver 150 BPM for den fem minutter lange Extended Mix.",
+        "Armada Music has scheduled The Rocketman and Tai Woffinden’s rework of DJ Misjah and DJ Tim’s Access for 11 December. Beatport lists the five-minute Extended Mix at 150 BPM.",
+        "Armada Music kündigt The Rocketman und Tai Woffindens Neuauflage von Access von DJ Misjah und DJ Tim für den 11. Dezember an. Beatport listet den fünfminütigen Extended Mix mit 150 BPM."
+      ],
+      "story": [
+        "Sæt originalen på inden udgivelsen, og læg mærke til, hvordan acidfiguren ændrer klang, mens den gentager sig. Når den nye version lander, så sammenlign, hvor meget plads de to mix giver figuren mellem kick og bas. Hvilken ville du spille, når Trance Tuesday skal et gear op?",
+        "Put on the original ahead of release and follow how the repeating acid riff changes colour. When the rework lands, compare how much space each mix leaves for the riff between the kick and bass. Which version would you reach for to push a Trance Tuesday set up a gear?",
+        "Hör vor der Veröffentlichung ins Original und achte darauf, wie sich der Klang der wiederkehrenden Acid-Figur verändert. Sobald die neue Fassung erscheint, vergleiche, wie viel Raum beide Mixe der Figur zwischen Kick und Bass lassen. Welche Version würdest du spielen, wenn Trance Tuesday noch einen Gang zulegen soll?"
+      ],
+      "sources": [
+        {
+          "label": "Armada Music · Access",
+          "url": "https://inflyteapp.com/r/j4rr8a"
+        },
+        {
+          "label": "Beatport · Extended Mix",
+          "url": "https://www.beatport.com/artist/the-rocketman/796173/tracks"
+        }
+      ],
+      "image": {
+        "url": "https://dl3xwbqkxe74k.cloudfront.net/images/image_files/000/319/434/medium/ARMASXXXX_The_Rocketman__Tai_Woffinden__DJ_Misjah___DJ_Tim_-_Access.jpg?Expires=1830297600&Signature=lHonmgiNDZsyhYaZZJ95EQiUzS9ksQCh4fLuKCTGHHJcE0aZh0g9c-U~anaK7adR8xi~1VKal2h3RHxs2dzvmA1SgZh1F8-vUvXsP9tWaQkp09NuQEOVi0mNDJ4VG4XZ4uP~9ZfLXxuhT4F1H0GL7i8nTlCaHEfvWmlFlIyoFjrR72COh8dtqoUDFuDo~2ox48z2xssWgMSDqfFRjB9wGXbdlOINqNONi~SP-32zHfo3VXuHzNDfR7e-RPibBXGOfnY3ApGL3bMc-RIwfSOzSqPE2tsiggvdqC4qv66UtkfhTtE8rqpSgO7d4Hxy-B4rp~cB5GjebWA-3Gt--3jdbQ__&Key-Pair-Id=APKAJIQBQBVD6AAQ2WGQ",
+        "credit": "https://inflyteapp.com/r/j4rr8a",
+        "caption": "Access · Armada Music"
+      }
+    },
     {
       "id": "charlotte-de-witte-avalon-gms-the-portal-2026",
       "kind": "ep",
@@ -175,37 +210,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/3c/ca/a3/3ccaa320-9e4c-7d4c-b3ae-37eb83e4f34c/ami-identity-984c6b98341cd60f6cf7b8d800f11f06-2025-08-18T22-17-14.853Z_cropped.png/1200x630cw.png",
         "credit": "https://music.apple.com/us/artist/morten/155798079",
         "caption": "MORTEN · Apple Music"
-      }
-    },
-    {
-      "id": "group-therapy-compilation",
-      "kind": "release",
-      "date": "2026-11-28",
-      "title": [
-        "Group Therapy samler 22 numre i København",
-        "Copenhagen’s Group Therapy brings together 22 tracks",
-        "Kopenhagens Group Therapy versammelt 22 Tracks"
-      ],
-      "intro": [
-        "Det københavnske klubkollektivs første compilation er annonceret til 4. december. Shanti Celeste, Olof Dreijer og Sparkly Pony er blandt de medvirkende.",
-        "The Copenhagen club collective’s first compilation is scheduled for 4 December, with Shanti Celeste, Olof Dreijer and Sparkly Pony among the contributors.",
-        "Die erste Compilation des Kopenhagener Clubkollektivs ist für den 4. Dezember angekündigt. Zu den Beteiligten gehören Shanti Celeste, Olof Dreijer und Sparkly Pony."
-      ],
-      "story": [
-        "Ifølge Resident Advisor deles indtægterne mellem AIDS-Fondet i Danmark og The Dolls of Berlin. De 22 numre er en god anledning til at gå på opdagelse i en klubscene via et kollektivs valg af musikere. Udgivelsesdatoen ligger efter denne nyheds publicering.",
-        "Resident Advisor reports that proceeds are split between the Danish AIDS Foundation and The Dolls of Berlin. The 22 tracks offer a way into a club scene through the artists chosen by one of its collectives. The release date is still ahead as this story is published.",
-        "Laut Resident Advisor gehen die Erlöse an den dänischen AIDS-Fonds und The Dolls of Berlin. Die 22 Tracks bieten einen Einstieg in eine Clubszene über die Künstlerauswahl eines Kollektivs. Zum Zeitpunkt dieses Artikels steht der Veröffentlichungstermin noch bevor."
-      ],
-      "sources": [
-        {
-          "label": "Resident Advisor",
-          "url": "https://ra.co/news/86493"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a2407523057_2.jpg",
-        "credit": "https://grouptherapycph.bandcamp.com/album/group-therapy-world-aids-day-26",
-        "caption": "Group Therapy World AIDS Day ’26"
       }
     }
   ]
