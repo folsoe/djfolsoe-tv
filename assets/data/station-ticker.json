@@ -76,58 +76,47 @@
       ]
     },
     {
-      "id": "daily-2026-12-01-nikolai",
+      "id": "daily-2026-12-02-prophecyfestival",
       "kind": "community",
-      "href": "https://www.twitch.tv/djnikolaijensen",
-      "until": "2026-12-02T12:00:00+01:00",
+      "href": "https://www.twitch.tv/prophecyfestival",
+      "until": "2026-12-03T12:00:00+01:00",
       "text": [
-        "DJ Nikolai Jensen · trance, EDM og roligere elektroniske sæt",
-        "DJ Nikolai Jensen · trance, EDM and laid-back electronic sets",
-        "DJ Nikolai Jensen · Trance, EDM und ruhigere elektronische Sets"
+        "Prophecy Festival på Twitch · find DJ-sæt og kig bag kulissen",
+        "Prophecy Festival on Twitch · DJ sets and a look behind the scenes",
+        "Prophecy Festival auf Twitch · DJ-Sets und ein Blick hinter die Kulissen"
       ]
     },
     {
-      "id": "daily-2026-12-01-neuhafen",
+      "id": "daily-2026-12-02-retrofoxdj",
       "kind": "community",
-      "href": "https://www.twitch.tv/djneuhafen",
-      "until": "2026-12-02T12:00:00+01:00",
+      "href": "https://www.twitch.tv/retrofoxdj",
+      "until": "2026-12-03T12:00:00+01:00",
       "text": [
-        "DJ Neuhafen · mød den danske DJ og radiovært på Twitch",
-        "DJ Neuhafen · meet the Danish DJ and radio host on Twitch",
-        "DJ Neuhafen · der dänische DJ und Radiomoderator auf Twitch"
+        "RetroFoxDJ · pop fra 70’erne, 80’erne og 90’erne med country og rock",
+        "RetroFoxDJ · ’70s, ’80s and ’90s pop with country and rock",
+        "RetroFoxDJ · Pop der 70er, 80er und 90er mit Country und Rock"
       ]
     },
     {
-      "id": "daily-2026-12-01-thomaz",
+      "id": "daily-2026-12-02-djdanielolsen",
       "kind": "community",
-      "href": "https://www.twitch.tv/djthomazdk",
-      "until": "2026-12-02T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djdanielolsen",
+      "until": "2026-12-03T12:00:00+01:00",
       "text": [
-        "DJ Thomaz DK · find endnu en dansksproget DJ-kanal på Twitch",
-        "DJ Thomaz DK · discover another Danish-language DJ channel on Twitch",
-        "DJ Thomaz DK · entdecke einen weiteren dänischsprachigen DJ-Kanal auf Twitch"
+        "DJ Daniel Olsen · remixes af kendte numre fra flere årtier",
+        "DJ Daniel Olsen · remixes of familiar tracks from several decades",
+        "DJ Daniel Olsen · Remixe bekannter Songs aus mehreren Jahrzehnten"
       ]
     },
     {
-      "id": "daily-2026-12-01-skoge",
+      "id": "daily-2026-12-02-heart-of-music",
       "kind": "community",
-      "href": "https://www.twitch.tv/djskoge",
-      "until": "2026-12-02T12:00:00+01:00",
+      "href": "https://www.twitch.tv/heart_of_music",
+      "until": "2026-12-03T12:00:00+01:00",
       "text": [
-        "DJ Skoge · gå på opdagelse hos en dansk Twitch-partner i DJ-kategorien",
-        "DJ Skoge · explore a Danish Twitch Partner in the DJs category",
-        "DJ Skoge · entdecke einen dänischen Twitch-Partner in der DJ-Kategorie"
-      ]
-    },
-    {
-      "id": "daily-2026-12-01-daniel",
-      "kind": "community",
-      "href": "https://www.twitch.tv/danielktranceofficial",
-      "until": "2026-12-02T12:00:00+01:00",
-      "text": [
-        "På jagt efter mere trance? Find Daniel K Trance Official på Twitch",
-        "Looking for more trance? Find Daniel K Trance Official on Twitch",
-        "Lust auf mehr Trance? Finde Daniel K Trance Official auf Twitch"
+        "Heart Of Music · fra house til techno og trance på Twitch",
+        "Heart Of Music · from house to techno and trance on Twitch",
+        "Heart Of Music · von House über Techno bis Trance auf Twitch"
       ]
     }
   ],
