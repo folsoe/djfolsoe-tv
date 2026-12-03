@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "stories": [
+    {
+      "id": "umek-gatex-25y-remixes-2026",
+      "kind": "upcoming",
+      "date": "2026-12-03",
+      "title": [
+        "UMEKs Gatex får to nye klubversioner med Deas og Hertz",
+        "Deas and Hertz give UMEK’s Gatex two new club versions",
+        "Deas und Hertz bringen UMEKs Gatex in zwei neuen Clubversionen zurück"
+      ],
+      "intro": [
+        "Beatport har sat Gatex (25Y Remixes) til 4. december på 1605 GROOVESECTOR. Deas' remix ligger på 136 BPM, Hertz' på 140. Jubilæumsremasteren af UMEKs nummer udkom 27. november.",
+        "Beatport lists Gatex (25Y Remixes) for 4 December on 1605 GROOVESECTOR. Deas clocks in at 136 BPM and Hertz at 140. The anniversary remaster of UMEK’s track came out on 27 November.",
+        "Beatport führt Gatex (25Y Remixes) für den 4. Dezember auf 1605 GROOVESECTOR. Der Remix von Deas läuft mit 136 BPM, der von Hertz mit 140. Das Jubiläumsremaster von UMEKs Track erschien am 27. November."
+      ],
+      "story": [
+        "Brug remasteren som reference, og lyt efter, hvornår du genkender det korte synthmotiv i hvert remix. Prøv begge i samme overgang fra et nummer på 138 BPM. Hvor meget betyder tempoet, og hvor meget gør trommerne for skiftet?",
+        "Use the remaster as a reference and listen for the moment you recognise the short synth motif in each remix. Try both in the same transition out of a 138 BPM track. How much of the change comes from the tempo, and how much comes from the drums?",
+        "Nimm das Remaster als Referenz und achte darauf, wann du das kurze Synth-Motiv in den beiden Remixen wiedererkennst. Teste beide im selben Übergang aus einem Track mit 138 BPM. Wie viel macht das Tempo aus, wie viel das Schlagzeug?"
+      ],
+      "sources": [
+        {
+          "url": "https://www.beatport.com/artist/umek/4177/releases?page=1&per_page=50&preorders=true",
+          "label": "Beatport · Gatex (25Y Remixes)"
+        },
+        {
+          "url": "https://www.beatport.com/artist/umek/4177/tracks",
+          "label": "Beatport · Remixes / BPM"
+        },
+        {
+          "url": "https://music.amazon.com/tracks/B0HT3SZY3Y",
+          "label": "Amazon Music · 25Y Remaster"
+        }
+      ],
+      "image": {
+        "url": "https://framerusercontent.com/images/Zmlfpi9gFgW2yOUsk9MJAky9UIM.jpg?scale-down-to=1024",
+        "credit": "https://www.swarm-mgmt.com/artist/umek",
+        "caption": "UMEK · Swarm Agency"
+      }
+    },
     {
       "id": "rocketman-tai-woffinden-access-2026",
       "kind": "upcoming",
@@ -175,41 +214,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/a0/d4/fda0d4c3-8e4d-09d3-7387-d06af4ff17ce/8718274973235.png/1200x630wp-60.jpg",
         "credit": "https://music.apple.com/us/album/need-to-feel-loved-feat-delline-bass-single/6829677224",
         "caption": "Tiësto & Reflekt feat. Delline Bass · Need to Feel Loved"
-      }
-    },
-    {
-      "id": "morten-london",
-      "kind": "release",
-      "date": "2026-11-28",
-      "title": [
-        "MORTEN og David Guetta giver Tinie Tempah plads på London",
-        "MORTEN and David Guetta bring Tinie Tempah in on London",
-        "MORTEN und David Guetta holen Tinie Tempah für London dazu"
-      ],
-      "intro": [
-        "London udkom 27. november i en kort og en længere version. Den danske producer MORTEN fortsætter sit Future Rave-samarbejde med David Guetta.",
-        "London arrived on 27 November in a short and an extended version. Danish producer MORTEN continues his Future Rave collaboration with David Guetta.",
-        "London erschien am 27. November in einer kurzen und einer längeren Fassung. Der dänische Produzent MORTEN setzt damit seine Future-Rave-Zusammenarbeit mit David Guetta fort."
-      ],
-      "story": [
-        "Tinie Tempah har vokalen. Sammenlign radioversionens hurtige vej ind i nummeret med den længere versions plads til opbygning. De to udgaver giver et godt eksempel på forskellen mellem et nummer til radioen og et mix, en DJ kan bruge i en overgang.",
-        "Tinie Tempah provides the vocals. Compare how quickly the radio edit gets into the track with the room the extended mix has to build. The two versions show how the same song can work in a radio sequence and in a DJ transition.",
-        "Tinie Tempah übernimmt die Vocals. Vergleiche den schnellen Einstieg des Radio-Edits mit dem zusätzlichen Raum für den Aufbau im Extended Mix. So lässt sich hören, wie derselbe Song im Radio und in einem DJ-Übergang funktionieren kann."
-      ],
-      "sources": [
-        {
-          "label": "Apple Music · MORTEN",
-          "url": "https://music.apple.com/us/artist/morten/155798079"
-        },
-        {
-          "label": "EDM House Network",
-          "url": "https://edmhousenetwork.com/new-edm-friday-nov-27-tiesto-david-guetta-more/"
-        }
-      ],
-      "image": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/3c/ca/a3/3ccaa320-9e4c-7d4c-b3ae-37eb83e4f34c/ami-identity-984c6b98341cd60f6cf7b8d800f11f06-2025-08-18T22-17-14.853Z_cropped.png/1200x630cw.png",
-        "credit": "https://music.apple.com/us/artist/morten/155798079",
-        "caption": "MORTEN · Apple Music"
       }
     }
   ]
