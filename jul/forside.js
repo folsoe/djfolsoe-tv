@@ -134,11 +134,11 @@
     ownTab.textContent = ['DJ FOLSOEs julekalender','DJ FOLSOE Christmas calendar','DJ FOLSOEs Adventskalender'][index];
     cosmoTab.textContent = ['DJ Cosmos juleshow','DJ Cosmo’s Christmas shows','DJ Cosmos Weihnachtsshows'][index];
     cosmoTitle.textContent = ['24 dage med jul, musik og gaver!','24 days of Christmas, music and gifts!','24 Tage mit Weihnachten, Musik und Geschenken!'][index];
-    cosmoTime.textContent = ['1.–24. december 2026 · hver dag kl. 16.00–18.00 dansk tid','1–24 December 2026 · daily, 16:00–18:00 Copenhagen time','1.–24. Dezember 2026 · täglich 16:00–18:00 Uhr Kopenhagener Zeit'][index];
+    cosmoTime.textContent = ['1.–24. december 2026 · man.–fre. kl. 16–18 · lør.–søn. fra kl. 12 (dansk tid)','1–24 December 2026 · Mon–Fri 16:00–18:00 · Sat–Sun from 12:00 (Copenhagen time)','1.–24. Dezember 2026 · Mo.–Fr. 16–18 Uhr · Sa.–So. ab 12 Uhr (Kopenhagener Zeit)'][index];
     cosmoDescription.textContent = [
-      'DJ Cosmo inviterer til julemusik, hygge og det store gavehjul. Når en runde åbner, kan du deltage gratis ved at skrive !deltag i Twitch-chatten.',
-      'Join DJ Cosmo for festive music and the prize wheel. When a round opens, enter for free by typing !deltag in Twitch chat.',
-      'DJ Cosmo lädt zu Weihnachtsmusik und zum großen Glücksrad ein. Sobald eine Runde startet, kannst du mit !deltag im Twitch-Chat kostenlos teilnehmen.'
+      'DJ Cosmo inviterer til julemusik, hygge og det store gavehjul. På djcosmo.dk kan du se programmet og reglerne, prøve gavehjulet, lave din egen nisse eller sende et julepostkort. Skriv !deltag i Twitch-chatten, når en runde åbner.',
+      'Join DJ Cosmo for festive music and the prize wheel. Visit djcosmo.dk for the schedule and rules, try the prize wheel, make your own elf or send a Christmas card. Type !deltag in Twitch chat when a round opens.',
+      'DJ Cosmo lädt zu Weihnachtsmusik und zum großen Glücksrad ein. Auf djcosmo.dk findest du Programm und Teilnahmebedingungen. Probiere das Glücksrad aus, gestalte deinen eigenen Wichtel oder verschicke eine Weihnachtskarte. Sobald eine Runde startet, kannst du mit !deltag im Twitch-Chat teilnehmen.'
     ][index];
     cosmoProgram.textContent = ['Program hos DJ Cosmo','DJ Cosmo’s programme','Programm bei DJ Cosmo'][index];
     cosmoRules.textContent = ['Konkurrencevilkår','Competition rules','Teilnahmebedingungen'][index];
