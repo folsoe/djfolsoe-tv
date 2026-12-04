@@ -1,7 +1,42 @@
 {
   "schema": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "stories": [
+    {
+      "id": "freejak-i-wanna-know-2026",
+      "kind": "release",
+      "date": "2026-12-04",
+      "title": [
+        "Freejak giver I Wanna Know dobbelt så lang tid til klubben",
+        "Freejak gives I Wanna Know twice the room in the club mix",
+        "Freejak gibt I Wanna Know im Clubmix doppelt so viel Raum"
+      ],
+      "intro": [
+        "Freejak udgiver I Wanna Know på Future House Music den 4. december. Radio Edit varer 2:36, mens Extended Mix giver house-nummeret 5:14.",
+        "Freejak releases I Wanna Know on Future House Music on 4 December. The Radio Edit runs 2:36 and the Extended Mix stretches the house track to 5:14.",
+        "Freejak veröffentlicht I Wanna Know am 4. Dezember auf Future House Music. Der Radio Edit dauert 2:36, der Extended Mix bringt den House-Track auf 5:14."
+      ],
+      "story": [
+        "Spil den korte udgave først, og læg mærke til, hvornår vokalen kommer ind. Prøv derefter den lange i et weekendsæt. Hvor længe ville du lade rytmen fra det foregående nummer spille med, før vokalen får plads?",
+        "Play the shorter version first and note when the vocal comes in. Then try the extended mix in a weekend set. How long would you keep the rhythm from the previous track running before making room for the vocal?",
+        "Spiel zuerst die kurze Version und achte darauf, wann der Gesang einsetzt. Probier dann den Extended Mix im Wochenendset aus. Wie lange würdest du den Rhythmus des vorherigen Tracks mitlaufen lassen, bevor du dem Gesang Platz machst?"
+      ],
+      "sources": [
+        {
+          "url": "https://inflyteapp.com/r/7kznoa",
+          "label": "1001Tracklists · Versions"
+        },
+        {
+          "url": "https://www.beatport.com/artist/freejak/36066/tracks",
+          "label": "Beatport · Extended Mix"
+        }
+      ],
+      "image": {
+        "url": "https://dl3xwbqkxe74k.cloudfront.net/images/image_files/000/319/893/medium/FHM455_Artwork.jpg?Expires=1830297600&Signature=GxfcCCDuZPT7WkU-B8Tue1gURajUvE-9KlA0PVsPCW9blU3KBmb-VjALh~VmIm6GN29~b24GENr481BNzt9QKemNmkYtHytKsaQu5GsYsaWURCHM5n1bk9SkFoblcOKXgfyUfjqMhEAvMp~AkjW3ZmBNvKbNy0ZlBaiOeJFKw-sMrxgXGXCScgaHnl244A4LpoicUt4gsWUSp9RYkAVW0oXj8CFY2H0tDbVkeMv85ZaJfc7hGM3DiIjcfE85xhQX6cuPMe2OinJwPZEDKHxIJADO5ODMG5tN1m1cFEZG2Jc9FOG5H-SOzmbT4KweOTgnhZcC6V3A8EXVBLGGrIXfQQ__&Key-Pair-Id=APKAJIQBQBVD6AAQ2WGQ",
+        "credit": "https://inflyteapp.com/r/7kznoa",
+        "caption": "I Wanna Know · Future House Music"
+      }
+    },
     {
       "id": "umek-gatex-25y-remixes-2026",
       "kind": "upcoming",
@@ -179,41 +214,6 @@
         "url": "https://f4.bcbits.com/img/a1610655708_5.jpg",
         "credit": "https://arminvanbuuren.bandcamp.com/album/the-prophet-2",
         "caption": "Armin van Buuren · The Prophet"
-      }
-    },
-    {
-      "id": "tiesto-reflekt-2026",
-      "kind": "release",
-      "date": "2026-11-28",
-      "title": [
-        "Tiësto og Reflekt giver Need To Feel Loved nyt liv",
-        "Tiësto and Reflekt give Need To Feel Loved a new life",
-        "Tiësto und Reflekt lassen Need To Feel Loved neu aufleben"
-      ],
-      "intro": [
-        "Den nye udgave udkom 27. november med Delline Bass på vokal. Den genbesøger Reflekts tranceklassiker fra 2005.",
-        "The new version arrived on 27 November, featuring Delline Bass. It revisits Reflekt’s 2005 trance classic.",
-        "Die neue Version mit Delline Bass erschien am 27. November und greift Reflekts Trance-Klassiker aus dem Jahr 2005 auf."
-      ],
-      "story": [
-        "Ibiza Spotlight beskriver, hvordan Tiësto spillede versionen under sit ophold på klubben [UNVRS]. Sæt den nye udgave på efter originalen. Læg mærke til, hvor meget der sker omkring den samme vokal, især i pausen før beatet kommer tilbage.",
-        "Ibiza Spotlight reports that Tiësto played the version during his run at [UNVRS]. Play the new release after the original and listen to how much changes around the same voice, particularly in the break before the beat returns.",
-        "Ibiza Spotlight berichtet, dass Tiësto die Version bei seinen Auftritten im [UNVRS] spielte. Hör zuerst das Original und dann die neue Fassung. Besonders im Break vor der Rückkehr des Beats verändert sich vieles um die vertraute Stimme herum."
-      ],
-      "sources": [
-        {
-          "label": "Ibiza Spotlight",
-          "url": "https://www.ibiza-spotlight.it/magazine/2026/11/unvrs-monday-night-host-tiesto-remixes-trance-classic-need-feel-loved"
-        },
-        {
-          "label": "Amazon Music",
-          "url": "https://music.amazon.com/albums/B0HRTX9CZY"
-        }
-      ],
-      "image": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/a0/d4/fda0d4c3-8e4d-09d3-7387-d06af4ff17ce/8718274973235.png/1200x630wp-60.jpg",
-        "credit": "https://music.apple.com/us/album/need-to-feel-loved-feat-delline-bass-single/6829677224",
-        "caption": "Tiësto & Reflekt feat. Delline Bass · Need to Feel Loved"
       }
     }
   ]
