@@ -79,7 +79,13 @@
   const cosmoLink = node('a');
   cosmoLink.href = 'https://www.twitch.tv/djcosmodk';
   cosmoActions.append(cosmoProgram,cosmoLink,cosmoRules);
-  cosmoCopy.append(cosmoTitle,cosmoTime,cosmoDescription,cosmoActions);
+  const cosmoHighlights = node('ul');
+  const cosmoWorkshop = node('a');
+  const cosmoPostcard = node('a');
+  cosmoWorkshop.href = 'https://djcosmo.dk/juleshow-2026/#lav-din-nisse';
+  cosmoPostcard.href = 'https://djcosmo.dk/juleshow-2026/#julepostkort';
+  cosmoActions.append(cosmoWorkshop,cosmoPostcard);
+  cosmoCopy.append(cosmoTitle,cosmoTime,cosmoDescription,cosmoHighlights,cosmoActions);
   cosmo.append(posterLink,cosmoCopy);
   ownTab.setAttribute('aria-controls',panel.id);
   cosmoTab.setAttribute('aria-controls',cosmo.id);
@@ -136,10 +142,22 @@
     cosmoTitle.textContent = ['24 dage med jul, musik og gaver!','24 days of Christmas, music and gifts!','24 Tage mit Weihnachten, Musik und Geschenken!'][index];
     cosmoTime.textContent = ['1.–24. december 2026 · man.–fre. kl. 16–18 · lør.–søn. fra kl. 12 (dansk tid)','1–24 December 2026 · Mon–Fri 16:00–18:00 · Sat–Sun from 12:00 (Copenhagen time)','1.–24. Dezember 2026 · Mo.–Fr. 16–18 Uhr · Sa.–So. ab 12 Uhr (Kopenhagener Zeit)'][index];
     cosmoDescription.textContent = [
-      'DJ Cosmo inviterer til julemusik, hygge og det store gavehjul. På djcosmo.dk kan du se programmet og reglerne, prøve gavehjulet, lave din egen nisse eller sende et julepostkort. Skriv !deltag i Twitch-chatten, når en runde åbner.',
-      'Join DJ Cosmo for festive music and the prize wheel. Visit djcosmo.dk for the schedule and rules, try the prize wheel, make your own elf or send a Christmas card. Type !deltag in Twitch chat when a round opens.',
-      'DJ Cosmo lädt zu Weihnachtsmusik und zum großen Glücksrad ein. Auf djcosmo.dk findest du Programm und Teilnahmebedingungen. Probiere das Glücksrad aus, gestalte deinen eigenen Wichtel oder verschicke eine Weihnachtskarte. Sobald eine Runde startet, kannst du mit !deltag im Twitch-Chat teilnehmen.'
+      'December ved DJ-pulten hos Cosmo. Se med på Twitch, når julemusikken spiller, chatten åbner for dagens konkurrencer, og gavehjulet vælger, hvem der får en julepakke.',
+      'Spend December at DJ Cosmo’s decks. Tune in on Twitch for festive music, live chat giveaways and a spin of the prize wheel to see who gets to choose a wrapped gift.',
+      'Weihnachten mit DJ Cosmo am Mischpult. Auf Twitch gibt es Weihnachtsmusik, Gewinnrunden im Chat und ein Glücksrad, das entscheidet, wer ein verpacktes Geschenk wählen darf.'
     ][index];
+    const highlights = [
+      ['Skriv !deltag i Twitch-chatten, når en runde åbner. Det er gratis at deltage efter konkurrencens vilkår.', 'Prøv gavehjulet på juleshowets side, eller kig i juleværkstedet, hvor du kan lave din egen nisse og sende et personligt julepostkort.'],
+      ['Type !deltag in Twitch chat when a round opens. Entry is free under the competition rules.', 'Try the prize wheel on the show page, or visit the Christmas workshop to create an elf and send a personalised Christmas card.'],
+      ['Schreib !deltag in den Twitch-Chat, sobald eine Runde beginnt. Die Teilnahme ist gemäß den Teilnahmebedingungen kostenlos.', 'Probiere das Glücksrad auf der Showseite aus oder gestalte in der Weihnachtswerkstatt einen Wichtel und eine persönliche Weihnachtskarte.']
+    ][index];
+    cosmoHighlights.replaceChildren(...highlights.map(text => {
+      const item = node('li');
+      item.textContent = text;
+      return item;
+    }));
+    cosmoWorkshop.textContent = ['Lav din egen nisse','Make your own elf','Gestalte deinen Wichtel'][index];
+    cosmoPostcard.textContent = ['Send et julepostkort','Send a Christmas card','Sende eine Weihnachtskarte'][index];
     cosmoProgram.textContent = ['Program hos DJ Cosmo','DJ Cosmo’s programme','Programm bei DJ Cosmo'][index];
     cosmoRules.textContent = ['Konkurrencevilkår','Competition rules','Teilnahmebedingungen'][index];
     posterLink.setAttribute('aria-label',cosmoProgram.textContent);
