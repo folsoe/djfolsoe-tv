@@ -190,10 +190,23 @@
   });
   window.addEventListener('djf:bridge', () => render());
   window.addEventListener('djf:languagechange', () => { render(); renderClock(); });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) { updateCommunity(); render(); refreshCommunity(); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderClock(); updateCommunity(); render(); refreshCommunity(); } });
+
+  const seasonalDate = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Copenhagen', month: 'numeric', day: 'numeric'
+  });
+
+  function renderLogoSeason(now) {
+    const parts = seasonalDate.formatToParts(now);
+    const month = Number(parts.find(part => part.type === 'month').value);
+    const day = Number(parts.find(part => part.type === 'day').value);
+    if (month === 12) root.dataset.logoSeason = day < 28 ? 'christmas' : 'new-year';
+    else delete root.dataset.logoSeason;
+  }
 
   function renderClock() {
     const now = new Date();
+    renderLogoSeason(now);
     const locale = local(['da-DK','en-GB','de-DE']);
     const timeZone = 'Europe/Copenhagen';
     clock.dateTime = now.toISOString();

@@ -34,9 +34,12 @@ html[data-djf-station] body>header.station-home-nav{min-height:0;gap:.5rem 1rem}
   grid-template-columns: minmax(0, 1fr);
   background: radial-gradient(ellipse at 18% 55%, #543675, transparent 75%), #221832;
 }
-#station-ticker .station-ticker-logo img {
+#station-ticker .station-logo-lockup {
   position: relative;
+  display: block;
   width: calc(100% + var(--logo-reclaim) + var(--logo-reclaim));
+}
+#station-ticker .station-ticker-logo img {
   filter: drop-shadow(0 3px 6px #100719);
 }
 #station-ticker .station-ticker-logo::before,
@@ -68,4 +71,82 @@ html[data-djf-station] body>header.station-home-nav{min-height:0;gap:.5rem 1rem}
   0%, 42% { transform: translateX(0); opacity: 0; }
   49% { opacity: .83; }
   68%, 100% { transform: translateX(290%); opacity: 0; }
+}
+
+/* Decorations are anchored to the square F mark within the logo. */
+.station-logo-season { display: none; }
+#station-ticker[data-logo-season] .station-logo-season {
+  display: block;
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 23.6%;
+  pointer-events: none;
+  z-index: 1;
+}
+.station-logo-season i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: clamp(3px, .42vw, 7px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: var(--light);
+  background: currentColor;
+  box-shadow: 0 0 6px currentColor;
+}
+.station-logo-season i:nth-child(1) { --x: 4%; --y: 7%; --light: #ff6a82; --delay: 0s; }
+.station-logo-season i:nth-child(2) { --x: 24%; --y: -3%; --light: #ffdf71; --delay: -.7s; }
+.station-logo-season i:nth-child(3) { --x: 46%; --y: -5%; --light: #9af9aa; --delay: -1.4s; }
+.station-logo-season i:nth-child(4) { --x: 69%; --y: -3%; --light: #8edaff; --delay: -2.1s; }
+.station-logo-season i:nth-child(5) { --x: 89%; --y: 7%; --light: #ffa2ee; --delay: -2.8s; }
+[data-logo-season="christmas"] .station-logo-season::before {
+  content: "";
+  position: absolute;
+  right: -2%;
+  bottom: -5%;
+  width: 29%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 26%, #fff8f3 0%, #ffc0cf 16%, #f83f65 34%, #920b3c 75%);
+  box-shadow: 0 0 8px #f83f6590;
+  transform-origin: 50% 0;
+}
+[data-logo-season="christmas"] .station-logo-season::after {
+  content: "";
+  position: absolute;
+  right: 7%;
+  bottom: 23%;
+  width: 11%;
+  height: 7%;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(90deg, #a76b27, #ffe891, #b27b29);
+}
+[data-logo-season="new-year"] .station-logo-season i {
+  width: clamp(4px, .62vw, 10px);
+  border-radius: 0;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  background: #ffe59a;
+}
+[data-logo-season="new-year"] .station-logo-season i:nth-child(even) { background: #fff5dc; }
+[data-logo-season="new-year"] .station-logo-season i:nth-child(5) { --x: 91%; --y: 86%; }
+@media (prefers-reduced-motion: no-preference) {
+  .station-logo-season i {
+    animation: station-season-twinkle 4.2s ease-in-out var(--delay) infinite;
+  }
+  [data-logo-season="christmas"] .station-logo-season::before {
+    animation: station-bauble-rock 4.8s ease-in-out infinite;
+  }
+  [data-logo-season="new-year"] .station-logo-season i { animation-name: station-new-year-glint; }
+}
+@keyframes station-season-twinkle {
+  0%, 100% { opacity: .48; }
+  42% { opacity: 1; transform: scale(1.13); }
+}
+@keyframes station-bauble-rock {
+  0%, 100% { transform: rotate(-8deg) translateX(-6%); }
+  50% { transform: rotate(8deg) translateX(6%); }
+}
+@keyframes station-new-year-glint {
+  0%, 100% { opacity: .45; transform: scale(.85); }
+  42% { opacity: 1; transform: scale(1.5) rotate(25deg); }
 }
