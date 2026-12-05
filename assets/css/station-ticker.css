@@ -150,3 +150,93 @@ html[data-djf-station] body>header.station-home-nav{min-height:0;gap:.5rem 1rem}
   0%, 100% { opacity: .45; transform: scale(.85); }
   42% { opacity: 1; transform: scale(1.5) rotate(25deg); }
 }
+
+/* Keep the festive props inside the F tile and clear of the wordmark. */
+.station-logo-season :is(.station-logo-hat,.station-logo-santa,.station-logo-party,.station-logo-fountain) { display:none; }
+[data-logo-season="christmas"] .station-logo-season :is(.station-logo-hat,.station-logo-santa),
+[data-logo-season="new-year"] .station-logo-season :is(.station-logo-hat,.station-logo-party,.station-logo-fountain) {
+  display:block;
+  position:absolute;
+}
+.station-logo-hat {
+  left:0;
+  top:-16%;
+  width:58%;
+  height:45%;
+  transform:rotate(-17deg);
+  transform-origin:30% 85%;
+}
+.station-logo-hat::before,.station-logo-hat::after { content:""; position:absolute; }
+.station-logo-hat::before {
+  inset:1% 8% 12%;
+  background:linear-gradient(125deg,#ff849c,#f22349 48%,#830b38);
+  clip-path:polygon(5% 90%,39% 18%,60% 0,85% 13%,100% 52%,78% 44%,64% 90%);
+}
+.station-logo-hat::after {
+  inset:auto 24% 4% 2%;
+  height:23%;
+  border-radius:1em;
+  background:linear-gradient(#fff,#e4dcfe);
+  box-shadow:0 2px 3px #24113390;
+}
+[data-logo-season="christmas"] .station-logo-hat {
+  background:radial-gradient(circle at 88% 43%,#fff 0 9%,transparent 11%);
+}
+.station-logo-santa,.station-logo-party {
+  right:-2%;
+  bottom:-5%;
+  font-size:clamp(11px,1.8vw,28px);
+  line-height:1;
+  filter:drop-shadow(0 2px 2px #190c30);
+}
+.station-logo-santa { right:-4%; bottom:21%; z-index:2; }
+[data-logo-season="new-year"] .station-logo-hat::before {
+  background:repeating-linear-gradient(133deg,#fbd37b 0 17%,#ac5bfa 18% 34%);
+  clip-path:polygon(11% 93%,49% 4%,89% 93%);
+}
+[data-logo-season="new-year"] .station-logo-hat::after { background:#ffe9a8; height:12%; }
+.station-logo-fountain {
+  inset:3% 3% auto auto;
+  width:47%;
+  aspect-ratio:1;
+  background:conic-gradient(from 6deg,#fff1ad 0 6deg,transparent 7deg 57deg,#fc8ddc 58deg 64deg,transparent 65deg 117deg,#75ddff 118deg 124deg,transparent 125deg 177deg,#ffe180 178deg 184deg,transparent 185deg 237deg,#a4f6c0 238deg 244deg,transparent 245deg 297deg,#c59bff 298deg 304deg,transparent 305deg);
+  mask-image:radial-gradient(circle,transparent 16%,#000 29% 56%,transparent 67%);
+  opacity:.75;
+}
+#station-ticker[data-logo-season] .station-logo-season i { z-index:3; }
+[data-logo-season="new-year"] .station-logo-season i { background:var(--light); }
+@media (prefers-reduced-motion:no-preference) {
+  #station-ticker[data-logo-season] .station-logo-season i {
+    animation:station-finale-lights 4.1s linear var(--delay) infinite;
+  }
+  #station-ticker[data-logo-season] .station-ticker-logo::before {
+    animation:station-finale-wash 6s ease-in-out infinite;
+  }
+  .station-logo-santa { animation:station-santa-peek 6.3s ease-in-out infinite; }
+  .station-logo-party { animation:station-party-pop 5.2s ease-in-out infinite; }
+  .station-logo-fountain { animation:station-party-fountain 5.2s ease-out infinite; }
+}
+@keyframes station-finale-lights {
+  0%,100% { filter:hue-rotate(0deg); transform:scale(.85); opacity:.72; }
+  25% { filter:hue-rotate(90deg); transform:scale(1.34); opacity:1; }
+  50% { filter:hue-rotate(180deg); transform:scale(.95); opacity:.8; }
+  75% { filter:hue-rotate(270deg); transform:scale(1.28); opacity:1; }
+  100% { filter:hue-rotate(360deg); }
+}
+@keyframes station-finale-wash {
+  0%,100% { opacity:.4; filter:hue-rotate(0deg); }
+  50% { opacity:1; filter:hue-rotate(145deg); }
+}
+@keyframes station-santa-peek {
+  0%,100% { transform:translate(-13%,12%) rotate(-9deg) scale(.8); }
+  34%,63% { transform:translateY(-13%) rotate(9deg) scale(1.08); }
+}
+@keyframes station-party-pop {
+  0%,100% { transform:rotate(-12deg) scale(.82); }
+  28%,48% { transform:translateY(-12%) rotate(12deg) scale(1.16); }
+}
+@keyframes station-party-fountain {
+  0%,100% { opacity:.25; transform:rotate(0) scale(.68); }
+  35% { opacity:1; transform:rotate(34deg) scale(1.15); }
+  75% { opacity:.45; transform:rotate(60deg) scale(1.25); }
+}
