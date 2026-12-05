@@ -76,47 +76,47 @@
       ]
     },
     {
-      "id": "daily-2026-12-04-misslovkvist",
+      "id": "daily-2026-12-05-retro",
       "kind": "community",
-      "href": "https://www.twitch.tv/misslovkvist",
-      "until": "2026-12-05T12:00:00+01:00",
+      "href": "https://folsoetv.dk/shows/retro-hits/",
+      "until": "2026-12-06T08:00:00+01:00",
       "text": [
-        "MissLovkvist · fra nu disco til techno og hardbass fra København",
-        "MissLovkvist · from nu disco to techno and hardbass, from Copenhagen",
-        "MissLovkvist · von Nu Disco bis Techno und Hardbass aus Kopenhagen"
+        "Søndag 6. december kl. 08.00 · DJ FOLSOE bladrer i hitlisterne på Retro Hits",
+        "Sunday 6 December at 08:00 Danish time · DJ FOLSOE revisits the charts on Retro Hits",
+        "Sonntag, 6. Dezember, 08:00 Uhr dänischer Zeit · DJ FOLSOE blickt bei Retro Hits in die Charts"
       ]
     },
     {
-      "id": "daily-2026-12-04-djvejnaa",
+      "id": "daily-2026-12-05-pete",
       "kind": "community",
-      "href": "https://www.twitch.tv/djvejnaa",
-      "until": "2026-12-05T12:00:00+01:00",
+      "href": "https://www.twitch.tv/petefoxdk",
+      "until": "2026-12-06T12:00:00+01:00",
       "text": [
-        "DJ Vejnaa · 80’er- og 90’er-favoritter med plads til vinyl",
-        "DJ Vejnaa · ’80s and ’90s favourites with room for vinyl",
-        "DJ Vejnaa · Hits der 80er und 90er, auch auf Vinyl"
+        "Pete Fox · EDM-klassikere og nyere hits hos DJ’en fra Aalborg",
+        "Pete Fox · EDM classics and newer hits from the Aalborg DJ",
+        "Pete Fox · EDM-Klassiker und neuere Hits vom DJ aus Aalborg"
       ]
     },
     {
-      "id": "daily-2026-12-04-djkrebsdk",
+      "id": "daily-2026-12-05-taz",
       "kind": "community",
-      "href": "https://www.twitch.tv/djkrebsdk",
-      "until": "2026-12-05T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djtazdk",
+      "until": "2026-12-06T12:00:00+01:00",
       "text": [
-        "DJ Krebs DK · mød den danske DJ Lars Krebs Henrichsen på Twitch",
-        "DJ Krebs DK · meet Danish DJ Lars Krebs Henrichsen on Twitch",
-        "DJ Krebs DK · lerne den dänischen DJ Lars Krebs Henrichsen auf Twitch kennen"
+        "DJ TaZ DK · find den danske netradio-DJ på Twitch",
+        "DJ TaZ DK · find the Danish online radio DJ on Twitch",
+        "DJ TaZ DK · finde den dänischen Internetradio-DJ auf Twitch"
       ]
     },
     {
-      "id": "daily-2026-12-04-vj-hojris",
+      "id": "daily-2026-12-05-sigvaldason",
       "kind": "community",
-      "href": "https://www.twitch.tv/vj_hojris",
-      "until": "2026-12-05T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djsigvaldason",
+      "until": "2026-12-06T12:00:00+01:00",
       "text": [
-        "VJ Højris · opdag en dansksproget kanal i Twitchs DJ-kategori",
-        "VJ Højris · discover a Danish-language channel in Twitch’s DJs category",
-        "VJ Højris · entdecke einen dänischsprachigen Kanal in der Twitch-DJ-Kategorie"
+        "DJ Sigvaldason · dansk DJ og producer med islandske rødder",
+        "DJ Sigvaldason · Danish DJ and producer with Icelandic roots",
+        "DJ Sigvaldason · dänischer DJ und Produzent mit isländischen Wurzeln"
       ]
     }
   ],
