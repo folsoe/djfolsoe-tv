@@ -1,5 +1,5 @@
-/* Palette and typography shared by the homepage only. */
-html[data-djf-home] {
+/* Shared station palette, with homepage component rules below. */
+html:is([data-djf-home],[data-djf-public]) {
   --home-canvas:#140f20;
   --home-panel:#241735;
   --home-panel-end:#32204b;

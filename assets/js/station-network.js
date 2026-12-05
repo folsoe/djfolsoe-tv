@@ -48,7 +48,9 @@
     brand.href = '/';
     brand.classList.add('station-brand-link');
     const logo = document.createElement('img');
-    logo.src = '/assets/img/brand/station-logo.svg';
+    logo.src = document.documentElement.hasAttribute('data-djf-public')
+      ? '/assets/img/brand/station-logo-inverse.svg'
+      : '/assets/img/brand/station-logo.svg';
     logo.className = 'station-brand';
     logo.alt = 'DJ FOLSOE';
     logo.width = 204;

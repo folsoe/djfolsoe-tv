@@ -90,7 +90,7 @@
  const p=palettes[theme];for(const [key,val]of Object.entries({'--s26-accent':p.colors[0],'--s26-secondary':p.colors[1],'--s26-tertiary':p.colors[2],'--s26-show-bg':p.bg,'--s26-show-ink':p.ink})){if(b.style.getPropertyValue(key)!==val)b.style.setProperty(key,val);}
  const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=p.bg;
  }
- function mark(){const img=document.createElement('img');img.src='/assets/img/station/dj-folsoe-overlay-logo.png';img.alt='DJ FOLSOE';img.className='djfOverlayLogo';img.width=1492;img.height=514;img.decoding='async';img.setAttribute('translate','no');return img;}
+ function mark(){const img=document.createElement('img');const publicPage=document.documentElement.hasAttribute('data-djf-public');img.src=publicPage?'/assets/img/brand/station-logo-inverse.svg':'/assets/img/station/dj-folsoe-overlay-logo.png';img.alt='DJ FOLSOE';img.className='djfOverlayLogo';img.width=publicPage?407:1492;img.height=publicPage?96:514;img.decoding='async';img.setAttribute('translate','no');return img;}
  function brandSlots(){
  document.querySelectorAll('.broadcastBrandCopy strong,.djfMastBrand strong,.mast .brand strong').forEach(slot=>{if(slot.querySelector('.djfOverlayLogo'))return;slot.replaceChildren(mark());slot.setAttribute('translate','no');});
  const art=document.querySelector('.s26Ident');if(art&&!art.querySelector('.djfOverlayLogo')){art.replaceChildren(mark());}
