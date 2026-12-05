@@ -1,0 +1,27 @@
+html[data-djf-home] body main .christmas-chart{
+  margin-block:clamp(1.25rem,3vw,2.4rem);padding:clamp(1rem,3vw,2rem);
+  border:1px solid #aa776f;border-radius:var(--home-radius);
+  background:radial-gradient(ellipse at 86% 0,#824231,transparent 58%),linear-gradient(125deg,#2c1628,#482234);
+}
+html[data-djf-home] body main .christmas-chart h2{color:#fff7e8!important;margin:0 0 .85rem}
+.christmas-chart details{border:1px solid #e8ab85;border-radius:14px;overflow:hidden}
+html[data-djf-home] body main .christmas-chart summary{
+  display:flex;align-items:center;gap:.75rem;min-height:60px;padding:.55rem .9rem;
+  font-weight:850;cursor:pointer;list-style:none;color:#321b26!important;
+  background:repeating-linear-gradient(130deg,#fff1d2 0 25px,#ffe8c8 25px 48px);
+}
+.christmas-chart summary::-webkit-details-marker{display:none}
+.christmas-chart summary:focus-visible{outline-offset:-4px!important}
+.christmas-chart-gift{font-size:clamp(1.5rem,4vw,2.2rem)}
+.christmas-chart-arrow{margin-inline-start:auto;font-size:1.55rem}
+.christmas-chart details[open] .christmas-chart-arrow{transform:rotate(180deg)}
+.christmas-chart-content{background:#fff9f3;padding:clamp(.85rem,2.5vw,1.65rem)}
+html[data-djf-home] body main .christmas-chart-content :is(p,li,small){color:#514160!important}
+.christmas-chart-content p{margin:0 0 .65rem}
+.christmas-chart-content ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem 1.6rem;padding-inline-start:1.6rem}
+.christmas-chart-content li{padding:.35rem .15rem .45rem;border-bottom:1px solid #e5d5dd;min-width:0}
+.christmas-chart-content li strong{display:block;color:#2e1a34;overflow-wrap:anywhere}
+.christmas-chart-content li small{white-space:nowrap}
+.christmas-chart-sources{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-top:.85rem}
+.christmas-chart-sources a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:620px){.christmas-chart-content ol{grid-template-columns:1fr}}
