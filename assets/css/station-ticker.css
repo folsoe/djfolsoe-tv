@@ -24,3 +24,48 @@ html[data-djf-station] body>header.station-home-nav{min-height:0;gap:.5rem 1rem}
  .station-ticker-clock span{font-size:.58rem}
 }
 @media(prefers-reduced-motion:no-preference){#station-ticker{transition:background-color .19s,color .19s}}
+
+/* Keep the ticker columns fixed while the logo uses more of its own panel. */
+#station-ticker .station-ticker-logo {
+  --logo-reclaim: clamp(.15rem, 1vw, .85rem);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  grid-template-columns: minmax(0, 1fr);
+  background: radial-gradient(ellipse at 18% 55%, #543675, transparent 75%), #221832;
+}
+#station-ticker .station-ticker-logo img {
+  position: relative;
+  width: calc(100% + var(--logo-reclaim) + var(--logo-reclaim));
+  filter: drop-shadow(0 3px 6px #100719);
+}
+#station-ticker .station-ticker-logo::before,
+#station-ticker .station-ticker-logo::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+#station-ticker .station-ticker-logo::before {
+  inset: 0;
+  background: radial-gradient(ellipse at 60% 50%, #9d64df70, transparent 75%);
+  opacity: .35;
+}
+#station-ticker .station-ticker-logo::after {
+  inset: 0 auto 0 -65%;
+  width: 60%;
+  background: linear-gradient(108deg, transparent 20%, #e8ceff55 52%, #d7f87942 65%, transparent 85%);
+  opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #station-ticker .station-ticker-logo::before { animation: station-logo-glow 4.8s ease-in-out infinite; }
+  #station-ticker .station-ticker-logo::after { animation: station-logo-light 7s ease-in-out infinite; }
+}
+@keyframes station-logo-glow {
+  0%, 100% { opacity: .24; }
+  46% { opacity: .92; }
+}
+@keyframes station-logo-light {
+  0%, 42% { transform: translateX(0); opacity: 0; }
+  49% { opacity: .83; }
+  68%, 100% { transform: translateX(290%); opacity: 0; }
+}
