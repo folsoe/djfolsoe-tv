@@ -1,7 +1,42 @@
 {
   "schema": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "stories": [
+    {
+      "id": "armin-sacha-everlasting-ww-2026",
+      "kind": "release",
+      "date": "2026-12-05",
+      "title": [
+        "W&W giver Armin van Buuren og SACHAs Everlasting et nyt trance-mix",
+        "W&W put a trance spin on Armin van Buuren and SACHA’s Everlasting",
+        "W&W machen aus Everlasting von Armin van Buuren und SACHA einen Trance-Mix"
+      ],
+      "intro": [
+        "W&W’s Out-A-Space Remix af Everlasting udkom 4. december på Armada Music. Den lange version varer 5:36 og ligger på 140 BPM.",
+        "W&W’s Out-A-Space Remix of Everlasting came out on Armada Music on 4 December. The extended version runs 5:36 at 140 BPM.",
+        "Der Out-A-Space Remix von Everlasting erschien am 4. Dezember bei Armada Music. Die Extended-Version dauert 5:36 Minuten und läuft mit 140 BPM."
+      ],
+      "story": [
+        "Brug SACHAs vokal som pejlemærke, når du sammenligner originalen og remixet. Lyt til, hvor længe hvert mix holder spændingen, før kicket vender tilbage. Hvilken version ville du gemme til højdepunktet i Trance Tuesday?",
+        "Use SACHA’s vocal as a cue when comparing the original and the remix. Listen to how long each mix holds the tension before the kick returns. Which version would you save for the peak of Trance Tuesday?",
+        "Nimm SACHAs Gesang als Orientierung, wenn du Original und Remix vergleichst. Hör darauf, wie lange beide Fassungen die Spannung halten, bevor die Kick zurückkehrt. Welche Version würdest du dir für den Höhepunkt von Trance Tuesday aufheben?"
+      ],
+      "sources": [
+        {
+          "url": "https://arminvanbuuren.bandcamp.com/album/everlasting-w-w-out-a-space-remix",
+          "label": "Armin van Buuren · Bandcamp"
+        },
+        {
+          "url": "https://www.beatport.com/release/everlasting-ww-out-a-space-remix/7761665",
+          "label": "Beatport · Out-A-Space Remix"
+        }
+      ],
+      "image": {
+        "url": "https://f4.bcbits.com/img/a3829210011_5.jpg",
+        "credit": "https://arminvanbuuren.bandcamp.com/album/everlasting-w-w-out-a-space-remix",
+        "caption": "Everlasting (W&W Out-A-Space Remix) · Armada Music"
+      }
+    },
     {
       "id": "freejak-i-wanna-know-2026",
       "kind": "release",
@@ -179,41 +214,6 @@
         "url": "https://unvrs.b-cdn.net/images/2025_UNVRS_PAWSA_ARTIST-PAGE_2000x1440px-1747054551.png",
         "credit": "https://www.unvrs.com/artists/pawsa",
         "caption": "PAWSA · [UNVRS]"
-      }
-    },
-    {
-      "id": "armin-the-prophet-2026",
-      "kind": "release",
-      "date": "2026-11-29",
-      "title": [
-        "Armin van Buuren fører The Prophet tilbage på dansegulvet",
-        "Armin van Buuren brings The Prophet back to the dance floor",
-        "Armin van Buuren bringt The Prophet zurück auf die Tanzfläche"
-      ],
-      "intro": [
-        "Armin van Buurens nye udgave af CJ Bollands The Prophet udkom 27. november på Armada Music. Den genbesøger et ravenummer fra 1996.",
-        "Armin van Buuren’s rework of CJ Bolland’s The Prophet came out on Armada Music on 27 November. It revisits a rave track from 1996.",
-        "Armin van Buurens Neuinterpretation von CJ Bollands The Prophet erschien am 27. November bei Armada Music. Sie greift einen Rave-Track von 1996 auf."
-      ],
-      "story": [
-        "På Armins Bandcamp ligger to lange versioner, på 5:30 og 7:03. Spil dem efter hinanden og brug den talte stemme som pejlemærke. Hvor længe holder hvert mix igen med beatet omkring stemmen, og hvilken version ville du lægge sidst i et Trance Tuesday-sæt?",
-        "Armin’s Bandcamp lists two extended versions, running 5:30 and 7:03. Play them back to back and use the spoken voice as a cue. How long does each mix hold back the beat around the voice, and which one would you save for the end of a Trance Tuesday set?",
-        "Auf Armins Bandcamp stehen zwei Langfassungen mit 5:30 und 7:03 Minuten. Hör sie direkt hintereinander und orientiere dich an der Sprechstimme. Wie lange hält jeder Mix den Beat rund um die Stimme zurück, und welcher passt für dich ans Ende eines Trance-Tuesday-Sets?"
-      ],
-      "sources": [
-        {
-          "label": "Armin van Buuren · Bandcamp",
-          "url": "https://arminvanbuuren.bandcamp.com/album/the-prophet-2"
-        },
-        {
-          "label": "Laten.",
-          "url": "https://latenmusic.com/news/armin-van-buuren-cj-bolland-the-prophet-new-edm-music-releases/"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a1610655708_5.jpg",
-        "credit": "https://arminvanbuuren.bandcamp.com/album/the-prophet-2",
-        "caption": "Armin van Buuren · The Prophet"
       }
     }
   ]
