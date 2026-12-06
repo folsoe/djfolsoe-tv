@@ -1,0 +1,17 @@
+name: Set up DJFolsoe Discord
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/discord-setup.yml']
+permissions:
+  contents: read
+concurrency: discord-community-setup
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 discord/setup.py
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
