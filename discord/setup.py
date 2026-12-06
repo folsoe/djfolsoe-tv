@@ -104,27 +104,3 @@ if verified_rules["position"] != 0:
     raise SystemExit("Discord did not report #regler in position 0.")
 print(f"Verified #regler first in its section: {rules['id']}")
 
-# Private rooms are visible to admins and explicitly invited members only.
-bot = call("GET", "/users/@me")
-all_channels = call("GET", path)
-view = 1 << 10
-connect = 1 << 20
-manage_channels = 1 << 4
-mask = view | connect
-for name in ("DJ Snak", "Gaming talekanal", "Nørdekanalen"):
-    room = next((c for c in all_channels if c["type"] == 2 and
-                 c.get("parent_id") == voice_category["id"] and c["name"] == name), None)
-    if room is None:
-        room = call("POST", path, {
-            "name": name, "type": 2, "parent_id": voice_category["id"],
-            "permission_overwrites": [
-                {"id": GUILD, "type": 0, "allow": "0", "deny": str(mask)},
-                {"id": bot["id"], "type": 1, "allow": str(view | manage_channels), "deny": str(connect)},
-            ],
-        })
-    overwrites = room["permission_overwrites"]
-    if not any(o["id"] == GUILD and int(o["deny"]) & mask == mask for o in overwrites):
-        raise SystemExit(f"Default visibility not blocked for {name}.")
-    if any(o["type"] == 0 and int(o["allow"]) & mask for o in overwrites):
-        raise SystemExit(f"A role override exposes {name}.")
-    print(f"Verified private voice channel: {name} ({room['id']})")
