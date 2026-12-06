@@ -17,6 +17,30 @@
     {
       "login": "dj_elle",
       "name": "DJ Elle"
+    },
+    {
+      "login": "d1rtygrooves",
+      "name": "d1rtyGrooves"
+    },
+    {
+      "login": "djmortenharald",
+      "name": "DJ Morten Harald"
+    },
+    {
+      "login": "dj_onkelmike99",
+      "name": "DJ Onkel Mike"
+    },
+    {
+      "login": "djsaschadk",
+      "name": "DJ Sascha DK"
+    },
+    {
+      "login": "dj_pede",
+      "name": "DJ Pede"
+    },
+    {
+      "login": "djnikolaijensen",
+      "name": "DJ Nikolai Jensen"
     }
   ],
   "facebook": {
@@ -24,16 +48,6 @@
     "posts": []
   },
   "editorial": [
-    {
-      "id": "cosmo-twitch-kanaltrailer",
-      "kind": "video",
-      "href": "https://www.twitch.tv/videos/2347932724",
-      "text": [
-        "DJ Cosmo · Kanaltrailer på Twitch",
-        "DJ Cosmo · Twitch channel trailer",
-        "DJ Cosmo · Kanaltrailer auf Twitch"
-      ]
-    },
     {
       "id": "cosmo-jul-2026",
       "kind": "community",
@@ -143,7 +157,8 @@
     },
     {
       "title": "Weekend Pop-up",
-      "at": "2026-12-12T08:00:00+01:00"
+      "at": "2026-12-12T08:00:00+01:00",
+      "href": "https://www.twitch.tv/djfolsoe"
     },
     {
       "title": "Retro Hits",

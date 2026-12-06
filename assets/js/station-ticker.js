@@ -12,6 +12,8 @@
   const labels = {
     schedule: ['SENDEPLAN','SCHEDULE','SENDEPLAN'],
     live: ['LIVE PÅ TWITCH','LIVE ON TWITCH','LIVE AUF TWITCH'],
+    radar: ['TWITCH LIGE NU','TWITCH RIGHT NOW','TWITCH GERADE'],
+    advent: ['DAGENS AFSNIT','TODAY’S EPISODE','FOLGE DES TAGES'],
     newest: ['NYT PÅ SIDEN','NEW ON SITE','NEU AUF DER SITE'],
     playlists: ['SPOTIFY','SPOTIFY','SPOTIFY'],
     community: ['DANSKE DJS','DANISH DJS','DÄNISCHE DJS'],
@@ -50,27 +52,41 @@
     return response[type]();
   };
 
-  let config = {}, news = null, own = {}, community = [];
+  let config = {}, news = null, own = {};
   let activeId = '', breaking = null, breakTimer = 0, rotationTimer = 0;
-  let partnerBusy = false, lastPoll = 0, lastVideoPoll = 0;
+  let partnerBusy = false, lastPoll = 0;
   const seen = new Set();
   const partnerData = new Map();
-  const time = { live: 130000, stale: 300000, video: 900000, rotation: 7600, breaking: 18000 };
+  const time = { live: 120000, stale: 300000, editorial: 300000, rotation: 7600, breaking: 18000 };
+  const timeZone = 'Europe/Copenhagen';
+  const copenhagenDay = new Intl.DateTimeFormat('sv-SE', {timeZone,year:'numeric',month:'2-digit',day:'2-digit'});
   function feed() {
     const confirmed = (config.schedule || []).filter(row => Date.parse(row.at) > Date.now()).sort((a,b) => Date.parse(a.at) - Date.parse(b.at))[0];
     const dateFormat = new Intl.DateTimeFormat(local(['da-DK','en-GB','de-DE']), {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Copenhagen'});
     const nextShow = confirmed ? confirmed.title + ' · ' + dateFormat.format(new Date(confirmed.at)) :
       window.DJF_BRIDGE?.next(lang()) || local(['Tirsdag 18.30 · torsdag 19.00 · søndag 08.00','Tuesday 18:30 · Thursday 19:00 · Sunday 08:00','Dienstag 18:30 · Donnerstag 19:00 · Sonntag 08:00']);
-    const sequence = [];
+    const community = communityFeed();
+    const sequence = [...community.live];
     if (own.live && Date.now() - own.received < 120000) sequence.push({id:'own-live',kind:'live',href:twitchUrl('djfolsoe'),text:own.title ? 'DJ FOLSOE · '+own.title : 'DJ FOLSOE'});
     const fresh = Date.now() - own.received < 120000;
     const number = new Intl.NumberFormat(local(['da-DK','en-GB','de-DE']));
     if (fresh && own.live && Number.isInteger(own.viewers) && own.viewers >= 0) sequence.push({id:'viewers',kind:'channel',href:twitchUrl('djfolsoe'),text:number.format(own.viewers)+' '+local(['seere lige nu','watching now','schauen gerade zu'])});
     if (fresh && Number.isInteger(own.followers) && own.followers >= 0) sequence.push({id:'followers',kind:'channel',href:twitchUrl('djfolsoe'),text:number.format(own.followers)+' '+local(['følgere på Twitch','Twitch followers','Twitch-Follower'])});
-    if (nextShow) sequence.push({id:'schedule',kind:'schedule',href:'https://www.twitch.tv/djfolsoe/schedule',text:nextShow});
+    if (nextShow) {
+      const remaining = confirmed ? Math.ceil((Date.parse(confirmed.at) - Date.now()) / 60000) : 0;
+      const eta = remaining > 0 && remaining <= 60 ? ' · ' + local([
+        'om ' + remaining + ' min', 'in ' + remaining + ' min', 'in ' + remaining + ' Min.'
+      ]) : '';
+      sequence.push({id:'schedule',kind:'schedule',href:'https://www.twitch.tv/djfolsoe/schedule',text:nextShow + eta});
+      if (confirmed?.href) sequence[sequence.length - 1].href = confirmed.href;
+    }
+    if (community.status) sequence.push(community.status);
+    const today = copenhagenDay.format(new Date());
+    const episode = window.DJF_JUL_EPISODES?.calendar?.[today];
+    if (copy(episode?.title)) sequence.push({id:'jul-'+today,kind:'advent',href:'/jul/?lang='+languages[lang()]+'&episode='+today+'#episode-heading',text:local(episode.title)});
     sequence.push({id:'playlists',kind:'playlists',href:'#show-playlists',text:local(listText)});
     sequence.push({id:'news',kind:'newest',href:'#musiknyheder',text:news && copy(news.title) ? local(news.title) : local(siteText)});
-    for (const row of community) sequence.push(row);
+    sequence.push(...community.channels);
     for (const row of (config.editorial || []).filter(timed)) {
       if (!sequence.some(entry => entry.href === row.href)) sequence.push({...row,text:local(row.text)});
     }
@@ -130,50 +146,86 @@
       if (!root.contains(document.activeElement)) render(true);
     }, time.rotation);
   }
-  function updateCommunity() {
+  const trackable = () => (config.partners || []).filter(row =>
+    /^[a-z0-9_]{3,25}$/.test(row.login) && typeof row.name === 'string').slice(0, 12);
+  function communityFeed() {
     const now = Date.now();
-    community = [];
-    for (const [login, state] of partnerData) {
-      if (state.live && now - state.checked < time.stale) community.push({id:'live-'+login,kind:'live',href:twitchUrl(login),text:state.name});
-      if (state.video && now - state.videoAt < 2 * time.video) community.push({id:'vod-'+login,kind:'video',href:state.video.href,text:state.name + ' · ' + state.video.title});
-      else if (!(state.live && now - state.checked < time.stale)) community.push({id:'channel-'+login,kind:'community',href:twitchUrl(login),text:state.name + ' · Twitch'});
+    const candidates = trackable();
+    const live = [];
+    const channels = [];
+    let checked = 0;
+    for (const channel of candidates) {
+      const state = partnerData.get(channel.login);
+      const href = twitchUrl(channel.login);
+      if (state && now - state.checked < time.stale) {
+        checked++;
+        if (state.live) {
+          const viewers = Number.isSafeInteger(state.viewers) && state.viewers > 0 ?
+            ' · ' + new Intl.NumberFormat(local(['da-DK','en-GB','de-DE'])).format(state.viewers) +
+            local([' seere',' watching',' schauen zu']) : '';
+          const title = state.title ? Array.from(state.title).slice(0, 73).join('') : '';
+          live.push({id:'live-'+channel.login,kind:'live',href,text:channel.name + (title ? ' · ' + title : '') + viewers});
+          continue;
+        }
+      }
+      channels.push({id:'channel-'+channel.login,kind:'community',href:href+'/schedule',
+        text:channel.name + ' · ' + local(['se kanalens sendeplan','see channel schedule','zum Sendeplan des Kanals'])});
     }
+    if (!candidates.length) return {live,channels};
+    const totals = checked ? local([
+      live.length + ' live · ' + checked + ' af ' + candidates.length + ' DJ-kanaler kontrolleret',
+      live.length + ' live · ' + checked + ' of ' + candidates.length + ' DJ channels checked',
+      live.length + ' live · ' + checked + ' von ' + candidates.length + ' DJ-Kanälen geprüft'
+    ]) : local(['Live-status er midlertidigt utilgængelig','Live status is temporarily unavailable','Live-Status vorübergehend nicht verfügbar']);
+    const offset = Math.floor(now / time.live) * 2;
+    const featured = Array.from({length:Math.min(channels.length,2)}, (_, index) =>
+      channels[(offset + index) % channels.length]);
+    return {live,channels:featured,status:{id:'dj-radar',kind:'radar',href:'https://www.twitch.tv/directory/category/djs',text:totals}};
   }
   async function refreshCommunity() {
     const now = Date.now();
     if (partnerBusy || document.hidden || now - lastPoll < time.live) return;
+    const channels = trackable();
+    if (!channels.length) return;
     partnerBusy = true;
     lastPoll = now;
-    const newVideo = now - lastVideoPoll >= time.video;
-    if (newVideo) lastVideoPoll = now;
+    const base = 'https://decapi.me/twitch/';
+    const previouslyLive = new Set(communityFeed().live.map(row => row.id));
+    const renderIfIdle = () => {
+      if (root.contains(document.activeElement)) return;
+      const firstNewLive = communityFeed().live.find(row => !previouslyLive.has(row.id));
+      if (firstNewLive && !breaking) activeId = firstNewLive.id;
+      render();
+    };
     try {
-      const channels = (config.partners || []).filter(row => /^[a-z0-9_]{3,25}$/.test(row.login) && typeof row.name === 'string').slice(0, 8);
-      await Promise.all(channels.map(async p => {
-        const state = partnerData.get(p.login) || {name:p.name};
-        partnerData.set(p.login,state);
-        const base = 'https://decapi.me/twitch/';
-        const responses = await Promise.allSettled([
-          read(base+'uptime/'+p.login+'?offline_msg=offline', 'text'),
-          ...(newVideo ? [read(base+'videos/'+p.login+'?limit=1&broadcast_type=all&video_format='+encodeURIComponent('${url}\t${title}'), 'text')] : [])
-        ]);
-        const v = responses[0].value?.trim();
-        if (v === 'offline' || /^(?:\d+\s+(?:days?|hours?|minutes?|seconds?)(?:[, ]+| and |$))+$/i.test(v || '')) {
-          state.live = v !== 'offline';
-          state.checked = Date.now();
+      await Promise.allSettled(channels.map(async channel => {
+        const login = channel.login;
+        const uptime = (await read(base+'uptime/'+login+'?offline_msg=offline', 'text')).trim();
+        if (uptime === 'offline') {
+          partnerData.set(login,{live:false,checked:Date.now()});
+          return;
         }
-        const raw = responses[1]?.value?.trim();
-        if (raw) {
-          const parts = raw.match(/^(https:\/\/(?:www\.)?twitch\.tv\/videos\/\d+)\s+([^\r\n]+)$/);
-          if (parts) {
-            state.video = {href:parts[1],title:parts[2]};
-            state.videoAt = Date.now();
-          }
+        if (!/^(?:\d+\s+(?:days?|hours?|minutes?|seconds?)(?:[, ]+| and |$))+$/i.test(uptime)) return;
+        const previous = partnerData.get(login);
+        const state = {live:true,checked:Date.now()};
+        partnerData.set(login,state);
+        const [title,viewers] = await Promise.allSettled([
+          read(base+'title/'+login,'text'),
+          read(base+'viewercount/'+login,'text')
+        ]);
+        if (title.status === 'fulfilled') {
+          const value = title.value.trim();
+          if (value && !/^(?:error|offline|no (?:user|channel)|invalid)/i.test(value)) state.title = value;
+        }
+        if (viewers.status === 'fulfilled' && /^\d+$/.test(viewers.value.trim())) state.viewers = Number(viewers.value.trim());
+        if (previous?.live === false && now - previous.checked < time.stale) {
+          announce({id:'dj-live-'+login+'-'+Math.round(now / 3600000),href:twitchUrl(login),
+            text:channel.name + ' · ' + (state.title || local(['gik lige live','just went live','ist gerade live gegangen']))});
         }
       }));
     } finally {
       partnerBusy = false;
-      updateCommunity();
-      if (!root.contains(document.activeElement)) render();
+      renderIfIdle();
     }
   }
   window.addEventListener('djf:twitch-status', event => {
@@ -190,7 +242,7 @@
   });
   window.addEventListener('djf:bridge', () => render());
   window.addEventListener('djf:languagechange', () => { render(); renderClock(); });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderClock(); updateCommunity(); render(); refreshCommunity(); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderClock(); render(); refreshCommunity(); } });
 
   const seasonalDate = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/Copenhagen', month: 'numeric', day: 'numeric'
@@ -218,15 +270,23 @@
   setInterval(() => { if (!document.hidden) renderClock(); }, 15000);
   render();
   restart();
-  read('/assets/data/station-ticker.json').then(data => {
-    if (data.schema !== 1) return;
-    config = data;
-    render();
+  function refreshEditorial() {
+    read('/assets/data/station-ticker.json').then(data => {
+      if (data.schema !== 1) return;
+      config = data;
+      if (!root.contains(document.activeElement)) render();
+      refreshCommunity();
+    }).catch(() => {});
+    read('/assets/data/music-desk.json').then(data => {
+      news = data.stories?.find(story => copy(story.title));
+      if (!root.contains(document.activeElement)) render();
+    }).catch(() => {});
+  }
+  refreshEditorial();
+  setInterval(() => { if (!document.hidden) refreshEditorial(); }, time.editorial);
+  setInterval(() => {
+    if (document.hidden) return;
+    if (!root.contains(document.activeElement)) render();
     refreshCommunity();
-  }).catch(() => {});
-  read('/assets/data/music-desk.json').then(data => {
-    news = data.stories?.find(story => copy(story.title));
-    render();
-  }).catch(() => {});
-  setInterval(() => { updateCommunity(); refreshCommunity(); }, time.live);
+  }, time.live);
 })();
