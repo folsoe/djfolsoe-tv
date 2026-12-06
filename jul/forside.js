@@ -208,6 +208,7 @@
   discordTitle.id = 'station-discord-title';
   const discordIntro = node('p');
   const discordDetails = node('p');
+  const discordBenefits = node('p','discord-promo-benefits');
   const discordActions = node('div','discord-promo-actions');
   const discordJoin = node('a');
   discordJoin.href = '/discord/';
@@ -218,7 +219,7 @@
   discordActions.append(discordJoin,discordCommunity,discordTwitch);
   const discordLabel = node('p','discord-promo-label');
   discordLabel.textContent = 'DJ FOLSOE / DISCORD';
-  discordCopy.append(discordLabel,discordTitle,discordIntro,discordDetails,discordActions);
+  discordCopy.append(discordLabel,discordTitle,discordIntro,discordDetails,discordBenefits,discordActions);
   discord.append(discordPoster,discordCopy);
   controls.append(ownTab,cosmoTab,discordTab,pause);
   const viewport = node('div','station-christmas-viewport');
@@ -276,6 +277,7 @@
     discordTitle.textContent = ['Del dit øjeblik','Share your moment','Teile deinen Moment'][index];
     discordIntro.textContent = ["Del et øjeblik fra dit liv på DJ FOLSOEs Discord. Et billede eller en kort video er nok. Det kan være en stor begivenhed eller et lille hverdagsøjeblik, du gerne vil dele.","Share a moment from your life on DJ FOLSOE’s Discord. A photo or a short video is all you need. It could be a big occasion or a little moment from everyday life you’d like to share.","Teile einen Moment aus deinem Leben auf dem Discord-Server von DJ FOLSOE. Ein Foto oder ein kurzes Video reicht. Das kann ein großes Ereignis sein oder ein kleiner Alltagsmoment, den du mit uns teilen möchtest."][index];
     discordDetails.textContent = ["Læg det i #seer-billeder, og fortæl gerne lidt om, hvorfor øjeblikket betyder noget for dig. Så har vi et minde, vi kan vende tilbage til på Discord. Hvis du siger ja, viser jeg det måske også, næste gang jeg går live på Twitch.","Post it in #seer-billeder and, if you like, tell us why it matters to you. It’ll become a memory we can look back on together on Discord. If you’re happy for me to share it, I might show it the next time I go live on Twitch.","Poste deinen Beitrag in #seer-billeder und erzähl uns gern, warum dir dieser Moment etwas bedeutet. So entsteht eine Erinnerung, auf die wir auf Discord gemeinsam zurückblicken können. Wenn du einverstanden bist, zeige ich deinen Beitrag vielleicht auch bei meinem nächsten Livestream auf Twitch."][index];
+    discordBenefits.textContent = ['Du kan også hoppe ind i en åben talekanal til gaming eller small talk, foreslå en sang i #musikønsker og se, hvornår vi sender næste gang, i #showkalender. Efter showet fortsætter snakken i #efter-showet.','You can also join an open voice channel for gaming or a casual chat, request a track in #musikønsker, and find out when we’re next live in #showkalender. After the stream, the conversation continues in #efter-showet.','Du kannst auch in einem offenen Sprachkanal über Gaming quatschen, dir in #musikønsker einen Song wünschen und in #showkalender nachsehen, wann wir wieder live sind. Nach dem Stream geht das Gespräch in #efter-showet weiter.'][index];
     discordJoin.textContent = ['Del dit øjeblik på Discord ↗','Share your moment on Discord ↗','Teile deinen Moment auf Discord ↗'][index];
     discordCommunity.textContent = ['Se fællesskabet','Explore the community','Community entdecken'][index];
     discordTwitch.textContent = ['Se med på Twitch ↗','Watch on Twitch ↗','Auf Twitch zuschauen ↗'][index];
