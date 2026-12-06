@@ -111,7 +111,7 @@ view = 1 << 10
 connect = 1 << 20
 manage_channels = 1 << 4
 mask = view | connect
-for name in ("Musik Snak", "DJ Snak", "Gaming talekanal", "Nørdekanalen"):
+for name in ("DJ Snak", "Gaming talekanal", "Nørdekanalen"):
     room = next((c for c in all_channels if c["type"] == 2 and
                  c.get("parent_id") == voice_category["id"] and c["name"] == name), None)
     if room is None:
@@ -122,7 +122,6 @@ for name in ("Musik Snak", "DJ Snak", "Gaming talekanal", "Nørdekanalen"):
                 {"id": bot["id"], "type": 1, "allow": str(view | manage_channels), "deny": str(connect)},
             ],
         })
-    room = call("GET", f"/channels/{room['id']}")
     overwrites = room["permission_overwrites"]
     if not any(o["id"] == GUILD and int(o["deny"]) & mask == mask for o in overwrites):
         raise SystemExit(f"Default visibility not blocked for {name}.")
