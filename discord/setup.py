@@ -83,3 +83,23 @@ if rules_channel is None:
     print(f"Posted rules in channel {rules_channel['id']}, message {message['id']}")
 else:
     print("Existing #regler preserved; check its current notice before replacing it.")
+
+# Put the rules first without changing the order of the other channels.
+current = call("GET", path)
+rules = next(c for c in current if c["type"] == 0 and c["name"] == "regler")
+parent_id = rules.get("parent_id")
+def ordered(items, first_id):
+    return sorted(items, key=lambda c: (c["id"] != first_id, c["position"], int(c["id"])))
+
+updates = []
+if parent_id:
+    categories = ordered([c for c in current if c["type"] == 4], parent_id)
+    updates.extend({"id": c["id"], "position": i} for i, c in enumerate(categories))
+siblings = ordered([c for c in current if c.get("parent_id") == parent_id and c["type"] in (0, 5, 15, 16)], rules["id"])
+updates.extend({"id": c["id"], "position": i} for i, c in enumerate(siblings))
+call("PATCH", path, updates)
+verified_channels = call("GET", path)
+verified_rules = next(c for c in verified_channels if c["id"] == rules["id"])
+if verified_rules["position"] != 0:
+    raise SystemExit("Discord did not report #regler in position 0.")
+print(f"Verified #regler first in its section: {rules['id']}")
