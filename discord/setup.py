@@ -127,3 +127,12 @@ for language, translation in [["en","## 🎧 Welcome to DJ FOLSOE’s Discord\nT
         print(f"Published rules {language}: {sent['id']} in {verified_rules['id']}")
     else:
         print(f"Rules {language} already present in {verified_rules['id']}")
+
+# Keep the existing audience photo channel and update only its topic.
+photo_channel = next(c for c in call("GET", path) if c["type"] == 0 and c["name"] == "seer-billeder")
+photo_topic = "📸 DA · Del stort og småt fra dit liv lige nu. Et billede eller en kort video og gerne en linje om øjeblikket. Vi spørger dig, før vi viser dit bidrag på stream.\n📸 EN · Share what’s happening in your life right now, big or small. Post a photo or short video and, if you like, tell us a little about it. We’ll ask before showing it on stream.\n📸 DE · Teile, was du gerade erlebst – ob groß oder klein. Poste ein Foto oder kurzes Video und erzähl gern etwas dazu. Bevor wir deinen Beitrag im Stream zeigen, fragen wir dich."
+if photo_channel.get("topic") != photo_topic:
+    photo_channel = call("PATCH", f"/channels/{photo_channel['id']}", {"topic": photo_topic})
+if photo_channel.get("topic") != photo_topic:
+    raise SystemExit("Discord did not confirm the trilingual photo channel topic.")
+print(f"Verified trilingual seer-billeder topic: {photo_channel['id']}")
