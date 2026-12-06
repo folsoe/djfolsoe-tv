@@ -215,11 +215,8 @@
   discordCommunity.href = '/community/studio/';
   const discordTwitch = node('a');
   discordTwitch.href = 'https://www.twitch.tv/djfolsoe';
-  const discordCredit = node('a','station-discord-credit');
-  discordCredit.href = 'https://www.pexels.com/photo/a-vinyl-record-on-a-turntable-4371576/';
-  discordCredit.textContent = 'Brett Jordan / Pexels';
   discordActions.append(discordJoin,discordCommunity,discordTwitch);
-  discordCopy.append(discordTitle,discordIntro,discordDetails,discordActions,discordCredit);
+  discordCopy.append(discordTitle,discordIntro,discordDetails,discordActions);
   discord.append(discordPoster,discordCopy);
   controls.append(ownTab,cosmoTab,discordTab,pause);
   const viewport = node('div','station-christmas-viewport');
