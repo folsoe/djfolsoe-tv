@@ -14,7 +14,7 @@ def call(method, path, payload=None):
                "User-Agent": "DJFolsoeCommunitySetup/1.0"}
     request = urllib.request.Request(API + path, data=data, headers=headers, method=method)
     with urllib.request.urlopen(request, timeout=20) as response:
-        return json.load(response)
+        return None if response.status == 204 else json.load(response)
 
 guild = call("GET", f"/guilds/{GUILD}")
 if guild["id"] != GUILD:
