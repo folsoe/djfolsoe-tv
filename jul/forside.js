@@ -194,7 +194,7 @@
   discordTab.setAttribute('aria-controls',discord.id);
   discord.setAttribute('aria-labelledby','station-discord-title');
   const discordImage = node('img');
-  discordImage.src = 'https://images.pexels.com/photos/4371576/pexels-photo-4371576.jpeg?w=1000';
+  discordImage.src = '/assets/img/discord-record-promo.jpg';
   discordImage.alt = '';
   discordImage.width = 1000;
   discordImage.height = 560;
