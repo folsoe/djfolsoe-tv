@@ -1,0 +1,49 @@
+{
+  "week": "2026-W50",
+  "posts": [
+    {
+      "k": "trance",
+      "date": "2026-12-08T17:30:00",
+      "title": "Fra ro til gåsehud.",
+      "text": "Du kender øjeblikket: melodien vokser, og resten af rummet forsvinder. ✨\n\nTrance Tuesday i aften 18.30–21.30. Tre timer med progressive rejser, melodiske pauser og uplifting energi.\n\nKom med på twitch.tv/djfolsoe kl. 18.30.\n\n#TranceTuesday #Trance #DJFolsoe",
+      "photographer": "Boris Hamer",
+      "source": "https://www.pexels.com/photo/close-up-of-dj-mixer-13599831/",
+      "license": "https://www.pexels.com/license/"
+    },
+    {
+      "k": "community",
+      "date": "2026-12-09T18:00:00",
+      "title": "Din lyd. Dit selskab.",
+      "text": "Skal aftenen løfte dig, sende dig på dansegulvet eller tage dig tilbage? 🎧\n\nTrance Tuesday, Classic Dance #90 #00 og Retro Hits har hver deres stemning. På hjemmesiden finder du shows, Spotify-playlister og musikfortællinger mellem udsendelserne.\n\nFind din lyd på folsoetv.dk.\n\n#DJFolsoe #Musikfællesskab",
+      "photographer": "Sound On",
+      "source": "https://www.pexels.com/photo/white-headphones-3394652/",
+      "license": "https://www.pexels.com/license/"
+    },
+    {
+      "k": "classic",
+      "date": "2026-12-10T18:00:00",
+      "title": "Tre timer. Klubben er åben.",
+      "text": "En ekstra time til dansegulvet. 🔊\n\nClassic Dance #90 #00 kører nu torsdag 19.00–22.00: 90’er-rødder, 00’er-klubenergi, Clubland og lange mix. Find følelsen fra dengang, natten altid kunne klare ét nummer mere.\n\nKom ind på twitch.tv/djfolsoe fra kl. 19.\n\n#ClassicDance #Clubland #HandsUp",
+      "photographer": "Atlantic Ambience",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-a-disco-ball-10611756/",
+      "license": "https://www.pexels.com/license/"
+    },
+    {
+      "k": "retro",
+      "date": "2026-12-13T07:00:00",
+      "title": "Omkvæd med minder.",
+      "text": "Det første omkvæd — og pludselig er du tilbage. ☕🎄\n\nRetro Hits søndag 08.00–12.00: danske og internationale favoritter fra sen-70’erne, 80’erne og de tidlige 90’ere, med julestemning undervejs. Fire timer med musikminder og godt selskab.\n\nLyt med på twitch.tv/djfolsoe kl. 08.\n\n#RetroHits #80erMusik #DJFolsoe",
+      "photographer": "Brett Jordan",
+      "source": "https://www.pexels.com/photo/a-vinyl-record-on-a-turntable-4371576/",
+      "license": "https://www.pexels.com/license/"
+    }
+  ],
+  "budget": {
+    "published": 4,
+    "planned": 4,
+    "limit": 20
+  },
+  "music": "No verified selected audio",
+  "analytics": "No rows returned for December 1-6; no performance inference",
+  "iteration": "New first-image hooks; photo format retained"
+}
