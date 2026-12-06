@@ -76,47 +76,47 @@
       ]
     },
     {
-      "id": "daily-2026-12-05-retro",
+      "id": "daily-2026-12-06-d1rtygrooves",
       "kind": "community",
-      "href": "https://folsoetv.dk/shows/retro-hits/",
-      "until": "2026-12-06T08:00:00+01:00",
+      "href": "https://www.twitch.tv/d1rtygrooves",
+      "until": "2026-12-07T12:00:00+01:00",
       "text": [
-        "Søndag 6. december kl. 08.00 · DJ FOLSOE bladrer i hitlisterne på Retro Hits",
-        "Sunday 6 December at 08:00 Danish time · DJ FOLSOE revisits the charts on Retro Hits",
-        "Sonntag, 6. Dezember, 08:00 Uhr dänischer Zeit · DJ FOLSOE blickt bei Retro Hits in die Charts"
+        "d1rtyGrooves · hard dance, hands up og eurodance på både cd og vinyl",
+        "d1rtyGrooves · hard dance, hands up and eurodance on CD and vinyl",
+        "d1rtyGrooves · Hard Dance, Hands Up und Eurodance auf CD und Vinyl"
       ]
     },
     {
-      "id": "daily-2026-12-05-pete",
+      "id": "daily-2026-12-06-djmortenharald",
       "kind": "community",
-      "href": "https://www.twitch.tv/petefoxdk",
-      "until": "2026-12-06T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djmortenharald",
+      "until": "2026-12-07T12:00:00+01:00",
       "text": [
-        "Pete Fox · EDM-klassikere og nyere hits hos DJ’en fra Aalborg",
-        "Pete Fox · EDM classics and newer hits from the Aalborg DJ",
-        "Pete Fox · EDM-Klassiker und neuere Hits vom DJ aus Aalborg"
+        "DJ Morten Harald · til dig, der er til oldschool trance og hard dance",
+        "DJ Morten Harald · for fans of old-school trance and hard dance",
+        "DJ Morten Harald · für Fans von Oldschool-Trance und Hard Dance"
       ]
     },
     {
-      "id": "daily-2026-12-05-taz",
+      "id": "daily-2026-12-06-dj-onkelmike99",
       "kind": "community",
-      "href": "https://www.twitch.tv/djtazdk",
-      "until": "2026-12-06T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_onkelmike99",
+      "until": "2026-12-07T12:00:00+01:00",
       "text": [
-        "DJ TaZ DK · find den danske netradio-DJ på Twitch",
-        "DJ TaZ DK · find the Danish online radio DJ on Twitch",
-        "DJ TaZ DK · finde den dänischen Internetradio-DJ auf Twitch"
+        "DJ Onkel Mike · find en dansk DJ-kanal med plads til musikønsker",
+        "DJ Onkel Mike · discover a Danish DJ channel that welcomes song requests",
+        "DJ Onkel Mike · entdecke einen dänischen DJ-Kanal mit Musikwünschen"
       ]
     },
     {
-      "id": "daily-2026-12-05-sigvaldason",
-      "kind": "community",
-      "href": "https://www.twitch.tv/djsigvaldason",
-      "until": "2026-12-06T12:00:00+01:00",
+      "id": "daily-2026-12-06-djcosmodk-videos",
+      "kind": "video",
+      "href": "https://www.twitch.tv/djcosmodk/videos",
+      "until": "2026-12-07T12:00:00+01:00",
       "text": [
-        "DJ Sigvaldason · dansk DJ og producer med islandske rødder",
-        "DJ Sigvaldason · Danish DJ and producer with Icelandic roots",
-        "DJ Sigvaldason · dänischer DJ und Produzent mit isländischen Wurzeln"
+        "Fra arkivet · gå på opdagelse i DJ Cosmos Twitch-videoer",
+        "From the archive · browse DJ Cosmo’s Twitch videos",
+        "Aus dem Archiv · stöbere in DJ Cosmos Twitch-Videos"
       ]
     }
   ],
