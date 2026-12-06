@@ -4,7 +4,7 @@
   "shows": {
     "retro": {
       "name": "Retro Hits",
-      "id": "1gNgdOTfke0M7Z0QQWllLe",
+      "id": "6AJdhvoru8DaiXwdkrzotr",
       "path": "/shows/retro-hits/",
       "schedule": {
         "day": "SU",
@@ -18,7 +18,7 @@
     },
     "trance": {
       "name": "Trance Tuesday",
-      "id": "1ffjG4RGKK2Qqz8X447VGX",
+      "id": "7wrQx1vftuqG5RnC70RLUh",
       "path": "/shows/trance-tuesday/",
       "schedule": {
         "day": "TU",
@@ -32,36 +32,36 @@
     },
     "eurodance": {
       "name": "Classic Dance #90 #00",
-      "id": "3I6dyZsq5YpPeTZymerHFG",
+      "id": "0WGjuLJam91qz93Tpt7Ts3",
       "path": "/shows/eurodance/",
       "schedule": {
         "day": "TH",
         "start": "19:00",
-        "end": "21:00",
+        "end": "22:00",
         "timezone": "Europe/Copenhagen",
-        "durationMinutes": 120,
+        "durationMinutes": 180,
         "confirmedBy": "user",
-        "confirmedAt": "2026-11-01"
+        "confirmedAt": "2026-12-06"
       }
     }
   },
-  "week": "2026-W49",
+  "week": "2026-W50",
   "profile": {
     "url": "https://open.spotify.com/user/31zkska3hvge6bxpu6mon3kova7m",
     "archive": {
-      "week": "2026-W48",
+      "week": "2026-W49",
       "shows": {
         "retro": {
           "name": "Retro Hits",
-          "id": "5oznky7tUFQLClJtUlE2h4"
+          "id": "1gNgdOTfke0M7Z0QQWllLe"
         },
         "trance": {
           "name": "Trance Tuesday",
-          "id": "0eURg5urlKxaQKWwL1Kakg"
+          "id": "1ffjG4RGKK2Qqz8X447VGX"
         },
         "eurodance": {
           "name": "Classic Dance #90 #00",
-          "id": "3A26cKn8SHrYF7dDuOymKx"
+          "id": "3I6dyZsq5YpPeTZymerHFG"
         }
       }
     },

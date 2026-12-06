@@ -9,7 +9,7 @@
     heading: ['Ugens spilleliste', 'This week’s running order', 'Spielreihenfolge der Woche'],
     week: ['Uge', 'Week', 'Woche'],
     year: ['År for nummerets første udgivelse', 'Year the track was first released', 'Jahr der Erstveröffentlichung des Titels'],
-    intro: ['I samme rækkefølge som på Spotify. Se årgang og historien bag hvert nummer.', 'In Spotify order, with the year and a story for every track.', 'In Spotify-Reihenfolge, mit Jahr und einer Geschichte zu jedem Track.'],
+    intro: ['I samme rækkefølge som på Spotify, med historier og årstal ved udvalgte numre.', 'In Spotify order, with stories and years for selected tracks.', 'In Spotify-Reihenfolge, mit Geschichten und Jahreszahlen zu ausgewählten Titeln.'],
     source: ['Kilde ↗', 'Source ↗', 'Quelle ↗'],
   };
   const section = document.createElement('section');
@@ -44,10 +44,10 @@
       item.id = 'nummer-' + track.id;
       const identity = node('div', '', 'djf-track-identity');
       identity.append(node('h3', track.title), node('p', track.artist));
-      const year = node('span', String(track.year), 'djf-track-year');
-      year.setAttribute('aria-label', text.year[lang] + ' ' + track.year);
+      const year = node('span', Number.isInteger(track.year) ? String(track.year) : '', 'djf-track-year');
+      if (track.year) year.setAttribute('aria-label', text.year[lang] + ' ' + track.year);
       const story = node('div', '', 'djf-track-story');
-      story.append(node('p', track.story[lang]));
+      if (track.story) story.append(node('p', track.story[lang]));
       const source = track.sources?.find(url => typeof url === 'string' && url.startsWith('https://'));
       if (source) {
         const link = node('a', text.source[lang]);
@@ -77,8 +77,8 @@
         !/^[A-Za-z0-9]{22}$/.test(spotify.shows?.[show]?.id || '') || notes.playlistIds?.[show] !== spotify.shows?.[show]?.id || !Array.isArray(tracks) || !tracks.length ||
         !tracks.every((track, index) => track.id === show + '-' + (index + 1) &&
           typeof track.title === 'string' && typeof track.artist === 'string' &&
-          Number.isInteger(track.year) && track.year >= 1900 && track.year <= Number(notes.week.slice(0,4)) &&
-          Array.isArray(track.story) && track.story.length === languages.length && track.story.every(value => typeof value === 'string' && value.trim()))) return;
+          (track.year == null || (Number.isInteger(track.year) && track.year >= 1900 && track.year <= Number(notes.week.slice(0,4)))) &&
+          (track.story == null || (Array.isArray(track.story) && track.story.length === languages.length && track.story.every(value => typeof value === 'string' && value.trim()))))) return;
     const now = Date.now();
     const expires = Date.parse(notes.expiresAt);
     if (!(Date.parse(notes.publishedAt) <= now && now < expires && expires - now < 15 * 86400000)) return;

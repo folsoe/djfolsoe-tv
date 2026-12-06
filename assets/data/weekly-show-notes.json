@@ -1,3051 +1,1114 @@
 {
   "schema": 1,
-  "week": "2026-W49",
+  "week": "2026-W50",
   "status": "published",
-  "publishedAt": "2026-11-29T18:00:00Z",
-  "expiresAt": "2026-12-06T18:00:00Z",
+  "publishedAt": "2026-12-06T00:00:00+01:00",
+  "expiresAt": "2026-12-13T19:00:00+01:00",
   "shows": {
     "trance": [
       {
-        "id": "2026-W49-trance-3",
-        "artist": "Sasha",
-        "title": "Belfunk",
+        "id": "2026-W50-trance-24",
+        "artist": "Rank 1",
+        "title": "Airwave",
         "headline": [
-          "På samme EP som Xpander",
-          "On the same EP as Xpander",
-          "Auf derselben EP wie Xpander"
+          "Rank 1 skrev Airwave",
+          "Rank 1 wrote Airwave",
+          "Rank 1 schrieben Airwave"
         ],
         "text": [
-          "Belfunk ligger på The Xpander E.P. og varer 11:08 i ugens udgave.",
-          "Belfunk appears on The Xpander E.P. and runs 11:08 in this week’s version.",
-          "Belfunk steht auf der Xpander E.P. und läuft diese Woche 11:08."
+          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
+          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
+          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
         ],
         "longText": [
-          "Belfunk deler EP med Xpander og de to numre Rabbitweed og Baja. På vinyludgaven står Belfunk på side A sammen med titelnummeret.",
-          "Belfunk shares its EP with Xpander, Rabbitweed and Baja. It sits alongside the title track on side A of the vinyl edition.",
-          "Belfunk teilt sich die EP mit Xpander, Rabbitweed und Baja. Auf Vinyl steht es neben dem Titelstück auf Seite A."
+          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
+          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
+          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
         ],
         "questionText": [
-          "Hvornår opdager du første gang, at nummeret har skiftet retning?",
-          "When do you first notice the track changing direction?",
-          "Wann merkst du zum ersten Mal, dass der Track die Richtung wechselt?"
+          "Hvilket trancebreak ville du høre igen for første gang?",
+          "Which trance breakdown would you hear again for the first time?",
+          "Welchen Trance-Break würdest du gern noch einmal zum ersten Mal hören?"
         ],
         "sources": [
-          "https://www.pvv.ntnu.no/~torgeihe/jostein/vinyl/S/74321%2068199%201.html",
-          "https://www.youtube.com/watch?v=rt1pXvVIafo",
-          "https://open.spotify.com/track/1dDUcPGc5vyFR3vvAGocdG"
+          "https://dutchcharts.nl/showitem.asp?cat=s&interpret=Rank+1&titel=Airwave"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-3",
-        "trackId": "trance-3",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-24",
+        "trackId": "trance-24",
         "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z",
-        "editorial": [
-          [
-            "Deconstruction udgav Xpander EP i 1999. På dobbeltvinylen ligger Belfunk som A2 lige efter titelnummeret. Pladens kreditering placerer Sasha og Charlie May sammen både som sangskrivere og producere på Belfunk. De to øvrige numre har en anden producentkreditering.",
-            "Placeringen er en god grund til at høre siden samlet. Efter titelnummerets lange forløb får man endnu et stykke på over elleve minutter. På den måde viser A-siden, hvor meget plads udgivelsen gav til at lade en idé udvikle sig."
-          ],
-          [
-            "Deconstruction released the Xpander EP in 1999. On the double vinyl, Belfunk follows the title track as A2. The sleeve credits Sasha and Charlie May as both writers and producers, while the two other tracks have different production credits.",
-            "The sequence makes a case for hearing the whole side. The long title track is followed by another piece lasting more than eleven minutes, giving each idea space to develop."
-          ],
-          [
-            "Deconstruction veröffentlichte die Xpander EP 1999. Auf der Doppel-LP folgt Belfunk als A2 auf das Titelstück. Sasha und Charlie May sind als Autoren und Produzenten genannt. Die übrigen Titel haben andere Produktionscredits.",
-            "Die Reihenfolge lädt dazu ein, die ganze Seite zu hören. Auf das lange Titelstück folgt ein weiterer Track von über elf Minuten, mit viel Zeit für seine Entwicklung."
-          ]
-        ]
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-trance-14",
-        "artist": "Daniel Kandi",
-        "title": "Breathe - Original Mix",
+        "id": "2026-W50-trance-28",
+        "artist": "Binary Finary, Paul van Dyk",
+        "title": "1998 - Paul van Dyk Remix",
         "headline": [
-          "To mixes, to vejrtrækninger",
-          "Two mixes, two ways to breathe",
-          "Zwei Mixe, zwei Arten zu atmen"
+          "Paul van Dyk på 1998",
+          "Paul van Dyk on 1998",
+          "Paul van Dyk auf 1998"
         ],
         "text": [
-          "Anjunabeats udgav Breathe i 2006. Originalen varer 9:28 og Sunny Lax-remixet 8:41.",
-          "Anjunabeats released Breathe in 2006. The original runs 9:28 and the Sunny Lax remix 8:41.",
-          "Anjunabeats veröffentlichte Breathe 2006. Das Original läuft 9:28, der Sunny-Lax-Remix 8:41."
+          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
+          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
+          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
         ],
         "longText": [
-          "På Anjunabeats’ udgivelse fra 2006 varer originalen af Breathe 9:28. Sunny Lax-remixet ligger som særskilt spor på 8:41.",
-          "On Anjunabeats’ 2006 release, the original Breathe runs 9:28. The Sunny Lax remix is a separate 8:41 track.",
-          "Auf der Anjunabeats-Ausgabe von 2006 läuft das Original von Breathe 9:28. Der Sunny-Lax-Remix ist ein eigener Track mit 8:41."
+          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
+          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
+          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
         ],
         "questionText": [
-          "Gør det lange break nummeret mere intenst for dig?",
-          "Does a long break make the track more intense for you?",
-          "Macht ein langes Break den Track für dich intensiver?"
+          "Hvilket trancebreak ville du høre igen for første gang?",
+          "Which trance breakdown would you hear again for the first time?",
+          "Welchen Trance-Break würdest du gern noch einmal zum ersten Mal hören?"
         ],
         "sources": [
-          "https://anjunabeats.com/products/80377-breathe",
-          "https://music.apple.com/us/album/anjunabeats-presents-daniel-kandi-breathe-single/206669048",
-          "https://open.spotify.com/track/6lw1ER7ut1eMwuz9184yw8"
+          "https://shop.armadamusic.com/collections/music/products/binary-finary-1998"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-14",
-        "trackId": "trance-14",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-28",
+        "trackId": "trance-28",
         "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z",
-        "editorial": [
-          [
-            "Anjunabeats udgav Daniel Kandis Breathe den 24. juli 2006. Katalognummer ANJ065D samler originalmixet på 9:28 og Sunny Lax’ remix på 8:41. De to versioner udkom altså som del af samme udgivelse.",
-            "De 47 sekunders forskel er et godt udgangspunkt for en sammenligning. Hør, hvornår pulsen får plads igen efter pausen i hver version. Varigheden fortæller kun en del af historien om, hvor forskelligt to producere kan disponere det samme materiale."
-          ],
-          [
-            "Anjunabeats released Daniel Kandi’s Breathe on 24 July 2006. Catalogue number ANJ065D pairs the 9:28 original with Sunny Lax’s 8:41 remix on the same release.",
-            "The 47-second difference gives you a way into the comparison. Listen for when the pulse comes back after the break in each version. Duration tells only part of the story of how two producers shape the same material."
-          ],
-          [
-            "Anjunabeats veröffentlichte Daniel Kandis Breathe am 24. Juli 2006. Unter ANJ065D stehen das 9:28 lange Original und Sunny Lax’ Remix mit 8:41 auf derselben Veröffentlichung.",
-            "Die 47 Sekunden Unterschied bieten einen Einstieg in den Vergleich. Achte darauf, wann nach dem Break der Puls zurückkehrt. Die Laufzeit erzählt nur einen Teil davon, wie zwei Produzenten dasselbe Material gestalten."
-          ]
-        ],
-        "image": {
-          "url": "https://i.ebayimg.com/images/g/eU4AAOSwssxmaCPy/s-l1200.jpg",
-          "credit": "https://www.ebay.co.uk/itm/176581946472",
-          "caption": "Daniel Kandi · Breathe"
-        }
-      },
-      {
-        "id": "2026-W49-trance-4",
-        "artist": "Hybrid, deadmau5",
-        "title": "Finished Symphony - Deadmau5 Remix",
-        "headline": [
-          "Hybrid i deadmau5’ hænder",
-          "Hybrid in deadmau5’s hands",
-          "Hybrid in den Händen von deadmau5"
-        ],
-        "text": [
-          "Ugens Finished Symphony er deadmau5-remixet på 6:44.",
-          "This week’s Finished Symphony is the 6:44 deadmau5 remix.",
-          "Diese Woche läuft Finished Symphony im 6:44 langen deadmau5-Remix."
-        ],
-        "longText": [
-          "Finished Symphony stammer fra Hybrid-albummet Wide Angle. Den oprindelige single gik på den britiske hitliste i 1999.",
-          "Finished Symphony comes from Hybrid’s Wide Angle. The original single charted in the UK in 1999.",
-          "Finished Symphony stammt von Hybrids Wide Angle. Die ursprüngliche Single stand 1999 in den britischen Charts."
-        ],
-        "questionText": [
-          "Lyt efter, hvor længe remixet holder forventningen oppe.",
-          "Listen for how long the remix keeps you waiting.",
-          "Achte darauf, wie lange der Remix die Spannung hält."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/hybrid-finished-symphony/",
-          "https://en.wikipedia.org/wiki/Finished_Symphony",
-          "https://open.spotify.com/track/4YLrONgVRcgychWHYq5tE3"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-4",
-        "trackId": "trance-4",
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-7",
-        "artist": "Luminary, Andy Moor",
-        "title": "My World - Andy Moor Mix",
-        "headline": [
-          "Næsten ni minutter til My World",
-          "Nearly nine minutes for My World",
-          "Fast neun Minuten für My World"
-        ],
-        "text": [
-          "Andy Moor står for My World-mixet på 8:59 i tirsdagens rækkefølge.",
-          "Andy Moor mixed the 8:59 version of My World in Tuesday’s running order.",
-          "Andy Moor lieferte den 8:59 langen Mix von My World für Dienstag."
-        ],
-        "longText": [
-          "Lost Language udgav Luminarys My World i flere udgaver. Arksun tilføjede breakbeats, mens Niko Gala lavede et progressivt mix.",
-          "Lost Language issued Luminary’s My World in several versions. Arksun added breaks while Niko Gala delivered a progressive mix.",
-          "Lost Language veröffentlichte Luminarys My World in mehreren Fassungen. Arksun steuerte Breakbeats bei, Niko Gala einen progressiven Mix."
-        ],
-        "questionText": [
-          "Hvad sker der med dit fokus, når vokalen får mere plads?",
-          "What happens to your focus when the vocal gets more room?",
-          "Was passiert mit deiner Aufmerksamkeit, wenn der Gesang mehr Raum bekommt?"
-        ],
-        "sources": [
-          "https://www.lostlanguage.com/lost046.html",
-          "https://open.spotify.com/track/3Bzsst4QkwocpVjsLMYECs"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-7",
-        "trackId": "trance-7",
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-10",
-        "artist": "Andrew Bayer, Ilan Bluestone",
-        "title": "Destiny - Extended Mix",
-        "headline": [
-          "Fra solo til samarbejde",
-          "From solo to collaboration",
-          "Vom Solotrack zur Zusammenarbeit"
-        ],
-        "text": [
-          "Once Lydian følges af Destiny, et samarbejde mellem Andrew Bayer og ilan Bluestone på Anjunabeats.",
-          "Once Lydian is followed by Destiny, Andrew Bayer and ilan Bluestone’s collaboration on Anjunabeats.",
-          "Auf Once Lydian folgt Destiny, eine Zusammenarbeit von Andrew Bayer und ilan Bluestone auf Anjunabeats."
-        ],
-        "longText": [
-          "Destiny blev udgivet af Anjunabeats som et fælles nummer af Andrew Bayer og ilan Bluestone. Det optræder også på Anjunabeats Volume 13.",
-          "Anjunabeats released Destiny as a collaboration between Andrew Bayer and ilan Bluestone. It also appears on Anjunabeats Volume 13.",
-          "Anjunabeats veröffentlichte Destiny als Zusammenarbeit von Andrew Bayer und ilan Bluestone. Es erschien auch auf Anjunabeats Volume 13."
-        ],
-        "questionText": [
-          "Hvad ændrer sig i energien mellem de to numre?",
-          "How does the energy change between the two tracks?",
-          "Wie verändert sich die Energie zwischen den beiden Tracks?"
-        ],
-        "sources": [
-          "https://anjunabeats.com/gb/products/79435-destiny",
-          "https://music.apple.com/us/album/destiny-single/1198256721",
-          "https://open.spotify.com/track/3r41XwXw3fubxxnu08quCG"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-10",
-        "trackId": "trance-10",
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-12",
-        "artist": "Above & Beyond, OceanLab",
-        "title": "On A Good Day",
-        "headline": [
-          "Vokal fra Sirens of the Sea",
-          "A vocal from Sirens of the Sea",
-          "Gesang von Sirens of the Sea"
-        ],
-        "text": [
-          "On A Good Day er fra OceanLabs Sirens of the Sea. Ugens udgave varer 5:57.",
-          "On A Good Day appears on OceanLab’s Sirens of the Sea. This week’s version runs 5:57.",
-          "On A Good Day steht auf OceanLabs Sirens of the Sea. Diese Fassung läuft 5:57."
-        ],
-        "longText": [
-          "On A Good Day står på OceanLabs Sirens of the Sea. Singleudgaven fra 2009 rummer både en kort radioversion og et Original Extended Mix på 8:18.",
-          "On A Good Day appears on OceanLab’s Sirens of the Sea. The 2009 single includes a short radio cut and an 8:18 Original Extended Mix.",
-          "On A Good Day steht auf OceanLabs Sirens of the Sea. Die Single von 2009 enthält eine kurze Radiofassung und den 8:18 langen Original Extended Mix."
-        ],
-        "questionText": [
-          "Hvad genkender du først, stemmen eller melodien?",
-          "What do you recognise first, the voice or the melody?",
-          "Was erkennst du zuerst, die Stimme oder die Melodie?"
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/on-a-good-day/1727389863",
-          "https://anjunabeats.com/artists/57337-above-beyond-pres-oceanlab",
-          "https://open.spotify.com/track/3lYVyybiKTXdo0uMcdKeFB"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-12",
-        "trackId": "trance-12",
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       }
     ],
     "eurodance": [
       {
-        "id": "2026-W49-eurodance-13",
-        "artist": "Gat Decor",
-        "title": "Passion (Of Your Passion) - 12\" Mix",
+        "id": "2026-W50-eurodance-30",
+        "artist": "Cascada",
+        "title": "Last Christmas",
         "headline": [
-          "Passion på to britiske hitlisterunder",
-          "Two UK chart runs for Passion",
-          "Zwei britische Chartläufe für Passion"
+          "Cascada i juleformat",
+          "Cascada gets festive",
+          "Cascada im Weihnachtsformat"
         ],
         "text": [
-          "Passion gik på den britiske singlehitliste i både 1992 og 1996. Vi spiller et 12-tommer-mix på 7:50.",
-          "Passion charted in the UK in both 1992 and 1996. We’re playing a 7:50 twelve-inch mix.",
-          "Passion stand 1992 und 1996 in den britischen Singlecharts. Wir spielen einen 7:50 langen 12-Zoll-Mix."
+          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
+          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
+          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
         ],
         "longText": [
-          "Passion havde to separate forløb på den britiske singlehitliste, først i 1992 og igen i 1996.",
-          "Passion had two distinct runs on the UK singles chart, first in 1992 and again in 1996.",
-          "Passion stand zweimal in den britischen Singlecharts, zuerst 1992 und erneut 1996."
+          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
+          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
+          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
         ],
         "questionText": [
-          "Hvor i mixet ville du lade næste plade komme ind?",
-          "Where would you bring the next record into this mix?",
-          "An welcher Stelle würdest du die nächste Platte einblenden?"
+          "Hvilket julemix skal ud på dansegulvet?",
+          "Which festive mix belongs on the dance floor?",
+          "Welcher Weihnachtsmix gehört auf die Tanzfläche?"
         ],
         "sources": [
-          "https://www.officialcharts.com/songs/gat-decor-passion/",
-          "https://musicbrainz.org/release/cdccffd0-47e2-4409-a678-1e5bf44031a3",
-          "https://open.spotify.com/track/3YEte8zWi9t9nsF3OK84VV"
+          "https://open.spotify.com/album/47N6FEIC4BKWWDn3UfjPeh"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-13",
-        "trackId": "eurodance-13",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-30",
+        "trackId": "eurodance-30",
         "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z",
-        "editorial": [
-          [
-            "Official Charts registrerer to britiske hitlisteforløb for Passion, i 1992 og igen i 1996. Fire år mellem forløbene gør nummeret til et eksempel på, hvor længe en klubplade kan finde nyt publikum efter sin første tur på listen.",
-            "Ugens spilleliste bruger det lange 12-tommer-mix. Sæt det på fra begyndelsen og hør, hvordan gentagelserne bygger forventning. Den detaljerede hitlistehistorik giver et andet tidsmål end selve mixet, nemlig nummerets liv uden for den enkelte klubaften."
-          ],
-          [
-            "Official Charts records two UK chart runs for Passion, in 1992 and again in 1996. Four years between appearances shows how far a club record can travel beyond its first chart run.",
-            "This week’s playlist uses the long twelve-inch mix. Listen from the beginning for how repetition builds anticipation. The chart history measures a different kind of time, the record’s life beyond a single night out."
-          ],
-          [
-            "Official Charts verzeichnet zwei britische Chartläufe für Passion, 1992 und erneut 1996. Der Abstand von vier Jahren zeigt, wie lange eine Clubplatte nach dem ersten Charterfolg noch Publikum finden kann.",
-            "Diese Woche läuft der lange 12-Zoll-Mix. Achte von Anfang an darauf, wie Wiederholungen Spannung erzeugen. Die Chartgeschichte misst eine andere Zeit, das Leben der Platte über eine einzelne Clubnacht hinaus."
-          ]
-        ],
-        "image": {
-          "url": "https://geo-media.beatsource.com/image_size/1400x1400/b/d/6/bd6b9df9-8216-4d6e-b047-9fc9a78c6b30.jpg",
-          "credit": "https://www.beatsource.com/release/passion/462487",
-          "caption": "Gat Décor · Passion"
-        }
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-eurodance-15",
-        "artist": "Ultrabeat, Scott Brown",
-        "title": "Elysium (I Go Crazy) - Ultrabeat Vs. Scott Brown / Extended Mix",
+        "id": "2026-W50-eurodance-33",
+        "artist": "Vengaboys",
+        "title": "Boom, Boom, Boom, Boom!! - Snowtek Mix",
         "headline": [
-          "Clubland møder Scott Brown",
-          "Clubland meets Scott Brown",
-          "Clubland trifft Scott Brown"
+          "Vengaboys gav klubhittet vintermix",
+          "Vengaboys gave their club hit a winter mix",
+          "Vengaboys gaben ihrem Clubhit einen Wintermix"
         ],
         "text": [
-          "Elysium (I Go Crazy) står som Ultrabeat Vs. Scott Brown. Den lange udgave i programmet varer 6:10.",
-          "Elysium (I Go Crazy) is billed as Ultrabeat Vs. Scott Brown. The extended version in the show runs 6:10.",
-          "Elysium (I Go Crazy) läuft unter Ultrabeat Vs. Scott Brown. Die lange Fassung dauert 6:10."
+          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
+          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
+          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
         ],
         "longText": [
-          "Ultrabeat og Scott Brown krediteres begge på Elysium (I Go Crazy). Singlen kom senere med på Ultrabeats album fra 2007.",
-          "Ultrabeat and Scott Brown share the credit for Elysium (I Go Crazy). The single later appeared on Ultrabeat’s 2007 album.",
-          "Ultrabeat und Scott Brown teilen sich die Credits für Elysium (I Go Crazy). Die Single erschien später auf Ultrabeats Album von 2007."
+          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
+          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
+          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
         ],
         "questionText": [
-          "Hvilken vokal fik dig altid til at skrue op i Clubland-tiden?",
-          "Which vocal always made you turn it up in the Clubland years?",
-          "Bei welchem Gesang hast du in der Clubland-Zeit immer lauter gedreht?"
+          "Hvilket julemix skal ud på dansegulvet?",
+          "Which festive mix belongs on the dance floor?",
+          "Welcher Weihnachtsmix gehört auf die Tanzfläche?"
         ],
         "sources": [
-          "https://www.officialcharts.com/songs/ultrabeat-vs-scott-brown-elysium-i-go-crazy/",
-          "https://www.youtube.com/watch?v=7Lj9NOU-35k",
-          "https://open.spotify.com/track/6rpI4kvAiE1n36mbe2UkkP"
+          "https://vengaboys.com/music/xmas-party-album/"
         ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-15",
-        "trackId": "eurodance-15",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-33",
+        "trackId": "eurodance-33",
         "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z",
-        "editorial": [
-          [
-            "Da Elysium (I Go Crazy) kom på den britiske singlehitliste i maj 2006, stod begge navne i krediteringen, Ultrabeat og Scott Brown. Nummeret kom året efter med på Ultrabeats debutalbum.",
-            "Ugens lange mix giver plads til at høre, hvorfor vokalen gør så meget for pladens karakter. Prøv først at følge melodien i baggrunden, og læg mærke til, hvad der ændrer sig, når omkvædet overtager. Det er en konkret måde at høre, hvordan et nummer kan fungere både som klubplade og som fællessang."
-          ],
-          [
-            "When Elysium (I Go Crazy) hit the UK singles chart in May 2006, both Ultrabeat and Scott Brown shared the billing. It appeared on Ultrabeat’s debut album the following year.",
-            "This week’s extended mix leaves room to hear how much the vocal shapes the record. Follow the melody first, then notice what changes when the chorus takes over. The same record makes room for both a club floor and a singalong."
-          ],
-          [
-            "Als Elysium (I Go Crazy) im Mai 2006 in die britischen Singlecharts kam, standen Ultrabeat und Scott Brown gemeinsam in den Credits. Im Folgejahr erschien der Titel auf Ultrabeats Debütalbum.",
-            "Der lange Mix dieser Woche macht hörbar, wie stark der Gesang die Platte prägt. Folge zuerst der Melodie und achte darauf, was sich ändert, wenn der Refrain übernimmt. So lässt sich hören, wie der Track auf der Tanzfläche und zum Mitsingen funktioniert."
-          ]
-        ],
-        "image": {
-          "url": "https://i.scdn.co/image/ab67616d0000b27301af714b38ae918b13ad86d2",
-          "credit": "https://open.spotify.com/album/6i7Vqxo9TuVs7Uawpz9cAw",
-          "caption": "Ultrabeat vs Scott Brown · Elysium"
-        }
-      },
-      {
-        "id": "2026-W49-eurodance-1",
-        "artist": "Black Box",
-        "title": "Everybody Everybody",
-        "headline": [
-          "Åbning fra Dreamland",
-          "An opener from Dreamland",
-          "Ein Auftakt von Dreamland"
-        ],
-        "text": [
-          "Everybody Everybody åbner torsdagens show med 4:07 fra Black Box-albummet Dreamland.",
-          "Everybody Everybody opens Thursday’s show with 4:07 from Black Box’s Dreamland.",
-          "Everybody Everybody eröffnet den Donnerstag mit 4:07 von Black Box’ Album Dreamland."
-        ],
-        "longText": [
-          "Everybody Everybody ligger på Black Box’ debutalbum Dreamland. Singlen blev også udgivet i et Love Unlimited Mix.",
-          "Everybody Everybody appears on Black Box’s debut album Dreamland. The single also came out in a Love Unlimited Mix.",
-          "Everybody Everybody steht auf Black Box’ Debütalbum Dreamland. Die Single erschien auch als Love Unlimited Mix."
-        ],
-        "questionText": [
-          "Vil du have vokalen i første hug eller lade groovet åbne gulvet?",
-          "Do you want vocals right away, or should the groove open the floor?",
-          "Soll der Gesang sofort einsetzen oder der Groove die Tanzfläche eröffnen?"
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/dd79359d-a620-44e6-a11c-809bc323f8df",
-          "https://open.spotify.com/track/6wBMTv8yTiNh50fqTkT0JC"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-1",
-        "trackId": "eurodance-1",
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-3",
-        "artist": "Haddaway",
-        "title": "Life - 12\" Mix",
-        "headline": [
-          "Life på 12 tommer",
-          "Life on twelve-inch",
-          "Life auf zwölf Zoll"
-        ],
-        "text": [
-          "Life kommer i 12-tommer-mixet på 5:54 fra The Hit Mixes.",
-          "Life appears here in its 5:54 twelve-inch mix from The Hit Mixes.",
-          "Life läuft hier im 5:54 langen 12-Zoll-Mix von The Hit Mixes."
-        ],
-        "longText": [
-          "Haddaway fulgte What Is Love op med Life. Begge singler lå på debutalbummet, og Life fik sit eget 12-tommer-mix.",
-          "Haddaway followed What Is Love with Life. Both singles appeared on his debut album, and Life received a twelve-inch mix.",
-          "Auf What Is Love folgte Haddaways Life. Beide Singles standen auf dem Debütalbum, Life bekam einen eigenen 12-Zoll-Mix."
-        ],
-        "questionText": [
-          "Hvilket Haddaway-nummer har du kærest på dansegulvet?",
-          "Which Haddaway track do you most love on a dance floor?",
-          "Welcher Haddaway-Track ist dein Favorit auf der Tanzfläche?"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Life_%28Haddaway_song%29",
-          "https://open.spotify.com/track/6mhqLw2aYHXqZtImB97BjY"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-3",
-        "trackId": "eurodance-3",
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-4",
-        "artist": "Culture Beat",
-        "title": "Inside Out - Extended Version",
-        "headline": [
-          "Ekstra tid til Inside Out",
-          "Extra time for Inside Out",
-          "Mehr Zeit für Inside Out"
-        ],
-        "text": [
-          "Vi spiller Culture Beats Extended Version af Inside Out. Den varer 5:57.",
-          "We’re playing Culture Beat’s Extended Version of Inside Out. It runs 5:57.",
-          "Wir spielen die 5:57 lange Extended Version von Culture Beats Inside Out."
-        ],
-        "longText": [
-          "Inside Out var både titelnummeret og den første single fra Culture Beats tredje studiealbum. Udgivelsen kom på Dance Pool i 1995.",
-          "Inside Out was both the title track and the first single from Culture Beat’s third studio album. Dance Pool released it in 1995.",
-          "Inside Out war Titelsong und erste Single von Culture Beats drittem Studioalbum. Es erschien 1995 bei Dance Pool."
-        ],
-        "questionText": [
-          "Hvad gør den ekstra plads for omkvædet?",
-          "What does the extra space do for the chorus?",
-          "Was macht der zusätzliche Raum mit dem Refrain?"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Inside_Out_%28Culture_Beat_song%29",
-          "https://open.spotify.com/track/2bIQ091g6sHUmfQ2qTYHO8"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-4",
-        "trackId": "eurodance-4",
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-24",
-        "artist": "Public Domain",
-        "title": "Operation Blade (Bass In The Place) (12\" Mix)",
-        "headline": [
-          "Otte minutter med Operation Blade",
-          "Eight minutes of Operation Blade",
-          "Acht Minuten Operation Blade"
-        ],
-        "text": [
-          "Public Domains 12-tommer-mix af Operation Blade varer 8:22 i torsdagens finale.",
-          "Public Domain’s twelve-inch mix of Operation Blade runs 8:22 in Thursday’s finale.",
-          "Public Domains 12-Zoll-Mix von Operation Blade dauert im Donnerstagsfinale 8:22."
-        ],
-        "longText": [
-          "Operation Blade har undertitlen Bass in the Place. Public Domains 12-tommer-mix i ugens liste varer 8:22.",
-          "Operation Blade carries the subtitle Bass in the Place. Public Domain’s twelve-inch mix in this week’s list runs 8:22.",
-          "Operation Blade trägt den Untertitel Bass in the Place. Public Domains 12-Zoll-Mix in dieser Woche läuft 8:22."
-        ],
-        "questionText": [
-          "Hvilket klubnummer får den længste snor hjemme hos dig?",
-          "Which club track gets the most room at your place?",
-          "Welcher Clubtrack bekommt bei dir zu Hause am meisten Zeit?"
-        ],
-        "sources": [
-          "https://www.allmusic.com/song/operation-blade-mt0031975251",
-          "https://open.spotify.com/track/6CZ3nTQFq1Fjsm07738Erc"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-24",
-        "trackId": "eurodance-24",
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       }
     ],
     "retro": [
       {
-        "id": "2026-W49-retro-4",
-        "artist": "Elton John",
-        "title": "Step Into Christmas - Remastered 1995",
+        "id": "2026-W50-retro-1",
+        "artist": "Queen",
+        "title": "Thank God It's Christmas",
         "headline": [
-          "Elton på juletv i 1973",
-          "Elton on Christmas TV in 1973",
-          "Elton im Weihnachtsfernsehen 1973"
+          "Queen i december 1984",
+          "Queen in December 1984",
+          "Queen im Dezember 1984"
         ],
         "text": [
-          "Elton Johns officielle arkiv viser Step Into Christmas fra Gilbert O’Sullivans tv-show i 1973.",
-          "Elton John’s official archive features Step Into Christmas from Gilbert O’Sullivan’s 1973 TV show.",
-          "Elton Johns offizielles Archiv zeigt Step Into Christmas aus Gilbert O’Sullivans Fernsehshow von 1973."
+          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
+          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
+          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
         ],
         "longText": [
-          "Elton John indspillede Step Into Christmas specifikt til en single i 1973. Hans officielle arkiv rummer samme års tv-optræden hos Gilbert O’Sullivan.",
-          "Elton John recorded Step Into Christmas specifically as a single in 1973. His official archive features that year’s performance on Gilbert O’Sullivan’s TV show.",
-          "Elton John nahm Step Into Christmas 1973 eigens als Single auf. Sein offizielles Archiv zeigt den Fernsehauftritt desselben Jahres bei Gilbert O’Sullivan."
+          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
+          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
+          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
         ],
         "questionText": [
-          "Hvilken jule-tv-optræden ville du gerne se igen?",
-          "Which Christmas TV performance would you like to see again?",
-          "Welchen Weihnachtsauftritt im Fernsehen würdest du gern wiedersehen?"
+          "Hvilken julesang hører til din søndag morgen?",
+          "Which Christmas song belongs on your Sunday morning?",
+          "Welches Weihnachtslied gehört zu deinem Sonntagmorgen?"
         ],
         "sources": [
-          "https://www.eltonjohn.com/stories/step-into-christmas-1973",
-          "https://www.eltonjohn.com/stories/step-into-christmas",
-          "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
+          "https://www.officialcharts.com/songs/queen-thank-god-its-christmas/"
+        ],
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-1",
+        "trackId": "retro-1",
+        "show": "retro",
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W50-retro-4",
+        "artist": "Gasolin'",
+        "title": "Endelig Jul Igen",
+        "headline": [
+          "Gasolin’ på en julesingle",
+          "Gasolin’ on a Christmas single",
+          "Gasolin’ auf einer Weihnachtssingle"
+        ],
+        "text": [
+          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
+          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
+          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
+        ],
+        "longText": [
+          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
+          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
+          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
+        ],
+        "questionText": [
+          "Hvilken julesang hører til din søndag morgen?",
+          "Which Christmas song belongs on your Sunday morning?",
+          "Welches Weihnachtslied gehört zu deinem Sonntagmorgen?"
+        ],
+        "sources": [
+          "https://vinylpladen.dk/vinyl/gasolin/endelig-jul-igen-get-on-the-train-LP"
         ],
         "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-4",
         "trackId": "retro-4",
         "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z",
-        "editorial": [
-          [
-            "Elton John sang Step Into Christmas i Gilbert O’Sullivans tv-show i 1973, året singlen udkom. Optagelsen forsvandt derefter i ITV’s arkiver. Da Elton Johns officielle side offentliggjorde den i 2018, kunne man igen se en optræden fra sangens første jul.",
-            "Det gør videoen til mere end et gensyn med et velkendt julehit. Optagelsen viser, hvordan sangen blev præsenteret i datidens tv-underholdning, længe før den blev en fast del af sæsonens radioprogrammer og playlister."
-          ],
-          [
-            "Elton John performed Step Into Christmas on Gilbert O’Sullivan’s TV show in 1973, the year the single came out. The footage then disappeared into ITV’s archive. Elton’s official site shared the recording in 2018, returning a performance from the song’s first Christmas to viewers.",
-            "That makes the video more than a replay of a familiar Christmas hit. It shows how the song was presented on television long before it became a fixture on seasonal radio and playlists."
-          ],
-          [
-            "Elton John sang Step Into Christmas 1973 in Gilbert O’Sullivans Fernsehshow, im Jahr der Single-Veröffentlichung. Die Aufnahme verschwand danach im ITV-Archiv. 2018 veröffentlichte Eltons offizielle Website den Auftritt aus dem ersten Weihnachtsjahr des Songs.",
-            "Das Video ist mehr als ein Wiedersehen mit einem Weihnachtsklassiker. Es zeigt, wie der Song im damaligen Fernsehen präsentiert wurde, lange bevor er zum festen Teil saisonaler Radioprogramme und Playlists wurde."
-          ]
-        ],
-        "image": {
-          "url": "https://iscale.iheart.com/catalog/album/65791717",
-          "credit": "https://www.iheart.com/artist/elton-john-5041/albums/step-into-christmas-65791717/",
-          "caption": "Elton John · Step Into Christmas"
-        }
-      },
-      {
-        "id": "2026-W49-retro-23",
-        "artist": "Peter Gabriel",
-        "title": "Sledgehammer",
-        "headline": [
-          "Håndlavet Sledgehammer",
-          "Sledgehammer, animated by hand",
-          "Sledgehammer, von Hand animiert"
-        ],
-        "text": [
-          "Sledgehammer er fra So fra 1986. Gabriel krediterer Aardman og animatorer som Nick Park for videoen.",
-          "Sledgehammer is from 1986’s So. Gabriel credits Aardman and animators including Nick Park for the video.",
-          "Sledgehammer stammt vom Album So von 1986. Gabriel nennt Aardman und unter anderem Nick Park im Videoabspann."
-        ],
-        "longText": [
-          "Sledgehammer var den første single fra Peter Gabriels So. Gabriel og Daniel Lanois producerede sangen, og stopmotion-videoen blev lavet med Aardman.",
-          "Sledgehammer was the first single from Peter Gabriel’s So. Gabriel and Daniel Lanois produced the song, and Aardman worked on the stop-motion video.",
-          "Sledgehammer war die erste Single aus Peter Gabriels So. Gabriel und Daniel Lanois produzierten den Song, Aardman arbeitete am Stop-Motion-Video."
-        ],
-        "questionText": [
-          "Hvilken musikvideo ser du for dig, når du hører første takt?",
-          "What music video comes to mind from the very first bar?",
-          "Welches Musikvideo siehst du beim ersten Takt sofort vor dir?"
-        ],
-        "sources": [
-          "https://petergabriel.com/release/sledgehammer/",
-          "https://petergabriel.com/video/peter-gabriel-sledgehammer-hd-1080p/",
-          "https://petergabriel.com/release/sledgehammer/",
-          "https://open.spotify.com/track/029NqmIySn1kOY305AAhxT"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-23",
-        "trackId": "retro-23",
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z",
-        "editorial": [
-          [
-            "Sledgehammer udkom 21. april 1986 som første single fra So. Peter Gabriel har forklaret, at nummeret var en hilsen til den soul og blues, han voksede op med. Indspilningen gav ham mulighed for at arbejde med blæsere, der havde spillet med Otis Redding. Gabriel producerede sammen med Daniel Lanois.",
-            "Stopmotion-videoen med Aardman er én indgang til historien. En anden er at høre sangen uden billeder og lægge mærke til, hvordan blæserne svarer på vokalen. Det gør forbindelsen til den musik, Gabriel selv pegede på, konkret."
-          ],
-          [
-            "Sledgehammer came out on 21 April 1986 as the first single from So. Peter Gabriel described it as a nod to the soul and blues he grew up with. The session let him work with horn players who had played with Otis Redding. Gabriel produced it with Daniel Lanois.",
-            "The stop-motion video made with Aardman offers one way into the story. Another is to listen without the pictures and hear how the brass answers the voice. That makes the connection to Gabriel’s own influences audible."
-          ],
-          [
-            "Sledgehammer erschien am 21. April 1986 als erste Single aus So. Peter Gabriel beschrieb den Song als Verbeugung vor dem Soul und Blues seiner Jugend. Bei der Aufnahme arbeitete er mit Bläsern, die mit Otis Redding gespielt hatten. Gabriel produzierte mit Daniel Lanois.",
-            "Das mit Aardman entstandene Stop-Motion-Video bietet einen Zugang. Ein anderer ist, ohne Bilder zu hören, wie die Bläser dem Gesang antworten. So wird die Verbindung zu Gabriels Vorbildern hörbar."
-          ]
-        ],
-        "image": {
-          "url": "https://devinylhunter-records.de/cdn/shop/files/scan118_042156ee-6bf1-4414-935c-183f44e4e10b.jpg?v=1716508413",
-          "credit": "https://devinylhunter-records.de/products/peter-gabriel-sledgehammer-vinyl-12-maxi",
-          "caption": "Peter Gabriel · Sledgehammer"
-        }
-      },
-      {
-        "id": "2026-W49-retro-9",
-        "artist": "Paul McCartney",
-        "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
-        "headline": [
-          "McCartneys julebesøg",
-          "McCartney drops in for Christmas",
-          "McCartneys Weihnachtsbesuch"
-        ],
-        "text": [
-          "Wonderful Christmastime ligger som et 3:47-remaster på specialudgaven af McCartney II.",
-          "Wonderful Christmastime appears as a 3:47 remaster on the special edition of McCartney II.",
-          "Wonderful Christmastime steht als 3:47 langes Remaster auf der Sonderausgabe von McCartney II."
-        ],
-        "longText": [
-          "McCartney indspillede Wonderful Christmastime under arbejdet med McCartney II. Musikvideoen blev optaget på en pub i West Sussex.",
-          "McCartney recorded Wonderful Christmastime during the McCartney II sessions. The video was filmed at a pub in West Sussex.",
-          "McCartney nahm Wonderful Christmastime während der Sessions zu McCartney II auf. Das Video entstand in einem Pub in West Sussex."
-        ],
-        "questionText": [
-          "Hvilken synthlyd forbinder du med december?",
-          "Which synth sound takes you straight to December?",
-          "Welcher Synthsound versetzt dich direkt in den Dezember?"
-        ],
-        "sources": [
-          "https://www.paulmccartney.com/discography/singles/wonderful-christmastime",
-          "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-9",
-        "trackId": "retro-9",
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-11",
-        "artist": "Roxy Music",
-        "title": "More Than This",
-        "headline": [
-          "Bryan Ferry i to sammenhænge",
-          "Two sides of Bryan Ferry",
-          "Zwei Seiten von Bryan Ferry"
-        ],
-        "text": [
-          "Efter Slave to Love som solist vender Bryan Ferry tilbage med Roxy Musics More Than This fra Avalon.",
-          "After his solo turn on Slave to Love, Bryan Ferry returns with Roxy Music’s More Than This from Avalon.",
-          "Nach Slave to Love als Solist kehrt Bryan Ferry mit Roxy Musics More Than This von Avalon zurück."
-        ],
-        "longText": [
-          "Bryan Ferry skrev More Than This til Avalon. Det blev Roxy Musics sidste studiealbum.",
-          "Bryan Ferry wrote More Than This for Avalon, Roxy Music’s final studio album.",
-          "Bryan Ferry schrieb More Than This für Avalon, das letzte Studioalbum von Roxy Music."
-        ],
-        "questionText": [
-          "Hvilken af de to sange ville du spille først for en ny lytter?",
-          "Which of these two songs would you play first for a new listener?",
-          "Welchen der beiden Songs würdest du zuerst jemandem vorspielen?"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/More_than_This_%28Roxy_Music_song%29",
-          "https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-11",
-        "trackId": "retro-11",
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-19",
-        "artist": "The Waitresses",
-        "title": "Christmas Wrapping",
-        "headline": [
-          "Fem minutter til gavepapiret",
-          "Five minutes for the wrapping paper",
-          "Fünf Minuten fürs Geschenkpapier"
-        ],
-        "text": [
-          "The Waitresses får stå for Christmas Wrapping i 5:20 på søndagens spilleliste.",
-          "The Waitresses handle Christmas Wrapping for 5:20 on Sunday’s playlist.",
-          "The Waitresses übernehmen Christmas Wrapping für 5:20 auf der Sonntagsplaylist."
-        ],
-        "longText": [
-          "Christmas Wrapping udkom først på ZE Records’ juleopsamling A Christmas Record i 1981. The Waitresses tog den med på deres egen EP året efter.",
-          "Christmas Wrapping first appeared on ZE Records’ A Christmas Record in 1981. The Waitresses included it on their own EP the following year.",
-          "Christmas Wrapping erschien 1981 zuerst auf ZE Records’ A Christmas Record. Im Folgejahr nahmen The Waitresses es auf ihre eigene EP auf."
-        ],
-        "questionText": [
-          "Hvad hører du helst, mens du pakker gaver ind?",
-          "What do you put on while wrapping presents?",
-          "Was hörst du beim Geschenkeeinpacken am liebsten?"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Christmas_Wrapping",
-          "https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-19",
-        "trackId": "retro-19",
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-39",
-        "artist": "Bing Crosby, David Bowie",
-        "title": "Peace On Earth / Little Drummer Boy",
-        "headline": [
-          "To stemmer, én julesang",
-          "Two voices, one Christmas song",
-          "Zwei Stimmen, ein Weihnachtslied"
-        ],
-        "text": [
-          "Peace On Earth / Little Drummer Boy krediterer Bing Crosby og David Bowie. Ugens udgave varer 2:35.",
-          "Peace On Earth / Little Drummer Boy credits Bing Crosby and David Bowie. This version runs 2:35.",
-          "Peace On Earth / Little Drummer Boy nennt Bing Crosby und David Bowie. Diese Fassung läuft 2:35."
-        ],
-        "longText": [
-          "Bing Crosby og David Bowie indspillede deres duet til et tv-juleshow i 1977. RCA udsendte optagelsen som single i 1982.",
-          "Bing Crosby and David Bowie recorded the duet for a Christmas TV special in 1977. RCA issued the recording as a single in 1982.",
-          "Bing Crosby und David Bowie nahmen das Duett 1977 für eine Weihnachtssendung auf. RCA veröffentlichte die Aufnahme 1982 als Single."
-        ],
-        "questionText": [
-          "Hvilken usædvanlig duo kunne du godt tænke dig at høre?",
-          "What unlikely duet would you love to hear?",
-          "Welches ungewöhnliche Duett würdest du gern hören?"
-        ],
-        "sources": [
-          "https://music.si.edu/node/1202",
-          "https://en.wikipedia.org/wiki/Peace_on_Earth/Little_Drummer_Boy",
-          "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-39",
-        "trackId": "retro-39",
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       }
     ]
   },
   "ticker": {
     "trance": [
       {
-        "id": "2026-W49-trance-3-fact",
+        "id": "2026-W50-trance-24-fact",
         "kind": "fact",
         "text": [
-          "Belfunk ligger på The Xpander E.P. og varer 11:08 i ugens udgave. · folsoetv.dk",
-          "Belfunk appears on The Xpander E.P. and runs 11:08 in this week’s version. · folsoetv.dk",
-          "Belfunk steht auf der Xpander E.P. und läuft diese Woche 11:08. · folsoetv.dk"
+          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
+          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
+          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
         ],
         "sources": [
-          "https://www.pvv.ntnu.no/~torgeihe/jostein/vinyl/S/74321%2068199%201.html",
-          "https://www.youtube.com/watch?v=rt1pXvVIafo",
-          "https://open.spotify.com/track/1dDUcPGc5vyFR3vvAGocdG"
+          "https://dutchcharts.nl/showitem.asp?cat=s&interpret=Rank+1&titel=Airwave"
         ],
         "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-trance-3-question",
-        "kind": "question",
-        "text": [
-          "Hvornår opdager du første gang, at nummeret har skiftet retning?",
-          "When do you first notice the track changing direction?",
-          "Wann merkst du zum ersten Mal, dass der Track die Richtung wechselt?"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-14-fact",
+        "id": "2026-W50-trance-28-fact",
         "kind": "fact",
         "text": [
-          "Anjunabeats udgav Breathe i 2006. Originalen varer 9:28 og Sunny Lax-remixet 8:41. · folsoetv.dk",
-          "Anjunabeats released Breathe in 2006. The original runs 9:28 and the Sunny Lax remix 8:41. · folsoetv.dk",
-          "Anjunabeats veröffentlichte Breathe 2006. Das Original läuft 9:28, der Sunny-Lax-Remix 8:41. · folsoetv.dk"
+          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
+          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
+          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
         ],
         "sources": [
-          "https://anjunabeats.com/products/80377-breathe",
-          "https://music.apple.com/us/album/anjunabeats-presents-daniel-kandi-breathe-single/206669048",
-          "https://open.spotify.com/track/6lw1ER7ut1eMwuz9184yw8"
+          "https://shop.armadamusic.com/collections/music/products/binary-finary-1998"
         ],
         "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-trance-14-question",
+        "id": "2026-W50-trance-chat",
         "kind": "question",
         "text": [
-          "Gør det lange break nummeret mere intenst for dig?",
-          "Does a long break make the track more intense for you?",
-          "Macht ein langes Break den Track für dich intensiver?"
+          "Hvilket trancebreak ville du høre igen for første gang?",
+          "Which trance breakdown would you hear again for the first time?",
+          "Welchen Trance-Break würdest du gern noch einmal zum ersten Mal hören?"
         ],
         "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-4-fact",
-        "kind": "fact",
-        "text": [
-          "Ugens Finished Symphony er deadmau5-remixet på 6:44. · folsoetv.dk",
-          "This week’s Finished Symphony is the 6:44 deadmau5 remix. · folsoetv.dk",
-          "Diese Woche läuft Finished Symphony im 6:44 langen deadmau5-Remix. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/hybrid-finished-symphony/",
-          "https://en.wikipedia.org/wiki/Finished_Symphony",
-          "https://open.spotify.com/track/4YLrONgVRcgychWHYq5tE3"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-4-question",
-        "kind": "question",
-        "text": [
-          "Lyt efter, hvor længe remixet holder forventningen oppe.",
-          "Listen for how long the remix keeps you waiting.",
-          "Achte darauf, wie lange der Remix die Spannung hält."
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-7-fact",
-        "kind": "fact",
-        "text": [
-          "Andy Moor står for My World-mixet på 8:59 i tirsdagens rækkefølge. · folsoetv.dk",
-          "Andy Moor mixed the 8:59 version of My World in Tuesday’s running order. · folsoetv.dk",
-          "Andy Moor lieferte den 8:59 langen Mix von My World für Dienstag. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://www.lostlanguage.com/lost046.html",
-          "https://open.spotify.com/track/3Bzsst4QkwocpVjsLMYECs"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-7-question",
-        "kind": "question",
-        "text": [
-          "Hvad sker der med dit fokus, når vokalen får mere plads?",
-          "What happens to your focus when the vocal gets more room?",
-          "Was passiert mit deiner Aufmerksamkeit, wenn der Gesang mehr Raum bekommt?"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-10-fact",
-        "kind": "fact",
-        "text": [
-          "Once Lydian følges af Destiny, et samarbejde mellem Andrew Bayer og ilan Bluestone på Anjunabeats. · folsoetv.dk",
-          "Once Lydian is followed by Destiny, Andrew Bayer and ilan Bluestone’s collaboration on Anjunabeats. · folsoetv.dk",
-          "Auf Once Lydian folgt Destiny, eine Zusammenarbeit von Andrew Bayer und ilan Bluestone auf Anjunabeats. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://anjunabeats.com/gb/products/79435-destiny",
-          "https://music.apple.com/us/album/destiny-single/1198256721",
-          "https://open.spotify.com/track/3r41XwXw3fubxxnu08quCG"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-10-question",
-        "kind": "question",
-        "text": [
-          "Hvad ændrer sig i energien mellem de to numre?",
-          "How does the energy change between the two tracks?",
-          "Wie verändert sich die Energie zwischen den beiden Tracks?"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-12-fact",
-        "kind": "fact",
-        "text": [
-          "On A Good Day er fra OceanLabs Sirens of the Sea. Ugens udgave varer 5:57. · folsoetv.dk",
-          "On A Good Day appears on OceanLab’s Sirens of the Sea. This week’s version runs 5:57. · folsoetv.dk",
-          "On A Good Day steht auf OceanLabs Sirens of the Sea. Diese Fassung läuft 5:57. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/on-a-good-day/1727389863",
-          "https://anjunabeats.com/artists/57337-above-beyond-pres-oceanlab",
-          "https://open.spotify.com/track/3lYVyybiKTXdo0uMcdKeFB"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-trance-12-question",
-        "kind": "question",
-        "text": [
-          "Hvad genkender du først, stemmen eller melodien?",
-          "What do you recognise first, the voice or the melody?",
-          "Was erkennst du zuerst, die Stimme oder die Melodie?"
-        ],
-        "show": "trance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       }
     ],
     "eurodance": [
       {
-        "id": "2026-W49-eurodance-13-fact",
+        "id": "2026-W50-eurodance-30-fact",
         "kind": "fact",
         "text": [
-          "Passion gik på den britiske singlehitliste i både 1992 og 1996. Vi spiller et 12-tommer-mix på 7:50. · folsoetv.dk",
-          "Passion charted in the UK in both 1992 and 1996. We’re playing a 7:50 twelve-inch mix. · folsoetv.dk",
-          "Passion stand 1992 und 1996 in den britischen Singlecharts. Wir spielen einen 7:50 langen 12-Zoll-Mix. · folsoetv.dk"
+          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
+          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
+          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
         ],
         "sources": [
-          "https://www.officialcharts.com/songs/gat-decor-passion/",
-          "https://musicbrainz.org/release/cdccffd0-47e2-4409-a678-1e5bf44031a3",
-          "https://open.spotify.com/track/3YEte8zWi9t9nsF3OK84VV"
+          "https://open.spotify.com/album/47N6FEIC4BKWWDn3UfjPeh"
         ],
         "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-eurodance-13-question",
-        "kind": "question",
-        "text": [
-          "Hvor i mixet ville du lade næste plade komme ind?",
-          "Where would you bring the next record into this mix?",
-          "An welcher Stelle würdest du die nächste Platte einblenden?"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-15-fact",
+        "id": "2026-W50-eurodance-33-fact",
         "kind": "fact",
         "text": [
-          "Elysium (I Go Crazy) står som Ultrabeat Vs. Scott Brown. Den lange udgave i programmet varer 6:10. · folsoetv.dk",
-          "Elysium (I Go Crazy) is billed as Ultrabeat Vs. Scott Brown. The extended version in the show runs 6:10. · folsoetv.dk",
-          "Elysium (I Go Crazy) läuft unter Ultrabeat Vs. Scott Brown. Die lange Fassung dauert 6:10. · folsoetv.dk"
+          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
+          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
+          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
         ],
         "sources": [
-          "https://www.youtube.com/watch?v=7Lj9NOU-35k",
-          "https://open.spotify.com/track/6rpI4kvAiE1n36mbe2UkkP"
+          "https://vengaboys.com/music/xmas-party-album/"
         ],
         "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-eurodance-15-question",
+        "id": "2026-W50-eurodance-chat",
         "kind": "question",
         "text": [
-          "Hvilken vokal fik dig altid til at skrue op i Clubland-tiden?",
-          "Which vocal always made you turn it up in the Clubland years?",
-          "Bei welchem Gesang hast du in der Clubland-Zeit immer lauter gedreht?"
+          "Hvilket julemix skal ud på dansegulvet?",
+          "Which festive mix belongs on the dance floor?",
+          "Welcher Weihnachtsmix gehört auf die Tanzfläche?"
         ],
         "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-1-fact",
-        "kind": "fact",
-        "text": [
-          "Everybody Everybody åbner torsdagens show med 4:07 fra Black Box-albummet Dreamland. · folsoetv.dk",
-          "Everybody Everybody opens Thursday’s show with 4:07 from Black Box’s Dreamland. · folsoetv.dk",
-          "Everybody Everybody eröffnet den Donnerstag mit 4:07 von Black Box’ Album Dreamland. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/dd79359d-a620-44e6-a11c-809bc323f8df",
-          "https://open.spotify.com/track/6wBMTv8yTiNh50fqTkT0JC"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-1-question",
-        "kind": "question",
-        "text": [
-          "Vil du have vokalen i første hug eller lade groovet åbne gulvet?",
-          "Do you want vocals right away, or should the groove open the floor?",
-          "Soll der Gesang sofort einsetzen oder der Groove die Tanzfläche eröffnen?"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-3-fact",
-        "kind": "fact",
-        "text": [
-          "Life kommer i 12-tommer-mixet på 5:54 fra The Hit Mixes. · folsoetv.dk",
-          "Life appears here in its 5:54 twelve-inch mix from The Hit Mixes. · folsoetv.dk",
-          "Life läuft hier im 5:54 langen 12-Zoll-Mix von The Hit Mixes. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Life_%28Haddaway_song%29",
-          "https://open.spotify.com/track/6mhqLw2aYHXqZtImB97BjY"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-3-question",
-        "kind": "question",
-        "text": [
-          "Hvilket Haddaway-nummer har du kærest på dansegulvet?",
-          "Which Haddaway track do you most love on a dance floor?",
-          "Welcher Haddaway-Track ist dein Favorit auf der Tanzfläche?"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-4-fact",
-        "kind": "fact",
-        "text": [
-          "Vi spiller Culture Beats Extended Version af Inside Out. Den varer 5:57. · folsoetv.dk",
-          "We’re playing Culture Beat’s Extended Version of Inside Out. It runs 5:57. · folsoetv.dk",
-          "Wir spielen die 5:57 lange Extended Version von Culture Beats Inside Out. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Inside_Out_%28Culture_Beat_song%29",
-          "https://open.spotify.com/track/2bIQ091g6sHUmfQ2qTYHO8"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-4-question",
-        "kind": "question",
-        "text": [
-          "Hvad gør den ekstra plads for omkvædet?",
-          "What does the extra space do for the chorus?",
-          "Was macht der zusätzliche Raum mit dem Refrain?"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-24-fact",
-        "kind": "fact",
-        "text": [
-          "Public Domains 12-tommer-mix af Operation Blade varer 8:22 i torsdagens finale. · folsoetv.dk",
-          "Public Domain’s twelve-inch mix of Operation Blade runs 8:22 in Thursday’s finale. · folsoetv.dk",
-          "Public Domains 12-Zoll-Mix von Operation Blade dauert im Donnerstagsfinale 8:22. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://www.allmusic.com/song/operation-blade-mt0031975251",
-          "https://open.spotify.com/track/6CZ3nTQFq1Fjsm07738Erc"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-eurodance-24-question",
-        "kind": "question",
-        "text": [
-          "Hvilket klubnummer får den længste snor hjemme hos dig?",
-          "Which club track gets the most room at your place?",
-          "Welcher Clubtrack bekommt bei dir zu Hause am meisten Zeit?"
-        ],
-        "show": "eurodance",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       }
     ],
     "retro": [
       {
-        "id": "2026-W49-retro-4-fact",
+        "id": "2026-W50-retro-1-fact",
         "kind": "fact",
         "text": [
-          "Elton Johns officielle arkiv viser Step Into Christmas fra Gilbert O’Sullivans tv-show i 1973. · folsoetv.dk",
-          "Elton John’s official archive features Step Into Christmas from Gilbert O’Sullivan’s 1973 TV show. · folsoetv.dk",
-          "Elton Johns offizielles Archiv zeigt Step Into Christmas aus Gilbert O’Sullivans Fernsehshow von 1973. · folsoetv.dk"
+          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
+          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
+          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
         ],
         "sources": [
-          "https://www.eltonjohn.com/stories/step-into-christmas-1973",
-          "https://www.eltonjohn.com/stories/step-into-christmas",
-          "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
+          "https://www.officialcharts.com/songs/queen-thank-god-its-christmas/"
         ],
         "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-retro-4-question",
-        "kind": "question",
-        "text": [
-          "Hvilken jule-tv-optræden ville du gerne se igen?",
-          "Which Christmas TV performance would you like to see again?",
-          "Welchen Weihnachtsauftritt im Fernsehen würdest du gern wiedersehen?"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-23-fact",
+        "id": "2026-W50-retro-4-fact",
         "kind": "fact",
         "text": [
-          "Sledgehammer er fra So fra 1986. Gabriel krediterer Aardman og animatorer som Nick Park for videoen. · folsoetv.dk",
-          "Sledgehammer is from 1986’s So. Gabriel credits Aardman and animators including Nick Park for the video. · folsoetv.dk",
-          "Sledgehammer stammt vom Album So von 1986. Gabriel nennt Aardman und unter anderem Nick Park im Videoabspann. · folsoetv.dk"
+          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
+          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
+          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
         ],
         "sources": [
-          "https://petergabriel.com/video/peter-gabriel-sledgehammer-hd-1080p/",
-          "https://petergabriel.com/release/sledgehammer/",
-          "https://open.spotify.com/track/029NqmIySn1kOY305AAhxT"
+          "https://vinylpladen.dk/vinyl/gasolin/endelig-jul-igen-get-on-the-train-LP"
         ],
         "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       },
       {
-        "id": "2026-W49-retro-23-question",
+        "id": "2026-W50-retro-chat",
         "kind": "question",
         "text": [
-          "Hvilken musikvideo ser du for dig, når du hører første takt?",
-          "What music video comes to mind from the very first bar?",
-          "Welches Musikvideo siehst du beim ersten Takt sofort vor dir?"
+          "Hvilken julesang hører til din søndag morgen?",
+          "Which Christmas song belongs on your Sunday morning?",
+          "Welches Weihnachtslied gehört zu deinem Sonntagmorgen?"
         ],
         "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-9-fact",
-        "kind": "fact",
-        "text": [
-          "Wonderful Christmastime ligger som et 3:47-remaster på specialudgaven af McCartney II. · folsoetv.dk",
-          "Wonderful Christmastime appears as a 3:47 remaster on the special edition of McCartney II. · folsoetv.dk",
-          "Wonderful Christmastime steht als 3:47 langes Remaster auf der Sonderausgabe von McCartney II. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://www.paulmccartney.com/discography/singles/wonderful-christmastime",
-          "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-9-question",
-        "kind": "question",
-        "text": [
-          "Hvilken synthlyd forbinder du med december?",
-          "Which synth sound takes you straight to December?",
-          "Welcher Synthsound versetzt dich direkt in den Dezember?"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-11-fact",
-        "kind": "fact",
-        "text": [
-          "Efter Slave to Love som solist vender Bryan Ferry tilbage med Roxy Musics More Than This fra Avalon. · folsoetv.dk",
-          "After his solo turn on Slave to Love, Bryan Ferry returns with Roxy Music’s More Than This from Avalon. · folsoetv.dk",
-          "Nach Slave to Love als Solist kehrt Bryan Ferry mit Roxy Musics More Than This von Avalon zurück. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/More_than_This_%28Roxy_Music_song%29",
-          "https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-11-question",
-        "kind": "question",
-        "text": [
-          "Hvilken af de to sange ville du spille først for en ny lytter?",
-          "Which of these two songs would you play first for a new listener?",
-          "Welchen der beiden Songs würdest du zuerst jemandem vorspielen?"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-19-fact",
-        "kind": "fact",
-        "text": [
-          "The Waitresses får stå for Christmas Wrapping i 5:20 på søndagens spilleliste. · folsoetv.dk",
-          "The Waitresses handle Christmas Wrapping for 5:20 on Sunday’s playlist. · folsoetv.dk",
-          "The Waitresses übernehmen Christmas Wrapping für 5:20 auf der Sonntagsplaylist. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Christmas_Wrapping",
-          "https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-19-question",
-        "kind": "question",
-        "text": [
-          "Hvad hører du helst, mens du pakker gaver ind?",
-          "What do you put on while wrapping presents?",
-          "Was hörst du beim Geschenkeeinpacken am liebsten?"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-39-fact",
-        "kind": "fact",
-        "text": [
-          "Peace On Earth / Little Drummer Boy krediterer Bing Crosby og David Bowie. Ugens udgave varer 2:35. · folsoetv.dk",
-          "Peace On Earth / Little Drummer Boy credits Bing Crosby and David Bowie. This version runs 2:35. · folsoetv.dk",
-          "Peace On Earth / Little Drummer Boy nennt Bing Crosby und David Bowie. Diese Fassung läuft 2:35. · folsoetv.dk"
-        ],
-        "sources": [
-          "https://music.si.edu/node/1202",
-          "https://en.wikipedia.org/wiki/Peace_on_Earth/Little_Drummer_Boy",
-          "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-retro-39-question",
-        "kind": "question",
-        "text": [
-          "Hvilken usædvanlig duo kunne du godt tænke dig at høre?",
-          "What unlikely duet would you love to hear?",
-          "Welches ungewöhnliche Duett würdest du gern hören?"
-        ],
-        "show": "retro",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      }
-    ],
-    "morning": [
-      {
-        "id": "2026-W49-morning-1",
-        "kind": "question",
-        "text": [
-          "Hvilket nummer sætter du på, før du tænder for kedlen?",
-          "Which track do you put on before the kettle?",
-          "Welchen Track legst du vor dem Einschalten des Wasserkochers auf?"
-        ],
-        "show": "morning",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-morning-2",
-        "kind": "humour",
-        "text": [
-          "Kaffen er klar. Studiet mangler stadig sin ene sok.",
-          "Coffee is ready. The studio is still missing one sock.",
-          "Der Kaffee ist fertig. Dem Studio fehlt noch eine Socke."
-        ],
-        "show": "morning",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      }
-    ],
-    "fredagsbar": [
-      {
-        "id": "2026-W49-fredagsbar-1",
-        "kind": "question",
-        "text": [
-          "Hvilket omkvæd skal have første runde?",
-          "Which chorus gets the first round?",
-          "Welcher Refrain bekommt die erste Runde?"
-        ],
-        "show": "fredagsbar",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-fredagsbar-2",
-        "kind": "humour",
-        "text": [
-          "Værten bestilte en lille omkvædsdrink. Der kom en extended.",
-          "The host ordered a short chorus and got an extended mix.",
-          "Der Moderator bestellte einen kurzen Refrain und bekam einen Extended Mix."
-        ],
-        "show": "fredagsbar",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00"
       }
     ],
     "weekend": [
       {
-        "id": "2026-W49-weekend-1",
-        "kind": "question",
-        "text": [
-          "Hvad passer til din weekend lige nu, soul, pop eller klub?",
-          "What fits your weekend right now, soul, pop or club?",
-          "Was passt jetzt zu deinem Wochenende, Soul, Pop oder Club?"
-        ],
+        "id": "2026-W50-weekend-pop-up",
         "show": "weekend",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-weekend-2",
-        "kind": "humour",
-        "text": [
-          "Weekenden skifter gear. Du må gerne blive i sofaen.",
-          "The weekend is changing gears. You can stay on the sofa.",
-          "Das Wochenende schaltet hoch. Du darfst auf dem Sofa bleiben."
-        ],
-        "show": "weekend",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      }
-    ],
-    "popup": [
-      {
-        "id": "2026-W49-popup-1",
+        "week": "2026-W50",
+        "validFrom": "2026-12-06T00:00:00+01:00",
+        "validUntil": "2026-12-13T19:00:00+01:00",
         "kind": "question",
         "text": [
-          "Hvilket musikønske dukkede lige op i hovedet på dig?",
-          "Which request just popped into your head?",
-          "Welcher Musikwunsch ist dir gerade eingefallen?"
-        ],
-        "show": "popup",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-popup-2",
-        "kind": "humour",
-        "text": [
-          "Lampen blev tændt. Programchefen læste det lige i chatten.",
-          "The light went on. The station manager just heard it in chat.",
-          "Die Lampe ging an. Die Programmleitung hat es gerade im Chat erfahren."
-        ],
-        "show": "popup",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      }
-    ],
-    "nudisco": [
-      {
-        "id": "2026-W49-nudisco-1",
-        "kind": "question",
-        "text": [
-          "Hvilken baslinje skal en ny discoedit beholde?",
-          "Which bassline should a fresh disco edit keep?",
-          "Welche Bassline sollte ein neuer Disco-Edit behalten?"
-        ],
-        "show": "nudisco",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-nudisco-2",
-        "kind": "humour",
-        "text": [
-          "Spejlkuglen får ni minutter. Den er stadig ved første omgang.",
-          "The mirror ball gets nine minutes. It is still on its first spin.",
-          "Die Discokugel bekommt neun Minuten. Sie ist noch bei der ersten Drehung."
-        ],
-        "show": "nudisco",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      }
-    ],
-    "chart": [
-      {
-        "id": "2026-W49-chart-1",
-        "kind": "question",
-        "text": [
-          "Hvilket nummer ville du flytte fem pladser op?",
-          "Which song would you move up five places?",
-          "Welchen Song würdest du fünf Plätze hochschieben?"
-        ],
-        "show": "chart",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-chart-2",
-        "kind": "humour",
-        "text": [
-          "Nedtællingen tager trappen. Toppen er ikke ret langt væk.",
-          "The countdown takes the stairs. The top is close.",
-          "Der Countdown nimmt die Treppe. Die Spitze ist schon nah."
-        ],
-        "show": "chart",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      }
-    ],
-    "danske": [
-      {
-        "id": "2026-W49-danske-1",
-        "kind": "question",
-        "text": [
-          "Hvilken dansk tekst fik dig til at ringe til en ven?",
-          "Which Danish lyric made you call a friend?",
-          "Bei welcher dänischen Textzeile hast du einen Freund angerufen?"
-        ],
-        "show": "danske",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-danske-2",
-        "kind": "humour",
-        "text": [
-          "Dansk på pulten. Dialekter må gerne komme ind fra siden.",
-          "Danish on the deck. All dialects welcome.",
-          "Dänisch am Pult. Alle Dialekte sind willkommen."
-        ],
-        "show": "danske",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      }
-    ],
-    "summer": [
-      {
-        "id": "2026-W49-summer-1",
-        "kind": "question",
-        "text": [
-          "Hvilken sang vil du gemme til den første varme dag?",
-          "Which song are you saving for the first warm day?",
-          "Welchen Song hebst du dir für den ersten warmen Tag auf?"
-        ],
-        "show": "summer",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
-      },
-      {
-        "id": "2026-W49-summer-2",
-        "kind": "humour",
-        "text": [
-          "Solcremen er væk. Sommersangene overlevede.",
-          "The sunscreen is gone. The summer songs survived.",
-          "Die Sonnencreme ist weg. Die Sommersongs haben überlebt."
-        ],
-        "show": "summer",
-        "week": "2026-W49",
-        "validFrom": "2026-11-29T18:00:00Z",
-        "validUntil": "2026-12-06T18:00:00Z"
+          "Lørdag 08–12 · Mumle, Søn og 15 julesange i Weekend Pop-up.",
+          "Saturday 08:00–12:00 · Mumle, Søn and 15 Christmas songs on Weekend Pop-up.",
+          "Samstag 08–12 Uhr · Mumle, Søn und 15 Weihnachtslieder im Weekend Pop-up."
+        ]
       }
     ]
   },
-  "columns": [
-    {
-      "kind": "humor",
-      "title": [
-        "Gavepapir ved mixeren",
-        "Wrapping paper by the mixer",
-        "Geschenkpapier am Mischpult"
-      ],
-      "text": [
-        "Fiktivt fra studiet. Knas ville bruge gavepapiret som lydisolering. Efter to numre kunne ingen høre Bøje, men alle kunne høre, hvilken side af tapen der klistrede.",
-        "Fiction from the studio. Knas tried to soundproof the mixer with wrapping paper. Two tracks later nobody could hear Bøje, but everyone knew which side of the tape was sticky.",
-        "Fiktion aus dem Studio. Knas wollte das Mischpult mit Geschenkpapier schalldämmen. Nach zwei Tracks hörte niemand Bøje mehr. Alle wussten aber, welche Seite vom Klebeband klebt."
-      ]
-    }
-  ],
+  "columns": [],
   "tracks": {
     "trance": [
       {
         "id": "trance-1",
-        "artist": "Chicane",
-        "title": "Sunstroke - Extended Mix",
-        "year": 1997,
-        "story": [
-          "Sunstroke udkom som single i juni 1997. Katalogudgaven fra Armada rummer seks spor med en samlet spilletid på 32 minutter.",
-          "Sunstroke came out as a single in June 1997. Armada’s catalogue edition contains six tracks running 32 minutes in total.",
-          "Sunstroke erschien im Juni 1997 als Single. Armadas Katalogausgabe umfasst sechs Tracks mit insgesamt 32 Minuten."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/sunstroke/1776840189",
-          "https://open.spotify.com/track/2rcHTA7tJ15E5EvfR6zHoU"
-        ]
+        "artist": "BT",
+        "title": "Remember"
       },
       {
         "id": "trance-2",
-        "artist": "BT",
-        "title": "Dreaming",
-        "year": 1999,
-        "story": [
-          "Kirsty Hawkshaw er krediteret sammen med BT på Dreaming, der ligger på Movement in Still Life.",
-          "Kirsty Hawkshaw shares the Dreaming credit with BT on Movement in Still Life.",
-          "Auf Movement in Still Life ist Kirsty Hawkshaw neben BT für Dreaming genannt."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=QXpwImZxa-Q"
-        ]
+        "artist": "Quivver",
+        "title": "One Last Time - Lee Coombs Remix"
       },
       {
         "id": "trance-3",
-        "artist": "Sasha",
-        "title": "Belfunk",
-        "year": 1999,
-        "story": [
-          "Belfunk deler EP med Xpander og de to numre Rabbitweed og Baja. På vinyludgaven står Belfunk på side A sammen med titelnummeret.",
-          "Belfunk shares its EP with Xpander, Rabbitweed and Baja. It sits alongside the title track on side A of the vinyl edition.",
-          "Belfunk teilt sich die EP mit Xpander, Rabbitweed und Baja. Auf Vinyl steht es neben dem Titelstück auf Seite A."
-        ],
-        "sources": [
-          "https://www.pvv.ntnu.no/~torgeihe/jostein/vinyl/S/74321%2068199%201.html",
-          "https://www.youtube.com/watch?v=rt1pXvVIafo",
-          "https://open.spotify.com/track/1dDUcPGc5vyFR3vvAGocdG"
-        ]
+        "artist": "Probspot",
+        "title": "Blueberry"
       },
       {
         "id": "trance-4",
-        "artist": "Hybrid, deadmau5",
-        "title": "Finished Symphony - Deadmau5 Remix",
-        "year": 1999,
-        "story": [
-          "Finished Symphony stammer fra Hybrid-albummet Wide Angle. Den oprindelige single gik på den britiske hitliste i 1999.",
-          "Finished Symphony comes from Hybrid’s Wide Angle. The original single charted in the UK in 1999.",
-          "Finished Symphony stammt von Hybrids Wide Angle. Die ursprüngliche Single stand 1999 in den britischen Charts."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/hybrid-finished-symphony/",
-          "https://en.wikipedia.org/wiki/Finished_Symphony",
-          "https://open.spotify.com/track/4YLrONgVRcgychWHYq5tE3"
-        ]
+        "artist": "Leama",
+        "title": "Melodica"
       },
       {
         "id": "trance-5",
-        "artist": "Way Out West",
-        "title": "Mindcircus",
-        "year": 2001,
-        "story": [
-          "Tricia Lee Kelshall synger på Mindcircus. Nummeret ligger på Intensify og blev i 2002 albummets tredje single.",
-          "Tricia Lee Kelshall sings on Mindcircus. The track appears on Intensify and became its third single in 2002.",
-          "Tricia Lee Kelshall singt auf Mindcircus. Der Track steht auf Intensify und wurde 2002 dessen dritte Single."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Mindcircus"
-        ]
+        "artist": "Perry O'Neil",
+        "title": "Wave Force - Original Mix"
       },
       {
         "id": "trance-6",
-        "artist": "Schiller",
-        "title": "Das Glockenspiel",
-        "year": 1998,
-        "story": [
-          "Christopher von Deylen og Mirko von Schlieffen komponerede Das Glockenspiel. En singleudgave samler det oprindelige videoedit og et radioedit af DJ Tiësto.",
-          "Christopher von Deylen and Mirko von Schlieffen composed Das Glockenspiel. One single edition pairs the video edit with a DJ Tiësto radio edit.",
-          "Christopher von Deylen und Mirko von Schlieffen komponierten Das Glockenspiel. Eine Single-Ausgabe vereint den Video-Edit mit einem Radio-Edit von DJ Tiësto."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/58c39aff-2a8a-4ed3-aac7-8bcd2af6fe06"
-        ]
+        "artist": "James Holden",
+        "title": "Horizons"
       },
       {
         "id": "trance-7",
-        "artist": "Luminary, Andy Moor",
-        "title": "My World - Andy Moor Mix",
-        "year": 2006,
-        "story": [
-          "Lost Language udgav Luminarys My World i flere udgaver. Arksun tilføjede breakbeats, mens Niko Gala lavede et progressivt mix.",
-          "Lost Language issued Luminary’s My World in several versions. Arksun added breaks while Niko Gala delivered a progressive mix.",
-          "Lost Language veröffentlichte Luminarys My World in mehreren Fassungen. Arksun steuerte Breakbeats bei, Niko Gala einen progressiven Mix."
-        ],
-        "sources": [
-          "https://www.lostlanguage.com/lost046.html",
-          "https://open.spotify.com/track/3Bzsst4QkwocpVjsLMYECs"
-        ]
+        "artist": "Airwave",
+        "title": "Alone In The dark"
       },
       {
         "id": "trance-8",
-        "artist": "Probspot",
-        "title": "Foreplay - Original Mix",
-        "year": 2004,
-        "story": [
-          "Lost Language udgav Foreplay EP i juli 2004. Originalmixet på EP’en varer 10:30.",
-          "Lost Language released the Foreplay EP in July 2004. Its original mix runs 10:30.",
-          "Lost Language veröffentlichte die Foreplay EP im Juli 2004. Der Original-Mix läuft 10:30."
-        ],
-        "sources": [
-          "https://lostlanguagerecords.bandcamp.com/album/foreplay-ep",
-          "https://open.spotify.com/track/0FtJYTtDVbfcz8daR7zP1R"
-        ]
+        "artist": "Fire & Ice",
+        "title": "Souvenir De Chine"
       },
       {
         "id": "trance-9",
-        "artist": "Andrew Bayer",
-        "title": "Once Lydian - Original Mix",
-        "year": 2014,
-        "story": [
-          "Anjunabeats udgav Andrew Bayers Once Lydian i februar 2014 som en selvstændig single med ét nummer.",
-          "Anjunabeats issued Andrew Bayer’s Once Lydian in February 2014 as a standalone, one-track single.",
-          "Anjunabeats veröffentlichte Andrew Bayers Once Lydian im Februar 2014 als eigenständige Single mit einem Track."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/once-lydian-single/813268886"
-        ]
+        "artist": "Yahel, Eyal Barkan",
+        "title": "Voyage"
       },
       {
         "id": "trance-10",
-        "artist": "Andrew Bayer, Ilan Bluestone",
-        "title": "Destiny - Extended Mix",
-        "year": 2017,
-        "story": [
-          "Destiny blev udgivet af Anjunabeats som et fælles nummer af Andrew Bayer og ilan Bluestone. Det optræder også på Anjunabeats Volume 13.",
-          "Anjunabeats released Destiny as a collaboration between Andrew Bayer and ilan Bluestone. It also appears on Anjunabeats Volume 13.",
-          "Anjunabeats veröffentlichte Destiny als Zusammenarbeit von Andrew Bayer und ilan Bluestone. Es erschien auch auf Anjunabeats Volume 13."
-        ],
-        "sources": [
-          "https://anjunabeats.com/gb/products/79435-destiny",
-          "https://music.apple.com/us/album/destiny-single/1198256721",
-          "https://open.spotify.com/track/3r41XwXw3fubxxnu08quCG"
-        ]
+        "artist": "Svenson & Gielen, Johan Gielen",
+        "title": "Twisted - Original Single Edit"
       },
       {
         "id": "trance-11",
-        "artist": "Oliver Smith",
-        "title": "Nimbus - Original Mix",
-        "year": 2007,
-        "story": [
-          "Oliver Smith udgav Nimbus sammen med Tomahawk på samme Anjunabeats-EP i juli 2007.",
-          "Oliver Smith released Nimbus alongside Tomahawk on the same Anjunabeats EP in July 2007.",
-          "Oliver Smith veröffentlichte Nimbus und Tomahawk im Juli 2007 gemeinsam auf einer Anjunabeats-EP."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=ov0wgG9yi_Y"
-        ]
+        "artist": "Plastic Boy",
+        "title": "Silver Bath"
       },
       {
         "id": "trance-12",
-        "artist": "Above & Beyond, OceanLab",
-        "title": "On A Good Day",
-        "year": 2008,
-        "story": [
-          "On A Good Day står på OceanLabs Sirens of the Sea. Singleudgaven fra 2009 rummer både en kort radioversion og et Original Extended Mix på 8:18.",
-          "On A Good Day appears on OceanLab’s Sirens of the Sea. The 2009 single includes a short radio cut and an 8:18 Original Extended Mix.",
-          "On A Good Day steht auf OceanLabs Sirens of the Sea. Die Single von 2009 enthält eine kurze Radiofassung und den 8:18 langen Original Extended Mix."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/on-a-good-day/1727389863",
-          "https://anjunabeats.com/artists/57337-above-beyond-pres-oceanlab",
-          "https://open.spotify.com/track/3lYVyybiKTXdo0uMcdKeFB"
-        ]
+        "artist": "The Digital Blonde",
+        "title": "Legato - Original Mix"
       },
       {
         "id": "trance-13",
-        "artist": "Nitrous Oxide",
-        "title": "North Pole - Original Mix",
-        "year": 2006,
-        "story": [
-          "North Pole udkom sammen med Frozen Dreams og blev senere valgt til pladeselskabets jubilæumsopsamling Anjunabeats 100.",
-          "North Pole was released alongside Frozen Dreams and later picked for the label’s Anjunabeats 100 compilation.",
-          "North Pole erschien zusammen mit Frozen Dreams und wurde später für die Label-Compilation Anjunabeats 100 ausgewählt."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=mani-MLSnWM"
-        ]
+        "artist": "Marco V",
+        "title": "Godd"
       },
       {
         "id": "trance-14",
-        "artist": "Daniel Kandi",
-        "title": "Breathe - Original Mix",
-        "year": 2006,
-        "story": [
-          "På Anjunabeats’ udgivelse fra 2006 varer originalen af Breathe 9:28. Sunny Lax-remixet ligger som særskilt spor på 8:41.",
-          "On Anjunabeats’ 2006 release, the original Breathe runs 9:28. The Sunny Lax remix is a separate 8:41 track.",
-          "Auf der Anjunabeats-Ausgabe von 2006 läuft das Original von Breathe 9:28. Der Sunny-Lax-Remix ist ein eigener Track mit 8:41."
-        ],
-        "sources": [
-          "https://anjunabeats.com/products/80377-breathe",
-          "https://music.apple.com/us/album/anjunabeats-presents-daniel-kandi-breathe-single/206669048",
-          "https://open.spotify.com/track/6lw1ER7ut1eMwuz9184yw8"
-        ]
+        "artist": "Signum",
+        "title": "The Timelord - Original Mix"
       },
       {
         "id": "trance-15",
-        "artist": "Aly & Fila",
-        "title": "Lost Language - Original Mix",
-        "year": 2008,
-        "story": [
-          "Lost Language udkom i april 2008. I Armadas kreditering står A. El Sayed, A. Fathallah og F. Wassef Naguib som komponister.",
-          "Lost Language was released in April 2008. Armada credits A. El Sayed, A. Fathallah and F. Wassef Naguib as composers.",
-          "Lost Language erschien im April 2008. Armada nennt A. El Sayed, A. Fathallah und F. Wassef Naguib als Komponisten."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=W93lglx6KBI"
-        ]
+        "artist": "Adam Sheridan",
+        "title": "Lektrik [ASOT 123] - Original Mix"
       },
       {
         "id": "trance-16",
-        "artist": "Gareth Emery, Bo Bruce, Bryan Kearney",
-        "title": "U - Bryan Kearney Remix",
-        "year": 2014,
-        "story": [
-          "Bo Bruce er den krediterede vokalist på singlen U fra 2014. Bryan Kearney står for remixet i ugens udgave.",
-          "Bo Bruce is the credited vocalist on the 2014 single U. Bryan Kearney remixed the version selected this week.",
-          "Bo Bruce ist die Sängerin der Single U von 2014. Bryan Kearney mischte die Fassung dieser Woche neu."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/e268765c-6c4a-4548-a2f3-2eba8855de90"
-        ]
+        "artist": "Nu NRG",
+        "title": "Dreamland"
       },
       {
         "id": "trance-17",
-        "artist": "Gareth Emery, Ashley Wallbridge",
-        "title": "Mansion - Extended Mix",
-        "year": 2012,
-        "story": [
-          "Gareth Emery og Ashley Wallbridge står sammen på Mansion. Armada tog nummeret med på A State of Trance Classics Vol. 13 som et individuelt, umixet spor.",
-          "Gareth Emery and Ashley Wallbridge share the Mansion credit. Armada included it on A State of Trance Classics Vol. 13 as a standalone, unmixed track.",
-          "Gareth Emery und Ashley Wallbridge stehen gemeinsam auf Mansion. Armada nahm es als einzelnen, ungemischten Track in A State of Trance Classics Vol. 13 auf."
-        ],
-        "sources": [
-          "https://arminvanbuuren.bandcamp.com/track/mansion-1"
-        ]
+        "artist": "OceanLab, Nitrous Oxide",
+        "title": "Beautiful Together - Nitrous Oxide Remix Edit"
       },
       {
         "id": "trance-18",
-        "artist": "Darren Tate, Jono Grant",
-        "title": "Nocturnal Creatures - Original Mix",
-        "year": 2003,
-        "story": [
-          "Darren Tate og Jono Grant udgav Nocturnal Creatures i 2003. Makkerparret arbejdede senere sammen igen på musikken til dokumentaren The Last Glaciers.",
-          "Darren Tate and Jono Grant released Nocturnal Creatures in 2003. The pair later reunited for the score to The Last Glaciers.",
-          "Darren Tate und Jono Grant veröffentlichten Nocturnal Creatures 2003. Später arbeiteten sie wieder zusammen an der Musik zu The Last Glaciers."
-        ],
-        "sources": [
-          "https://darrentate.com/dt-timeline",
-          "https://music.apple.com/us/album/nocturnal-creatures-single/881778159"
-        ]
+        "artist": "John O'Callaghan, Bryan Kearney",
+        "title": "Exactly"
       },
       {
         "id": "trance-19",
-        "artist": "Hemstock & Jennings, Lange",
-        "title": "Mirage (Of Hope) - Lange Extended Remix",
-        "year": 2001,
-        "story": [
-          "Den britiske 12-tommerudgave af Mirage (Of Hope) kom på Phaze i 2001. Lange står for det 6:03 lange mix i ugens liste.",
-          "The UK twelve-inch of Mirage (Of Hope) came out on Phaze in 2001. Lange mixed the 6:03 version on this week’s list.",
-          "Die britische 12-Zoll-Ausgabe von Mirage (Of Hope) erschien 2001 bei Phaze. Lange lieferte den 6:03 langen Mix dieser Woche."
-        ],
-        "sources": [
-          "https://www.beatport.com/track/mirage-of-hope/28221528",
-          "https://www.youtube.com/watch?v=qVToMAGO7lI"
-        ]
+        "artist": "GTR",
+        "title": "Mistral"
       },
       {
         "id": "trance-20",
-        "artist": "Ferry Corsten",
-        "title": "Sweet Sorrow",
-        "year": 2004,
-        "story": [
-          "Ferry Corstens Sweet Sorrow blev udgivet som single i 2004 og findes også på deluxeudgaven af hans album Right of Way.",
-          "Ferry Corsten’s Sweet Sorrow was issued as a single in 2004 and appears on the deluxe edition of Right of Way.",
-          "Ferry Corstens Sweet Sorrow erschien 2004 als Single und steht auch auf der Deluxe-Ausgabe von Right of Way."
-        ],
-        "sources": [
-          "https://ferrycorsten.bandcamp.com/track/sweet-sorrow",
-          "https://music.apple.com/us/album/sweet-sorrow-single/191900089"
-        ]
+        "artist": "Matt Darey, Marcella Woods",
+        "title": "Beautiful - 1999 Mix"
       },
       {
         "id": "trance-21",
-        "artist": "Ralphie B",
-        "title": "Icarus - Original Mix",
-        "year": 2012,
-        "story": [
-          "Ralphie B udgav Icarus sammen med Demons Are Forever i 2012. Selskabet udgav Icarus både i originalmix på 8:54 og i en kort udgave på 3:43.",
-          "Ralphie B released Icarus alongside Demons Are Forever in 2012. The label issued both the 8:54 original mix and a 3:43 version.",
-          "Ralphie B veröffentlichte Icarus 2012 zusammen mit Demons Are Forever. Das Label brachte den 8:54 langen Original-Mix und eine Kurzfassung mit 3:43 heraus."
-        ],
-        "sources": [
-          "https://astateoftrance.bandcamp.com/album/icarus-demons-are-forever"
-        ]
+        "artist": "Orkidea, Solarstone",
+        "title": "Unity - Solarstone Pure Mix"
       },
       {
         "id": "trance-22",
-        "artist": "Tony De Vit",
-        "title": "The Dawn",
-        "year": 1998,
-        "story": [
-          "I 1998 omtalte Music Week The Dawn som Tony De Vits sidste indspilning og som et planlagt spor på Residents EP fra London-klubben Trades pladeselskab.",
-          "Music Week described The Dawn as Tony De Vit’s final recording in 1998 and reported that it would feature on the Residents EP from London club Trade’s label.",
-          "Music Week bezeichnete The Dawn 1998 als Tony De Vits letzte Aufnahme und kündigte sie auf der Residents EP des Labels des Londoner Clubs Trade an."
-        ],
-        "sources": [
-          "https://www.worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-07-18-S-OCR.pdf",
-          "https://worldradiohistory.com/UK/Music-Week/1998/Music-Week-1998-07-18-S-OCR.pdf"
-        ]
+        "artist": "M.I.K.E.",
+        "title": "Sunrise At Palamos - Original Mix"
       },
       {
         "id": "trance-23",
-        "artist": "DuMonde",
-        "title": "Tomorrow - Radio Mix",
-        "year": 1998,
-        "story": [
-          "Tomorrow blev et tidligt gennembrud for det tyske tranceprojekt DuMonde og endte på en række større pladeselskabers opsamlinger.",
-          "Tomorrow became an early breakthrough for German trance project DuMonde and appeared on several major-label compilations.",
-          "Tomorrow war ein früher Durchbruch für das deutsche Trance-Projekt DuMonde und erschien auf mehreren Major-Label-Compilations."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/DuMonde"
-        ]
+        "artist": "Vincent de Moor",
+        "title": "Fly Away"
       },
       {
         "id": "trance-24",
-        "artist": "Cosmic Gate",
-        "title": "The Truth - 7” Mix",
-        "year": 2002,
+        "artist": "Rank 1",
+        "title": "Airwave",
         "story": [
-          "Cosmic Gates udgivelse fra 2002 rummer både det korte 7-tommer-mix og remixes af DJ Isaac og Ferry Corsten.",
-          "Cosmic Gate’s 2002 release includes the short seven-inch mix and remixes by DJ Isaac and Ferry Corsten.",
-          "Cosmic Gates Ausgabe von 2002 enthält den kurzen 7-Zoll-Mix sowie Remixe von DJ Isaac und Ferry Corsten."
+          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
+          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
+          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
         ],
         "sources": [
-          "https://cosmicgate.bandcamp.com/album/the-truth"
+          "https://dutchcharts.nl/showitem.asp?cat=s&interpret=Rank+1&titel=Airwave"
+        ],
+        "year": 1999
+      },
+      {
+        "id": "trance-25",
+        "artist": "Push",
+        "title": "The Legacy - Club Mix"
+      },
+      {
+        "id": "trance-26",
+        "artist": "System F",
+        "title": "Cry"
+      },
+      {
+        "id": "trance-27",
+        "artist": "Veracocha, Ferry Corsten",
+        "title": "Carte Blanche"
+      },
+      {
+        "id": "trance-28",
+        "artist": "Binary Finary, Paul van Dyk",
+        "title": "1998 - Paul van Dyk Remix",
+        "story": [
+          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
+          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
+          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
+        ],
+        "sources": [
+          "https://shop.armadamusic.com/collections/music/products/binary-finary-1998"
         ]
       }
     ],
     "eurodance": [
       {
         "id": "eurodance-1",
-        "artist": "Black Box",
-        "title": "Everybody Everybody",
-        "year": 1990,
-        "story": [
-          "Everybody Everybody ligger på Black Box’ debutalbum Dreamland. Singlen blev også udgivet i et Love Unlimited Mix.",
-          "Everybody Everybody appears on Black Box’s debut album Dreamland. The single also came out in a Love Unlimited Mix.",
-          "Everybody Everybody steht auf Black Box’ Debütalbum Dreamland. Die Single erschien auch als Love Unlimited Mix."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/dd79359d-a620-44e6-a11c-809bc323f8df",
-          "https://open.spotify.com/track/6wBMTv8yTiNh50fqTkT0JC"
-        ]
+        "artist": "Livin' Joy",
+        "title": "Don't Stop Movin'"
       },
       {
         "id": "eurodance-2",
-        "artist": "M People",
-        "title": "One Night in Heaven",
-        "year": 1993,
-        "story": [
-          "One Night in Heaven introducerede M Peoples andet album Elegant Slumming i 1993. Singlen udkom hos Deconstruction.",
-          "One Night in Heaven introduced M People’s second album Elegant Slumming in 1993. Deconstruction released the single.",
-          "One Night in Heaven eröffnete 1993 M Peoples zweites Album Elegant Slumming. Die Single erschien bei Deconstruction."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/One_Night_in_Heaven",
-          "https://open.spotify.com/track/2uY8Y0CCNMpid8qgX2TWKb"
-        ]
+        "artist": "Reel 2 Real, The Mad Stuntman",
+        "title": "Go on Move (feat. The Mad Stuntman)"
       },
       {
         "id": "eurodance-3",
-        "artist": "Haddaway",
-        "title": "Life - 12\" Mix",
-        "year": 1993,
-        "story": [
-          "Haddaway fulgte What Is Love op med Life. Begge singler lå på debutalbummet, og Life fik sit eget 12-tommer-mix.",
-          "Haddaway followed What Is Love with Life. Both singles appeared on his debut album, and Life received a twelve-inch mix.",
-          "Auf What Is Love folgte Haddaways Life. Beide Singles standen auf dem Debütalbum, Life bekam einen eigenen 12-Zoll-Mix."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Life_%28Haddaway_song%29",
-          "https://open.spotify.com/track/6mhqLw2aYHXqZtImB97BjY"
-        ]
+        "artist": "Rozalla",
+        "title": "Are You Ready to Fly"
       },
       {
         "id": "eurodance-4",
-        "artist": "Culture Beat",
-        "title": "Inside Out - Extended Version",
-        "year": 1995,
-        "story": [
-          "Inside Out var både titelnummeret og den første single fra Culture Beats tredje studiealbum. Udgivelsen kom på Dance Pool i 1995.",
-          "Inside Out was both the title track and the first single from Culture Beat’s third studio album. Dance Pool released it in 1995.",
-          "Inside Out war Titelsong und erste Single von Culture Beats drittem Studioalbum. Es erschien 1995 bei Dance Pool."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Inside_Out_%28Culture_Beat_song%29",
-          "https://open.spotify.com/track/2bIQ091g6sHUmfQ2qTYHO8"
-        ]
+        "artist": "Cappella",
+        "title": "Move On Baby"
       },
       {
         "id": "eurodance-5",
-        "artist": "La Bouche",
-        "title": "Sweet Dreams",
-        "year": 1994,
-        "story": [
-          "La Bouche gav deres debutalbum navn efter Sweet Dreams. Det tyske eurodanceprojekt gjorde dermed singlens titel til hele albummets visitkort.",
-          "La Bouche named their debut album after Sweet Dreams, turning the single’s title into the German Eurodance act’s album title.",
-          "La Bouche benannten ihr Debütalbum nach Sweet Dreams. Der Titel der Single wurde damit auch zum Namen des Albums."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Sweet_Dreams_%28La_Bouche_album%29"
-        ]
+        "artist": "DJ Quicksilver",
+        "title": "Free - Club Mix"
       },
       {
         "id": "eurodance-6",
-        "artist": "Pharao",
-        "title": "There Is a Star - Radiostar Videomix",
-        "year": 1994,
-        "story": [
-          "There Is a Star var Pharaos anden single fra debutalbummet. Blow Up og Dance Pool udgav den i 1994.",
-          "There Is a Star was Pharao’s second single from the debut album. Blow Up and Dance Pool released it in 1994.",
-          "There Is a Star war Pharaos zweite Single aus dem Debütalbum. Sie erschien 1994 bei Blow Up und Dance Pool."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/There_Is_a_Star"
-        ]
+        "artist": "Gouryella, Ferry Corsten",
+        "title": "Gouryella - Extended Mix"
       },
       {
         "id": "eurodance-7",
-        "artist": "Captain Hollywood Project",
-        "title": "Flying High - Extended Mix",
-        "year": 1994,
-        "story": [
-          "Flying High udkom i november 1994 som forløber for Captain Hollywood Projects andet album, Animals or Human, der kom året efter.",
-          "Flying High arrived in November 1994 ahead of Captain Hollywood Project’s second album, Animals or Human, which followed the next year.",
-          "Flying High erschien im November 1994 als Vorbote von Captain Hollywood Projects zweitem Album Animals or Human, das im Folgejahr erschien."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Flying_High_%28Captain_Hollywood_Project_song%29"
-        ]
+        "artist": "Blockster",
+        "title": "You Should Be... - Radio Edit"
       },
       {
         "id": "eurodance-8",
-        "artist": "Masterboy",
-        "title": "Generation of love",
-        "year": 1995,
-        "story": [
-          "Masterboy gav albummet Generation of Love navn efter denne single. Nummeret blev et af det tyske bands udspil i 1995.",
-          "Masterboy named Generation of Love after this single, one of the German band’s 1995 releases.",
-          "Masterboy benannten Generation of Love nach dieser Single, einer Veröffentlichung der deutschen Band aus dem Jahr 1995."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Generation_of_Love"
-        ]
+        "artist": "Lock 'N Load",
+        "title": "Blow Ya Mind"
       },
       {
         "id": "eurodance-9",
-        "artist": "DJ BoBo",
-        "title": "Somebody Dance with Me",
-        "year": 1992,
-        "story": [
-          "DJ BoBo udgav Somebody Dance with Me på Fresh i 1992, med Emel Aykanat som medvirkende vokalist.",
-          "DJ BoBo released Somebody Dance with Me on Fresh in 1992, featuring vocalist Emel Aykanat.",
-          "DJ BoBo veröffentlichte Somebody Dance with Me 1992 bei Fresh mit Sängerin Emel Aykanat."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Somebody_Dance_with_Me"
-        ]
+        "artist": "Sash!",
+        "title": "La Primavera - UK Radio Edit"
       },
       {
         "id": "eurodance-10",
-        "artist": "U96",
-        "title": "Love Sees No Colour",
-        "year": 1993,
-        "story": [
-          "Love Sees No Colour var første single fra U96’s Replugged. Titlens ord udgør hele den sungne tekst.",
-          "Love Sees No Colour was the first single from U96’s Replugged. Its title supplies the entire lyric.",
-          "Love Sees No Colour war die erste Single aus U96s Replugged. Der Titel liefert den gesamten Songtext."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Love_Sees_No_Colour"
-        ]
+        "artist": "Uniting Nations",
+        "title": "Out of Touch - Radio Edit"
       },
       {
         "id": "eurodance-11",
-        "artist": "JX",
-        "title": "Son of a Gun - Radio Edit",
-        "year": 1994,
-        "story": [
-          "JX er et alias for den britiske DJ Jake Williams. Son of a Gun var blandt hans første udgivelser under navnet.",
-          "JX is an alias of British DJ Jake Williams. Son of a Gun was among his first releases under that name.",
-          "JX ist ein Alias des britischen DJs Jake Williams. Son of a Gun gehörte zu seinen ersten Veröffentlichungen unter diesem Namen."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Son_of_a_Gun_%28JX_song%29"
-        ]
+        "artist": "Angel City, Lara McAllen",
+        "title": "Love Me Right (Oh Sheila) (feat. Lara McAllen) - Extended Mix"
       },
       {
         "id": "eurodance-12",
-        "artist": "The Original, Walter Taieb",
-        "title": "I Luv U Baby - Edit",
-        "year": 1995,
-        "story": [
-          "Walter Taieb og Giuseppe Nuzzo skrev I Luv U Baby med Everett Bradley på vokal. En britisk genudgivelse i 1995 nåede andenpladsen.",
-          "Walter Taieb and Giuseppe Nuzzo wrote I Luv U Baby, with Everett Bradley on vocals. A 1995 UK reissue reached number two.",
-          "Walter Taieb und Giuseppe Nuzzo schrieben I Luv U Baby mit Everett Bradley am Mikrofon. Eine britische Neuauflage erreichte 1995 Platz zwei."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/I_Luv_U_Baby"
-        ]
+        "artist": "Milk Inc.",
+        "title": "In My Eyes - Radio Edit"
       },
       {
         "id": "eurodance-13",
-        "artist": "Gat Decor",
-        "title": "Passion (Of Your Passion) - 12\" Mix",
-        "year": 1992,
-        "story": [
-          "Passion havde to separate forløb på den britiske singlehitliste, først i 1992 og igen i 1996.",
-          "Passion had two distinct runs on the UK singles chart, first in 1992 and again in 1996.",
-          "Passion stand zweimal in den britischen Singlecharts, zuerst 1992 und erneut 1996."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/gat-decor-passion/",
-          "https://musicbrainz.org/release/cdccffd0-47e2-4409-a678-1e5bf44031a3",
-          "https://open.spotify.com/track/3YEte8zWi9t9nsF3OK84VV"
-        ]
+        "artist": "Sylver",
+        "title": "Forgiven"
       },
       {
         "id": "eurodance-14",
-        "artist": "Berri",
-        "title": "Sunshine After The Rain - Two Cowboys Club Mix",
-        "year": 1994,
-        "story": [
-          "Nummeret begyndte som U4EA’s Sunshine i 1992. New Atlantic omarbejdede det med Berri på vokal til The Sunshine After the Rain i 1994.",
-          "The track began as U4EA’s Sunshine in 1992. New Atlantic reworked it with Berri on vocals as The Sunshine After the Rain in 1994.",
-          "Der Track begann 1992 als Sunshine von U4EA. New Atlantic bearbeiteten ihn 1994 mit Berri am Mikrofon zu The Sunshine After the Rain."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Sunshine_After_the_Rain"
-        ]
+        "artist": "Fragma, Maria Rubia",
+        "title": "Everytime You Need Me - Radio Version"
       },
       {
         "id": "eurodance-15",
-        "artist": "Ultrabeat, Scott Brown",
-        "title": "Elysium (I Go Crazy) - Ultrabeat Vs. Scott Brown / Extended Mix",
-        "year": 2006,
-        "story": [
-          "Ultrabeat og Scott Brown krediteres begge på Elysium (I Go Crazy). Singlen kom senere med på Ultrabeats album fra 2007.",
-          "Ultrabeat and Scott Brown share the credit for Elysium (I Go Crazy). The single later appeared on Ultrabeat’s 2007 album.",
-          "Ultrabeat und Scott Brown teilen sich die Credits für Elysium (I Go Crazy). Die Single erschien später auf Ultrabeats Album von 2007."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=7Lj9NOU-35k",
-          "https://open.spotify.com/track/6rpI4kvAiE1n36mbe2UkkP"
-        ]
+        "artist": "N-Force, Ultrabeat",
+        "title": "Right By Your Side"
       },
       {
         "id": "eurodance-16",
-        "artist": "Lasgo",
-        "title": "Pray - Extended Version",
-        "year": 2002,
-        "story": [
-          "Det belgiske Lasgo udgav Pray i oktober 2002. Sinuz-udgaven rummer ni spor på under en time.",
-          "Belgian act Lasgo released Pray in October 2002. The Sinuz edition contains nine tracks in under an hour.",
-          "Die belgische Gruppe Lasgo veröffentlichte Pray im Oktober 2002. Die Sinuz-Ausgabe enthält neun Tracks in weniger als einer Stunde."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/pray/1578826151"
-        ]
+        "artist": "Basshunter",
+        "title": "All I Ever Wanted - Radio Edit"
       },
       {
         "id": "eurodance-17",
-        "artist": "Kelly Llorenna",
-        "title": "Heart Of Gold",
-        "year": 2002,
-        "story": [
-          "Kelly Llorenna udgav sin version af Heart of Gold som solosingle i 2002. En udgivelse samler flere mixes af hendes indspilning.",
-          "Kelly Llorenna released her version of Heart of Gold as a solo single in 2002. One release brings together several mixes of the recording.",
-          "Kelly Llorenna veröffentlichte ihre Version von Heart of Gold 2002 als Solo-Single. Eine Ausgabe vereint mehrere Mixe ihrer Aufnahme."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/heart-of-gold/1476055505"
-        ]
+        "artist": "Scooter",
+        "title": "Posse (I Need You On The Floor)"
       },
       {
         "id": "eurodance-18",
-        "artist": "Flip & Fill",
-        "title": "Discoland",
-        "year": 2004,
-        "story": [
-          "Discoland blev en britisk singlehitlisteudgivelse for Flip & Fill. Det var en del af duoens række af klubudgivelser i 00’erne.",
-          "Discoland was a UK singles chart release for Flip & Fill, part of the duo’s run of club records in the 2000s.",
-          "Discoland brachte Flip & Fill in die britischen Singlecharts und gehört zu den Club-Veröffentlichungen des Duos aus den 2000ern."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/flip-and-fill-discoland/",
-          "https://www.youtube.com/watch?v=FWUW7Jp5GQQ"
-        ]
+        "artist": "Kelly Llorenna",
+        "title": "Heart Of Gold"
       },
       {
         "id": "eurodance-19",
-        "artist": "Milk Inc.",
-        "title": "Land of the Living - Radio Mix",
-        "year": 2001,
-        "story": [
-          "Milk Inc. udgav Land of the Living som single med et separat radio-mix. Titlen blev også brugt til et album i gruppens katalog.",
-          "Milk Inc. issued Land of the Living as a single with a separate radio mix. The title was also used for an album in the group’s catalogue.",
-          "Milk Inc. veröffentlichten Land of the Living als Single mit eigenem Radio-Mix. Der Name wurde auch für ein Album der Gruppe verwendet."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/land-of-the-living/696786206"
-        ]
+        "artist": "Darren Styles",
+        "title": "Save Me"
       },
       {
         "id": "eurodance-20",
-        "artist": "Jan Wayne",
-        "title": "Because The Night (Club Mix)",
-        "year": 2002,
-        "story": [
-          "Jan Waynes danceversion af Because the Night udkom i 2002 i forskellige mixes, blandt andet det længere Club Mix.",
-          "Jan Wayne’s dance version of Because the Night came out in 2002 in multiple mixes, including the longer Club Mix.",
-          "Jan Waynes Dance-Fassung von Because the Night erschien 2002 in verschiedenen Mixen, darunter der längere Club Mix."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/0b5fd419-c013-4923-b9ac-95ccef14c2f5",
-          "https://open.spotify.com/track/0ytjXsLJOm2SNK3eJ0D6MT"
-        ]
+        "artist": "Special D.",
+        "title": "Come With Me - Radio Edit"
       },
       {
         "id": "eurodance-21",
-        "artist": "Special D.",
-        "title": "Home Alone - Single Edit",
-        "year": 2004,
-        "story": [
-          "Home Alone findes som Single Edit og som albumnummer på Special D.s Reckless. Den korte udgave i ugens liste varer 3:05.",
-          "Home Alone appears as a Single Edit and on Special D.’s album Reckless. This week’s short version runs 3:05.",
-          "Home Alone erschien als Single Edit und auf Special D.s Album Reckless. Die kurze Fassung dieser Woche läuft 3:05."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=Z-xuS8vhU6s"
-        ]
+        "artist": "Jan Wayne",
+        "title": "Because The Night (Radio Edit)"
       },
       {
         "id": "eurodance-22",
-        "artist": "Pulsedriver",
-        "title": "Cambodia - Extended Mix",
-        "year": 2001,
-        "story": [
-          "Pulsedriver lavede Cambodia som en ny version af Kim Wildes sang. Ifølge hans musikforlag blev den hans første tyske top 10-single.",
-          "Pulsedriver remade Kim Wilde’s Cambodia. His publisher identifies it as his first German top-ten single.",
-          "Pulsedriver bearbeitete Kim Wildes Cambodia neu. Sein Verlag nennt es seine erste deutsche Top-Ten-Single."
-        ],
-        "sources": [
-          "https://www.roba.com/roba-creator/pulsedriver/"
-        ]
+        "artist": "DJ Sammy, Loona, Mel",
+        "title": "The Boys of Summer"
       },
       {
         "id": "eurodance-23",
-        "artist": "Darude",
-        "title": "Feel the Beat",
-        "year": 2000,
-        "story": [
-          "Feel the Beat udkom omkring Darudes debutalbum Before the Storm. Nummeret fik sin egen singleudgivelse og et forløb på den britiske hitliste.",
-          "Feel the Beat came out around Darude’s debut album Before the Storm. It was released as a single and charted in the UK.",
-          "Feel the Beat erschien im Umfeld von Darudes Debütalbum Before the Storm. Der Track kam als Single heraus und stand in den britischen Charts."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/darude-feel-the-beat/",
-          "https://musicbrainz.org/release/e1c4e23b-6615-342b-a28c-2fb6b4e0f1d9/disc/1"
-        ]
+        "artist": "Boogie Pimps",
+        "title": "Somebody to Love - Main Club Mix"
       },
       {
         "id": "eurodance-24",
         "artist": "Public Domain",
-        "title": "Operation Blade (Bass In The Place) (12\" Mix)",
-        "year": 2000,
-        "story": [
-          "Operation Blade har undertitlen Bass in the Place. Public Domains 12-tommer-mix i ugens liste varer 8:22.",
-          "Operation Blade carries the subtitle Bass in the Place. Public Domain’s twelve-inch mix in this week’s list runs 8:22.",
-          "Operation Blade trägt den Untertitel Bass in the Place. Public Domains 12-Zoll-Mix in dieser Woche läuft 8:22."
-        ],
-        "sources": [
-          "https://www.allmusic.com/song/operation-blade-mt0031975251",
-          "https://open.spotify.com/track/6CZ3nTQFq1Fjsm07738Erc"
-        ]
+        "title": "Operation Blade (7\" Radio Edit)"
       },
       {
         "id": "eurodance-25",
-        "artist": "System F",
-        "title": "Cry - Extended Mix",
-        "year": 2000,
+        "artist": "Warp Brothers",
+        "title": "We Will Survive"
+      },
+      {
+        "id": "eurodance-26",
+        "artist": "Safri Duo",
+        "title": "Played-A-Live (The Bongo Song) - Radio Edit"
+      },
+      {
+        "id": "eurodance-27",
+        "artist": "ATB",
+        "title": "9 PM (Till I Come) - Club Mix"
+      },
+      {
+        "id": "eurodance-28",
+        "artist": "DJ Jean",
+        "title": "The Launch - Original Mix"
+      },
+      {
+        "id": "eurodance-29",
+        "artist": "Darude",
+        "title": "Feel The Beat - Original Mix"
+      },
+      {
+        "id": "eurodance-30",
+        "artist": "Cascada",
+        "title": "Last Christmas",
         "story": [
-          "System F er Ferry Corstens alias. Cry findes på albummet Out of the Blue og blev en britisk singlehitlisteudgivelse.",
-          "System F is Ferry Corsten’s alias. Cry appears on the album Out of the Blue and charted as a single in the UK.",
-          "System F ist Ferry Corstens Alias. Cry steht auf Out of the Blue und war als Single in den britischen Charts."
+          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
+          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
+          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
         ],
         "sources": [
-          "https://www.officialcharts.com/songs/system-f-cry/",
-          "https://generation.dance/en/artists/system-f/"
-        ]
+          "https://open.spotify.com/album/47N6FEIC4BKWWDn3UfjPeh"
+        ],
+        "year": 2006
+      },
+      {
+        "id": "eurodance-31",
+        "artist": "Aqua",
+        "title": "Spin Me A Christmas"
+      },
+      {
+        "id": "eurodance-32",
+        "artist": "Basshunter",
+        "title": "Jingle Bells - Bass"
+      },
+      {
+        "id": "eurodance-33",
+        "artist": "Vengaboys",
+        "title": "Boom, Boom, Boom, Boom!! - Snowtek Mix",
+        "story": [
+          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
+          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
+          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
+        ],
+        "sources": [
+          "https://vengaboys.com/music/xmas-party-album/"
+        ],
+        "year": 2014
+      },
+      {
+        "id": "eurodance-34",
+        "artist": "Scooter",
+        "title": "Stuff The Turkey"
+      },
+      {
+        "id": "eurodance-35",
+        "artist": "Brooklyn Bounce",
+        "title": "Get ready to Bounce - Club Attack"
+      },
+      {
+        "id": "eurodance-36",
+        "artist": "Delerium, Sarah McLachlan, Airscape",
+        "title": "Silence - Airscape Remix Edit"
+      },
+      {
+        "id": "eurodance-37",
+        "artist": "Robert Miles",
+        "title": "Fable - Dream Version"
+      },
+      {
+        "id": "eurodance-38",
+        "artist": "Vengaboys",
+        "title": "We Like To Party! (The Vengabus) - DJ Hardbell Mix"
+      },
+      {
+        "id": "eurodance-39",
+        "artist": "Gala, Molella, Phil Jay",
+        "title": "Freed From Desire"
+      },
+      {
+        "id": "eurodance-40",
+        "artist": "Booka Shade",
+        "title": "Body Language - Interpretation"
       }
     ],
     "retro": [
       {
         "id": "retro-1",
-        "artist": "The Alan Parsons Project",
-        "title": "Eye In The Sky",
-        "year": 1982,
+        "artist": "Queen",
+        "title": "Thank God It's Christmas",
         "story": [
-          "Eye in the Sky gav navn til The Alan Parsons Projects sjette album, som Arista udgav i 1982.",
-          "Eye in the Sky gave its name to the Alan Parsons Project’s sixth studio album, released by Arista in 1982.",
-          "Eye in the Sky gab dem sechsten Studioalbum des Alan Parsons Project seinen Namen. Arista veröffentlichte es 1982."
+          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
+          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
+          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
         ],
         "sources": [
-          "https://en.wikipedia.org/wiki/Eye_in_the_Sky_%28album%29"
-        ]
+          "https://www.officialcharts.com/songs/queen-thank-god-its-christmas/"
+        ],
+        "year": 1984
       },
       {
         "id": "retro-2",
-        "artist": "Steve Winwood",
-        "title": "While You See A Chance",
-        "year": 1980,
-        "story": [
-          "While You See a Chance stammer fra Arc of a Diver. Steve Winwood skrev musikken, og Will Jennings skrev teksten.",
-          "While You See a Chance comes from Arc of a Diver. Steve Winwood wrote the music and Will Jennings the lyrics.",
-          "While You See a Chance stammt von Arc of a Diver. Steve Winwood schrieb die Musik, Will Jennings den Text."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/While_You_See_a_Chance"
-        ]
+        "artist": "KC & The Sunshine Band",
+        "title": "Give It Up"
       },
       {
         "id": "retro-3",
-        "artist": "Sade",
-        "title": "Hang on to Your Love",
-        "year": 1984,
-        "story": [
-          "Hang On to Your Love stammer fra Sades debutalbum Diamond Life og var en af gruppens tidlige amerikanske singleudgivelser.",
-          "Hang On to Your Love comes from Sade’s debut album Diamond Life and was one of the band’s early US singles.",
-          "Hang On to Your Love stammt von Sades Debütalbum Diamond Life und gehörte zu den frühen US-Singles der Band."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Hang_On_to_Your_Love"
-        ]
+        "artist": "Mr. Mister",
+        "title": "Kyrie"
       },
       {
         "id": "retro-4",
-        "artist": "Elton John",
-        "title": "Step Into Christmas - Remastered 1995",
-        "year": 1973,
+        "artist": "Gasolin'",
+        "title": "Endelig Jul Igen",
         "story": [
-          "Elton John indspillede Step Into Christmas specifikt til en single i 1973. Hans officielle arkiv rummer samme års tv-optræden hos Gilbert O’Sullivan.",
-          "Elton John recorded Step Into Christmas specifically as a single in 1973. His official archive features that year’s performance on Gilbert O’Sullivan’s TV show.",
-          "Elton John nahm Step Into Christmas 1973 eigens als Single auf. Sein offizielles Archiv zeigt den Fernsehauftritt desselben Jahres bei Gilbert O’Sullivan."
+          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
+          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
+          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
         ],
         "sources": [
-          "https://www.eltonjohn.com/stories/step-into-christmas-1973",
-          "https://www.eltonjohn.com/stories/step-into-christmas",
-          "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
-        ]
+          "https://vinylpladen.dk/vinyl/gasolin/endelig-jul-igen-get-on-the-train-LP"
+        ],
+        "year": 1977
       },
       {
         "id": "retro-5",
-        "artist": "Gerry Rafferty",
-        "title": "Right Down the Line",
-        "year": 1978,
-        "story": [
-          "Gerry Rafferty skrev og indspillede Right Down the Line til City to City, albummet fra 1978 som også rummer Baker Street.",
-          "Gerry Rafferty wrote and recorded Right Down the Line for City to City, the 1978 album that also includes Baker Street.",
-          "Gerry Rafferty schrieb und nahm Right Down the Line für City to City auf, das Album von 1978 mit Baker Street."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Right_Down_the_Line"
-        ]
+        "artist": "Fiction Factory",
+        "title": "(Feels Like) Heaven"
       },
       {
         "id": "retro-6",
-        "artist": "Fleetwood Mac",
-        "title": "Little Lies",
-        "year": 1987,
-        "story": [
-          "Christine McVie skrev Little Lies sammen med Eddy Quintela. Nummeret blev en single fra Fleetwood Macs Tango in the Night.",
-          "Christine McVie wrote Little Lies with Eddy Quintela. Fleetwood Mac released it as a single from Tango in the Night.",
-          "Christine McVie schrieb Little Lies mit Eddy Quintela. Fleetwood Mac veröffentlichten es als Single aus Tango in the Night."
-        ],
-        "sources": [
-          "https://fleetwoodmac.net/discog/songs.php?perfid=9966&sid=115"
-        ]
+        "artist": "Alison Moyet",
+        "title": "Is This Love?"
       },
       {
         "id": "retro-7",
-        "artist": "Anne Linnet",
-        "title": "Forårsdag",
-        "year": 1988,
-        "story": [
-          "Anne Linnet skrev Forårsdag i 1970. Sangen udkom først i 1988 på hendes studiealbum Jeg er jo lige her.",
-          "Anne Linnet wrote Forårsdag in 1970. It first appeared in 1988 on her studio album Jeg er jo lige her.",
-          "Anne Linnet schrieb Forårsdag 1970. Der Song erschien erst 1988 auf ihrem Studioalbum Jeg er jo lige her."
-        ],
-        "sources": [
-          "https://hojskolesangbogen.dk/om-sangbogen/historier-om-sangene/e-g/foraarsdag"
-        ]
+        "artist": "Jermaine Stewart",
+        "title": "We Don't Have To Take Our Clothes Off"
       },
       {
         "id": "retro-8",
-        "artist": "Bryan Ferry",
-        "title": "Slave To Love",
-        "year": 1985,
-        "story": [
-          "Slave to Love var første single fra Bryan Ferrys soloalbum Boys and Girls fra 1985.",
-          "Slave to Love was the first single from Bryan Ferry’s 1985 solo album Boys and Girls.",
-          "Slave to Love war die erste Single aus Bryan Ferrys Soloalbum Boys and Girls von 1985."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Slave_to_Love"
-        ]
+        "artist": "Boney M.",
+        "title": "Mary's Boy Child"
       },
       {
         "id": "retro-9",
-        "artist": "Paul McCartney",
-        "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
-        "year": 1979,
-        "story": [
-          "McCartney indspillede Wonderful Christmastime under arbejdet med McCartney II. Musikvideoen blev optaget på en pub i West Sussex.",
-          "McCartney recorded Wonderful Christmastime during the McCartney II sessions. The video was filmed at a pub in West Sussex.",
-          "McCartney nahm Wonderful Christmastime während der Sessions zu McCartney II auf. Das Video entstand in einem Pub in West Sussex."
-        ],
-        "sources": [
-          "https://www.paulmccartney.com/discography/singles/wonderful-christmastime",
-          "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
-        ]
+        "artist": "Hanne Boel",
+        "title": "Don't Know Much About Love"
       },
       {
         "id": "retro-10",
-        "artist": "Lionel Richie",
-        "title": "Running With The Night",
-        "year": 1983,
-        "story": [
-          "Running with the Night findes på Lionel Richies bagkatalogsamling Back to Front, hvor den står sammen med både solohits og numre fra Commodores-årene.",
-          "Running with the Night appears on Lionel Richie’s Back to Front, alongside solo hits and songs from his Commodores years.",
-          "Running with the Night steht auf Lionel Richies Sammlung Back to Front neben Solo-Hits und Songs aus seiner Zeit bei den Commodores."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/b211dd72-e1a4-4dac-af29-d530b0ab500b/disc/1"
-        ]
+        "artist": "UB40",
+        "title": "Red Red Wine"
       },
       {
         "id": "retro-11",
-        "artist": "Roxy Music",
-        "title": "More Than This",
-        "year": 1982,
-        "story": [
-          "Bryan Ferry skrev More Than This til Avalon. Det blev Roxy Musics sidste studiealbum.",
-          "Bryan Ferry wrote More Than This for Avalon, Roxy Music’s final studio album.",
-          "Bryan Ferry schrieb More Than This für Avalon, das letzte Studioalbum von Roxy Music."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/More_than_This_%28Roxy_Music_song%29",
-          "https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185"
-        ]
+        "artist": "Jona Lewie",
+        "title": "Stop The Cavalry"
       },
       {
         "id": "retro-12",
-        "artist": "ABC",
-        "title": "All Of My Heart",
-        "year": 1982,
-        "story": [
-          "All of My Heart er fra ABC’s debutalbum The Lexicon of Love. Remasteren i kataloget stammer fra det samme album.",
-          "All of My Heart is from ABC’s debut album The Lexicon of Love. The catalogue remaster is part of that same album.",
-          "All of My Heart stammt von ABCs Debütalbum The Lexicon of Love. Auch die Remaster-Fassung im Katalog gehört zu diesem Album."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=HlJ-XC5GIU8"
-        ]
+        "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+        "title": "There Must Be an Angel (Playing With My Heart)"
       },
       {
         "id": "retro-13",
-        "artist": "China Crisis",
-        "title": "Wishful Thinking",
-        "year": 1983,
-        "story": [
-          "Wishful Thinking var tredje single fra China Crisis’ andet album Working with Fire and Steel fra 1983.",
-          "Wishful Thinking was the third single from China Crisis’s second album, the 1983 release Working with Fire and Steel.",
-          "Wishful Thinking war die dritte Single aus China Crisis’ zweitem Album Working with Fire and Steel von 1983."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Wishful_Thinking_%28China_Crisis_song%29"
-        ]
+        "artist": "John Farnham",
+        "title": "You're the Voice"
       },
       {
         "id": "retro-14",
-        "artist": "Pretenders",
-        "title": "2000 Miles",
-        "year": 1983,
-        "story": [
-          "2000 Miles blev udsendt som single før Pretenders-albummet Learning to Crawl. Chrissie Hynde skrev sangen til minde om guitaristen James Honeyman-Scott.",
-          "2000 Miles appeared as a single ahead of Pretenders’ Learning to Crawl. Chrissie Hynde wrote it in memory of guitarist James Honeyman-Scott.",
-          "2000 Miles erschien vor dem Pretenders-Album Learning to Crawl als Single. Chrissie Hynde schrieb es im Gedenken an Gitarrist James Honeyman-Scott."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/2000_Miles",
-          "https://open.spotify.com/track/6yAFbVqLLB4CHLMr73Nq2n"
-        ]
+        "artist": "The Pointer Sisters",
+        "title": "Automatic"
       },
       {
         "id": "retro-15",
-        "artist": "Duran Duran",
-        "title": "Save a Prayer",
-        "year": 1982,
-        "story": [
-          "Save a Prayer var tredje single fra Duran Durans Rio. Udgivelsen kom i august 1982.",
-          "Save a Prayer was the third single from Duran Duran’s Rio. It came out in August 1982.",
-          "Save a Prayer war die dritte Single von Duran Durans Rio. Sie erschien im August 1982."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Save_a_Prayer"
-        ]
+        "artist": "De Nattergale",
+        "title": "The Støvle Dance"
       },
       {
         "id": "retro-16",
-        "artist": "Tears For Fears",
-        "title": "Head Over Heels",
-        "year": 1985,
-        "story": [
-          "På den britiske singleudgave blev Head Over Heels parret med Sea Song på B-siden.",
-          "On the UK single, Head Over Heels was paired with Sea Song on the B-side.",
-          "Auf der britischen Single stand Sea Song auf der B-Seite von Head Over Heels."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/89b11523-a634-47f6-956b-26bde0fc5901"
-        ]
+        "artist": "Talking Heads",
+        "title": "And She Was - 2005 Remaster"
       },
       {
         "id": "retro-17",
-        "artist": "Level 42",
-        "title": "Running In The Family - 7\" Version",
-        "year": 1987,
-        "story": [
-          "Level 42 udgav Running in the Family hos Polydor. Sangen gav også navn til albummet fra 1987.",
-          "Level 42 released Running in the Family on Polydor. It also gave the 1987 album its title.",
-          "Level 42 veröffentlichten Running in the Family bei Polydor. Der Song gab auch dem Album von 1987 seinen Namen."
-        ],
-        "sources": [
-          "https://www.level42.com/discography/running-in-the-family/"
-        ]
+        "artist": "INXS",
+        "title": "New Sensation"
       },
       {
         "id": "retro-18",
-        "artist": "Paul Young",
-        "title": "Come Back and Stay",
-        "year": 1983,
-        "story": [
-          "Jack Lee skrev og indspillede Come Back and Stay i 1981. Paul Youngs version blev single fra No Parlez i 1983.",
-          "Jack Lee wrote and recorded Come Back and Stay in 1981. Paul Young’s version became a single from No Parlez in 1983.",
-          "Jack Lee schrieb und nahm Come Back and Stay 1981 auf. Paul Youngs Version erschien 1983 als Single aus No Parlez."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Come_Back_and_Stay"
-        ]
+        "artist": "Band Aid",
+        "title": "Do They Know It's Christmas? - 1984 Version"
       },
       {
         "id": "retro-19",
-        "artist": "The Waitresses",
-        "title": "Christmas Wrapping",
-        "year": 1981,
-        "story": [
-          "Christmas Wrapping udkom først på ZE Records’ juleopsamling A Christmas Record i 1981. The Waitresses tog den med på deres egen EP året efter.",
-          "Christmas Wrapping first appeared on ZE Records’ A Christmas Record in 1981. The Waitresses included it on their own EP the following year.",
-          "Christmas Wrapping erschien 1981 zuerst auf ZE Records’ A Christmas Record. Im Folgejahr nahmen The Waitresses es auf ihre eigene EP auf."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Christmas_Wrapping",
-          "https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl"
-        ]
+        "artist": "Sneakers",
+        "title": "Skt. Peders Engle"
       },
       {
         "id": "retro-20",
-        "artist": "Kim Larsen",
-        "title": "Pianomand",
-        "year": 1989,
-        "story": [
-          "Pianomand udkom med Bellami på Kielgasten i 1989. Den version, der ligger i ugens Spotify-liste, er Kim Larsens senere Kjukken-indspilning fra 2002.",
-          "Pianomand first appeared with Bellami on Kielgasten in 1989. This week’s Spotify version is Kim Larsen’s later Kjukken recording from 2002.",
-          "Pianomand erschien 1989 mit Bellami auf Kielgasten. Die Spotify-Fassung dieser Woche ist Kim Larsens spätere Kjukken-Aufnahme von 2002."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/9759bdb2-80f0-4133-befb-26f8d0d69913",
-          "https://www.youtube.com/watch?v=i98RhoCLLo4"
-        ]
+        "artist": "Orchestral Manoeuvres In The Dark",
+        "title": "Locomotion"
       },
       {
         "id": "retro-21",
-        "artist": "Dodo & the Dodos",
-        "title": "Sømand af Verden",
-        "year": 1988,
-        "story": [
-          "Sømand af Verden var et af Dodo & The Dodos’ danske radiohits i 80’erne og lå på albummet 2 i 1988. Ugens liste bruger bandets senere singleudgave fra 2018.",
-          "Sømand af Verden was one of Dodo & The Dodos’ Danish radio hits of the 1980s and appeared on 2 in 1988. This week’s list uses their later 2018 single edition.",
-          "Sømand af Verden war einer der dänischen Radiohits von Dodo & The Dodos in den 80ern und stand 1988 auf 2. Diese Woche läuft ihre spätere Single-Ausgabe von 2018."
-        ],
-        "sources": [
-          "https://www.dodos.dk/",
-          "https://www.dodofan.dk/dodo1.htm",
-          "https://music.apple.com/us/album/s%C3%B8mand-af-verden-single/1382280106"
-        ]
+        "artist": "Howard Jones",
+        "title": "Things Can Only Get Better - 2018 Remaster"
       },
       {
         "id": "retro-22",
-        "artist": "Seal",
-        "title": "Crazy",
-        "year": 1990,
-        "story": [
-          "Seal skrev Crazy med Guy Sigsworth, som også producerede sammen med Trevor Horn. Singlen udkom i november 1990 før debutalbummet.",
-          "Seal co-wrote Crazy with Guy Sigsworth, who also produced it with Trevor Horn. The single came out in November 1990 ahead of his debut album.",
-          "Seal schrieb Crazy mit Guy Sigsworth, der es mit Trevor Horn produzierte. Die Single erschien im November 1990 vor dem Debütalbum."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Crazy_%28Seal_song%29"
-        ]
+        "artist": "Darlene Love",
+        "title": "All Alone on Christmas"
       },
       {
         "id": "retro-23",
-        "artist": "Peter Gabriel",
-        "title": "Sledgehammer",
-        "year": 1986,
-        "story": [
-          "Sledgehammer var den første single fra Peter Gabriels So. Gabriel og Daniel Lanois producerede sangen, og stopmotion-videoen blev lavet med Aardman.",
-          "Sledgehammer was the first single from Peter Gabriel’s So. Gabriel and Daniel Lanois produced the song, and Aardman worked on the stop-motion video.",
-          "Sledgehammer war die erste Single aus Peter Gabriels So. Gabriel und Daniel Lanois produzierten den Song, Aardman arbeitete am Stop-Motion-Video."
-        ],
-        "sources": [
-          "https://petergabriel.com/video/peter-gabriel-sledgehammer-hd-1080p/",
-          "https://petergabriel.com/release/sledgehammer/",
-          "https://open.spotify.com/track/029NqmIySn1kOY305AAhxT"
-        ]
+        "artist": "Tom Petty and the Heartbreakers",
+        "title": "Learning To Fly"
       },
       {
         "id": "retro-24",
-        "artist": "Dan Hartman",
-        "title": "I Can Dream About You",
-        "year": 1984,
-        "story": [
-          "I Can Dream About You var både titelnummeret på Dan Hartmans album fra 1984 og et soundtracknummer fra Streets of Fire.",
-          "I Can Dream About You was both the title track of Dan Hartman’s 1984 album and a soundtrack song from Streets of Fire.",
-          "I Can Dream About You war sowohl Titelsong von Dan Hartmans Album von 1984 als auch ein Soundtrack-Song aus Streets of Fire."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/I_Can_Dream_About_You_%28album%29"
-        ]
+        "artist": "The Bangles, Susanna Hoffs",
+        "title": "In Your Room"
       },
       {
         "id": "retro-25",
-        "artist": "Slade",
-        "title": "Merry Xmas Everybody",
-        "year": 1973,
-        "story": [
-          "Hos Official Charts fortælles historien om en gammel idé fra Noddy Holder om en gyngestol. Han omskrev den til jul, og Slade fik deres sjette britiske nummer ét.",
-          "Official Charts traces the song to an old Noddy Holder idea about a rocking chair. He rewrote it for Christmas, and Slade got their sixth UK number one.",
-          "Official Charts führt den Song auf Noddy Holders alte Idee über einen Schaukelstuhl zurück. Er schrieb sie für Weihnachten um, und Slade bekamen ihre sechste britische Nummer eins."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/slade-merry-xmas-everybody/",
-          "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p"
-        ]
+        "artist": "Nissebanden",
+        "title": "Det er Risengrød"
       },
       {
         "id": "retro-26",
-        "artist": "Huey Lewis & The News",
-        "title": "The Power Of Love",
-        "year": 1985,
-        "story": [
-          "Huey Lewis and the News skrev The Power of Love til filmen Back to the Future fra 1985.",
-          "Huey Lewis and the News wrote The Power of Love for the 1985 film Back to the Future.",
-          "Huey Lewis and the News schrieben The Power of Love für den Film Back to the Future von 1985."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/The_Power_of_Love_%28Huey_Lewis_and_the_News_song%29"
-        ]
+        "artist": "Supertramp",
+        "title": "The Logical Song"
       },
       {
         "id": "retro-27",
-        "artist": "Gyllene Tider",
-        "title": "Sommartider",
-        "year": 1982,
-        "story": [
-          "Sommartider nåede sjettepladsen i Sverige i 1982. Ifølge Gyllene Tiders diskografi kom genudgivelsen i 1989 helt op som nummer tre.",
-          "Sommartider reached number six in Sweden in 1982. Gyllene Tider’s discography records a number-three peak for the 1989 reissue.",
-          "Sommartider erreichte 1982 Platz sechs in Schweden. Laut Gyllene Tiders Diskografie kam die Neuauflage 1989 bis auf Platz drei."
-        ],
-        "sources": [
-          "https://www.gyllenetider.com/discography/singles/sommartider/"
-        ]
+        "artist": "Peter Gabriel",
+        "title": "Big Time - Remastered"
       },
       {
         "id": "retro-28",
-        "artist": "Cliff Richard",
-        "title": "Mistletoe and Wine",
-        "year": 1988,
-        "story": [
-          "Mistletoe and Wine blev skrevet til musicalen Scraps, en bearbejdning af H.C. Andersen. Cliff Richards version blev britisk julenummer ét i 1988.",
-          "Mistletoe and Wine was written for Scraps, a musical adaptation of Hans Christian Andersen. Cliff Richard’s version became UK Christmas number one in 1988.",
-          "Mistletoe and Wine entstand für Scraps, ein Musical nach Hans Christian Andersen. Cliff Richards Version wurde 1988 britische Weihnachtsnummer eins."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/",
-          "https://en.wikipedia.org/wiki/Mistletoe_and_Wine"
-        ]
+        "artist": "The Style Council",
+        "title": "Shout To The Top"
       },
       {
         "id": "retro-29",
-        "artist": "Roxette",
-        "title": "Joyride",
-        "year": 1991,
-        "story": [
-          "Per Gessle skrev Joyride, og Clarence Öfwerman producerede. Sangen blev første single fra Roxettes album af samme navn i 1991.",
-          "Per Gessle wrote Joyride and Clarence Öfwerman produced it. It became the first single from Roxette’s album of the same name in 1991.",
-          "Per Gessle schrieb Joyride, Clarence Öfwerman produzierte. Es wurde 1991 die erste Single aus Roxettes gleichnamigem Album."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Joyride_%28Roxette_song%29"
-        ]
+        "artist": "The Cars",
+        "title": "Magic"
       },
       {
         "id": "retro-30",
-        "artist": "Belinda Carlisle",
-        "title": "Leave a Light On",
-        "year": 1989,
-        "story": [
-          "Belinda Carlisle indspillede Leave a Light On til sit tredje studiealbum, Runaway Horses, som udkom i 1989.",
-          "Belinda Carlisle recorded Leave a Light On for her third studio album, 1989’s Runaway Horses.",
-          "Belinda Carlisle nahm Leave a Light On für ihr drittes Studioalbum Runaway Horses von 1989 auf."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Leave_a_Light_On_%28Belinda_Carlisle_song%29"
-        ]
+        "artist": "Eurythmics",
+        "title": "Winter Wonderland"
       },
       {
         "id": "retro-31",
-        "artist": "TOTO",
-        "title": "Stop Loving You",
-        "year": 1988,
-        "story": [
-          "Steve Lukather og David Paich skrev Stop Loving You. Jon Anderson fra Yes medvirker på kor.",
-          "Steve Lukather and David Paich wrote Stop Loving You. Jon Anderson of Yes sings backing vocals.",
-          "Steve Lukather und David Paich schrieben Stop Loving You. Jon Anderson von Yes singt im Hintergrund mit."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Stop_Loving_You"
-        ]
+        "artist": "The Hooters",
+        "title": "And We Danced"
       },
       {
         "id": "retro-32",
-        "artist": "Rick Astley",
-        "title": "Whenever You Need Somebody",
-        "year": 1987,
-        "story": [
-          "Whenever You Need Somebody gav navn til Rick Astleys debutalbum, som RCA udgav i november 1987.",
-          "Whenever You Need Somebody was the title track of Rick Astley’s debut album, released by RCA in November 1987.",
-          "Whenever You Need Somebody ist der Titelsong von Rick Astleys Debütalbum, das RCA im November 1987 veröffentlichte."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Whenever_You_Need_Somebody"
-        ]
+        "artist": "Nena",
+        "title": "99 Luftballons (2009)"
       },
       {
         "id": "retro-33",
-        "artist": "The Beach Boys",
-        "title": "Little Saint Nick",
-        "year": 1963,
-        "story": [
-          "The Beach Boys udgav Little Saint Nick som Capitol-single i december 1963, før sangen kom med på gruppens julealbum.",
-          "The Beach Boys issued Little Saint Nick as a Capitol single in December 1963 before including it on their Christmas album.",
-          "The Beach Boys veröffentlichten Little Saint Nick im Dezember 1963 als Capitol-Single, bevor der Song auf ihr Weihnachtsalbum kam."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Little_Saint_Nick"
-        ]
+        "artist": "Duran Duran",
+        "title": "The Reflex"
       },
       {
         "id": "retro-34",
-        "artist": "The Jacksons",
-        "title": "Can You Feel It",
-        "year": 1980,
-        "story": [
-          "The Jacksons indspillede Can You Feel It i 1980. Albummet Triumph kom samme år, og nummeret fulgte som tredje single i 1981.",
-          "The Jacksons recorded Can You Feel It in 1980. Triumph came out that year, and the track followed as its third single in 1981.",
-          "The Jacksons nahmen Can You Feel It 1980 auf. Triumph erschien im selben Jahr, der Track folgte 1981 als dritte Single."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Can_You_Feel_It_%28The_Jacksons_song%29"
-        ]
+        "artist": "Huey Lewis & The News",
+        "title": "The Heart Of Rock & Roll - Single Edit"
       },
       {
         "id": "retro-35",
-        "artist": "Odyssey",
-        "title": "Going Back To My Roots",
-        "year": 1981,
-        "story": [
-          "Odysseys indspilning af Going Back to My Roots nåede den britiske singlehitliste i 1981 og gav senere navn til en samling i gruppens katalog.",
-          "Odyssey’s Going Back to My Roots entered the UK singles chart in 1981 and later gave its name to a collection in the group’s catalogue.",
-          "Odysseys Going Back to My Roots kam 1981 in die britischen Singlecharts und gab später einer Sammlung der Gruppe ihren Namen."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/odyssey-going-back-to-my-roots/",
-          "https://music.apple.com/us/album/odysseys-going-back-to-my-roots/165013521"
-        ]
+        "artist": "Lis Sørensen, Sebastian",
+        "title": "Fuld Af Nattens Stjerner"
       },
       {
         "id": "retro-36",
-        "artist": "CHIC",
-        "title": "Everybody Dance",
-        "year": 1978,
-        "story": [
-          "Norma Jean Wright synger lead på CHICs Everybody Dance. Blandt korsangerne er Luther Vandross.",
-          "Norma Jean Wright sings lead on CHIC’s Everybody Dance. Luther Vandross is among the backing vocalists.",
-          "Norma Jean Wright singt die Hauptstimme auf CHICs Everybody Dance. Zu den Backgroundstimmen gehört Luther Vandross."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Everybody_Dance_%28Chic_song%29"
-        ]
+        "artist": "Tom Petty and the Heartbreakers",
+        "title": "Christmas All Over Again"
       },
       {
         "id": "retro-37",
-        "artist": "Sister Sledge",
-        "title": "Lost In Music",
-        "year": 1979,
-        "story": [
-          "CHICs Nile Rodgers og Bernard Edwards skrev og producerede Lost in Music til Sister Sledges We Are Family.",
-          "CHIC’s Nile Rodgers and Bernard Edwards wrote and produced Lost in Music for Sister Sledge’s We Are Family.",
-          "Nile Rodgers und Bernard Edwards von CHIC schrieben und produzierten Lost in Music für Sister Sledges We Are Family."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Lost_in_Music"
-        ]
+        "artist": "Pet Shop Boys",
+        "title": "Suburbia"
       },
       {
         "id": "retro-38",
-        "artist": "Donna Summer",
-        "title": "Bad Girls",
-        "year": 1979,
-        "story": [
-          "Bad Girls gav titel til Donna Summers syvende studiealbum, som Casablanca udgav i april 1979.",
-          "Bad Girls gave its name to Donna Summer’s seventh studio album, released by Casablanca in April 1979.",
-          "Bad Girls gab Donna Summers siebtem Studioalbum seinen Namen. Casablanca veröffentlichte es im April 1979."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Bad_Girls_%28Donna_Summer_album%29"
-        ]
+        "artist": "Frankie Goes To Hollywood",
+        "title": "Two Tribes"
       },
       {
         "id": "retro-39",
-        "artist": "Bing Crosby, David Bowie",
-        "title": "Peace On Earth / Little Drummer Boy",
-        "year": 1982,
-        "story": [
-          "Bing Crosby og David Bowie indspillede deres duet til et tv-juleshow i 1977. RCA udsendte optagelsen som single i 1982.",
-          "Bing Crosby and David Bowie recorded the duet for a Christmas TV special in 1977. RCA issued the recording as a single in 1982.",
-          "Bing Crosby und David Bowie nahmen das Duett 1977 für eine Weihnachtssendung auf. RCA veröffentlichte die Aufnahme 1982 als Single."
-        ],
-        "sources": [
-          "https://music.si.edu/node/1202",
-          "https://en.wikipedia.org/wiki/Peace_on_Earth/Little_Drummer_Boy",
-          "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe"
-        ]
+        "artist": "The Kinks",
+        "title": "Father Christmas"
       },
       {
         "id": "retro-40",
-        "artist": "George Michael",
-        "title": "Faith",
-        "year": 1987,
-        "story": [
-          "George Michael skrev og producerede selv Faith. Det blev den anden single fra hans debutalbum som soloartist.",
-          "George Michael wrote and produced Faith himself. It became the second single from his debut solo album.",
-          "George Michael schrieb und produzierte Faith selbst. Es wurde die zweite Single aus seinem Solo-Debüt."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Faith_%28George_Michael_song%29"
-        ]
+        "artist": "The Trammps",
+        "title": "Disco Inferno"
       },
       {
         "id": "retro-41",
-        "artist": "Dan Hartman",
-        "title": "Relight My Fire - Single Version",
-        "year": 1979,
-        "story": [
-          "Relight My Fire var titelnummeret på Dan Hartmans Epic-album fra 1979. Ugens liste bruger den særskilte singleversion.",
-          "Relight My Fire was the title track of Dan Hartman’s 1979 Epic album. This week’s list uses the separate single version.",
-          "Relight My Fire war der Titelsong von Dan Hartmans Epic-Album von 1979. Diese Woche läuft die separate Single-Fassung."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/relight-my-fire/867832367"
-        ]
+        "artist": "The Human League",
+        "title": "Human - Edit"
       },
       {
         "id": "retro-42",
-        "artist": "Gwen McCrae",
-        "title": "Keep the Fire Burning",
-        "year": 1982,
-        "story": [
-          "Den oprindelige Keep the Fire Burning ligger på Gwen McCraes On My Way. Nummeret udkom igen i en separat singleudgave i 1990’erne.",
-          "The original Keep the Fire Burning appears on Gwen McCrae’s On My Way. A separate single edition followed in the 1990s.",
-          "Das ursprüngliche Keep the Fire Burning steht auf Gwen McCraes On My Way. In den 1990ern erschien eine separate Single-Ausgabe."
-        ],
-        "sources": [
-          "https://music.apple.com/us/album/keep-the-fire-burning-single/1441533025"
-        ]
+        "artist": "Phil Lynott",
+        "title": "Yellow Pearl"
       },
       {
         "id": "retro-43",
-        "artist": "Kool & The Gang",
-        "title": "Celebration",
-        "year": 1980,
-        "story": [
-          "Kool & The Gang indspillede Celebration på House of Music i New Jersey. Eumir Deodato producerede sammen med gruppen.",
-          "Kool & The Gang recorded Celebration at House of Music in New Jersey. Eumir Deodato co-produced it with the group.",
-          "Kool & The Gang nahmen Celebration im House of Music in New Jersey auf. Eumir Deodato produzierte es gemeinsam mit der Band."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Celebration_%28Kool_%26_the_Gang_song%29"
-        ]
+        "artist": "D-A-D",
+        "title": "Sad Sad X-Mas"
       },
       {
         "id": "retro-44",
-        "artist": "Electric Light Orchestra",
-        "title": "Mr. Blue Sky",
-        "year": 1977,
-        "story": [
-          "Jeff Lynne skrev og producerede Mr. Blue Sky til Out of the Blue fra 1977. Den britiske single fulgte i januar 1978.",
-          "Jeff Lynne wrote and produced Mr. Blue Sky for 1977’s Out of the Blue. The UK single followed in January 1978.",
-          "Jeff Lynne schrieb und produzierte Mr. Blue Sky für Out of the Blue von 1977. Die britische Single folgte im Januar 1978."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Mr._Blue_Sky"
-        ]
+        "artist": "Blondie",
+        "title": "Atomic"
       },
       {
         "id": "retro-45",
-        "artist": "Paul Simon",
-        "title": "Graceland",
-        "year": 1986,
-        "story": [
-          "Graceland er titelnummeret fra Paul Simons album fra 1986. Albummet blev optaget i USA’s National Recording Registry i 2006.",
-          "Graceland is the title track of Paul Simon’s 1986 album. The album entered the US National Recording Registry in 2006.",
-          "Graceland ist der Titelsong von Paul Simons Album aus dem Jahr 1986. Das Album wurde 2006 in das US National Recording Registry aufgenommen."
-        ],
-        "sources": [
-          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/PaulSimonAndGraceland.pdf"
-        ]
+        "artist": "Pyrus",
+        "title": "Cool Jul"
       },
       {
         "id": "retro-46",
-        "artist": "News",
-        "title": "Jeg Elsker Dig",
-        "year": 1983,
-        "story": [
-          "Lex beskriver Jeg Elsker Dig fra 1983 som gennembruddet for det danske band News. Rygaard og Nordborg skrev sangen.",
-          "Lex identifies 1983’s Jeg Elsker Dig as the Danish band News’s breakthrough. Rygaard and Nordborg wrote the song.",
-          "Lex bezeichnet Jeg Elsker Dig von 1983 als Durchbruch der dänischen Band News. Rygaard und Nordborg schrieben den Song."
-        ],
-        "sources": [
-          "https://lex.dk/News",
-          "https://www.youtube.com/watch?v=OFzDpnrZ2Ew"
-        ]
+        "artist": "Sparks",
+        "title": "When I'm With You"
       },
       {
         "id": "retro-47",
-        "artist": "Chris de Burgh",
-        "title": "A Spaceman Came Travelling",
-        "year": 1975,
-        "story": [
-          "A Spaceman Came Travelling er fra Chris de Burghs album Spanish Train and Other Stories fra 1975. A&M stod for udgivelsen.",
-          "A Spaceman Came Travelling comes from Chris de Burgh’s 1975 album Spanish Train and Other Stories, released by A&M.",
-          "A Spaceman Came Travelling stammt von Chris de Burghs Album Spanish Train and Other Stories, das A&M 1975 veröffentlichte."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/A_Spaceman_Came_Travelling",
-          "https://open.spotify.com/track/6JRVgGubYFxk9zHPSlZtrL"
-        ]
+        "artist": "Billy Ocean",
+        "title": "Get Outta My Dreams, Get Into My Car"
       },
       {
         "id": "retro-48",
-        "artist": "Cyndi Lauper",
-        "title": "Time After Time",
-        "year": 1983,
-        "story": [
-          "Cyndi Lauper fortæller, at hun og Rob Hyman skrev Time After Time som det sidste nummer til albummet. Hun fandt titlen i et tv-programblad.",
-          "Cyndi Lauper says she and Rob Hyman wrote Time After Time last for the album. She found the title in a TV listings magazine.",
-          "Cyndi Lauper erzählt, dass sie und Rob Hyman Time After Time als letzten Song fürs Album schrieben. Den Titel fand sie in einer Fernsehzeitschrift."
-        ],
-        "sources": [
-          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/CyndiLauperInterview.pdf"
-        ]
+        "artist": "Bruce Springsteen",
+        "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975"
       },
       {
         "id": "retro-49",
-        "artist": "Squeeze",
-        "title": "Black Coffee In Bed",
-        "year": 1982,
-        "story": [
-          "En kaffeplet i Chris Diffords notesbog inspirerede begyndelsen af Black Coffee in Bed. Sangen blev første single fra Sweets from a Stranger.",
-          "A coffee stain in Chris Difford’s notebook inspired the opening of Black Coffee in Bed. It became the first single from Sweets from a Stranger.",
-          "Ein Kaffeefleck in Chris Diffords Notizbuch inspirierte den Anfang von Black Coffee in Bed. Der Song wurde die erste Single aus Sweets from a Stranger."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Black_Coffee_in_Bed"
-        ]
+        "artist": "Roxette",
+        "title": "Church Of Your Heart"
       },
       {
         "id": "retro-50",
-        "artist": "Fleetwood Mac",
-        "title": "Gypsy",
-        "year": 1982,
-        "story": [
-          "Stevie Nicks skrev Gypsy. På den oprindelige 7-tommerudgave stod Cool Water på B-siden.",
-          "Stevie Nicks wrote Gypsy. The original seven-inch release paired it with Cool Water on the B-side.",
-          "Stevie Nicks schrieb Gypsy. Auf der ursprünglichen 7-Zoll-Single stand Cool Water auf der B-Seite."
-        ],
-        "sources": [
-          "https://musicbrainz.org/release/e8be19be-8964-490f-bdd3-ffe0204b29ac"
-        ]
+        "artist": "Kim Larsen",
+        "title": "Midt om natten"
       },
       {
         "id": "retro-51",
-        "artist": "The Ronettes",
-        "title": "Sleigh Ride",
-        "year": 1963,
-        "story": [
-          "The Ronettes indspillede Leroy Andersons Sleigh Ride med Phil Spector i 1963 til A Christmas Gift for You.",
-          "The Ronettes recorded Leroy Anderson’s Sleigh Ride with Phil Spector in 1963 for A Christmas Gift for You.",
-          "The Ronettes nahmen Leroy Andersons Sleigh Ride 1963 mit Phil Spector für A Christmas Gift for You auf."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Sleigh_Ride"
-        ]
+        "artist": "Bryan Adams",
+        "title": "Christmas Time"
       },
       {
         "id": "retro-52",
-        "artist": "TV-2",
-        "title": "Rigtige Mænd",
-        "year": 1985,
-        "story": [
-          "Rigtige Mænd er titelnummeret på TV-2s album Rigtige Mænd Gider Ikke Høre Mere Vrøvl fra 1985.",
-          "Rigtige Mænd is the title track of TV-2’s 1985 album Rigtige Mænd Gider Ikke Høre Mere Vrøvl.",
-          "Rigtige Mænd ist der Titelsong von TV-2s Album Rigtige Mænd Gider Ikke Høre Mere Vrøvl von 1985."
-        ],
-        "sources": [
-          "https://www.tv-2.dk/albums/cd05.html",
-          "https://www.youtube.com/watch?v=kj5s6RH0bCQ",
-          "https://open.spotify.com/track/2MN8KhqTnx2EGjqm7Ui4cQ"
-        ]
+        "artist": "Tears For Fears",
+        "title": "Change"
       },
       {
         "id": "retro-53",
-        "artist": "Prince",
-        "title": "Raspberry Beret",
-        "year": 1985,
-        "story": [
-          "Prince skrev Raspberry Beret. Sangen blev første single fra Prince & The Revolutions Around the World in a Day fra 1985.",
-          "Prince wrote Raspberry Beret. It became the lead single from Prince & The Revolution’s 1985 Around the World in a Day.",
-          "Prince schrieb Raspberry Beret. Der Song wurde die erste Single aus Prince & The Revolutions Around the World in a Day von 1985."
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/Raspberry_Beret"
-        ]
+        "artist": "Electric Light Orchestra",
+        "title": "Don't Bring Me Down"
+      },
+      {
+        "id": "retro-54",
+        "artist": "Cutting Crew",
+        "title": "(I Just) Died In Your Arms"
+      },
+      {
+        "id": "retro-55",
+        "artist": "Paul Young",
+        "title": "Love of the Common People"
+      },
+      {
+        "id": "retro-56",
+        "artist": "A Flock Of Seagulls",
+        "title": "I Ran (So Far Away)"
+      },
+      {
+        "id": "retro-57",
+        "artist": "Roxy Music",
+        "title": "Avalon"
+      },
+      {
+        "id": "retro-58",
+        "artist": "Kim Wilde",
+        "title": "Cambodia"
+      },
+      {
+        "id": "retro-59",
+        "artist": "Simply Red",
+        "title": "Holding Back the Years - 2008 Remaster"
+      },
+      {
+        "id": "retro-60",
+        "artist": "Crowded House",
+        "title": "Don't Dream It's Over"
+      },
+      {
+        "id": "retro-61",
+        "artist": "Sade",
+        "title": "Smooth Operator - Single Version"
+      },
+      {
+        "id": "retro-62",
+        "artist": "Peter Schilling",
+        "title": "Major Tom (...völlig losgelöst)"
+      },
+      {
+        "id": "retro-63",
+        "artist": "Boston",
+        "title": "More Than a Feeling"
+      },
+      {
+        "id": "retro-64",
+        "artist": "Starship",
+        "title": "Nothing's Gonna Stop Us Now"
+      },
+      {
+        "id": "retro-65",
+        "artist": "Mike + The Mechanics",
+        "title": "All I Need Is A Miracle"
+      },
+      {
+        "id": "retro-66",
+        "artist": "Whitney Houston",
+        "title": "How Will I Know"
       }
     ]
   },
   "playlistIds": {
-    "retro": "1gNgdOTfke0M7Z0QQWllLe",
-    "trance": "1ffjG4RGKK2Qqz8X447VGX",
-    "eurodance": "3I6dyZsq5YpPeTZymerHFG"
+    "trance": "7wrQx1vftuqG5RnC70RLUh",
+    "eurodance": "0WGjuLJam91qz93Tpt7Ts3",
+    "retro": "6AJdhvoru8DaiXwdkrzotr"
   }
 }

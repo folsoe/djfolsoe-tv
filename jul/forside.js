@@ -71,6 +71,7 @@
   cosmo.setAttribute('aria-labelledby',cosmoTitle.id);
   const cosmoTime = node('p');
   const cosmoDescription = node('p');
+  const cosmoInvitation = node('p');
   const cosmoActions = node('div','station-cosmo-actions');
   const cosmoProgram = node('a');
   cosmoProgram.href = 'https://djcosmo.dk/juleshow-2026/';
@@ -81,7 +82,7 @@
   const cosmoMore = node('button');
   cosmoMore.type = 'button';
   cosmoMore.setAttribute('aria-haspopup','dialog');
-  cosmoActions.append(cosmoProgram,cosmoLink,cosmoMore);
+  cosmoActions.append(cosmoLink,cosmoProgram,cosmoMore);
   const cosmoDetails = node('dialog','station-cosmo-details');
   const cosmoDetailsTitle = node('h2');
   cosmoDetailsTitle.id = 'station-cosmo-details-title';
@@ -100,7 +101,7 @@
   cosmoDetailsLinks.append(cosmoRules,cosmoWorkshop,cosmoPostcard);
   cosmoDetails.append(cosmoDetailsTitle,cosmoHighlights,cosmoDetailsLinks,cosmoClose);
   document.body.append(cosmoDetails);
-  cosmoCopy.append(cosmoTitle,cosmoTime,cosmoDescription,cosmoActions);
+  cosmoCopy.append(cosmoTitle,cosmoTime,cosmoDescription,cosmoInvitation,cosmoActions);
   cosmo.append(posterLink,cosmoCopy);
   ownTab.setAttribute('aria-controls',panel.id);
   cosmoTab.setAttribute('aria-controls',cosmo.id);
@@ -154,12 +155,17 @@
     if (wrapper.hidden || rendered === day + locale) return;
     ownTab.textContent = ['DJ FOLSOEs julekalender','DJ FOLSOE Christmas calendar','DJ FOLSOEs Adventskalender'][index];
     cosmoTab.textContent = ['DJ Cosmos juleshow','DJ Cosmo’s Christmas shows','DJ Cosmos Weihnachtsshows'][index];
-    cosmoTitle.textContent = ['24 dage med jul, musik og gaver!','24 days of Christmas, music and gifts!','24 Tage mit Weihnachten, Musik und Geschenken!'][index];
+    cosmoTitle.textContent = ['DJ Cosmos Juleshow · se med og vær med','DJ Cosmo’s Christmas Show · watch and join in','DJ Cosmos Weihnachtsshow · zuschauen und mitmachen'][index];
     cosmoTime.textContent = ['1.–24. december 2026 · man.–fre. kl. 16–18 · lør.–søn. fra kl. 12 (dansk tid)','1–24 December 2026 · Mon–Fri 16:00–18:00 · Sat–Sun from 12:00 (Copenhagen time)','1.–24. Dezember 2026 · Mo.–Fr. 16–18 Uhr · Sa.–So. ab 12 Uhr (Kopenhagener Zeit)'][index];
     cosmoDescription.textContent = [
-      'Julemusik, livekonkurrencer i Twitch-chatten og gavehjulet hos DJ Cosmo.',
-      'Festive music, Twitch chat giveaways and DJ Cosmo’s prize wheel.',
-      'Weihnachtsmusik, Gewinnrunden im Twitch-Chat und DJ Cosmos Glücksrad.'
+      'Sæt eftermiddagen af til DJ Cosmo: julemusik, livekonkurrencer og fællesskab i Twitch-chatten. Når Cosmo åbner en konkurrencerunde, kan du skrive !deltag i chatten.',
+      'Spend the afternoon with DJ Cosmo for Christmas music, live giveaways and company in Twitch chat. Type !deltag in chat when Cosmo opens a competition round.',
+      'Verbring den Nachmittag mit DJ Cosmo: Weihnachtsmusik, Gewinnrunden und Gesellschaft im Twitch-Chat. Wenn Cosmo eine Runde eröffnet, schreib !deltag in den Chat.'
+    ][index];
+    cosmoInvitation.textContent = [
+      'På djcosmo.dk finder du hele programmet, gavehjulet og juleværkstedet. Lav din egen nisse eller send et personligt julepostkort, inden du hopper ind på DJCOSMODK.',
+      'Visit djcosmo.dk for the full schedule, prize wheel and Christmas workshop. Make your own elf or send a personalised Christmas card before joining DJCOSMODK.',
+      'Auf djcosmo.dk findest du das Programm, das Glücksrad und die Weihnachtswerkstatt. Gestalte deinen Wichtel oder verschicke eine persönliche Weihnachtskarte, bevor du bei DJCOSMODK reinschaust.'
     ][index];
     const highlights = [
       ['Skriv !deltag i Twitch-chatten, når en runde åbner. Det er gratis at deltage efter konkurrencens vilkår.', 'Prøv gavehjulet på juleshowets side, eller kig i juleværkstedet, hvor du kan lave din egen nisse og sende et personligt julepostkort.'],
