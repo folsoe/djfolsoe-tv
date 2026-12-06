@@ -63,3 +63,23 @@ for name in ("Snakke kanalen", "Gaming snak", "Small talk", "DJ & Gaming · Kun 
     room = call("POST", path, {"name": name, "type": 2, "parent_id": voice_category["id"],
                               "permission_overwrites": [everyone]})
     print(f"Created voice room: {name} ({room['id']})")
+
+# A dedicated rules channel keeps the notice in view without member replies.
+rules_channel = next((c for c in channels if c["type"] == 0 and c["name"] == "regler"), None)
+if rules_channel is None:
+    bot = call("GET", "/users/@me")
+    send = 1 << 11
+    rules_channel = call("POST", path, {
+        "name": "regler", "type": 0, "parent_id": category["id"],
+        "topic": "Læs DJ FOLSOEs fællesskabsregler, før du deltager.",
+        "permission_overwrites": [
+            {"id": GUILD, "type": 0, "allow": "0", "deny": str(send)},
+            {"id": bot["id"], "type": 1, "allow": str(send), "deny": "0"},
+        ],
+    })
+    message = call("POST", f"/channels/{rules_channel['id']}/messages", {
+        "content": "# Velkommen hos DJ FOLSOE 🎧\n\nHer mødes vi om musikken, spillene og det gode selskab. Der skal være plads til at snakke, nørde og grine sammen.\n\n**Sådan passer vi på fællesskabet**\n• Hold en ordentlig tone i både tekst og tale. Respektér andres grænser, også når I er uenige.\n• Følg moderatorernes anvisninger. Tag en uenighed med modteamet privat.\n• Del egne musikbilleder i #seer-billeder. Spørg først, hvis du vil dele andres billeder eller vise dem uden for Discord.\n\n**Det hører ikke hjemme her**\n• Spam, gentagne beskeder og reklame uden aftale med modteamet.\n• Nøgenhed, seksuelt billedmateriale, chikane og racistiske eller sexistiske kommentarer.\n• Andres private oplysninger, herunder fulde navne, telefonnumre og adresser, samt CPR-numre, adgangskoder og private betalingsoplysninger.\n\nModteamet kan fjerne indhold, give timeout, fjerne et medlem eller udelukke ved gentagne eller grove brud. Deling af andres private eller følsomme oplysninger kan føre til øjeblikkelig udelukkelse.\n\nEr du i tvivl, så spørg en moderator. God fornøjelse og god musik!", "allowed_mentions": {"parse": []},
+    })
+    print(f"Posted rules in channel {rules_channel['id']}, message {message['id']}")
+else:
+    print("Existing #regler preserved; check its current notice before replacing it.")
