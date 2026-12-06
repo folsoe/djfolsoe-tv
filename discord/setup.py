@@ -105,12 +105,3 @@ if verified_rules["position"] != 0:
 print(f"Verified #regler first in its section: {rules['id']}")
 
 
-# One-time public invitation for the server owner's website.
-welcome = next(c for c in call("GET", path) if c["type"] == 0 and c["name"] == "start-her")
-invite = call("POST", f"/channels/{welcome['id']}/invites", {
-    "max_age": 0, "max_uses": 0, "temporary": False, "unique": False,
-})
-checked = call("GET", f"/invites/{invite['code']}?with_expiration=true")
-if checked["guild"]["id"] != GUILD or checked["channel"]["id"] != welcome["id"] or checked["expires_at"] is not None:
-    raise SystemExit("The public invitation did not verify as permanent and correctly targeted.")
-print("Verified permanent public welcome invite:", invite["code"])

@@ -41,7 +41,7 @@ if invite:
     if not expiry or dt.datetime.fromisoformat(expiry) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=2):
         raise SystemExit(0)
 
-created = request(f"/channels/{CHANNEL}/invites", {"max_age": 604800, "max_uses": 0, "unique": True, "temporary": False})
+created = request(f"/channels/{CHANNEL}/invites", {"max_age": 0, "max_uses": 0, "unique": True, "temporary": False})
 new_code = created["code"]
 if not re.fullmatch(r"[A-Za-z0-9-]+", new_code):
     raise SystemExit("Unexpected invitation code.")
