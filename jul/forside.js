@@ -221,9 +221,42 @@
   discordLabel.textContent = 'DJ FOLSOE / DISCORD';
   discordCopy.append(discordLabel,discordTitle,discordIntro,discordDetails,discordBenefits,discordActions);
   discord.append(discordPoster,discordCopy);
-  controls.append(ownTab,cosmoTab,discordTab,pause);
+  const facebookTab = node('button');
+  facebookTab.type = 'button';
+  facebookTab.textContent = 'DJ FOLSOE Facebook';
+  const facebook = node('section','station-discord-promo');
+  facebook.id = 'station-facebook-show';
+  facebook.setAttribute('aria-labelledby','station-facebook-title');
+  facebookTab.setAttribute('aria-controls',facebook.id);
+  const facebookUrl = 'https://www.facebook.com/profile.php?id=61550472850742';
+  const facebookPhoto = node('a','discord-promo-image');
+  facebookPhoto.href = facebookUrl;
+  facebookPhoto.setAttribute('aria-label','DJ FOLSOE Facebook');
+  const facebookImage = node('img');
+  facebookImage.src = '/assets/img/facebook-dj-promo.jpg';
+  facebookImage.alt = '';
+  facebookImage.loading = 'lazy';
+  facebookPhoto.append(facebookImage);
+  const facebookCopy = node('div','discord-promo-copy');
+  const facebookLabel = node('p','discord-promo-label');
+  facebookLabel.textContent = 'DJ FOLSOE / FACEBOOK';
+  const facebookTitle = node('h2');
+  facebookTitle.id = 'station-facebook-title';
+  const facebookIntro = node('p');
+  const facebookDetail = node('p');
+  const facebookActions = node('div','discord-promo-actions');
+  const facebookFollow = node('a');
+  facebookFollow.href = facebookUrl;
+  const facebookDiscord = node('a');
+  facebookDiscord.href = '/discord/';
+  const facebookTwitch = node('a');
+  facebookTwitch.href = 'https://www.twitch.tv/djfolsoe';
+  facebookActions.append(facebookFollow,facebookDiscord,facebookTwitch);
+  facebookCopy.append(facebookLabel,facebookTitle,facebookIntro,facebookDetail,facebookActions);
+  facebook.append(facebookPhoto,facebookCopy);
+  controls.append(ownTab,cosmoTab,discordTab,facebookTab,pause);
   const viewport = node('div','station-christmas-viewport');
-  viewport.append(panel,cosmo,discord);
+  viewport.append(panel,cosmo,discord,facebook);
   wrapper.append(controls,viewport);
   hero.before(wrapper);
 
@@ -238,10 +271,12 @@
     const showCosmo = active === 'cosmo';
     panel.hidden = active !== 'own';
     discord.hidden = active !== 'discord';
+    facebook.hidden = active !== 'facebook';
+    facebookTab.setAttribute('aria-pressed',String(active === 'facebook'));
     discordTab.setAttribute('aria-pressed',String(active === 'discord'));
     cosmo.hidden = wrapper.hidden || !showCosmo;
     cosmo.classList.toggle('station-christmas-available',available);
-    controls.hidden = !christmas;
+    controls.hidden = false;
     ownTab.hidden = !christmas;
     cosmoTab.hidden = !available;
     ownTab.setAttribute('aria-pressed',String(active === 'own'));
@@ -253,11 +288,12 @@
   ownTab.addEventListener('click',() => { active = 'own';show(); });
   cosmoTab.addEventListener('click',() => { active = 'cosmo';show(); });
   discordTab.addEventListener('click',() => { active = 'discord';show(); });
+  facebookTab.addEventListener('click',() => { active = 'facebook';show(); });
   pause.addEventListener('click',() => { paused = !paused;show(); });
   setInterval(() => {
-    if (!christmas || document.hidden || paused ||
+    if (document.hidden || paused ||
         (viewport.contains(document.activeElement) || cosmoDetails.open)) return;
-    const rotation = available ? ['own','cosmo','discord'] : ['own','discord'];
+    const rotation = !christmas ? ['discord','facebook'] : available ? ['own','cosmo','discord','facebook'] : ['own','discord','facebook'];
     active = rotation[(rotation.indexOf(active) + 1) % rotation.length];
     show();
   },12000);
@@ -281,6 +317,12 @@
     discordJoin.textContent = ['Del dit øjeblik på Discord ↗','Share your moment on Discord ↗','Teile deinen Moment auf Discord ↗'][index];
     discordCommunity.textContent = ['Se fællesskabet','Explore the community','Community entdecken'][index];
     discordTwitch.textContent = ['Se med på Twitch ↗','Watch on Twitch ↗','Auf Twitch zuschauen ↗'][index];
+    facebookTitle.textContent = ['Find DJ FOLSOE på Facebook','Find DJ FOLSOE on Facebook','Finde DJ FOLSOE auf Facebook'][index];
+    facebookIntro.textContent = ['Følg med mellem udsendelserne. På min Facebook-side finder du showopslag, nyt fra DJ FOLSOEs musikunivers og musikminder, du kan snakke med om.','Keep up between streams. My Facebook page brings you show updates, news from DJ FOLSOE and music memories you can join in talking about.','Bleib auch zwischen den Streams auf dem Laufenden. Auf meiner Facebook-Seite findest du Ankündigungen, Neuigkeiten von DJ FOLSOE und Musikerinnerungen, über die du mitreden kannst.'][index];
+    facebookDetail.textContent = ['Synes godt om siden, følg med, og skriv gerne en kommentar. Fortæl, hvilken sang der tager dig tilbage, eller del et opslag med en, du gerne vil have med til næste show.','Like the page, follow along and leave a comment if you feel like it. Tell me which song takes you back, or share a post with someone you’d like to bring along to the next show.','Gib der Seite ein „Gefällt mir“, folge ihr und schreib gern einen Kommentar. Erzähl mir, welcher Song dich zurückversetzt, oder teile einen Beitrag mit jemandem, den du zur nächsten Sendung mitbringen möchtest.'][index];
+    facebookFollow.textContent = ['Synes godt om og følg ↗','Like and follow ↗','Gefällt mir und folgen ↗'][index];
+    facebookDiscord.textContent = ['Kom med på Discord ↗','Join us on Discord ↗','Komm auf unseren Discord ↗'][index];
+    facebookTwitch.textContent = discordTwitch.textContent;
     show();
     if (!christmas || rendered === day + locale) return;
     ownTab.textContent = ['DJ FOLSOEs julekalender','DJ FOLSOE Christmas calendar','DJ FOLSOEs Adventskalender'][index];

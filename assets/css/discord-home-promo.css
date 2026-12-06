@@ -1,15 +1,17 @@
-#station-discord-show[hidden]{display:none!important}
-#station-discord-show:not([hidden]){display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);min-block-size:310px;overflow:hidden;border:1px solid #554b76;border-radius:16px;background:#1a1529;color:#f8f6ff;font-family:inherit}
-#station-discord-show .discord-promo-image{display:block;position:relative;min-block-size:100%;overflow:hidden;background:#272039}
-#station-discord-show .discord-promo-image img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:58% center}
-#station-discord-show .discord-promo-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.8rem;min-width:0;padding:clamp(1.25rem,3.8vw,3rem);background:linear-gradient(125deg,#211934,#1a1529)}
-#station-discord-show .discord-promo-copy p{margin:0;color:#ddd5ed;font:inherit;line-height:1.55;max-width:64ch}
-#station-discord-show .discord-promo-copy .discord-promo-label{color:#d8baff;font-size:.74rem;letter-spacing:.13em;font-weight:800}
-#station-discord-show h2{color:#fff!important;font-size:clamp(1.85rem,3.4vw,3.1rem);line-height:1.04;letter-spacing:-.045em;margin:0;font-weight:850;max-width:none;overflow-wrap:normal}
-#station-discord-show .discord-promo-actions{display:flex;align-items:center;gap:.65rem 1rem;flex-wrap:wrap;margin-top:.35rem}
-#station-discord-show .discord-promo-actions a{display:inline-flex;align-items:center;min-height:44px;background:transparent;color:#e5d6ff!important;border:0;border-radius:8px;padding:.3rem .1rem;font-size:.92rem;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
-#station-discord-show .discord-promo-actions a:first-child{padding:.65rem 1rem;background:#d7ff70;color:#19102f!important;text-decoration:none}
-#station-discord-show a:focus-visible{outline:2px solid #fff;outline-offset:3px}
-@media(max-width:720px){#station-discord-show:not([hidden]){grid-template-columns:1fr}#station-discord-show .discord-promo-image{min-block-size:clamp(150px,40vw,235px)}}
+:is(#station-discord-show,#station-facebook-show)[hidden]{display:none!important}
+:is(#station-discord-show,#station-facebook-show):not([hidden]){display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);min-block-size:310px;overflow:hidden;border:1px solid #554b76;border-radius:16px;background:#1a1529;color:#f8f6ff;font-family:inherit}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-image{display:block;position:relative;min-block-size:100%;overflow:hidden;background:#272039}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-image img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:58% center}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.8rem;min-width:0;padding:clamp(1.25rem,3.8vw,3rem);background:linear-gradient(125deg,#211934,#1a1529)}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-copy p{margin:0;color:#ddd5ed;font:inherit;line-height:1.55;max-width:64ch}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-copy .discord-promo-label{color:#d8baff;font-size:.74rem;letter-spacing:.13em;font-weight:800}
+:is(#station-discord-show,#station-facebook-show) h2{color:#fff!important;font-size:clamp(1.85rem,3.4vw,3.1rem);line-height:1.04;letter-spacing:-.045em;margin:0;font-weight:850;max-width:none;overflow-wrap:normal}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-actions{display:flex;align-items:center;gap:.65rem 1rem;flex-wrap:wrap;margin-top:.35rem}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-actions a{display:inline-flex;align-items:center;min-height:44px;background:transparent;color:#e5d6ff!important;border:0;border-radius:8px;padding:.3rem .1rem;font-size:.92rem;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-actions a:first-child{padding:.65rem 1rem;background:#d7ff70;color:#19102f!important;text-decoration:none}
+:is(#station-discord-show,#station-facebook-show) a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:720px){:is(#station-discord-show,#station-facebook-show):not([hidden]){grid-template-columns:1fr}:is(#station-discord-show,#station-facebook-show) .discord-promo-image{min-block-size:clamp(150px,40vw,235px)}}
 
-#station-discord-show .discord-promo-copy p{color:#f1eafa!important}#station-discord-show .discord-promo-copy .discord-promo-label{color:#d8baff!important}
+:is(#station-discord-show,#station-facebook-show) .discord-promo-copy p{color:#f1eafa!important}:is(#station-discord-show,#station-facebook-show) .discord-promo-copy .discord-promo-label{color:#d8baff!important}
+
+#station-facebook-show .discord-promo-copy{background:linear-gradient(125deg,#142445,#15182c)}
