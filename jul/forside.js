@@ -212,7 +212,7 @@
   const discordJoin = node('a');
   discordJoin.href = '/discord/';
   const discordCommunity = node('a');
-  discordCommunity.href = '/community/studio/';
+  discordCommunity.href = '/community/';
   const discordTwitch = node('a');
   discordTwitch.href = 'https://www.twitch.tv/djfolsoe';
   discordActions.append(discordJoin,discordCommunity,discordTwitch);
@@ -273,11 +273,11 @@
     wrapper.hidden = false;
     available = christmas && Date.now() < promoEnds;
     document.documentElement.classList.toggle('djf-jul-live',christmas);
-    discordTitle.textContent = ['Kom ind og chat med','Come chat with us','Komm rein und chatte mit'][index];
-    discordIntro.textContent = ['Discord er DJ FOLSOEs mødested mellem shows. Sig hej i chatten, find nogen at snakke musik eller gaming med, og vær med i fællesskabet.','What do you play after the show? Discord is where we keep talking about records, mixes and the songs we never got tired of.','Was legst du auf, wenn die Sendung vorbei ist? Auf Discord reden wir weiter über Platten, Mixe und Songs, die wir immer wieder hören.'][index];
-    discordDetails.textContent = ['Del din pladesamling i #seer-billeder, kom med et musikønske, eller hop ind i en åben talekanal. Du er lige velkommen til at lytte og til at tage ordet.','Share your record collection or listening space in #seer-billeder, leave a request in #musikønsker, or join an open voice room for music, gaming or a chat. Find show times in #showkalender.','Zeig deine Plattensammlung oder Hörecke in #seer-billeder, wünsche dir einen Titel in #musikønsker oder komm in einen offenen Sprachkanal für Musik, Gaming und Gespräche. Sendezeiten findest du in #showkalender.'][index];
-    discordJoin.textContent = ['Åbn Discord og sig hej ↗','Join us on Discord ↗','Komm auf unseren Discord ↗'][index];
-    discordCommunity.textContent = ['Seernes pladehylde','Viewers’ record shelf','Plattenregal der Community'][index];
+    discordTitle.textContent = ['Del dit øjeblik','Share your moment','Teile deinen Moment'][index];
+    discordIntro.textContent = ['Et billede eller en kort video fra dit liv kan blive et minde, vi deler på DJ FOLSOEs Discord. Det kan være et stort øjeblik eller noget helt almindeligt, du gerne vil huske.','A photo or short video from your life can become a memory we share on DJ FOLSOE’s Discord. It could be a big occasion or an everyday moment you want to remember.','Ein Foto oder kurzes Video aus deinem Leben kann auf DJ FOLSOEs Discord zur gemeinsamen Erinnerung werden. Teile einen großen Anlass oder einen kleinen Alltagsmoment, den du festhalten möchtest.'][index];
+    discordDetails.textContent = ['Del det i #seer-billeder, og fortæl gerne lidt om øjeblikket. Det bliver et minde på Discord. Måske viser jeg det, næste gang jeg er live på Twitch, hvis du siger ja.','Post it in #seer-billeder and tell us a little about the moment. It can live on as a memory on Discord. I might show it on my next Twitch stream if you say yes.','Teile deinen Moment in #seer-billeder und erzähl gern etwas dazu. So bleibt er als Erinnerung auf Discord. Wenn du zustimmst, zeige ich ihn vielleicht im nächsten Twitch-Stream.'][index];
+    discordJoin.textContent = ['Del dit øjeblik på Discord ↗','Share your moment on Discord ↗','Teile deinen Moment auf Discord ↗'][index];
+    discordCommunity.textContent = ['Se fællesskabet','Explore the community','Community entdecken'][index];
     discordTwitch.textContent = ['Se med på Twitch ↗','Watch on Twitch ↗','Auf Twitch zuschauen ↗'][index];
     show();
     if (!christmas || rendered === day + locale) return;

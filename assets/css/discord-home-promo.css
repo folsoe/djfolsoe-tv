@@ -11,3 +11,5 @@
 #station-discord-show .discord-promo-actions a:first-child{padding:.65rem 1rem;background:#d7ff70;color:#19102f!important;text-decoration:none}
 #station-discord-show a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 @media(max-width:720px){#station-discord-show:not([hidden]){grid-template-columns:1fr}#station-discord-show .discord-promo-image{min-block-size:clamp(150px,40vw,235px)}}
+
+#station-discord-show .discord-promo-copy p{color:#f1eafa!important}#station-discord-show .discord-promo-copy .discord-promo-label{color:#d8baff!important}
