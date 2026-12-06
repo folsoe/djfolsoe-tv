@@ -104,28 +104,28 @@ if verified_rules["position"] != 0:
     raise SystemExit("Discord did not report #regler in position 0.")
 print(f"Verified #regler first in its section: {rules['id']}")
 
-rooms = call("GET", path)
-names = ("Musik Snak", "DJ Snak", "Gaming talekanal", "Nørdekanalen")
-legacy = sorted((c for c in rooms if c["type"] == 2 and c.get("parent_id") == voice_category["id"]
-                 and c["name"] == "DJ & Gaming · Kun inviterede"),
-                key=lambda c: (c["position"], int(c["id"])))
+# The server owner provided these exact voice channel IDs, in this order.
+targets = (
+    ("1579242688312508437", "Musik Snak"),
+    ("1579245797256470713", "DJ Snak"),
+    ("1579246359670956103", "Gaming talekanal"),
+    ("1579246445905715403", "Nørdekanalen"),
+)
 mask = (1 << 10) | (1 << 20)
-for name in names:
-    room = next((c for c in rooms if c["type"] == 2 and c.get("parent_id") == voice_category["id"]
-                 and c["name"] == name), None)
-    if room is None and not legacy:
-        raise SystemExit(f"Missing existing private room for {name}")
-    room = room or legacy.pop(0)
+rooms = [call("GET", f"/channels/{channel_id}") for channel_id, _ in targets]
+if any(room["type"] != 2 or room["guild_id"] != GUILD for room in rooms):
+    raise SystemExit("At least one supplied channel is not a voice room in DJFolsoe.")
+for room, (channel_id, name) in zip(rooms, targets):
     if room["name"] != name:
-        room = call("PATCH", f"/channels/{room['id']}", {"name": name})
+        room = call("PATCH", f"/channels/{channel_id}", {"name": name})
     default = next((o for o in room["permission_overwrites"] if o["id"] == GUILD),
                    {"type": 0, "allow": "0", "deny": "0"})
     if int(default["deny"]) & mask != mask or int(default["allow"]) & mask:
-        call("PUT", f"/channels/{room['id']}/permissions/{GUILD}", {
+        call("PUT", f"/channels/{channel_id}/permissions/{GUILD}", {
             "type": 0, "allow": str(int(default["allow"]) & ~mask),
             "deny": str(int(default["deny"]) | mask),
         })
-        room = call("GET", f"/channels/{room['id']}")
+    room = call("GET", f"/channels/{channel_id}")
     if room["name"] != name or not any(o["id"] == GUILD and int(o["deny"]) & mask == mask
                                      for o in room["permission_overwrites"]):
         raise SystemExit(f"Could not verify hidden room: {name}")
