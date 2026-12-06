@@ -104,31 +104,28 @@ if verified_rules["position"] != 0:
     raise SystemExit("Discord did not report #regler in position 0.")
 print(f"Verified #regler first in its section: {rules['id']}")
 
-# The server owner provided these exact voice channel IDs, in this order.
-targets = (
-    ("1579242688312508437", "Musik Snak"),
-    ("1579245797256470713", "DJ Snak"),
-    ("1579246359670956103", "Gaming talekanal"),
-    ("1579246445905715403", "Nørdekanalen"),
-)
-mask = (1 << 10) | (1 << 20)
-rooms = [call("GET", f"/channels/{channel_id}") for channel_id, _ in targets]
-if any(room["type"] != 2 or room["guild_id"] != GUILD for room in rooms):
-    raise SystemExit("At least one supplied channel is not a voice room in DJFolsoe.")
-for room, (channel_id, name) in zip(rooms, targets):
-    if room["name"] != name:
-        room = call("PATCH", f"/channels/{channel_id}", {"name": name})
-    default = next((o for o in room["permission_overwrites"] if o["id"] == GUILD),
-                   {"type": 0, "allow": "0", "deny": "0"})
-    if int(default["deny"]) & mask != mask or int(default["allow"]) & mask:
-        call("PUT", f"/channels/{channel_id}/permissions/{GUILD}", {
-            "type": 0, "allow": str(int(default["allow"]) & ~mask),
-            "deny": str(int(default["deny"]) | mask),
+# Private rooms are visible to admins and explicitly invited members only.
+bot = call("GET", "/users/@me")
+all_channels = call("GET", path)
+view = 1 << 10
+connect = 1 << 20
+manage_channels = 1 << 4
+mask = view | connect
+for name in ("Musik Snak", "DJ Snak", "Gaming talekanal", "Nørdekanalen"):
+    room = next((c for c in all_channels if c["type"] == 2 and
+                 c.get("parent_id") == voice_category["id"] and c["name"] == name), None)
+    if room is None:
+        room = call("POST", path, {
+            "name": name, "type": 2, "parent_id": voice_category["id"],
+            "permission_overwrites": [
+                {"id": GUILD, "type": 0, "allow": "0", "deny": str(mask)},
+                {"id": bot["id"], "type": 1, "allow": str(view | manage_channels), "deny": str(connect)},
+            ],
         })
-    room = call("GET", f"/channels/{channel_id}")
-    if room["name"] != name or not any(o["id"] == GUILD and int(o["deny"]) & mask == mask
-                                     for o in room["permission_overwrites"]):
-        raise SystemExit(f"Could not verify hidden room: {name}")
-    extra_roles = sum(o["type"] == 0 and o["id"] != GUILD and bool(int(o["allow"]) & mask)
-                      for o in room["permission_overwrites"])
-    print(f"Verified @everyone deny for {name}; existing allowing role overrides: {extra_roles}")
+    room = call("GET", f"/channels/{room['id']}")
+    overwrites = room["permission_overwrites"]
+    if not any(o["id"] == GUILD and int(o["deny"]) & mask == mask for o in overwrites):
+        raise SystemExit(f"Default visibility not blocked for {name}.")
+    if any(o["type"] == 0 and int(o["allow"]) & mask for o in overwrites):
+        raise SystemExit(f"A role override exposes {name}.")
+    print(f"Verified private voice channel: {name} ({room['id']})")
