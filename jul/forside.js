@@ -9,6 +9,80 @@
   const locales = ['da-DK','en-GB','de-DE'];
   const today = () => new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   const adventDates = Object.entries(calendar).filter(([, episode]) => episode.advent).sort();
+  const recaps = [
+    [
+      "2026-11-30",
+      [
+        "Alt begyndte med tre krummer i mixeren og en stemme, der talte fire. Så stoppede urene, og en tom stol begyndte at opføre sig, som om nogen sad på den.",
+        "It began with three crumbs in the mixer and a voice that counted four. Then the clocks stopped and an empty chair began behaving as though someone was sitting in it.",
+        "Alles begann mit drei Krümeln im Mischpult und einer Stimme, die vier zählte. Dann blieben die Uhren stehen, und ein leerer Stuhl tat so, als säße jemand darauf."
+      ]
+    ],
+    [
+      "2026-12-03",
+      [
+        "Urene gik i stå, og et rødt kabel førte Knas til en tom kagedåse, der spillede et glimt af næste nummer. Da dåsen røg ud på dansegulvet, begyndte den tomme stol at rykke sig igen.",
+        "The clocks stopped, and a red cable led Knas to an empty biscuit tin playing a snippet of the next track. When the tin went flying onto the dance floor, the empty chair started moving again.",
+        "Die Uhren blieben stehen, und ein rotes Kabel führte Knas zu einer leeren Keksdose, aus der kurz der nächste Titel erklang. Als die Dose auf die Tanzfläche flog, bewegte sich der leere Stuhl wieder."
+      ]
+    ],
+    [
+      "2026-12-06",
+      [
+        "Først gik urene i stå, og så førte et rødt kabel nisserne til en tom kagedåse, der kendte næste nummer. Et pladecover sendte dem videre til vaskerummet. Her fandt Knas et nøglekort i en tør sok, og på vej tilbage opdagede de, at der manglede en pære i adventskransen.",
+        "First the clocks stopped, then a red cable led the elves to an empty biscuit tin that knew the next track. A record sleeve sent them to the laundry room. Knas found a key card in a dry sock, and on the way back they noticed a bulb was missing from the Advent wreath.",
+        "Erst blieben die Uhren stehen, dann führte ein rotes Kabel die Wichtel zu einer leeren Keksdose, die den nächsten Titel kannte. Ein Plattencover wies den Weg in die Waschküche. Dort fand Knas eine Schlüsselkarte in einer trockenen Socke. Auf dem Rückweg fiel ihnen auf, dass am Adventskranz eine Birne fehlte."
+      ]
+    ],
+    [
+      "2026-12-09",
+      [
+        "En blinkende pil førte nisserne til et gammelt TV, og fjernbetjeningen dukkede op i en skål risengrød. Tekst-TV viste fejl 404 og tallet 12. Det var nummeret på en skuffe i pulten, og inde fra skuffen lød et klik.",
+        "A flashing arrow led the elves to an old TV, and the remote turned up in a bowl of rice pudding. Teletext showed error 404 and the number 12. That was the number on a drawer in the desk, and a click came from inside it.",
+        "Ein blinkender Pfeil führte die Wichtel zu einem alten Fernseher. Die Fernbedienung tauchte in einer Schüssel Milchreis auf. Der Videotext zeigte Fehler 404 und die Zahl 12. So war eine Schublade im Pult beschriftet, aus der es plötzlich klickte."
+      ]
+    ],
+    [
+      "2026-12-12",
+      [
+        "Skuffe 12 førte nisserne til en trackliste, et klubmix og en dåse med dobbelt bund. På indersiden af låget stod en adresse skrevet med kanel. Bøje havde en kvittering fra stedet, men datoen lå i fremtiden, og ekspedienten hed Knas.",
+        "Drawer 12 led the elves to a track list, a club mix and a tin with a false bottom. An address was written in cinnamon inside the lid. Bøje had a receipt from the place, but it was dated in the future and named Knas as the cashier.",
+        "Schublade 12 führte zu einer Trackliste, einem Clubmix und einer Dose mit doppeltem Boden. Im Deckel stand eine mit Zimt geschriebene Adresse. Bøjes Kassenzettel von dort war auf die Zukunft datiert und nannte Knas als Kassierer."
+      ]
+    ],
+    [
+      "2026-12-15",
+      [
+        "I kiosken fik nisserne en kvittering med en besked på bagsiden. Hjemme i studiet fandt de en skjult dør. Twitch-chatten hjalp med den sidste stavelse i koden, og noget på den anden side begyndte at røre på sig.",
+        "At the kiosk the elves got a receipt with a message on the back. Back in the studio they found a hidden door. Twitch chat supplied the last syllable of the code, and something on the other side began to move.",
+        "Im Kiosk bekamen die Wichtel einen Kassenzettel mit einer Botschaft auf der Rückseite. Zurück im Studio fanden sie eine verborgene Tür. Der Twitch-Chat half mit der letzten Silbe des Codes. Dahinter begann sich etwas zu bewegen."
+      ]
+    ],
+    [
+      "2026-12-18",
+      [
+        "Bag døren fandt nisserne et lager med dåser. Den eneste uden etiket raslede som en maracas og gemte en knap med teksten SEND. Da den kom i brug, lød beskeden, at næste show skulle kigge under logoet.",
+        "Behind the door the elves found a storeroom full of tins. The only unlabelled one rattled like a maraca and hid a button marked SEND. When it was used, a message told the next show to look under the logo.",
+        "Hinter der Tür fanden die Wichtel ein Lager voller Dosen. Die einzige ohne Etikett rasselte wie eine Maraca. Darin lag ein Knopf mit der Aufschrift SEND. Eine Botschaft wies die nächste Sendung an, unter dem Logo nachzusehen."
+      ]
+    ],
+    [
+      "2026-12-21",
+      [
+        "Under logoet gemte sig en vaffeltegning, der passede til et hul i en gammel julekasse. Nisserne prøvede at få kassen op, da de fire lys var tændt. Først da Bøje satte grøden frem, gik det op for dem, at nogen ventede på en invitation.",
+        "Under the logo was a waffle drawing that fitted a hole in an old Christmas box. The elves tried to open it once all four candles were lit. When Bøje put out the pudding, they realised someone was waiting to be invited.",
+        "Unter dem Logo lag eine Waffelzeichnung, die genau auf ein Loch in einer alten Weihnachtskiste passte. Die Wichtel versuchten, sie bei vier brennenden Kerzen zu öffnen. Erst als Bøje den Milchreis hinstellte, begriffen sie, dass jemand auf eine Einladung wartete."
+      ]
+    ],
+    [
+      "2026-12-24",
+      [
+        "Bøje delte risengrøden, kassen åbnede, og Knas trevlede nøglen fri af en strikket sok. Gavebåndet pegede tilbage mod studiet. Nu har en stemme i mixeren advaret dem om, hvad der sker, hvis den sidste småkage kun er til én.",
+        "Bøje shared the rice pudding, the box opened, and Knas unravelled a knitted sock to free the key. The ribbon led back to the studio. A voice in the mixer has now warned what happens if the last biscuit is kept for one person.",
+        "Bøje teilte den Milchreis, die Kiste öffnete sich, und Knas ribbelte eine Socke auf, um den Schlüssel zu befreien. Das Geschenkband führte zurück ins Studio. Eine Stimme im Mischpult warnte, was passiert, wenn der letzte Keks für einen allein bleibt."
+      ]
+    ]
+  ];
   const node = (tag, className) => {
     const element = document.createElement(tag);
     if (className) element.className = className;
@@ -22,13 +96,19 @@
   const kicker = node('p','station-advent-promo-kicker');
   const title = node('h2');
   title.id = 'station-advent-promo-title';
+  const recap = node('div','station-advent-recap');
+  const recapTitle = node('h3');
+  const recapText = node('p');
+  recap.append(recapTitle,recapText);
+  const episode = node('div','station-advent-current');
   const description = node('p');
-  const episodeLine = node('p','station-advent-episode');
+  const episodeLine = node('h3','station-advent-episode');
   const actions = node('div','station-advent-actions');
   const primary = node('a','station-advent-primary');
   const cast = node('a','station-advent-cast');
   actions.append(primary,cast);
-  copy.append(description,episodeLine,actions);
+  episode.append(episodeLine,description,actions);
+  copy.append(recap,episode);
   const schedule = node('div','station-advent-schedule');
   const scheduleTitle = node('h3');
   const dates = node('ol','station-advent-dates');
@@ -191,12 +271,21 @@
     const row = calendar[day];
     kicker.textContent = ['JULEKALENDER · DJ FOLSOE','CHRISTMAS CALENDAR · DJ FOLSOE','ADVENTSKALENDER · DJ FOLSOE'][index];
     title.textContent = ['Nisserne og den sidste Karen Volf-småkage','The Elves and the Last Karen Volf Cookie','Die Wichtel und der letzte Karen-Volf-Keks'][index];
-    description.textContent = row ? row.teaser[index] : [
+    const previous = recaps.findLast(([date]) => date <= day);
+    recap.hidden = !row || !previous;
+    recapTitle.textContent = ['Det er sket indtil nu','The story so far','Was bisher geschah'][index];
+    recapText.textContent = previous?.[1][index] ?? '';
+    const adventTeaser = [
+      'Lyset går midt i anden advent, og en blinkende pil peger mod det gamle TV bag studiets logo. Hvorfor lyser dioden, når stikket er trukket ud, og hvad har den røde sok med det hele at gøre?',
+      'The lights go out on the second Sunday of Advent. A flashing arrow points to the old TV behind the studio logo. Why is its indicator still lit when it is unplugged, and what does the red sock have to do with it?',
+      'Mitten am zweiten Advent fällt das Licht aus. Ein blinkender Pfeil zeigt zum alten Fernseher hinter dem Studiologo. Warum leuchtet die Diode, obwohl der Stecker gezogen ist, und was hat die rote Socke damit zu tun?'
+    ];
+    description.textContent = row ? (day === '2026-12-06' ? adventTeaser[index] : row.teaser[index]) : [
       'Uret er gået i stå, og der mangler en krumme. Første afsnit åbner søndag 29. november, og historien fortsætter hver dag til juleaften.',
       'The clock has stopped and a crumb is missing. The first episode opens Sunday 29 November, with a new chapter daily until Christmas Eve.',
       'Die Uhr steht still und ein Krümel fehlt. Die erste Folge öffnet am Sonntag, 29. November. Bis Heiligabend folgt jeden Tag ein neues Kapitel.'
     ][index];
-    episodeLine.textContent = row ? (row.advent ? adventLabel(row.advent,index) + ' · ' : '') + row.title[index] : [
+    episodeLine.textContent = row ? ['Dagens afsnit','Today’s episode','Heutige Folge'][index] + ' · ' + row.title[index] : [
       'Premiere · 1. søndag i advent','Premiere · First Sunday of Advent','Premiere · 1. Advent'
     ][index];
     primary.textContent = row ? ['Læs dagens afsnit','Read today’s episode','Heutige Folge lesen'][index] : ['Se julekalenderen','See the calendar','Zum Adventskalender'][index];
