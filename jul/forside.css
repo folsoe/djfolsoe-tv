@@ -65,3 +65,5 @@ html.djf-jul-live body>header{box-shadow:inset 0 -2px #daa36a96,0 4px 25px #2e17
   border-top: 1px solid #a87b6d55;
 }
 .station-advent-current .station-advent-actions { margin-top: .7rem; }
+
+.station-discord-promo:not([hidden]){display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch;overflow:hidden;border:1px solid #6f5ba0;border-radius:16px;background:linear-gradient(125deg,#21183e,#372457);color:#fff4ea}.station-discord-promo .station-cosmo-poster-link{display:block;min-height:180px}.station-discord-promo img{display:block;width:100%;height:100%;max-height:380px;object-fit:cover}.station-discord-promo .station-christmas-cosmo-copy{padding:clamp(1rem,3vw,2rem)}.station-discord-promo .station-cosmo-actions a:first-child{background:#d7ff70;color:#19102f}.station-discord-credit{display:inline-block;margin-top:.7rem;font-size:.75rem;color:#d9c9f5}@media(max-width:720px){.station-discord-promo:not([hidden]){grid-template-columns:1fr}.station-discord-promo img{max-height:200px}}

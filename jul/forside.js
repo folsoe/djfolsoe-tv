@@ -186,25 +186,65 @@
   ownTab.setAttribute('aria-controls',panel.id);
   cosmoTab.setAttribute('aria-controls',cosmo.id);
   for (const button of [ownTab,cosmoTab,pause]) button.type = 'button';
-  controls.append(ownTab,cosmoTab,pause);
+  const discordTab = node('button');
+  discordTab.type = 'button';
+  discordTab.textContent = 'DJ FOLSOE Discord';
+  const discord = node('section','station-christmas-cosmo station-discord-promo');
+  discord.id = 'station-discord-show';
+  discordTab.setAttribute('aria-controls',discord.id);
+  discord.setAttribute('aria-labelledby','station-discord-title');
+  const discordImage = node('img');
+  discordImage.src = 'https://images.pexels.com/photos/4371576/pexels-photo-4371576.jpeg?w=1000';
+  discordImage.alt = '';
+  discordImage.width = 1000;
+  discordImage.height = 560;
+  discordImage.loading = 'lazy';
+  const discordPoster = node('a','station-cosmo-poster-link');
+  discordPoster.href = '/discord/';
+  discordPoster.setAttribute('aria-label','DJ FOLSOE Discord');
+  discordPoster.append(discordImage);
+  const discordCopy = node('div','station-christmas-cosmo-copy');
+  const discordTitle = node('h2');
+  discordTitle.id = 'station-discord-title';
+  const discordIntro = node('p');
+  const discordDetails = node('p');
+  const discordActions = node('div','station-cosmo-actions');
+  const discordJoin = node('a');
+  discordJoin.href = '/discord/';
+  const discordCommunity = node('a');
+  discordCommunity.href = '/community/studio/';
+  const discordTwitch = node('a');
+  discordTwitch.href = 'https://www.twitch.tv/djfolsoe';
+  const discordCredit = node('a','station-discord-credit');
+  discordCredit.href = 'https://www.pexels.com/photo/a-vinyl-record-on-a-turntable-4371576/';
+  discordCredit.textContent = 'Brett Jordan / Pexels';
+  discordActions.append(discordJoin,discordCommunity,discordTwitch);
+  discordCopy.append(discordTitle,discordIntro,discordDetails,discordActions,discordCredit);
+  discord.append(discordPoster,discordCopy);
+  controls.append(ownTab,cosmoTab,discordTab,pause);
   const viewport = node('div','station-christmas-viewport');
-  viewport.append(panel,cosmo);
+  viewport.append(panel,cosmo,discord);
   wrapper.append(controls,viewport);
   hero.before(wrapper);
 
   const promoEnds = Date.parse('2026-12-24T18:00:00+01:00');
   let available = false;
+  let christmas = false;
   let active = 'own';
   let paused = false;
   let languageIndex = 0;
   function show() {
-    if (!available) active = 'own';
+    if ((!christmas && active === 'own') || (!available && active === 'cosmo')) active = 'discord';
     const showCosmo = active === 'cosmo';
-    panel.hidden = wrapper.hidden || showCosmo;
+    panel.hidden = active !== 'own';
+    discord.hidden = active !== 'discord';
+    discordTab.setAttribute('aria-pressed',String(active === 'discord'));
     cosmo.hidden = wrapper.hidden || !showCosmo;
     cosmo.classList.toggle('station-christmas-available',available);
-    controls.hidden = !available;
-    ownTab.setAttribute('aria-pressed',String(!showCosmo));
+    controls.hidden = !christmas;
+    ownTab.hidden = !christmas;
+    cosmoTab.hidden = !available;
+    ownTab.setAttribute('aria-pressed',String(active === 'own'));
     cosmoTab.setAttribute('aria-pressed',String(showCosmo));
     pause.textContent = (paused
       ? ['Start automatisk skift','Start rotation','Wechsel starten']
@@ -212,11 +252,13 @@
   }
   ownTab.addEventListener('click',() => { active = 'own';show(); });
   cosmoTab.addEventListener('click',() => { active = 'cosmo';show(); });
+  discordTab.addEventListener('click',() => { active = 'discord';show(); });
   pause.addEventListener('click',() => { paused = !paused;show(); });
   setInterval(() => {
-    if (wrapper.hidden || !available || document.hidden || paused ||
+    if (!christmas || document.hidden || paused ||
         (viewport.contains(document.activeElement) || cosmoDetails.open)) return;
-    active = active === 'own' ? 'cosmo' : 'own';
+    const rotation = available ? ['own','cosmo','discord'] : ['own','discord'];
+    active = rotation[(rotation.indexOf(active) + 1) % rotation.length];
     show();
   },12000);
 
@@ -228,11 +270,18 @@
     const format = new Intl.DateTimeFormat(locales[index],{day:'numeric',month:'short',timeZone:zone});
     const base = '/jul/?lang=' + languages[index];
     languageIndex = index;
-    wrapper.hidden = day < '2026-11-28' || day > '2026-12-24';
-    available = !wrapper.hidden && Date.now() < promoEnds;
-    document.documentElement.classList.toggle('djf-jul-live',!wrapper.hidden);
+    christmas = day >= '2026-11-28' && day <= '2026-12-24';
+    wrapper.hidden = false;
+    available = christmas && Date.now() < promoEnds;
+    document.documentElement.classList.toggle('djf-jul-live',christmas);
+    discordTitle.textContent = ['DJ FOLSOE på Discord','DJ FOLSOE on Discord','DJ FOLSOE auf Discord'][index];
+    discordIntro.textContent = ['Hvad spiller du, når showet er slut? På Discord fortsætter snakken om pladerne, mixene og de sange, vi aldrig blev trætte af.','What do you play after the show? Discord is where we keep talking about records, mixes and the songs we never got tired of.','Was legst du auf, wenn die Sendung vorbei ist? Auf Discord reden wir weiter über Platten, Mixe und Songs, die wir immer wieder hören.'][index];
+    discordDetails.textContent = ['Vis din pladesamling eller dit lyttehjørne i #seer-billeder, læg et nummer i #musikønsker, eller hop ind i en åben talekanal til musik, gaming og small talk. Du finder også sendetiderne i #showkalender.','Share your record collection or listening space in #seer-billeder, leave a request in #musikønsker, or join an open voice room for music, gaming or a chat. Find show times in #showkalender.','Zeig deine Plattensammlung oder Hörecke in #seer-billeder, wünsche dir einen Titel in #musikønsker oder komm in einen offenen Sprachkanal für Musik, Gaming und Gespräche. Sendezeiten findest du in #showkalender.'][index];
+    discordJoin.textContent = ['Kom med på Discord ↗','Join us on Discord ↗','Komm auf unseren Discord ↗'][index];
+    discordCommunity.textContent = ['Seernes pladehylde','Viewers’ record shelf','Plattenregal der Community'][index];
+    discordTwitch.textContent = ['Se med på Twitch ↗','Watch on Twitch ↗','Auf Twitch zuschauen ↗'][index];
     show();
-    if (wrapper.hidden || rendered === day + locale) return;
+    if (!christmas || rendered === day + locale) return;
     ownTab.textContent = ['DJ FOLSOEs julekalender','DJ FOLSOE Christmas calendar','DJ FOLSOEs Adventskalender'][index];
     cosmoTab.textContent = ['DJ Cosmos juleshow','DJ Cosmo’s Christmas shows','DJ Cosmos Weihnachtsshows'][index];
     cosmoTitle.textContent = ['DJ Cosmos Juleshow · se med og vær med','DJ Cosmo’s Christmas Show · watch and join in','DJ Cosmos Weihnachtsshow · zuschauen und mitmachen'][index];
