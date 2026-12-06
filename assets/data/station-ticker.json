@@ -49,6 +49,16 @@
   },
   "editorial": [
     {
+      "id": "djfolsoe-discord-community",
+      "kind": "community",
+      "href": "https://folsoetv.dk/discord/",
+      "text": [
+        "Discord · Del dit musikbillede og snak med · folsoetv.dk/discord",
+        "Discord · Share your music photos and join the chat · folsoetv.dk/discord",
+        "Discord · Teile deine Musikfotos und chatte mit · folsoetv.dk/discord"
+      ]
+    },
+    {
       "id": "cosmo-jul-2026",
       "kind": "community",
       "href": "https://djcosmo.dk/juleshow-2026/",
