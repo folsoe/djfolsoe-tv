@@ -1,16 +1,53 @@
 {
   "schema": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "songs": [
+    {
+      "artist": "Mariah Carey",
+      "title": "All I Want for Christmas Is You",
+      "streams": 2653501633,
+      "source": "https://kworb.net/spotify/artist/4iHNK0tOyZPYnBU7nGAgpQ_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
+    },
     {
       "title": "Last Christmas",
       "artist": "Wham!",
       "weeks": [
-        "2026-W48"
+        "2026-W48",
+        "2026-W50"
       ],
       "streams": 2364664177,
       "source": "https://kworb.net/spotify/artist/5lpH0xAS4fVfLkACg9DAuM_songs.html",
       "track": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "artist": "Ariana Grande",
+      "title": "Santa Tell Me",
+      "streams": 1605043644,
+      "source": "https://kworb.net/spotify/artist/66CXWjxzNUsdJxJ2JdwvnR_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
+    },
+    {
+      "artist": "Sia",
+      "title": "Snowman",
+      "streams": 1597349656,
+      "source": "https://kworb.net/spotify/artist/5WUlDfRSoLAfcVSX1WnrxN_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
+    },
+    {
+      "artist": "Kelly Clarkson",
+      "title": "Underneath the Tree",
+      "streams": 1086301515,
+      "source": "https://kworb.net/spotify/artist/3BmGtnKgCSGYIUhmivXKWX_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
     },
     {
       "title": "Sleigh Ride",
@@ -22,10 +59,21 @@
       "source": "https://kworb.net/spotify/artist/7CyeXFnOrfC1N6z4naIpgo_songs.html"
     },
     {
+      "artist": "Band Aid",
+      "title": "Do They Know It's Christmas? - 1984 Version",
+      "streams": 757869842,
+      "source": "https://kworb.net/spotify/artist/35S20clEkkSNUo23ViaslZ_songs.html",
+      "weeks": [
+        "2026-W50"
+      ],
+      "track": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj"
+    },
+    {
       "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
       "artist": "Paul McCartney",
       "weeks": [
-        "2026-W49"
+        "2026-W49",
+        "2026-W50"
       ],
       "streams": 740480947,
       "source": "https://kworb.net/spotify/artist/4STHEaNw4mPZ2tzheohgXB_songs.html",
@@ -35,7 +83,8 @@
       "title": "Driving Home for Christmas",
       "artist": "Chris Rea",
       "weeks": [
-        "2026-W48"
+        "2026-W48",
+        "2026-W50"
       ],
       "streams": 717646945,
       "source": "https://kworb.net/spotify/artist/5KEG7G8LDYlHgFDqZyEEs2_songs.html",
@@ -45,7 +94,8 @@
       "title": "Merry Christmas Everyone",
       "artist": "Shakin' Stevens",
       "weeks": [
-        "2026-W48"
+        "2026-W48",
+        "2026-W50"
       ],
       "streams": 663814564,
       "source": "https://kworb.net/spotify/artist/0wi4yTYlGtEnbGo4ltZTib_songs.html",
@@ -67,9 +117,27 @@
       "weeks": [
         "2026-W49"
       ],
-      "streams": 448811309,
+      "streams": 450215106,
       "source": "https://kworb.net/spotify/artist/3PhoLpVuITZKcymswpck5b_songs.html",
       "track": "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
+    },
+    {
+      "artist": "Ed Sheeran & Elton John",
+      "title": "Merry Christmas",
+      "streams": 413386236,
+      "source": "https://kworb.net/spotify/artist/6eUKZXaKkcviH0Ku9w2n3V_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
+    },
+    {
+      "artist": "Bruce Springsteen",
+      "title": "Santa Claus Is Comin' to Town",
+      "streams": 391174184,
+      "source": "https://kworb.net/spotify/artist/3eqjTLE0HfPfh78zjh6TqT_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
     },
     {
       "title": "Little Saint Nick",
@@ -77,8 +145,26 @@
       "weeks": [
         "2026-W49"
       ],
-      "streams": 386025264,
+      "streams": 387132783,
       "source": "https://kworb.net/spotify/artist/3oDbviiivRWhXwIE8hxkVV_songs.html"
+    },
+    {
+      "artist": "Queen",
+      "title": "Thank God It's Christmas - 2011 Remaster",
+      "streams": 384239763,
+      "source": "https://kworb.net/spotify/artist/1dfeR4HaWDbWqFHLkxsg1d_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
+    },
+    {
+      "artist": "Leona Lewis",
+      "title": "One More Sleep",
+      "streams": 287970175,
+      "source": "https://kworb.net/spotify/artist/5lKZWd6HiSCLfnDGrq9RAm_songs.html",
+      "weeks": [
+        "2026-W50"
+      ]
     },
     {
       "title": "I Wish It Could Be Christmas Everyday",
@@ -101,113 +187,40 @@
       "track": "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p"
     },
     {
-      "title": "2000 Miles",
-      "artist": "Pretenders",
+      "artist": "Bryan Adams",
+      "title": "Christmas Time",
+      "streams": 167999596,
+      "source": "https://kworb.net/spotify/artist/3Z02hBLubJxuFJfhacLSDc_songs.html",
       "weeks": [
-        "2026-W49"
-      ],
-      "streams": 152771337,
-      "source": "https://kworb.net/spotify/artist/0GByy3DcfbQwDvXGCWmzv9_songs.html",
-      "track": "https://open.spotify.com/track/6yAFbVqLLB4CHLMr73Nq2n"
-    },
-    {
-      "title": "Mistletoe and Wine",
-      "artist": "Cliff Richard",
-      "weeks": [
-        "2026-W49"
-      ],
-      "streams": 139240670,
-      "source": "https://kworb.net/spotify/artist/2nvKpWcP8etYTq4JrRiUiy_songs.html"
-    },
-    {
-      "title": "Christmas Wrapping",
-      "artist": "The Waitresses",
-      "weeks": [
-        "2026-W49"
-      ],
-      "streams": 53622088,
-      "source": "https://kworb.net/spotify/artist/57AKOY1SF1062tuVzgAPv8_songs.html",
-      "track": "https://open.spotify.com/track/3nhzTOc939C4v4ecTEZTPl"
-    },
-    {
-      "title": "A Spaceman Came Travelling",
-      "artist": "Chris de Burgh",
-      "weeks": [
-        "2026-W49"
-      ],
-      "streams": 39384369,
-      "source": "https://kworb.net/spotify/artist/2RpHsROrX075xfIwHn6B2U_songs.html",
-      "track": "https://open.spotify.com/track/6JRVgGubYFxk9zHPSlZtrL"
-    },
-    {
-      "title": "Peace On Earth / Little Drummer Boy",
-      "artist": "Bing Crosby, David Bowie",
-      "weeks": [
-        "2026-W49"
-      ],
-      "streams": 21118606,
-      "source": "https://kworb.net/spotify/artist/6ZjFtWeHP9XN7FeKSUe80S_songs.html",
-      "track": "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe"
-    },
-    {
-      "title": "Når Sneen Falder",
-      "artist": "Thomas Helmig, Søs Fenger",
-      "weeks": [
-        "2026-W48"
-      ],
-      "streams": 19222363,
-      "source": "https://kworb.net/spotify/artist/2ytaRjGwyS3veZwsmr0SPj_songs.html",
-      "track": "https://open.spotify.com/track/2jW0MuNkctmqajdnoNZvyg"
-    },
-    {
-      "title": "Jul Det' Cool",
-      "artist": "Mc Einar",
-      "weeks": [
-        "2026-W48"
-      ],
-      "streams": 18848896,
-      "source": "https://spotify-top.com/artist/mc-einar",
-      "track": "https://open.spotify.com/track/4QOTOTJsJjgrAf0BgnfaRF"
-    },
-    {
-      "title": "Den Himmelblå",
-      "artist": "Shu-Bi-Dua",
-      "weeks": [
-        "2026-W48"
-      ],
-      "streams": 16342699,
-      "source": "https://kworb.net/spotify/artist/6Y99TxJKt19wJFbmpoRzLp_songs.html",
-      "track": "https://open.spotify.com/track/5KTWLCdwutyrpsYmRQmYDD"
-    },
-    {
-      "title": "Gnags' Julesang",
-      "artist": "GNAGS",
-      "weeks": [
-        "2026-W48"
-      ],
-      "streams": 8983506,
-      "source": "https://spotify-top.com/song/gnags-julesang-gnags",
-      "track": "https://open.spotify.com/track/63tP19fY4husiHIhoOsFPd"
-    },
-    {
-      "title": "Lille Messias",
-      "artist": "Anne Linnet",
-      "weeks": [
-        "2026-W48"
-      ],
-      "streams": 7792460,
-      "source": "https://kworb.net/spotify/artist/6AWEo7TFXeaDNDMMFuE2YY_songs.html",
-      "track": "https://open.spotify.com/track/0CKnzuE58ooenjDtw8fxnI"
+        "2026-W50"
+      ]
     }
   ],
   "playlists": [
     {
+      "show": "Retro Hits",
       "week": "2026-W48",
       "url": "https://open.spotify.com/playlist/5oznky7tUFQLClJtUlE2h4"
     },
     {
+      "show": "Retro Hits",
       "week": "2026-W49",
       "url": "https://open.spotify.com/playlist/1gNgdOTfke0M7Z0QQWllLe"
+    },
+    {
+      "show": "Retro Hits",
+      "week": "2026-W50",
+      "url": "https://open.spotify.com/playlist/6AJdhvoru8DaiXwdkrzotr"
+    },
+    {
+      "show": "Classic Dance #90 #00",
+      "week": "2026-W50",
+      "url": "https://open.spotify.com/playlist/0WGjuLJam91qz93Tpt7Ts3"
+    },
+    {
+      "show": "Weekend Pop-up",
+      "week": "2026-W50",
+      "url": "https://open.spotify.com/playlist/2SA8ex8yS4XrIOg9PmVutg"
     }
   ]
 }

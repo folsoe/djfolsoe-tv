@@ -8,7 +8,7 @@
     method: ['Rangeringen bygger på dokumenterede globale Spotify-streams for den mest streamede version af samme indspilning i kilderne. Kilderne kan være opdateret på forskellige datoer.','The chart uses documented global Spotify streams for the most-streamed version of each recording in the sources. Sources may have different update dates.','Die Rangliste basiert auf belegten weltweiten Spotify-Streams der meistgestreamten Version derselben Aufnahme in den Quellen. Quellen können unterschiedliche Aktualisierungsdaten haben.'],
     streams: ['Spotify-streams','Spotify streams','Spotify-Streams'],
     week: ['Uge','Week','KW'],
-    source: ['Showplayliste på Spotify · uge','Show playlist on Spotify · week','Showplaylist auf Spotify · KW'],
+    source: ['Spotify · uge','Spotify · week','Spotify · KW'],
     updated: ['Senest opdateret','Last updated','Zuletzt aktualisiert']
   };
   const make = (tag, text, key) => {
@@ -26,7 +26,7 @@
     } catch { return false; }
   };
   const updated = panel.querySelector('[data-chart-updated]');
-  let date = '2026-12-05';
+  let date = '2026-12-06';
   const refresh = () => {
     const index = Math.max(0, ['da','en','de'].indexOf(document.documentElement.lang.slice(0,2)));
     const locale = ['da-DK','en-GB','de-DE'][index];
@@ -63,7 +63,7 @@
   const makePlaylist = entry => {
     const link = make('a');
     link.href = entry.url;
-    link.append(make('span', '', 'source'), ' ' + entry.week.slice(-2));
+    link.append(entry.show ? entry.show + ' · ' : '', make('span', '', 'source'), ' ' + entry.week.slice(-2));
     return link;
   };
   async function loadChart() {
