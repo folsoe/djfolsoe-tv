@@ -4,13 +4,15 @@ on:
   schedule:
     - cron: '27 */6 * * *'
 permissions:
-  contents: write
+  contents: read
 concurrency: discord-invite
 jobs:
   renew:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.DISCORD_PAGES_PUSH_TOKEN }}
       - run: python3 discord/renew.py
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
