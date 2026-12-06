@@ -1,0 +1,4 @@
+#djf-community-card[hidden]{display:none}
+#djf-community-card{position:absolute;left:2%;bottom:4%;display:grid;gap:.22em;max-width:min(90%,560px);box-sizing:border-box;padding:.75em 1em;color:#fff4ea;background:#211333;border-left:5px solid #c4a4ff;border-radius:12px;font:700 clamp(14px,3vw,26px)/1.2 system-ui}
+#djf-community-card strong{color:#d7ff70;letter-spacing:.08em;font-size:.7em}
+#djf-community-card small{color:#d8bfff;font-size:.72em}
