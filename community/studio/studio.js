@@ -17,10 +17,18 @@ function valid(item) {
 
 function card(item) {
   const article = document.createElement("article");
+  const receipt = item.kind === "receipt";
+  if (receipt) article.classList.add("receipt");
   const image = document.createElement("img");
   image.src = item.image;
   image.alt = item.alt;
   const details = document.createElement("div");
+  if (receipt) {
+    const badge = document.createElement("strong");
+    badge.className = "receipt-label";
+    badge.textContent = "TAK FOR STØTTEN";
+    details.append(badge);
+  }
   for (const [tag, value] of [["h2", item.title], ["p", item.caption], ["small", item.credit]]) {
     const node = document.createElement(tag);
     node.textContent = value;
@@ -50,8 +58,9 @@ async function refresh() {
     if (feed.schema !== 1 || !Array.isArray(feed.items)) throw new Error("Invalid feed");
     const items = feed.items.filter(valid).sort((a,b) => Date.parse(b.approvedAt) - Date.parse(a.approvedAt)).slice(0, 24);
     if (!tv) {
-      gallery.replaceChildren(...items.map(card));
-      status.textContent = items.length ? "" : "Der er endnu ingen godkendte billeder.";
+      const publicGalleryItems = items.filter(item => item.kind !== "receipt");
+      gallery.replaceChildren(...publicGalleryItems.map(card));
+      status.textContent = publicGalleryItems.length ? "" : "Der er endnu ingen godkendte billeder.";
     } else {
       const currentIds = new Set(items.map(item => item.id));
       queue = queue.filter(item => currentIds.has(item.id));
