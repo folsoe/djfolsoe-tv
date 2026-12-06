@@ -1,5 +1,9 @@
 name: Set up DJFolsoe Discord
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/discord-setup.yml']
 permissions:
   contents: read
 concurrency: discord-community-setup
