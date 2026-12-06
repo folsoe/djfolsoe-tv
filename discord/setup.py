@@ -49,7 +49,7 @@ voice_category = next((c for c in channels if c["type"] == 4 and c["name"] == "D
 if voice_category is None:
     voice_category = call("POST", path, {"name": "DJ FOLSOE TALE", "type": 4})
 
-for name in ("Snakke kanalen", "Gaming snak", "Small talk", "DJ & Gaming · Kun inviterede"):
+for name in ("Snakke kanalen", "Gaming snak", "Small talk"):
     if any(c["type"] == 2 and c["name"].casefold() == name.casefold() for c in channels):
         print(f"Existing voice room: {name}; settings preserved")
         continue
@@ -103,3 +103,32 @@ verified_rules = next(c for c in verified_channels if c["id"] == rules["id"])
 if verified_rules["position"] != 0:
     raise SystemExit("Discord did not report #regler in position 0.")
 print(f"Verified #regler first in its section: {rules['id']}")
+
+rooms = call("GET", path)
+names = ("Musik Snak", "DJ Snak", "Gaming talekanal", "Nørdekanalen")
+legacy = sorted((c for c in rooms if c["type"] == 2 and c.get("parent_id") == voice_category["id"]
+                 and c["name"] == "DJ & Gaming · Kun inviterede"),
+                key=lambda c: (c["position"], int(c["id"])))
+mask = (1 << 10) | (1 << 20)
+for name in names:
+    room = next((c for c in rooms if c["type"] == 2 and c.get("parent_id") == voice_category["id"]
+                 and c["name"] == name), None)
+    if room is None and not legacy:
+        raise SystemExit(f"Missing existing private room for {name}")
+    room = room or legacy.pop(0)
+    if room["name"] != name:
+        room = call("PATCH", f"/channels/{room['id']}", {"name": name})
+    default = next((o for o in room["permission_overwrites"] if o["id"] == GUILD),
+                   {"type": 0, "allow": "0", "deny": "0"})
+    if int(default["deny"]) & mask != mask or int(default["allow"]) & mask:
+        call("PUT", f"/channels/{room['id']}/permissions/{GUILD}", {
+            "type": 0, "allow": str(int(default["allow"]) & ~mask),
+            "deny": str(int(default["deny"]) | mask),
+        })
+        room = call("GET", f"/channels/{room['id']}")
+    if room["name"] != name or not any(o["id"] == GUILD and int(o["deny"]) & mask == mask
+                                     for o in room["permission_overwrites"]):
+        raise SystemExit(f"Could not verify hidden room: {name}")
+    extra_roles = sum(o["type"] == 0 and o["id"] != GUILD and bool(int(o["allow"]) & mask)
+                      for o in room["permission_overwrites"])
+    print(f"Verified @everyone deny for {name}; existing allowing role overrides: {extra_roles}")
