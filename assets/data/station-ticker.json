@@ -100,50 +100,6 @@
       ]
     },
     {
-      "id": "daily-2026-12-06-d1rtygrooves",
-      "kind": "community",
-      "href": "https://www.twitch.tv/d1rtygrooves",
-      "until": "2026-12-07T12:00:00+01:00",
-      "text": [
-        "d1rtyGrooves · hard dance, hands up og eurodance på både cd og vinyl",
-        "d1rtyGrooves · hard dance, hands up and eurodance on CD and vinyl",
-        "d1rtyGrooves · Hard Dance, Hands Up und Eurodance auf CD und Vinyl"
-      ]
-    },
-    {
-      "id": "daily-2026-12-06-djmortenharald",
-      "kind": "community",
-      "href": "https://www.twitch.tv/djmortenharald",
-      "until": "2026-12-07T12:00:00+01:00",
-      "text": [
-        "DJ Morten Harald · til dig, der er til oldschool trance og hard dance",
-        "DJ Morten Harald · for fans of old-school trance and hard dance",
-        "DJ Morten Harald · für Fans von Oldschool-Trance und Hard Dance"
-      ]
-    },
-    {
-      "id": "daily-2026-12-06-dj-onkelmike99",
-      "kind": "community",
-      "href": "https://www.twitch.tv/dj_onkelmike99",
-      "until": "2026-12-07T12:00:00+01:00",
-      "text": [
-        "DJ Onkel Mike · find en dansk DJ-kanal med plads til musikønsker",
-        "DJ Onkel Mike · discover a Danish DJ channel that welcomes song requests",
-        "DJ Onkel Mike · entdecke einen dänischen DJ-Kanal mit Musikwünschen"
-      ]
-    },
-    {
-      "id": "daily-2026-12-06-djcosmodk-videos",
-      "kind": "video",
-      "href": "https://www.twitch.tv/djcosmodk/videos",
-      "until": "2026-12-07T12:00:00+01:00",
-      "text": [
-        "Fra arkivet · gå på opdagelse i DJ Cosmos Twitch-videoer",
-        "From the archive · browse DJ Cosmo’s Twitch videos",
-        "Aus dem Archiv · stöbere in DJ Cosmos Twitch-Videos"
-      ]
-    },
-    {
       "id": "2026-w50-weekend",
       "kind": "community",
       "href": "https://open.spotify.com/playlist/2SA8ex8yS4XrIOg9PmVutg",
@@ -152,6 +108,50 @@
         "Weekend Pop-up · lørdag 08–12 · nyere dansk pop og 15 julesange",
         "Weekend Pop-up · Saturday 08:00–12:00 · new Danish pop and 15 Christmas songs",
         "Weekend Pop-up · Samstag 08–12 Uhr · neuer dänischer Pop und 15 Weihnachtslieder"
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-egoe-music",
+      "kind": "community",
+      "href": "https://www.twitch.tv/egoe_music",
+      "until": "2026-12-08T12:00:00+01:00",
+      "text": [
+        "egoe_music · eurodance, klubhits og 80’er- og 90’er-favoritter fra Danmark",
+        "egoe_music · Eurodance, club hits and ’80s and ’90s favourites from Denmark",
+        "egoe_music · Eurodance, Clubhits und Musik der 80er und 90er aus Dänemark"
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-dj-martinhansjensen",
+      "kind": "community",
+      "href": "https://www.twitch.tv/dj_martinhansjensen",
+      "until": "2026-12-08T12:00:00+01:00",
+      "text": [
+        "DJ Martin Hans Jensen · house, pop, rock og disco på vinyl, cd og kassette",
+        "DJ Martin Hans Jensen · house, pop, rock and disco on vinyl, CD and cassette",
+        "DJ Martin Hans Jensen · House, Pop, Rock und Disco auf Vinyl, CD und Kassette"
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-djsaschadk",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djsaschadk",
+      "until": "2026-12-08T12:00:00+01:00",
+      "text": [
+        "DJ Sascha DK · dansk DJ og radiovært med sans for hands up",
+        "DJ Sascha DK · Danish DJ and radio host with a taste for hands up",
+        "DJ Sascha DK · dänischer DJ und Radiomoderator mit einer Vorliebe für Hands Up"
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-slackmusic",
+      "kind": "community",
+      "href": "https://www.twitch.tv/slackmusic",
+      "until": "2026-12-08T12:00:00+01:00",
+      "text": [
+        "SlackMusic · musik og snak med Hans på dansk og engelsk",
+        "SlackMusic · music and chat with Hans in Danish and English",
+        "SlackMusic · Musik und Chat mit Hans auf Dänisch und Englisch"
       ]
     }
   ],
