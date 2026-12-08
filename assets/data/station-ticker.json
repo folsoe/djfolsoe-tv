@@ -111,47 +111,47 @@
       ]
     },
     {
-      "id": "daily-2026-12-07-egoe-music",
+      "id": "daily-2026-12-08-trance",
       "kind": "community",
-      "href": "https://www.twitch.tv/egoe_music",
-      "until": "2026-12-08T12:00:00+01:00",
+      "href": "https://folsoetv.dk/shows/trance-tuesday/",
+      "until": "2026-12-08T18:30:00+01:00",
       "text": [
-        "egoe_music · eurodance, klubhits og 80’er- og 90’er-favoritter fra Danmark",
-        "egoe_music · Eurodance, club hits and ’80s and ’90s favourites from Denmark",
-        "egoe_music · Eurodance, Clubhits und Musik der 80er und 90er aus Dänemark"
+        "8. dec. kl. 18.30 · Trance Tuesday hos DJ FOLSOE med uplifting, progressive og klassisk trance",
+        "8 Dec at 18:30 Danish time · Trance Tuesday with DJ FOLSOE: uplifting, progressive and classic trance",
+        "8. Dez., 18:30 Uhr dänischer Zeit · Trance Tuesday bei DJ FOLSOE mit Uplifting, Progressive und Klassikern"
       ]
     },
     {
-      "id": "daily-2026-12-07-dj-martinhansjensen",
+      "id": "daily-2026-12-08-mixmax",
       "kind": "community",
-      "href": "https://www.twitch.tv/dj_martinhansjensen",
-      "until": "2026-12-08T12:00:00+01:00",
+      "href": "https://www.twitch.tv/mixmaxfredag",
+      "until": "2026-12-09T12:00:00+01:00",
       "text": [
-        "DJ Martin Hans Jensen · house, pop, rock og disco på vinyl, cd og kassette",
-        "DJ Martin Hans Jensen · house, pop, rock and disco on vinyl, CD and cassette",
-        "DJ Martin Hans Jensen · House, Pop, Rock und Disco auf Vinyl, CD und Kassette"
+        "Mix-Max Fredag · 70’er-, 80’er- og 90’er-musik på vinyl, også i 12-tommers versioner",
+        "Mix-Max Fredag · ’70s, ’80s and ’90s vinyl, including 12-inch mixes",
+        "Mix-Max Fredag · Musik der 70er, 80er und 90er auf Vinyl, auch in 12-Zoll-Versionen"
       ]
     },
     {
-      "id": "daily-2026-12-07-djsaschadk",
+      "id": "daily-2026-12-08-dansemus",
       "kind": "community",
-      "href": "https://www.twitch.tv/djsaschadk",
-      "until": "2026-12-08T12:00:00+01:00",
+      "href": "https://www.twitch.tv/danse_mus",
+      "until": "2026-12-09T12:00:00+01:00",
       "text": [
-        "DJ Sascha DK · dansk DJ og radiovært med sans for hands up",
-        "DJ Sascha DK · Danish DJ and radio host with a taste for hands up",
-        "DJ Sascha DK · dänischer DJ und Radiomoderator mit einer Vorliebe für Hands Up"
+        "danse_mus · dansksproget musikhygge i Twitchs DJ-kategori",
+        "danse_mus · music and relaxed chat in Danish in Twitch’s DJs category",
+        "danse_mus · Musik und entspannter Chat auf Dänisch in der Twitch-DJ-Kategorie"
       ]
     },
     {
-      "id": "daily-2026-12-07-slackmusic",
+      "id": "daily-2026-12-08-webiteit",
       "kind": "community",
-      "href": "https://www.twitch.tv/slackmusic",
-      "until": "2026-12-08T12:00:00+01:00",
+      "href": "https://www.twitch.tv/webiteit",
+      "until": "2026-12-09T12:00:00+01:00",
       "text": [
-        "SlackMusic · musik og snak med Hans på dansk og engelsk",
-        "SlackMusic · music and chat with Hans in Danish and English",
-        "SlackMusic · Musik und Chat mit Hans auf Dänisch und Englisch"
+        "WeBiteIt · find den danske DJ-kanal fra Steckel på Twitch",
+        "WeBiteIt · find Steckel’s Danish DJ channel on Twitch",
+        "WeBiteIt · entdecke Steckels dänischen DJ-Kanal auf Twitch"
       ]
     }
   ],
