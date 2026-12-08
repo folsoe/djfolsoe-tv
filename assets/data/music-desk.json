@@ -1,7 +1,50 @@
 {
   "schema": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "stories": [
+    {
+      "id": "iboga-ticon-oresund-culture-box-2026",
+      "kind": "upcoming",
+      "date": "2026-12-08",
+      "title": [
+        "Før broen tog trancefolket færgen til Malmö",
+        "Before the bridge, trance ravers took the ferry to Malmö",
+        "Vor der Brücke nahmen Trance-Fans die Fähre nach Malmö"
+      ],
+      "intro": [
+        "Ticon og Emok deler program på Culture Box 11. december. Det er en anledning til at se tilbage på de klubforbindelser over Øresund, som prægede Iboga Records.",
+        "Ticon and Emok share a bill at Culture Box on 11 December, revisiting a club connection across the Øresund that helped shape Iboga Records.",
+        "Ticon und Emok stehen am 11. Dezember im Culture Box auf demselben Programm. Der Abend erinnert an die Clubverbindungen über den Öresund, die Iboga Records prägten."
+      ],
+      "story": [
+        "Før Øresundsbroen tog Mikael Dahlgaard og Michael Abel Larsen færgen fra København til raves i Malmö. De to Iboga-stiftere, kendt som Emok og Banel, havde mødt hinanden til Kenneth Bagers Coma-fester. I Beatportals interview beskriver de en københavnsk scene, hvor forskellige elektroniske stilarter fandtes på samme dansegulv. Turene til Malmö blev en del af den udveksling.\n\nDen svenske duo Ticon kom til Iboga ad en anden vej. I et interview med Analogik fortalte Filip Mardberg og Fredrik Gilenholt, at de allerede havde haft numre på selskabet og kendt Emok og Banel i årevis, da de valgte Iboga til deres første album på labelen. I Love You, Who Are You? udkom 10. marts 2011. De havde arbejdet på det i næsten to et halvt år og beskrev numrene som mere kluborienterede end på deres forrige album. Iboga fremhævede både progressive house, techno og trance i musikken.\n\nFredag den 11. december står Ticon og Emok igen på samme program, denne gang i Culture Box’ Black Box i København. Dørene åbner kl. 22.00. Bag navnene på plakaten ligger en forbindelse, der begyndte med klubbesøg på tværs af sundet og siden blev til pladeudgivelser.",
+        "Before the Øresund Bridge, Mikael Dahlgaard and Michael Abel Larsen took the ferry from Copenhagen to raves in Malmö. The two Iboga founders, known as Emok and Banel, had met at Kenneth Bager’s Coma parties. In a Beatportal interview they describe a Copenhagen scene where different strains of electronic music shared a dance floor. The trips to Malmö became part of that exchange.\n\nSwedish duo Ticon came to Iboga by a different route. Filip Mardberg and Fredrik Gilenholt told Analogik that they had already contributed tracks to the label and known Emok and Banel for years when they chose Iboga for their first album on the imprint. I Love You, Who Are You? came out on 10 March 2011. They had worked on it for nearly two and a half years and described it as more club-oriented than their previous album. Iboga singled out progressive house, techno and trance among its influences.\n\nOn Friday 11 December, Ticon and Emok share a bill at Culture Box’s Black Box in Copenhagen. Doors open at 22:00. Behind the names on the bill is a relationship that grew out of club nights across the strait and found its way onto records.",
+        "Vor dem Bau der Öresundbrücke fuhren Mikael Dahlgaard und Michael Abel Larsen mit der Fähre von Kopenhagen zu Raves in Malmö. Die beiden Iboga-Gründer, bekannt als Emok und Banel, hatten sich auf Kenneth Bagers Coma-Partys kennengelernt. Im Gespräch mit Beatportal beschreiben sie eine Kopenhagener Szene, in der verschiedene Spielarten elektronischer Musik auf derselben Tanzfläche zusammenkamen. Die Fahrten nach Malmö wurden Teil dieses Austauschs.\n\nDas schwedische Duo Ticon fand auf einem anderen Weg zu Iboga. Filip Mardberg und Fredrik Gilenholt erzählten Analogik, dass sie bereits einzelne Stücke auf dem Label veröffentlicht hatten und Emok und Banel seit Jahren kannten, bevor sie dort ihr erstes Album herausbrachten. I Love You, Who Are You? erschien am 10. März 2011. Fast zweieinhalb Jahre hatten sie daran gearbeitet. Das Duo beschrieb die Stücke als stärker auf den Club ausgerichtet als auf dem Vorgängeralbum. Iboga hob darin unter anderem Progressive House, Techno und Trance hervor.\n\nAm Freitag, dem 11. Dezember, stehen Ticon und Emok gemeinsam im Programm der Black Box im Kopenhagener Culture Box. Einlass ist um 22 Uhr. Hinter den Namen auf dem Programm steckt eine Verbindung, die auf Clubnächten beiderseits des Öresunds wuchs und später auf Platten zu hören war."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beatportal.com/articles/1017290-label-of-the-month-iboga-records",
+          "label": "Beatportal · Emok & Banel"
+        },
+        {
+          "url": "https://analogik.com/articles/19161/ticon-interview",
+          "label": "Analogik · Ticon interview"
+        },
+        {
+          "url": "https://iboga-beatspace.bandcamp.com/album/ticon-i-love-you-who-are-you-iboga-records",
+          "label": "Iboga Records · Album"
+        },
+        {
+          "url": "https://culture-box.com/event/fri-11-december-2026/",
+          "label": "Culture Box · Programme"
+        }
+      ],
+      "image": {
+        "url": "https://f4.bcbits.com/img/a0732310897_5.jpg",
+        "credit": "https://iboga-beatspace.bandcamp.com/album/ticon-i-love-you-who-are-you-iboga-records",
+        "caption": "Ticon · I Love You, Who Are You? · Iboga Records"
+      }
+    },
     {
       "id": "fcukers-lucky2-uffie-cassius-2026",
       "kind": "release",
@@ -199,45 +242,6 @@
         "url": "https://framerusercontent.com/images/Zmlfpi9gFgW2yOUsk9MJAky9UIM.jpg?scale-down-to=1024",
         "credit": "https://www.swarm-mgmt.com/artist/umek",
         "caption": "UMEK · Swarm Agency"
-      }
-    },
-    {
-      "id": "rocketman-tai-woffinden-access-2026",
-      "kind": "upcoming",
-      "date": "2026-12-02",
-      "title": [
-        "Access går fra hollandsk 12-tommer til en ny ravegeneration",
-        "Access travels from a Dutch 12-inch to a new rave generation",
-        "Access wandert von der niederländischen Maxi zur nächsten Rave-Generation"
-      ],
-      "intro": [
-        "DJ Misjah og DJ Tim udgav Access på X-Trax i 1995. Nu tager The Rocketman og Tai Woffinden fat i den acidlinje, som bliver ved med at finde nye dansegulve.",
-        "DJ Misjah and DJ Tim put out Access on X-Trax in 1995. Now The Rocketman and Tai Woffinden pick up the acid line that keeps finding new dance floors.",
-        "DJ Misjah und DJ Tim veröffentlichten Access 1995 auf X-Trax. Jetzt greifen The Rocketman und Tai Woffinden jene Acid-Linie auf, die immer wieder neue Tanzflächen findet."
-      ],
-      "story": [
-        "På den hollandske originalpresning havde Access A-siden for sig selv. The Switch og Extravaganza lå på bagsiden. Det blev A-sidens syrede synthfigur, der fortsatte sit eget liv. I 2023 udgav Armada Joris Voorns remix, som han allerede havde haft med i sæt på blandt andet Awakenings og Printworks. Den 11. december kommer The Rocketman og Tai Woffindens udgave. Ifølge Armadas udgivelsesnote får den genkendelige acidlinje selskab af fremaddrivende trommer og tung bund. Fra den hollandske 12-tommer til de store scener har figuren kunnet skifte omgivelser, fordi selve melodien allerede gør så meget af arbejdet.",
-        "On the original Dutch pressing, Access had the A-side to itself. The Switch and Extravaganza sat on the flip. The acidic synth figure on the A-side took on a life of its own. In 2023 Armada released a Joris Voorn remix he had already played at places including Awakenings and Printworks. The Rocketman and Tai Woffinden’s version is due on 11 December. Armada’s release notes put driving drums and a heavy low end around that familiar acid line. From a Dutch 12-inch to big stages, the figure has been able to change its surroundings because the melody itself does so much of the work.",
-        "Auf der niederländischen Erstpressung gehörte die A-Seite Access allein. The Switch und Extravaganza standen auf der Rückseite. Die Acid-Figur der A-Seite entwickelte ein Eigenleben. 2023 veröffentlichte Armada einen Remix von Joris Voorn, den er unter anderem schon bei Awakenings und im Printworks gespielt hatte. Am 11. Dezember erscheint die Fassung von The Rocketman und Tai Woffinden. Laut Armada bekommt die vertraute Acid-Linie treibende Drums und ein schweres Bassfundament. Von der niederländischen Maxi bis zur großen Bühne konnte dieselbe Figur wiederholt das Umfeld wechseln, weil die Melodie selbst so viel trägt."
-      ],
-      "sources": [
-        {
-          "label": "Armada Music · Den nye udgave",
-          "url": "https://inflyteapp.com/r/j4rr8a"
-        },
-        {
-          "label": "Armada Music · Fra X-Trax til Joris Voorn",
-          "url": "https://news.armadamusic.com/226461-joris-voorn-puts-spin-on-dj-misjah-and-dj-tim-90s-rave-classic/"
-        },
-        {
-          "label": "HHV · Originalpressingen",
-          "url": "https://www.hhv.de/records/artikel/dj-misjah-und-dj-tim-access-554051"
-        }
-      ],
-      "image": {
-        "url": "https://dl3xwbqkxe74k.cloudfront.net/images/image_files/000/319/434/medium/ARMASXXXX_The_Rocketman__Tai_Woffinden__DJ_Misjah___DJ_Tim_-_Access.jpg?Expires=1830297600&Signature=lHonmgiNDZsyhYaZZJ95EQiUzS9ksQCh4fLuKCTGHHJcE0aZh0g9c-U~anaK7adR8xi~1VKal2h3RHxs2dzvmA1SgZh1F8-vUvXsP9tWaQkp09NuQEOVi0mNDJ4VG4XZ4uP~9ZfLXxuhT4F1H0GL7i8nTlCaHEfvWmlFlIyoFjrR72COh8dtqoUDFuDo~2ox48z2xssWgMSDqfFRjB9wGXbdlOINqNONi~SP-32zHfo3VXuHzNDfR7e-RPibBXGOfnY3ApGL3bMc-RIwfSOzSqPE2tsiggvdqC4qv66UtkfhTtE8rqpSgO7d4Hxy-B4rp~cB5GjebWA-3Gt--3jdbQ__&Key-Pair-Id=APKAJIQBQBVD6AAQ2WGQ",
-        "credit": "https://inflyteapp.com/r/j4rr8a",
-        "caption": "Access · Armada Music"
       }
     }
   ]
