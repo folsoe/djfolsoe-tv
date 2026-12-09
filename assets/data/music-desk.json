@@ -1,7 +1,42 @@
 {
   "schema": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "stories": [
+    {
+      "id": "kruder-dorfmeister-inside-2027",
+      "kind": "upcoming",
+      "date": "2026-12-09",
+      "title": [
+        "Efter årtier med DJ-mix har Kruder & Dorfmeister indspillet INSIDE",
+        "After decades of DJ mixes, Kruder & Dorfmeister record INSIDE",
+        "Nach Jahrzehnten mit DJ-Mixen nehmen Kruder & Dorfmeister INSIDE auf"
+      ],
+      "intro": [
+        "Den østrigske duo udgiver et nyindspillet studiealbum 16. april 2027. På den første single, Play With Me, synger Valerie Etienne.",
+        "The Austrian duo’s newly recorded studio album arrives on 16 April 2027. Valerie Etienne sings on the lead single, Play With Me.",
+        "Das österreichische Duo veröffentlicht am 16. April 2027 ein neu aufgenommenes Studioalbum. Auf der ersten Single Play With Me singt Valerie Etienne."
+      ],
+      "story": [
+        "Under den seneste K&D Sessions-turné spillede Peter Kruder og Richard Dorfmeister med livemusikere. Ifølge duoens egen albumtekst hæftede de sig ved, hvor opmærksomt publikum fulgte koncertens mest stille passager. Samspillet med musikere og arbejdet med sange og stemmer blev også en del af arbejdet i studiet på INSIDE.\n\nDuoen fik sit gennembrud som fortolkere af andres musik med DJ-Kicks-mixet i 1996 og The K&D Sessions i 1998. Da de udgav 1995 i 2020, var det optagelser fra arkivet. INSIDE er et nyindspillet studiealbum med blandt andre Valerie Etienne, Alice Russell og Ras Tweed. På Play With Me er det Etiennes stemme, der introducerer det nye album. Skiftet fra DJ-mix til et album bygget op om egne kompositioner og gæstestemmer giver den velkendte, afdæmpede lyd en ny ramme.",
+        "On their recent K&D Sessions tour, Peter Kruder and Richard Dorfmeister played with live musicians. In the duo’s notes for INSIDE, they recall how closely audiences followed the quietest passages. That interplay with musicians, along with a focus on songs and voices, carried into the studio.\n\nThe pair made their name interpreting other people’s music on their 1996 DJ-Kicks mix and 1998’s The K&D Sessions. When they released 1995 in 2020, it drew on archive recordings. INSIDE is a newly recorded studio album featuring guests including Valerie Etienne, Alice Russell and Ras Tweed. Etienne’s voice introduces the record on Play With Me. Moving from DJ mixes to an album built around their own compositions and guest voices gives their familiar restraint a different setting.",
+        "Auf ihrer jüngsten K&D-Sessions-Tour spielten Peter Kruder und Richard Dorfmeister mit Live-Musikern. In ihrem Begleittext zu INSIDE erinnern sie sich daran, wie aufmerksam das Publikum gerade den leisesten Passagen folgte. Das Zusammenspiel mit den Musikern und die Arbeit mit Songs und Stimmen setzten sich im Studio fort.\n\nBekannt wurde das Duo mit seinen Interpretationen fremder Musik im DJ-Kicks-Mix von 1996 und auf The K&D Sessions von 1998. Das 2020 veröffentlichte Album 1995 griff auf Archivaufnahmen zurück. Für INSIDE entstanden neue Studioaufnahmen mit Gästen wie Valerie Etienne, Alice Russell und Ras Tweed. Auf Play With Me führt Etiennes Stimme in das Album ein. Eigene Kompositionen und Gaststimmen geben dem vertrauten zurückhaltenden Klang des Duos einen neuen Rahmen."
+      ],
+      "sources": [
+        {
+          "url": "https://kruderanddorfmeister.bandcamp.com/album/inside",
+          "label": "Kruder & Dorfmeister · INSIDE"
+        },
+        {
+          "url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
+          "label": "Pitchfork · Announcement and discography"
+        }
+      ],
+      "image": {
+        "url": "https://f4.bcbits.com/img/a0635137923_5.jpg",
+        "credit": "https://kruderanddorfmeister.bandcamp.com/album/inside",
+        "caption": "Kruder & Dorfmeister · INSIDE"
+      }
+    },
     {
       "id": "iboga-ticon-oresund-culture-box-2026",
       "kind": "upcoming",
@@ -203,45 +238,6 @@
         "url": "https://dl3xwbqkxe74k.cloudfront.net/images/image_files/000/319/893/medium/FHM455_Artwork.jpg?Expires=1830297600&Signature=GxfcCCDuZPT7WkU-B8Tue1gURajUvE-9KlA0PVsPCW9blU3KBmb-VjALh~VmIm6GN29~b24GENr481BNzt9QKemNmkYtHytKsaQu5GsYsaWURCHM5n1bk9SkFoblcOKXgfyUfjqMhEAvMp~AkjW3ZmBNvKbNy0ZlBaiOeJFKw-sMrxgXGXCScgaHnl244A4LpoicUt4gsWUSp9RYkAVW0oXj8CFY2H0tDbVkeMv85ZaJfc7hGM3DiIjcfE85xhQX6cuPMe2OinJwPZEDKHxIJADO5ODMG5tN1m1cFEZG2Jc9FOG5H-SOzmbT4KweOTgnhZcC6V3A8EXVBLGGrIXfQQ__&Key-Pair-Id=APKAJIQBQBVD6AAQ2WGQ",
         "credit": "https://inflyteapp.com/r/7kznoa",
         "caption": "I Wanna Know · Future House Music"
-      }
-    },
-    {
-      "id": "umek-gatex-25y-remixes-2026",
-      "kind": "ep",
-      "date": "2026-12-03",
-      "title": [
-        "Gatex blev en technoklassiker uden trommer",
-        "Gatex became a techno classic without drums",
-        "Gatex wurde ohne Schlagzeug zum Techno-Klassiker"
-      ],
-      "intro": [
-        "I 2001 droppede UMEK trommerne på Gatex. Et kvart århundrede senere har den slovenske producer fundet originalbåndene frem, og Deas og Hertz har hver givet nummeret en ny ramme.",
-        "In 2001, UMEK left the drums off Gatex. A quarter-century later, the Slovenian producer has dug out the master tapes, and Deas and Hertz have each put the track in a new setting.",
-        "2001 ließ UMEK bei Gatex das Schlagzeug weg. Ein Vierteljahrhundert später hat der slowenische Produzent die Masterbänder hervorgeholt. Deas und Hertz geben dem Stück jeweils einen neuen Rahmen."
-      ],
-      "story": [
-        "Klokkelydene og bassen fyldte så meget i UMEKs studie, at de trommer, han prøvede at lægge ovenpå, lød svage. Så lod han synthsporet stå selv. Nummeret fandt alligevel vej til DJ’s på tværs af techno og trance, blandt andre Sven Väth, Chris Liebing og Tiësto. Da UMEK skulle genskabe materialet til jubilæet, manglede han en maskine, der kunne læse de gamle DAT-bånd. Løsningen kom fra det slovenske industrialband Laibach. Efter digitaliseringen blev stykker af båndene presset ind i en særlig vinyludgave. Med Deas og Hertz’ remixes, udgivet 4. december på 1605 GROOVESECTOR, vender det samme særprægede synthmotiv tilbage til DJ-tasken.",
-        "The bells and bass in UMEK’s studio took up so much space that the drums he tried adding sounded weak. He left the synth track on its own. It still found its way to DJs in both techno and trance, including Sven Väth, Chris Liebing and Tiësto. When UMEK revisited the recordings for the anniversary, he needed a machine that could read the old DAT tapes. The Slovenian industrial group Laibach had the answer. After digitisation, fragments of the tapes were pressed into a special vinyl edition. Remixes by Deas and Hertz, released on 4 December by 1605 GROOVESECTOR, put that same distinctive synth motif back in the DJ bag.",
-        "Glockenklänge und Bass nahmen in UMEKs Studio so viel Raum ein, dass die hinzugefügten Drums kraftlos klangen. Also ließ er die Synthesizer für sich stehen. Der Track fand dennoch seinen Weg zu Techno- und Trance-DJs wie Sven Väth, Chris Liebing und Tiësto. Zum Jubiläum brauchte UMEK ein Gerät, das seine alten DAT-Bänder abspielen konnte. Fündig wurde er bei der slowenischen Industrialband Laibach. Nach der Digitalisierung wurden Stücke der Bänder in eine besondere Vinylauflage eingepresst. Mit den Remixen von Deas und Hertz, die am 4. Dezember bei 1605 GROOVESECTOR erschienen, wandert das unverkennbare Synthesizermotiv wieder in die DJ-Tasche."
-      ],
-      "sources": [
-        {
-          "label": "Mixmag Netherlands · Gatex’ historie",
-          "url": "https://mixmagnl.com/read/umek-destroys-original-master-tapes-to-create-limited-25th-anniversary-edition-of-gatex-music"
-        },
-        {
-          "label": "UMEK · Jubilæumsvinylen",
-          "url": "https://umek.bandcamp.com/merch/umek-the-x-ep-gatex-25th-anniversary-dna-vinyl-edition"
-        },
-        {
-          "label": "Beatport · Deas og Hertz",
-          "url": "https://www.beatport.com/artist/umek/4177"
-        }
-      ],
-      "image": {
-        "url": "https://framerusercontent.com/images/Zmlfpi9gFgW2yOUsk9MJAky9UIM.jpg?scale-down-to=1024",
-        "credit": "https://www.swarm-mgmt.com/artist/umek",
-        "caption": "UMEK · Swarm Agency"
       }
     }
   ]
