@@ -111,47 +111,47 @@
       ]
     },
     {
-      "id": "daily-2026-12-08-trance",
+      "id": "daily-2026-12-09-classic",
       "kind": "community",
-      "href": "https://folsoetv.dk/shows/trance-tuesday/",
-      "until": "2026-12-08T18:30:00+01:00",
+      "href": "https://folsoetv.dk/shows/eurodance/",
+      "until": "2026-12-10T12:00:00+01:00",
       "text": [
-        "8. dec. kl. 18.30 · Trance Tuesday hos DJ FOLSOE med uplifting, progressive og klassisk trance",
-        "8 Dec at 18:30 Danish time · Trance Tuesday with DJ FOLSOE: uplifting, progressive and classic trance",
-        "8. Dez., 18:30 Uhr dänischer Zeit · Trance Tuesday bei DJ FOLSOE mit Uplifting, Progressive und Klassikern"
+        "10. dec. kl. 19.00 · Classic Dance #90 #00 hos DJ FOLSOE: fra eurodance til hard dance",
+        "10 Dec, 19:00 Danish time · Classic Dance #90 #00 with DJ FOLSOE: from Eurodance to hard dance",
+        "10. Dez., 19:00 Uhr dänischer Zeit · Classic Dance #90 #00 bei DJ FOLSOE: von Eurodance bis Hard Dance"
       ]
     },
     {
-      "id": "daily-2026-12-08-mixmax",
+      "id": "daily-2026-12-09-izzoc",
       "kind": "community",
-      "href": "https://www.twitch.tv/mixmaxfredag",
-      "until": "2026-12-09T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djizzoc",
+      "until": "2026-12-10T12:00:00+01:00",
       "text": [
-        "Mix-Max Fredag · 70’er-, 80’er- og 90’er-musik på vinyl, også i 12-tommers versioner",
-        "Mix-Max Fredag · ’70s, ’80s and ’90s vinyl, including 12-inch mixes",
-        "Mix-Max Fredag · Musik der 70er, 80er und 90er auf Vinyl, auch in 12-Zoll-Versionen"
+        "DJIzzoc · følg en DJ i udvikling med 90’er-dance, trance og acid",
+        "DJIzzoc · follow a DJ learning the craft through ’90s dance, trance and acid",
+        "DJIzzoc · begleite einen DJ beim Lernen mit 90er-Dance, Trance und Acid"
       ]
     },
     {
-      "id": "daily-2026-12-08-dansemus",
+      "id": "daily-2026-12-09-zagi",
       "kind": "community",
-      "href": "https://www.twitch.tv/danse_mus",
-      "until": "2026-12-09T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djzagi",
+      "until": "2026-12-10T12:00:00+01:00",
       "text": [
-        "danse_mus · dansksproget musikhygge i Twitchs DJ-kategori",
-        "danse_mus · music and relaxed chat in Danish in Twitch’s DJs category",
-        "danse_mus · Musik und entspannter Chat auf Dänisch in der Twitch-DJ-Kategorie"
+        "Tilbageblik · DJ Zagi sendte i Twitchs DJ-kategori 8. december",
+        "Recap · DJ Zagi streamed in Twitch’s DJs category on 8 December",
+        "Rückblick · DJ Zagi streamte am 8. Dezember in der Twitch-DJ-Kategorie"
       ]
     },
     {
-      "id": "daily-2026-12-08-webiteit",
+      "id": "daily-2026-12-09-partytime",
       "kind": "community",
-      "href": "https://www.twitch.tv/webiteit",
-      "until": "2026-12-09T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_partytime",
+      "until": "2026-12-10T12:00:00+01:00",
       "text": [
-        "WeBiteIt · find den danske DJ-kanal fra Steckel på Twitch",
-        "WeBiteIt · find Steckel’s Danish DJ channel on Twitch",
-        "WeBiteIt · entdecke Steckels dänischen DJ-Kanal auf Twitch"
+        "DJ Partytime · opdag en dansksproget Twitch-kanal fra DJ-miljøet",
+        "DJ Partytime · discover a Danish-language Twitch channel from the DJ community",
+        "DJ Partytime · entdecke einen dänischsprachigen Twitch-Kanal aus der DJ-Szene"
       ]
     }
   ],
