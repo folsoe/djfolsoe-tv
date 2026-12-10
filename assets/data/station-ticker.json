@@ -111,47 +111,47 @@
       ]
     },
     {
-      "id": "daily-2026-12-09-classic",
+      "id": "daily-2026-12-10-weekend",
       "kind": "community",
-      "href": "https://folsoetv.dk/shows/eurodance/",
-      "until": "2026-12-10T12:00:00+01:00",
+      "href": "https://folsoetv.dk/shows/weekend/",
+      "until": "2026-12-11T12:00:00+01:00",
       "text": [
-        "10. dec. kl. 19.00 · Classic Dance #90 #00 hos DJ FOLSOE: fra eurodance til hard dance",
-        "10 Dec, 19:00 Danish time · Classic Dance #90 #00 with DJ FOLSOE: from Eurodance to hard dance",
-        "10. Dez., 19:00 Uhr dänischer Zeit · Classic Dance #90 #00 bei DJ FOLSOE: von Eurodance bis Hard Dance"
+        "12. dec. kl. 08.00 · Weekend Pop-up med DJ FOLSOE: gamle favoritter og nye fund",
+        "12 Dec, 08:00 Danish time · DJ FOLSOE’s Weekend Pop-up: old favourites and new finds",
+        "12. Dez., 08:00 Uhr dänischer Zeit · Weekend Pop-up mit DJ FOLSOE: alte Favoriten und neue Funde"
       ]
     },
     {
-      "id": "daily-2026-12-09-izzoc",
+      "id": "daily-2026-12-10-discotekin",
       "kind": "community",
-      "href": "https://www.twitch.tv/djizzoc",
-      "until": "2026-12-10T12:00:00+01:00",
+      "href": "https://www.twitch.tv/discotekin",
+      "until": "2026-12-11T12:00:00+01:00",
       "text": [
-        "DJIzzoc · følg en DJ i udvikling med 90’er-dance, trance og acid",
-        "DJIzzoc · follow a DJ learning the craft through ’90s dance, trance and acid",
-        "DJIzzoc · begleite einen DJ beim Lernen mit 90er-Dance, Trance und Acid"
+        "Discotek IN · dansk klubstemning fra diskotekets eget streamingstudie",
+        "Discotek IN · Danish club sounds from the venue’s own streaming studio",
+        "Discotek IN · dänische Clubsounds aus dem eigenen Streamingstudio"
       ]
     },
     {
-      "id": "daily-2026-12-09-zagi",
+      "id": "daily-2026-12-10-ransborg",
       "kind": "community",
-      "href": "https://www.twitch.tv/djzagi",
-      "until": "2026-12-10T12:00:00+01:00",
+      "href": "https://www.twitch.tv/deejayransborg",
+      "until": "2026-12-11T12:00:00+01:00",
       "text": [
-        "Tilbageblik · DJ Zagi sendte i Twitchs DJ-kategori 8. december",
-        "Recap · DJ Zagi streamed in Twitch’s DJs category on 8 December",
-        "Rückblick · DJ Zagi streamte am 8. Dezember in der Twitch-DJ-Kategorie"
+        "DeeJayRansborg · opdag en dansksproget kanal i Twitchs DJ-kategori",
+        "DeeJayRansborg · discover a Danish-language channel in Twitch’s DJs category",
+        "DeeJayRansborg · entdecke einen dänischsprachigen Kanal in der Twitch-DJ-Kategorie"
       ]
     },
     {
-      "id": "daily-2026-12-09-partytime",
+      "id": "daily-2026-12-10-zune",
       "kind": "community",
-      "href": "https://www.twitch.tv/dj_partytime",
-      "until": "2026-12-10T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_zune",
+      "until": "2026-12-11T12:00:00+01:00",
       "text": [
-        "DJ Partytime · opdag en dansksproget Twitch-kanal fra DJ-miljøet",
-        "DJ Partytime · discover a Danish-language Twitch channel from the DJ community",
-        "DJ Partytime · entdecke einen dänischsprachigen Twitch-Kanal aus der DJ-Szene"
+        "DJ Zune · et dansk kanalspor til din næste DJ-runde på Twitch",
+        "DJ Zune · a Danish channel to explore on your next Twitch DJ tour",
+        "DJ Zune · ein dänischer Kanal für deine nächste Twitch-DJ-Tour"
       ]
     }
   ],
