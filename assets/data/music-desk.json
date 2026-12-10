@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "stories": [
+    {
+      "id": "barcode-brothers-dooh-dooh-festegnen-2027",
+      "kind": "upcoming",
+      "date": "2026-12-10",
+      "title": [
+        "Sådan fik Barcode Brothers’ Dooh Dooh et halvt år i radioen",
+        "How Barcode Brothers’ Dooh Dooh stayed on the radio for six months",
+        "Wie Barcode Brothers’ Dooh Dooh ein halbes Jahr im Radio blieb"
+      ],
+      "intro": [
+        "Et gentaget hook bar Dooh Dooh ind i dansk radio. Nu er Barcode Brothers på Festegnens fredagsprogram i Rødovre den 18. juni 2027.",
+        "A repeating hook carried Dooh Dooh onto Danish radio. Barcode Brothers are now on Festegnen’s Friday bill in Rødovre on 18 June 2027.",
+        "Ein wiederkehrender Hook brachte Dooh Dooh ins dänische Radio. Jetzt stehen Barcode Brothers am Freitag, dem 18. Juni 2027, beim Festegnen in Rødovre auf dem Programm."
+      ],
+      "story": [
+        "Et gentaget hook gjorde arbejdet for et helt sangvers, da Barcode Brothers fik Dooh Dooh ud i dansk radio i 1999. I branchebladet Music & Media fortalte Universals A&R-chef Niclas Anker i september 2000, at nummeret havde ligget i rotation i seks måneder. The Voices programchef Eik Frederiksen pegede på den svære balance mellem en enkel, gentaget figur og et arrangement, der kunne tåle at blive hørt igen. Stationen spillede stadig nummeret, da bladet talte med ham.\n\nUniversal havde allerede fået tilsagn om udgivelser uden for Danmark, men ventede med den bredere lancering, til duoen havde et album klar. Christian Møller Nielsen og Anders Øland brugte tiden i studiet på at finpudse lyden, og Swipe Me udkom sommeren 2000. Da Music & Media bragte historien, lå albummet nummer tre på den danske albumliste. Festegnen har nu sat Barcode Brothers på programmet fredag 18. juni 2027 i Espelunden i Rødovre. Festivalplakaten giver anledning til at genhøre et tidligt eksempel på, hvordan dansk klubmusik kunne finde en plads i popradioen med et hook, der var let at genkende efter få takter.",
+        "A repeating hook did the work of a verse when Barcode Brothers brought Dooh Dooh to Danish radio in 1999. Speaking to Music & Media in September 2000, Universal A&R director Niclas Anker said it had spent six months in rotation. Eik Frederiksen, head of programming at The Voice, pointed to a delicate balance between a simple repeated phrase and an arrangement that could stand up to repeated listening. His station was still playing it when the magazine spoke to him.\n\nUniversal had commitments for releases abroad, but held back the wider rollout until the duo had an album to go with the single. Christian Møller Nielsen and Anders Øland spent time refining their sound in the studio, and Swipe Me came out in summer 2000. It was number three on the Danish album chart when Music & Media ran the story. Barcode Brothers are now on Festegnen’s Friday bill at Espelunden in Rødovre on 18 June 2027. The booking brings back a moment when Danish club music found a place on pop radio with a hook listeners could recognise within a few bars.",
+        "Ein wiederkehrender Hook übernahm die Rolle einer Strophe, als Barcode Brothers 1999 mit Dooh Dooh ins dänische Radio kamen. Im September 2000 berichtete Universals A&R-Leiter Niclas Anker dem Branchenblatt Music & Media, der Titel sei sechs Monate in Rotation gewesen. Eik Frederiksen, Programmchef von The Voice, beschrieb die Balance zwischen einer einfachen, wiederkehrenden Figur und einem Arrangement, das sich auch beim wiederholten Hören bewährte. Sein Sender spielte das Stück zum Zeitpunkt des Interviews immer noch.\n\nUniversal hatte bereits Zusagen für Veröffentlichungen im Ausland, wartete mit der breiteren Einführung aber, bis das Duo ein Album fertig hatte. Christian Møller Nielsen und Anders Øland feilten im Studio an ihrem Sound, und Swipe Me erschien im Sommer 2000. Als Music & Media den Artikel veröffentlichte, stand das Album auf Platz drei der dänischen Albumcharts. Am Freitag, dem 18. Juni 2027, stehen Barcode Brothers beim Festegnen in Espelunden in Rødovre auf dem Programm. Der Auftritt erinnert daran, wie dänische Clubmusik mit einem nach wenigen Takten erkennbaren Hook ihren Platz im Popradio fand."
+      ],
+      "sources": [
+        {
+          "url": "https://worldradiohistory.com/UK/Music-and-Media/00s/2000/MM-2000-09-02.pdf#page=10",
+          "label": "Music & Media · 2 September 2000"
+        },
+        {
+          "url": "https://vielsker.dk/festegnen/program/",
+          "label": "Festegnen · Fredagsprogram"
+        },
+        {
+          "url": "https://www.ticketmaster.dk/event/festegnen-fredag-18-juni-2027-billetter/1026250212",
+          "label": "Ticketmaster · 18 June 2027"
+        }
+      ],
+      "image": {
+        "url": "https://vielsker.dk/wp-content/uploads/2025/11/Barcode-Brothers-2025-1024x517.jpg",
+        "credit": "https://vielsker.dk/barcode-brothers/",
+        "caption": "Barcode Brothers · Vi Elsker"
+      }
+    },
     {
       "id": "kruder-dorfmeister-inside-2027",
       "kind": "upcoming",
@@ -199,45 +238,6 @@
         "url": "https://f4.bcbits.com/img/a3829210011_5.jpg",
         "credit": "https://arminvanbuuren.bandcamp.com/album/everlasting-w-w-out-a-space-remix",
         "caption": "Everlasting (W&W Out-A-Space Remix) · Armada Music"
-      }
-    },
-    {
-      "id": "freejak-i-wanna-know-2026",
-      "kind": "release",
-      "date": "2026-12-04",
-      "title": [
-        "Freejak går fra Darudes synthriff til et vokalhook på I Wanna Know",
-        "Freejak goes from Darude’s synth riff to a vocal hook on I Wanna Know",
-        "Von Darudes Synth-Riff zum Vocal-Hook: Freejaks I Wanna Know"
-      ],
-      "intro": [
-        "Tiësto spillede Freejaks houseversion af Sandstorm, før den kom ud. På I Wanna Know, udgivet 4. december på Future House Music, sætter den britiske producer en romantisk vokal i centrum.",
-        "Tiësto played Freejak’s house remake of Sandstorm before it came out. On I Wanna Know, released on 4 December by Future House Music, the British producer puts a romantic vocal at the centre.",
-        "Tiësto spielte Freejaks House-Fassung von Sandstorm schon vor der Veröffentlichung. Auf I Wanna Know, erschienen am 4. Dezember bei Future House Music, stellt der britische Produzent einen romantischen Gesang in den Mittelpunkt."
-      ],
-      "story": [
-        "Da Freejak genbesøgte Sandstorm i 2022, kunne han regne med, at publikum kendte synthmotivet. Han bevarede de karakteristiske synthstik og brugte dem som afsæt for et housebeat. Tiësto spillede versionen nytårsaften i Las Vegas og på Brixton Academy i London, inden Perfect Havoc udgav den. På I Wanna Know skal vokalen selv skabe genkendelsen. Der er noget fint i at lade et spørgsmål bære et housenummer. Stemmen rækker ud, mens rytmen bliver ved med at trække fremad. For Freejak er vejen fra Sandstorm til den nye single dermed også en vej fra et motiv, hele rummet allerede kender, til en sang, der skal gøre sig fortjent til samme plads.",
-        "When Freejak revisited Sandstorm in 2022, he could count on the crowd knowing the synth figure. He kept those distinctive stabs and built a house beat around them. Tiësto played the version on New Year’s Eve in Las Vegas and at London’s Brixton Academy before Perfect Havoc released it. On I Wanna Know the vocal has to earn that recognition for itself. There is something fitting about building a house record around a question. The voice reaches out while the rhythm keeps pulling forward. From Sandstorm to the new single, Freejak goes from a motif the room already knows to a song that has to win the room on its own.",
-        "Als Freejak 2022 zu Sandstorm zurückkehrte, konnte er darauf zählen, dass das Publikum die Synthesizerfigur kannte. Er behielt die markanten Synthesizerstöße bei und baute darum einen House-Beat. Tiësto spielte die Fassung an Silvester in Las Vegas und in der Londoner Brixton Academy, bevor Perfect Havoc sie veröffentlichte. Auf I Wanna Know muss die Stimme sich diesen Wiedererkennungswert erst verdienen. Eine Frage kann einen House-Track erstaunlich gut tragen. Die Stimme sucht eine Antwort, der Rhythmus zieht weiter. Von Sandstorm zur neuen Single führt der Weg von einem Motiv, das ein ganzer Club kennt, zu einem Song, der sich seinen Platz selbst erobern muss."
-      ],
-      "sources": [
-        {
-          "label": "Beatport · I Wanna Know",
-          "url": "https://www.beatport.com/release/i-wanna-know/7709313"
-        },
-        {
-          "label": "Perfect Havoc · Freejaks Sandstorm",
-          "url": "https://www.perfecthavoc.com/releases/freejak-sandstorm"
-        },
-        {
-          "label": "EDM.com · Tiëstos DJ-sæt",
-          "url": "https://edm.com/music-releases/darude-sandstorm-freejak-premiere/"
-        }
-      ],
-      "image": {
-        "url": "https://dl3xwbqkxe74k.cloudfront.net/images/image_files/000/319/893/medium/FHM455_Artwork.jpg?Expires=1830297600&Signature=GxfcCCDuZPT7WkU-B8Tue1gURajUvE-9KlA0PVsPCW9blU3KBmb-VjALh~VmIm6GN29~b24GENr481BNzt9QKemNmkYtHytKsaQu5GsYsaWURCHM5n1bk9SkFoblcOKXgfyUfjqMhEAvMp~AkjW3ZmBNvKbNy0ZlBaiOeJFKw-sMrxgXGXCScgaHnl244A4LpoicUt4gsWUSp9RYkAVW0oXj8CFY2H0tDbVkeMv85ZaJfc7hGM3DiIjcfE85xhQX6cuPMe2OinJwPZEDKHxIJADO5ODMG5tN1m1cFEZG2Jc9FOG5H-SOzmbT4KweOTgnhZcC6V3A8EXVBLGGrIXfQQ__&Key-Pair-Id=APKAJIQBQBVD6AAQ2WGQ",
-        "credit": "https://inflyteapp.com/r/7kznoa",
-        "caption": "I Wanna Know · Future House Music"
       }
     }
   ]
