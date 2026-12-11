@@ -1,7 +1,50 @@
 {
   "schema": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "stories": [
+    {
+      "id": "de-nattergale-stovle-dance-turne-2026",
+      "kind": "upcoming",
+      "date": "2026-12-11",
+      "title": [
+        "Da nisserne fandt deres stemme, fandt De Nattergale sangene",
+        "How the elves’ voices gave De Nattergale their songs",
+        "Wie die Stimmen der Wichtel De Nattergale zu ihren Liedern führten"
+      ],
+      "intro": [
+        "Et forsøg på at opfinde et nissesprog strandede. Blandingen af dansk og engelsk gjorde sangene lettere at skrive, og The Støvle Dance er stadig med, når The Julekalender spiller i Vejle 11.–12. december.",
+        "An attempt to invent a language for the elves stalled. Mixing Danish and English unlocked the songwriting, and The Støvle Dance is still part of The Julekalender as it plays Vejle on 11–12 December.",
+        "Der Versuch, eine Wichtelsprache zu erfinden, verlief im Sand. Die Mischung aus Dänisch und Englisch erleichterte das Schreiben der Lieder. The Støvle Dance gehört auch in Vejle am 11. und 12. Dezember zur Bühnenfassung."
+      ],
+      "story": [
+        "De Nattergale havde tænkt sig at give nisserne i The Julekalender et sprog helt for sig selv. Da arbejdet gik i stå, fandt trioen en anden vej. Uffe Rørbæk Madsen fortæller i et interview med Herning Ny Teater, at tv-sketches med Per Pallesen og Tommy Kenter inspirerede dem til at blande dansk og engelsk. Viggo Sommer husker, at sange og tekster blev sjove at skrive, da blandingen først var på plads. Figurerne havde fået en måde at tale på, som trioen kunne skrive videre med i musikken.\n\nI teaterudgaven er 24 tv-afsnit samlet i én forestilling. Gordon Kennedy fortæller til Aarhus Inside, hvordan publikum ofte ved, hvilken replik der kommer, og stadig glæder sig til at høre den. Sangene blev bevaret, blandt dem The Støvle Dance. Det er et sted, hvor det sprog, trioen fandt til manuskriptet, kan genkendes med det samme i musikken. Kennedy spiller sammen med Niels Olsen og Christian Damsgaard i Vejle Musikteater 11.–12. december 2026. Turnéen fortsætter til Aalborg og Odense.",
+        "De Nattergale set out to give the elves in The Julekalender a language of their own. When that effort stalled, the trio found another approach. Uffe Rørbæk Madsen tells Herning Ny Teater that television sketches by Per Pallesen and Tommy Kenter inspired their blend of Danish and English. Viggo Sommer recalls that writing songs and lyrics became a pleasure once the mixture was in place. The characters had a way of speaking that the trio could carry into the music.\n\nThe stage adaptation brings 24 television episodes into one performance. Speaking to Aarhus Inside, Gordon Kennedy describes how audiences often know a line is coming and still look forward to hearing it. The adaptation keeps the songs, including The Støvle Dance, where the characters’ speech is immediately recognisable in the music. Kennedy performs with Niels Olsen and Christian Damsgaard at Vejle Musikteater on 11–12 December 2026. The tour continues to Aalborg and Odense.",
+        "De Nattergale wollten den Wichteln in The Julekalender eine eigene Sprache geben. Als sie damit nicht weiterkamen, fand das Trio einen anderen Ansatz. Uffe Rørbæk Madsen erzählt im Interview mit Herning Ny Teater, dass Fernsehsketche mit Per Pallesen und Tommy Kenter sie dazu brachten, Dänisch und Englisch zu mischen. Viggo Sommer erinnert sich, wie viel Spaß das Schreiben von Liedern und Texten machte, sobald diese Mischung stand. Die Figuren hatten eine eigene Stimme gefunden, die das Trio in die Musik übertragen konnte.\n\nDie Bühnenfassung bündelt 24 Fernsehfolgen in einer Vorstellung. Gordon Kennedy schildert Aarhus Inside, wie das Publikum viele Repliken bereits kennt und sich trotzdem darauf freut. Die Lieder sind geblieben, darunter The Støvle Dance. In diesem Stück erkennt man die Sprache der Figuren sofort in der Musik wieder. Kennedy spielt mit Niels Olsen und Christian Damsgaard am 11. und 12. Dezember 2026 im Vejle Musikteater. Danach führt die Tour nach Aalborg und Odense."
+      ],
+      "sources": [
+        {
+          "url": "https://herningnyteater.dk/the-julekalender-de-nattergale/",
+          "label": "Herning Ny Teater · De Nattergale"
+        },
+        {
+          "url": "https://aarhusinside.dk/the-julekalender-i-musikhuset-aarhus/",
+          "label": "Aarhus Inside · Gordon Kennedy"
+        },
+        {
+          "url": "https://www.vejlemusikteater.dk/program/the-julekalender/",
+          "label": "Vejle Musikteater · 11.–12. december"
+        },
+        {
+          "url": "https://lionmusicals.dk/julekalender/koeb-billet/",
+          "label": "Lion Musicals · Turné"
+        }
+      ],
+      "image": {
+        "url": "https://www.scenen.dk/wp-content/uploads/2026/03/Mark-Winkelmann.jpg",
+        "credit": "https://www.scenen.dk/turne/the-julekalender-2/",
+        "caption": "The Julekalender · Sceneholdet / stage cast / Bühnenensemble · Mark Winkelmann"
+      }
+    },
     {
       "id": "barcode-brothers-dooh-dooh-festegnen-2027",
       "kind": "upcoming",
@@ -195,49 +238,6 @@
         "url": "https://f4.bcbits.com/img/a3114524490_5.jpg",
         "credit": "https://burial.bandcamp.com/album/shy-occult",
         "caption": "Shy Occult / Laters · Hyperdub"
-      }
-    },
-    {
-      "id": "armin-sacha-everlasting-ww-2026",
-      "kind": "release",
-      "date": "2026-12-05",
-      "title": [
-        "W&W finder tilbage til trance-rødderne på Everlasting",
-        "W&W return to their trance roots on Everlasting",
-        "W&W kehren auf Everlasting zu ihren Trance-Wurzeln zurück"
-      ],
-      "intro": [
-        "Armin van Buuren og SACHAs sommersingle får nyt liv på Armada Music. W&W tager sangen med ind i den trance, duoen også dyrker under navnet NWYR.",
-        "Armin van Buuren and SACHA’s summer single gets a new outing on Armada Music. W&W take it into the trance territory they also explore as NWYR.",
-        "Armin van Buuren und SACHAs Sommersingle bekommt bei Armada Music ein neues Kapitel. W&W führen sie in das Trance-Terrain, das sie auch als NWYR erkunden."
-      ],
-      "story": [
-        "Da Everlasting udkom 31. juli, havde sangen allerede en Rising Star-udgave. Med Out-A-Space-remixet fra 4. december bliver den ført videre af to producenter, der både kender tranceklubbens lange spændingskurver og festivalens store udløsninger. W&W har et særskilt navn til meget af deres trancemusik, NWYR. Denne gang står der W&W på forsiden. SACHAs stemme er den røde tråd gennem udgaverne. Der er en sang midt i det hele, og den genkendelige stemme giver synthfladerne og opbygningen noget at kredse om. Det er en stor del af vokaltrancens appel: Når rytmen tager over, har melodien allerede sat sig.",
-        "Everlasting arrived on 31 July with a Rising Star mix already in circulation. The Out-A-Space remix, released on 4 December, passes it to two producers who know the slow build of a trance club and the big release of a festival stage. W&W make much of their trance as NWYR. This time the sleeve says W&W. SACHA’s voice is the thread through the versions. There is a song at the centre of it all, and the familiar voice gives the synths and the tension something to circle around. That is part of vocal trance’s appeal: by the time the beat takes over, the melody has already lodged itself in your head.",
-        "Schon zur Veröffentlichung am 31. Juli gab es Everlasting als Rising Star Remix. Mit dem Out-A-Space Remix vom 4. Dezember übernehmen zwei Produzenten, die den langen Spannungsbogen im Trance-Club ebenso kennen wie die großen Festivalmomente. Einen Teil ihrer Trance-Musik veröffentlichen W&W als NWYR. Diesmal steht W&W auf dem Cover. SACHAs Stimme verbindet die Fassungen. Im Zentrum bleibt ein Song, um den sich Synthesizerflächen und Spannungsaufbau drehen. Darin liegt ein Teil der Anziehungskraft von Vocal Trance: Wenn der Rhythmus übernimmt, hat sich die Melodie längst eingeprägt."
-      ],
-      "sources": [
-        {
-          "label": "Apple Music · Original og Rising Star",
-          "url": "https://music.apple.com/us/album/everlasting-incl-rising-star-remix-ep/6795575799"
-        },
-        {
-          "label": "W&W · NWYR",
-          "url": "https://www.wandwmusic.com/nwyr"
-        },
-        {
-          "url": "https://arminvanbuuren.bandcamp.com/album/everlasting-w-w-out-a-space-remix",
-          "label": "Armin van Buuren · Bandcamp"
-        },
-        {
-          "url": "https://www.beatport.com/release/everlasting-ww-out-a-space-remix/7761665",
-          "label": "Beatport · Out-A-Space Remix"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a3829210011_5.jpg",
-        "credit": "https://arminvanbuuren.bandcamp.com/album/everlasting-w-w-out-a-space-remix",
-        "caption": "Everlasting (W&W Out-A-Space Remix) · Armada Music"
       }
     }
   ]
