@@ -111,47 +111,47 @@
       ]
     },
     {
-      "id": "daily-2026-12-10-weekend",
+      "id": "daily-2026-12-11-majaerika",
       "kind": "community",
-      "href": "https://folsoetv.dk/shows/weekend/",
-      "until": "2026-12-11T12:00:00+01:00",
+      "href": "https://www.twitch.tv/majaerika",
+      "until": "2026-12-12T12:00:00+01:00",
       "text": [
-        "12. dec. kl. 08.00 · Weekend Pop-up med DJ FOLSOE: gamle favoritter og nye fund",
-        "12 Dec, 08:00 Danish time · DJ FOLSOE’s Weekend Pop-up: old favourites and new finds",
-        "12. Dez., 08:00 Uhr dänischer Zeit · Weekend Pop-up mit DJ FOLSOE: alte Favoriten und neue Funde"
+        "MajaErika · hiphop, R&B og pop i radiostil på Twitch",
+        "MajaErika · radio-style hip-hop, R&B and pop on Twitch",
+        "MajaErika · Hip-Hop, R&B und Pop im Radiostil auf Twitch"
       ]
     },
     {
-      "id": "daily-2026-12-10-discotekin",
+      "id": "daily-2026-12-11-radioaalborg",
       "kind": "community",
-      "href": "https://www.twitch.tv/discotekin",
-      "until": "2026-12-11T12:00:00+01:00",
+      "href": "https://www.twitch.tv/radioaalborg",
+      "until": "2026-12-12T12:00:00+01:00",
       "text": [
-        "Discotek IN · dansk klubstemning fra diskotekets eget streamingstudie",
-        "Discotek IN · Danish club sounds from the venue’s own streaming studio",
-        "Discotek IN · dänische Clubsounds aus dem eigenen Streamingstudio"
+        "RadioAalborg · find Go’Morgen og dansk musikhygge i Twitchs DJ-kategori",
+        "RadioAalborg · discover Go’Morgen and Danish music in Twitch’s DJs category",
+        "RadioAalborg · entdecke Go’Morgen und dänische Musik in der Twitch-DJ-Kategorie"
       ]
     },
     {
-      "id": "daily-2026-12-10-ransborg",
+      "id": "daily-2026-12-11-deejaybuffoon",
       "kind": "community",
-      "href": "https://www.twitch.tv/deejayransborg",
-      "until": "2026-12-11T12:00:00+01:00",
+      "href": "https://www.twitch.tv/deejaybuffoon",
+      "until": "2026-12-12T12:00:00+01:00",
       "text": [
-        "DeeJayRansborg · opdag en dansksproget kanal i Twitchs DJ-kategori",
-        "DeeJayRansborg · discover a Danish-language channel in Twitch’s DJs category",
-        "DeeJayRansborg · entdecke einen dänischsprachigen Kanal in der Twitch-DJ-Kategorie"
+        "DeeJayBuffoon · dansksproget DJ-kanal fra Twitch-holdet RetroNation",
+        "DeeJayBuffoon · a Danish-language DJ channel from Twitch’s RetroNation team",
+        "DeeJayBuffoon · dänischsprachiger DJ-Kanal aus dem Twitch-Team RetroNation"
       ]
     },
     {
-      "id": "daily-2026-12-10-zune",
+      "id": "daily-2026-12-11-djmanse1",
       "kind": "community",
-      "href": "https://www.twitch.tv/dj_zune",
-      "until": "2026-12-11T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djmanse1",
+      "until": "2026-12-12T12:00:00+01:00",
       "text": [
-        "DJ Zune · et dansk kanalspor til din næste DJ-runde på Twitch",
-        "DJ Zune · a Danish channel to explore on your next Twitch DJ tour",
-        "DJ Zune · ein dänischer Kanal für deine nächste Twitch-DJ-Tour"
+        "DJ Manse · opdag en dansksproget kanal i Twitchs DJ-kategori",
+        "DJ Manse · discover a Danish-language channel in Twitch’s DJs category",
+        "DJ Manse · entdecke einen dänischsprachigen Kanal in der Twitch-DJ-Kategorie"
       ]
     }
   ],
