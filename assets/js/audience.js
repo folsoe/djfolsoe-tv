@@ -15,21 +15,48 @@ function audience(){
  ['Beskriv dit humør med tre emotes. Kan DJ’en gætte det?','Describe your mood in three emotes. Can the DJ guess it?','Zeig deine Stimmung mit drei Emotes. Errät der DJ sie?'],
  ['Kan du omkvædet? Skriv LA LA LA! Kan du det ikke? Samme tekst!','Know the chorus? Type LA LA LA! No idea? Same lyrics!','Kennst du den Refrain? Schreib LA LA LA! Keine Ahnung? Gleicher Text!']];
  const love=[['Vi rykker sammen! Giv DJ FOLSOE et kæmpe like på Facebook.','Room for one more? Always! Like DJ FOLSOE on Facebook.','Wir rücken zusammen! Gib DJ FOLSOE ein Like auf Facebook.'],['Vi har gemt en plads til dig. Følg DJ FOLSOE på Twitch, og slå klokken til!','Your spot is saved! Follow DJ FOLSOE on Twitch and turn on notifications.','Dein Platz ist frei! Folge DJ FOLSOE auf Twitch und aktiviere die Glocke.']];
- function view(i,l,k,theme=''){
- const names={morning:'Good Morning Twitch',trance:'Trance Tuesday',eurodance:'Classic Dance #90 #00',retro:'Retro Hits',fredagsbar:'Fredagsbar',popup:'Pop Up Live',weekend:'Weekend',nudisco:'Nu Disco',chart:'The Chart Show',danske:'Danske Hits'};
- const id=({'classic-dance':'eurodance','retro-hits':'retro','trance-tuesday':'trance','good-morning-twitch':'morning','nu-disco':'nudisco','pop-up':'popup',top20:'chart'})[theme]||theme;
- const title=Object.hasOwn(names,id)?names[id]:'DJ FOLSOE';
+ let twitch=[],fetched=0;
+ async function refreshPlan(){
+  try{
+   const r=await fetch('https://djfolsoe-tv-api.sunefolsoe.workers.dev/api/twitch-schedule',{cache:'no-store',signal:AbortSignal.timeout(12000)});
+   const j=await r.json();
+   if(j.ok && j.channel?.toLowerCase()==='djfolsoe' && Array.isArray(j.segments)){
+    twitch=j.segments;fetched=Date.now();rev++;
+   }
+  }catch{}
+ }
+ refreshPlan();setInterval(refreshPlan,300000);
+ function nextShow(now,d,l){
+  const events=new Map(),skip=new Set();
+  for(const x of (now-fetched<900000?twitch:[])){
+   const t=Date.parse(x?.startTime);
+   if(x?.canceledUntil||x?.cancelled||x?.canceled){skip.add(t);continue}
+   if(t>now&&typeof x.title==='string'&&x.title.trim())events.set(t,{t,end:Date.parse(x.endTime),name:x.title.trim()});
+  }
+  for(const x of d?.shows||[]){
+   const t=Date.parse(x?.start);
+   if(x?.cancelled||x?.canceled){events.delete(t);continue}
+   if(t>now&&t<Date.parse(d.until)&&!skip.has(t)&&!events.has(t)&&typeof x.title==='string'&&x.title.trim())events.set(t,{t,end:Date.parse(x.end),name:x.title.trim()});
+  }
+  const evt=[...events.values()].sort((a,b)=>a.t-b.t)[0];
+  if(!evt)return ['DJ FOLSOE',['Se min Twitch-plan','Check my schedule','Mein Twitch-Plan'][l]];
+  const locale=['da-DK','en-GB','de-DE'][l],zone={timeZone:'Europe/Copenhagen'};
+  const date=new Intl.DateTimeFormat(locale,{...zone,weekday:'short',day:'numeric',month:'short'}).format(evt.t);
+  const clock=new Intl.DateTimeFormat(locale,{...zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  const time=clock.format(evt.t)+(evt.end>evt.t?'–'+clock.format(evt.end):'');
+  return [['Mit næste show','My next show','Meine nächste Show'][l]+' · '+evt.name,date+' · '+time];
+ }
+ function view(i,l,k){
  const now=Date.now(),d=data&&Date.parse(data.from)<=now&&now<Date.parse(data.until)?data:null;
  const stamp=new Date(local(now));stamp.setUTCHours(0,0,0,0);
  const n=k+Math.floor((+stamp+3*86400000)/604800000),alt=k%2, xmas=i!==2&&festive()&&sheet;
  const pool=i?love:chat,custom=d?.[i?'community':'chat']?.[l];
- const body=i===2?love[0][l]:!(k%2)&&typeof custom==='string'&&custom.length<=88?custom:pool[i?1:n%4][l];
- const evt=d?.shows.filter(x=>x?.title===title&&Date.parse(x.start)>now&&Date.parse(x.start)<Date.parse(d.until)).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start))[0];
- const z=evt?new Date(local(Date.parse(evt.start))):null;
- const when=!z?'TWITCH':['Søn Man Tir Ons Tor Fre Lør','Sun Mon Tue Wed Thu Fri Sat','So Mo Di Mi Do Fr Sa'][l].split(' ')[z.getUTCDay()]+' '+z.getUTCDate()+'/'+(z.getUTCMonth()+1)+' · '+z.toISOString().slice(11,16);
- return {body,head:(i===2?['GIV ET|KÆMPE LIKE!','SEND A|BIG LIKE!','GIB UNS|EIN LIKE!']:i?['PLADS TIL|ÉN MERE!','ROOM FOR|ONE MORE!','NOCH EIN|PLATZ FREI!']:['SIG HEJ,|DIN NINJA!','SAY HI,|NINJA!','SAG HALLO,|NINJA!'])[l],url:i===2?fb:tw,
- label:i===2?['Like DJ FOLSOE på Facebook','Like DJ FOLSOE on Facebook','DJ FOLSOE auf Facebook liken'][l]:i?['Like DJ FOLSOE på TWITCH','Like DJ FOLSOE on TWITCH','DJ FOLSOE auf TWITCH liken'][l]:['Sig hej på Twitch','Say hi on Twitch','Sag Hallo auf Twitch'][l],
- left:i===2?'FACEBOOK':i?when:['CHATFEST','CHAT PARTY','CHATPARTY'][l],right:i===2?'DJ FOLSOE':i?title:['3 · 2 · 1  FYR LØS!','3 · 2 · 1  GO!','3 · 2 · 1  LOS!'][l],
+ const invite=[['Jeg har gemt en plads til dig. Slå klokken til, så ses vi i chatten!','I saved you a spot! Follow me on Twitch and turn on notifications. See you in chat!','Ich habe dir einen Platz freigehalten! Folge mir auf Twitch und aktiviere die Glocke.'],['Jeg tager musikken med. Tager du dit bedste humør med? Vi ses i chatten!','I’ll bring the music. You bring the good vibes. See you in chat!','Ich bringe die Musik mit. Bringst du gute Laune mit? Bis gleich im Chat!']];
+ const body=i===2?love[0][l]:i===1?(k%3===2&&d?.personal===true&&typeof custom==='string'&&custom.length<=85?custom:invite[k%2][l]):!(k%2)&&typeof custom==='string'&&custom.length<=88?custom:chat[n%4][l];
+ const [title,when]=i===1?nextShow(now,d,l):['',''];
+ return {body,head:(i===2?['GIV ET|KÆMPE LIKE!','SEND A|BIG LIKE!','GIB UNS|EIN LIKE!']:i?['VI SES PÅ|TWITCH!','SEE YOU ON|TWITCH!','BIS BALD AUF|TWITCH!']:['SIG HEJ,|DIN NINJA!','SAY HI,|NINJA!','SAG HALLO,|NINJA!'])[l],url:i===2?fb:tw,
+ label:i===2?['Like DJ FOLSOE på Facebook','Like DJ FOLSOE on Facebook','DJ FOLSOE auf Facebook liken'][l]:i?['Følg mig på Twitch','Follow me on Twitch','Folge mir auf Twitch'][l]:['Sig hej på Twitch','Say hi on Twitch','Sag Hallo auf Twitch'][l],
+ left:i===2?'FACEBOOK':i?title:['CHATFEST','CHAT PARTY','CHATPARTY'][l],right:i===2?'DJ FOLSOE':i?when:['3 · 2 · 1  FYR LØS!','3 · 2 · 1  GO!','3 · 2 · 1  LOS!'][l],
  art:xmas||base+'/assets/img/'+(i===2?'folsoe-facebook.svg':i?'dj-folsoe-portrait.png':'discord-record-promo.jpg'),pos:xmas?((i?[2,1,3]:[0,3,1])[k%3]*100/3)+'% 100%':i?'center 18%':'center',size:xmas?'400% 200%':'cover',xmas:!!xmas}
  }
  function paint(e,v,i){
@@ -79,13 +106,9 @@ article{display:grid;grid-template-rows:minmax(clamp(140px,23cqw,285px),1fr) aut
 .fanArt:not(.fanDec):after{inset:36% 0 0;mask-image:linear-gradient(transparent,black 30%)}
 .fanArt:not(.fanDec) strong{top:18%;font-size:min(11cqw,13cqh);width:92%;text-align:center}
 }
+article+article footer{justify-content:center;gap:6px 22px;text-align:center;font-size:clamp(16px,2.1cqw,25px);overflow-wrap:anywhere}
+article+article footer span:last-child{white-space:nowrap}
 </style><div class="grid"></div>`;
-let chosen='';
-async function syncShow(){
- try{const r=await fetch('https://djfolsoe-tv-api.sunefolsoe.workers.dev/api/broadcast',{cache:'no-store',signal:AbortSignal.timeout(9000)});
- const b=await r.json();chosen=b.broadcast?.activeTheme||b.core?.theme?.id||''}catch{chosen=''}
-}
-syncShow();setInterval(syncShow,30000);
 const lang=()=>Math.max(0,['da','en','de'].indexOf(document.documentElement.lang.slice(0,2).toLowerCase()));
 for(let i=0;i<2;i++){
  const a=document.createElement('article');ui.querySelector('.grid').append(a);
@@ -96,8 +119,8 @@ for(let i=0;i<2;i++){
  mount.addEventListener('slide',select);
 
  function draw(){
- const l=lang(),id=f.key()+chosen+l+'-'+k;if(id===key)return;key=id;
- const v=f.view(i,l,k,chosen);f.paint(a.querySelector('.hero>div'),v,i);
+ const l=lang(),id=f.key()+l+'-'+k;if(id===key)return;key=id;
+ const v=f.view(i,l,k);f.paint(a.querySelector('.hero>div'),v,i);
  a.querySelector('p').textContent=v.body;
  links[0].href=v.url;links[0].textContent=v.label.replace("TWITCH","Twitch");
 
@@ -108,5 +131,6 @@ for(let i=0;i<2;i++){
 }
 mount.dispatchEvent(new Event("ready"));
 })();
+
 
 
