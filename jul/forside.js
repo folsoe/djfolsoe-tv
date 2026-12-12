@@ -233,8 +233,9 @@
   facebookPhoto.href = facebookUrl;
   facebookPhoto.setAttribute('aria-label','DJ FOLSOE Facebook');
   const facebookImage = node('img');
-  facebookImage.src = '/assets/img/facebook-dj-promo.jpg';
-  facebookImage.alt = '';
+  facebookImage.src = '/assets/img/folsoe-facebook.svg';
+  facebookImage.style.cssText='object-fit:contain!important;background:#102859;object-position:center';
+  facebookImage.alt = 'DJ FOLSOE';
   facebookImage.loading = 'lazy';
   facebookPhoto.append(facebookImage);
   const facebookCopy = node('div','discord-promo-copy');
@@ -317,10 +318,10 @@
     discordJoin.textContent = ['Del dit øjeblik på Discord ↗','Share your moment on Discord ↗','Teile deinen Moment auf Discord ↗'][index];
     discordCommunity.textContent = ['Se fællesskabet','Explore the community','Community entdecken'][index];
     discordTwitch.textContent = ['Se med på Twitch ↗','Watch on Twitch ↗','Auf Twitch zuschauen ↗'][index];
-    facebookTitle.textContent = ['Find DJ FOLSOE på Facebook','Find DJ FOLSOE on Facebook','Finde DJ FOLSOE auf Facebook'][index];
+    facebookTitle.textContent = ['Like DJ FOLSOE på Facebook','Like DJ FOLSOE on Facebook','DJ FOLSOE auf Facebook liken'][index];
     facebookIntro.textContent = ['Følg med mellem udsendelserne. På min Facebook-side finder du showopslag, nyt fra DJ FOLSOEs musikunivers og musikminder, du kan snakke med om.','Keep up between streams. My Facebook page brings you show updates, news from DJ FOLSOE and music memories you can join in talking about.','Bleib auch zwischen den Streams auf dem Laufenden. Auf meiner Facebook-Seite findest du Ankündigungen, Neuigkeiten von DJ FOLSOE und Musikerinnerungen, über die du mitreden kannst.'][index];
     facebookDetail.textContent = ['Synes godt om siden, følg med, og skriv gerne en kommentar. Fortæl, hvilken sang der tager dig tilbage, eller del et opslag med en, du gerne vil have med til næste show.','Like the page, follow along and leave a comment if you feel like it. Tell me which song takes you back, or share a post with someone you’d like to bring along to the next show.','Gib der Seite ein „Gefällt mir“, folge ihr und schreib gern einen Kommentar. Erzähl mir, welcher Song dich zurückversetzt, oder teile einen Beitrag mit jemandem, den du zur nächsten Sendung mitbringen möchtest.'][index];
-    facebookFollow.textContent = ['Synes godt om og følg ↗','Like and follow ↗','Gefällt mir und folgen ↗'][index];
+    facebookFollow.textContent = ['Giv siden et kæmpe like ↗','Give the page a big like ↗','Gib der Seite ein Like ↗'][index];
     facebookDiscord.textContent = ['Kom med på Discord ↗','Join us on Discord ↗','Komm auf unseren Discord ↗'][index];
     facebookTwitch.textContent = discordTwitch.textContent;
     show();
