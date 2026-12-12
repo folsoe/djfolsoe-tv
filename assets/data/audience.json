@@ -1,0 +1,20 @@
+{
+  "from": "2026-12-06T19:00:00+01:00",
+  "until": "2026-12-13T19:00:00+01:00",
+  "chat": [
+    "Vis os dit dansegulv med én emote. Sofadans tæller også!",
+    "Show us your dance floor with one emote. Sofa dancing counts!",
+    "Zeig uns deine Tanzfläche mit einem Emote. Sofatanzen zählt!"
+  ],
+  "community": [
+    "Vi har gemt en plads til dig. Følg kanalen, og slå klokken til før næste stream!",
+    "Your spot is saved! Follow the channel and turn on notifications.",
+    "Dein Platz ist frei! Folge dem Kanal und aktiviere die Glocke."
+  ],
+  "shows": [
+    {
+      "start": "2026-12-13T08:00:00+01:00",
+      "title": "Retro Hits"
+    }
+  ]
+}
