@@ -267,6 +267,19 @@
   controls.append(ownTab,cosmoTab,discordTab,facebookTab,...fanTabs,pause);
   const viewport = node('div','station-christmas-viewport');
   viewport.append(panel,cosmo,discord,facebook,fans);
+  const sizing=node('style');
+  sizing.textContent=`
+html[data-station-network] #main .station-christmas-switch .station-christmas-controls button,
+html[data-station-network] #main .station-christmas-switch .discord-promo-actions a,
+html[data-station-network] #main .station-christmas-switch .station-cosmo-actions :is(a,button),
+html[data-station-network] #main .station-christmas-switch .station-christmas-own-details :is(a,button){
+ font:750 .88rem/1.2 var(--station-text,Arial,sans-serif)!important;letter-spacing:normal!important;text-transform:none!important}
+html[data-station-network] #main .station-christmas-switch .station-christmas-viewport>section{align-self:stretch;margin:0!important}
+html[data-station-network] #main .station-christmas-switch .station-christmas-viewport>section[inert]{visibility:hidden!important;pointer-events:none}
+html[data-station-network] #main .station-christmas-switch .station-christmas-viewport>#djf-jul-historie[data-off]{display:none!important}
+html[data-station-network] #main .station-christmas-switch .station-christmas-viewport>#folsoe-audience:not([hidden]){display:grid!important;grid-template-rows:1fr;padding:0!important}
+`;
+  document.head.append(sizing);
   wrapper.append(controls,viewport);
   hero.before(wrapper);
 
@@ -279,15 +292,16 @@
   function show() {
     if ((!christmas && active === 'own') || (!available && active === 'cosmo')) active = 'discord';
     const showCosmo = active === 'cosmo';
+    panel.toggleAttribute('data-off',!christmas);
     panel.hidden = active !== 'own';
-    discord.hidden = active !== 'discord';
+    discord.inert = active !== 'discord';
     fans.hidden=!['chat','twitch'].includes(active);
     fans.dataset.slide=active;
-    fanTabs[0].textContent=['Chatfest','Chat party','Chatparty'][languageIndex];
+    fanTabs[0].textContent=['DJ FOLSOE Chatfest','DJ FOLSOE Chat Party','DJ FOLSOE Chatparty'][languageIndex];
     fanTabs[1].textContent='DJ FOLSOE Twitch';
     fanTabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(active===['chat','twitch'][i])));
     fans.dispatchEvent(new Event('slide'));
-    facebook.hidden = active !== 'facebook';
+    facebook.inert = active !== 'facebook';
     facebookTab.setAttribute('aria-pressed',String(active === 'facebook'));
     discordTab.setAttribute('aria-pressed',String(active === 'discord'));
     cosmo.hidden = wrapper.hidden || !showCosmo;
@@ -429,4 +443,5 @@
   setInterval(() => { if (!document.hidden) update(); },60000);
   update();
 })();
+
 
