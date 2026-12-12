@@ -52,12 +52,12 @@ const mount=document.querySelector('#folsoe-audience');
 if(!mount||mount.shadowRoot)return;
 const ui=mount.attachShadow({mode:'open'}),f=audience();
 ui.innerHTML='<style>'+f.css+`
-:host{display:block;width:100%;margin:24px auto;max-width:1280px;container-type:inline-size}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;font:600 19px/1.35 Arial;color:white}
+:host{display:block;width:100%;margin:0 auto;min-width:0;grid-area:1/1;container-type:inline-size}
+:host([hidden]),article[hidden]{display:none!important}.grid{display:grid;grid-template-columns:100%;gap:18px;font:600 19px/1.35 Arial;color:white}
 article{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#191332;--a:#ceff53}
 article+article{background:#260e25;--a:#ffcf77}
-.hero{height:clamp(135px,17cqw,208px);container-type:inline-size}
-.fanArt strong{font-size:7.7cqw}
+.hero{height:clamp(165px,24cqw,270px);container-type:inline-size}
+.fanArt strong{font-size:min(7.7cqw,65px)}
 p{margin:18px 20px;flex:1}
 .links,footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:0 18px 18px}
 a,button{display:inline-block;cursor:pointer;background:#ffffff1a;color:white;font:bold 15px Arial;padding:12px 15px;text-decoration:none;border:0;border-radius:30px}
@@ -78,6 +78,9 @@ for(let i=0;i<2;i++){
  a.innerHTML='<div class="hero"><div><strong> <b></b></strong></div></div><p></p><div class="links"><a target="_blank" rel="noopener"></a>'+''+'<button type="button"></button></div><footer><span></span><span></span></footer>';
  const links=a.querySelectorAll('a'),btn=a.querySelector('button');
  let k=0,key='';
+ function select(){const wasHidden=a.hidden;a.hidden=mount.dataset.slide!==['chat','twitch'][i];if(!a.hidden){if(wasHidden&&key)k++;draw()}}
+ mount.addEventListener('slide',select);
+
  function draw(){
  const l=lang(),id=f.key()+chosen+l+'-'+k;if(id===key)return;key=id;
  const v=f.view(i,l,k,chosen);f.paint(a.querySelector('.hero>div'),v,i);
@@ -87,6 +90,8 @@ for(let i=0;i<2;i++){
  btn.textContent=(i?['','','']:['Ny udfordring →','Next challenge →','Neue Aufgabe →'])[l];
  a.querySelector('footer span').textContent=v.left;a.querySelector('footer span:last-child').textContent=v.right;
  }
- btn.hidden=!!i;if(i)btn.style.display='none';btn.onclick=()=>{k++;draw()};draw();setInterval(draw,1000);
+ btn.hidden=!!i;if(i)btn.style.display='none';btn.onclick=()=>{k++;draw()};select();setInterval(()=>{if(!a.hidden)draw()},1000);
 }
+mount.dispatchEvent(new Event("ready"));
 })();
+
