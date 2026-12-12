@@ -255,9 +255,18 @@
   facebookActions.append(facebookFollow,facebookDiscord,facebookTwitch);
   facebookCopy.append(facebookLabel,facebookTitle,facebookIntro,facebookDetail,facebookActions);
   facebook.append(facebookPhoto,facebookCopy);
-  controls.append(ownTab,cosmoTab,discordTab,facebookTab,pause);
+  const fans=node('section');
+  fans.id='folsoe-audience';fans.hidden=true;
+  const fanTabs=['chat','twitch'].map(key=>{
+    const button=node('button');button.type='button';button.hidden=true;
+    button.setAttribute('aria-controls',fans.id);
+    button.addEventListener('click',()=>{active=key;show()});
+    return button;
+  });
+  fans.addEventListener('ready',()=>{fans.dataset.ready='1';for(const tab of fanTabs)tab.hidden=false;show()});
+  controls.append(ownTab,cosmoTab,discordTab,facebookTab,...fanTabs,pause);
   const viewport = node('div','station-christmas-viewport');
-  viewport.append(panel,cosmo,discord,facebook);
+  viewport.append(panel,cosmo,discord,facebook,fans);
   wrapper.append(controls,viewport);
   hero.before(wrapper);
 
@@ -272,6 +281,12 @@
     const showCosmo = active === 'cosmo';
     panel.hidden = active !== 'own';
     discord.hidden = active !== 'discord';
+    fans.hidden=!['chat','twitch'].includes(active);
+    fans.dataset.slide=active;
+    fanTabs[0].textContent=['Chatfest','Chat party','Chatparty'][languageIndex];
+    fanTabs[1].textContent='DJ FOLSOE Twitch';
+    fanTabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(active===['chat','twitch'][i])));
+    fans.dispatchEvent(new Event('slide'));
     facebook.hidden = active !== 'facebook';
     facebookTab.setAttribute('aria-pressed',String(active === 'facebook'));
     discordTab.setAttribute('aria-pressed',String(active === 'discord'));
@@ -295,6 +310,7 @@
     if (document.hidden || paused ||
         (viewport.contains(document.activeElement) || cosmoDetails.open)) return;
     const rotation = !christmas ? ['discord','facebook'] : available ? ['own','cosmo','discord','facebook'] : ['own','discord','facebook'];
+    if(fans.dataset.ready)rotation.push('chat','twitch');
     active = rotation[(rotation.indexOf(active) + 1) % rotation.length];
     show();
   },12000);
@@ -413,3 +429,4 @@
   setInterval(() => { if (!document.hidden) update(); },60000);
   update();
 })();
+
