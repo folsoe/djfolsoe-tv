@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "stories": [
+    {
+      "id": "asot-year-mix-2026-pete-tong",
+      "date": "2026-12-12",
+      "kind": "set",
+      "title": [
+        "Pete Tong åbner Armin van Buurens jubilæumsmix med 120 numre",
+        "Pete Tong opens Armin van Buuren’s 120-track anniversary mix",
+        "Pete Tong eröffnet Armin van Buurens Jubiläumsmix mit 120 Tracks"
+      ],
+      "intro": [
+        "Lytternes årsstemmer og Armin van Buurens egne favoritter mødes i et to timer langt mix, der runder 25 år med A State of Trance af.",
+        "Listener votes and Armin van Buuren’s own favourites meet in a two-hour mix marking 25 years of A State of Trance.",
+        "Publikumsstimmen und Armin van Buurens eigene Favoriten treffen in einem zweistündigen Mix zum 25-jährigen Jubiläum von A State of Trance aufeinander."
+      ],
+      "story": [
+        "Pete Tongs talte intro åbner det årsmix, Armin van Buuren lavede til afsnit 1310 af sit radioprogram. A State of Trance Year Mix 2026 udkom 11. december og runder programmets jubilæumsår af. Ifølge Armada Music brugte van Buuren 14 dage i studiet på at få 120 numre til at hænge sammen over to timer. Det er første gang i årsmixets historie, at han har samlet så mange numre på den tid.\n\nUdvalget samler lytternes stemmer til Tune of the Year og værtens egne favoritter. På tracklisten står bl.a. Joris Voorns Don’t Be Afraid og Oliver Smiths remix af Atlantis’ Fiji. De korte uddrag gør rækkefølgen til en del af fortællingen om året. Pete Tong sætter jubilæet i perspektiv i åbningen, og afslutningen, The Feeling Goes With You, samler tråden op fra hans intro.",
+        "Pete Tong’s spoken introduction opens the year mix Armin van Buuren made for episode 1310 of his radio show. Released on 11 December, A State of Trance Year Mix 2026 closes out the show’s anniversary year. Armada Music says van Buuren spent 14 days in the studio fitting 120 tracks into a continuous two hours, a first for the annual series.\n\nThe selection draws on listeners’ Tune of the Year votes and the host’s own favourites. The tracklist includes Joris Voorn’s Don’t Be Afraid and Oliver Smith’s remix of Atlantis’ Fiji. With such short excerpts, the running order becomes part of the story the mix tells about the year. Tong sets the anniversary in context at the opening, and the closing piece, The Feeling Goes With You, picks up the thread from his introduction.",
+        "Pete Tongs gesprochenes Intro eröffnet den Jahresmix, den Armin van Buuren für Folge 1310 seiner Radiosendung zusammengestellt hat. A State of Trance Year Mix 2026 erschien am 11. Dezember und beschließt das Jubiläumsjahr der Sendung. Laut Armada Music arbeitete van Buuren 14 Tage im Studio daran, 120 Tracks zu einem durchgehenden zweistündigen Mix zu verbinden. Für die Reihe ist das eine Premiere.\n\nDie Auswahl beruht auf den Stimmen des Publikums für Tune of the Year und den Favoriten des Moderators. Auf der Trackliste stehen unter anderem Joris Voorns Don’t Be Afraid und Oliver Smiths Remix von Atlantis’ Fiji. Bei den kurzen Ausschnitten erzählt auch die Reihenfolge etwas über das vergangene Jahr. Tong ordnet das Jubiläum zu Beginn ein, und das Schlussstück The Feeling Goes With You greift den Gedanken seines Intros wieder auf."
+      ],
+      "sources": [
+        {
+          "url": "https://arminvanbuuren.bandcamp.com/album/a-state-of-trance-year-mix-2026-mixed-by-armin-van-buuren",
+          "label": "Armin van Buuren · Tracklist"
+        },
+        {
+          "url": "https://www.armadamusic.com/news/a-state-of-trance-year-mix-2026-mixed-by-armin-van-buuren",
+          "label": "Armada Music · Year Mix 2026"
+        },
+        {
+          "url": "https://weraveyou.com/2026/12/armin-van-buuren-a-state-of-trance-year-mix-2026/",
+          "label": "We Rave You · Release"
+        }
+      ],
+      "image": {
+        "url": "https://f4.bcbits.com/img/a3090304915_5.jpg",
+        "credit": "https://arminvanbuuren.bandcamp.com/album/a-state-of-trance-year-mix-2026-mixed-by-armin-van-buuren",
+        "caption": "A State of Trance Year Mix 2026 · Armin van Buuren"
+      }
+    },
     {
       "id": "de-nattergale-stovle-dance-turne-2026",
       "kind": "upcoming",
@@ -199,45 +238,6 @@
         "url": "https://bunny-wp-pullzone-qbcmv8y9wp.b-cdn.net/wp-content/uploads/2026/12/Fcukers-by-Yazz-Jensen.jpg",
         "credit": "https://femmusic.com/2026/12/01/fcukers-ft-uffie-cassius-lucky2/",
         "caption": "Fcukers · Yazz Jensen"
-      }
-    },
-    {
-      "id": "burial-shy-occult-laters-2026",
-      "kind": "ep",
-      "date": "2026-12-06",
-      "title": [
-        "Burial lader to nye numre skifte form over næsten en halv time",
-        "Burial lets two new tracks change shape across nearly half an hour",
-        "Burial lässt zwei neue Tracks fast eine halbe Stunde lang ihre Form wechseln"
-      ],
-      "intro": [
-        "Burials første nye musik i 2026 fortsætter det lange format fra sidste års Hyperdub-udgivelse. På Shy Occult og Laters bliver brudte rytmer og stemmefragmenter byggesten i to numre, der tager sig tid til at skifte retning.",
-        "Burial’s first new music of 2026 picks up the long-form approach of last year’s Hyperdub release. Broken rhythms and fragments of voices give Shy Occult and Laters room to change direction.",
-        "Mit seiner ersten neuen Musik für 2026 knüpft Burial an das lange Format seiner letzten Hyperdub-Veröffentlichung an. Gebrochene Rhythmen und Stimmenfragmente prägen Shy Occult und Laters, zwei Stücke, die sich Zeit für Richtungswechsel nehmen."
-      ],
-      "story": [
-        "Burial bruger knap en halv time på bare to numre på sin nye Hyperdub-udgivelse, der kom digitalt 4. december. Det er en fortsættelse af det format, han brugte på Comafields / Imaginary Festival i 2025, også med to lange stykker. Her bliver længden en del af kompositionen: et nummer kan skifte rytmisk karakter, uden at det behøver ende.\n\nPå Shy Occult ligger klippede stemmer spredt mellem de hakkende breakbeats. Laters tager afsæt i R&B-vokaler, men bevæger sig mod jungle i sin afslutning. Det er især dér, formatet gør en forskel. Undervejs får vokalen og rytmen tid til at etablere deres eget rum, før finalen ændrer pulsen. Jungle bliver dermed en destination, som nummeret først når hen imod slutningen.",
-        "Burial takes nearly half an hour to unfold just two tracks on his new Hyperdub record, released digitally on 4 December. It carries forward the format of 2025’s Comafields / Imaginary Festival, another pair of extended pieces. Length is part of the composition here: a track can change its rhythmic character without having to end.\n\nOn Shy Occult, chopped voices are scattered between twitching breakbeats. Laters starts from R&B vocals and moves towards jungle in its closing stretch. That is where the format matters most. The voice and rhythm have time to establish a space of their own before the finale shifts the pulse. Jungle becomes a destination the track reaches only near the end.",
-        "Auf seiner neuen Hyperdub-Veröffentlichung, die am 4. Dezember digital erschien, nimmt sich Burial für zwei Stücke fast eine halbe Stunde Zeit. Damit setzt er das Format von Comafields / Imaginary Festival aus dem Jahr 2025 fort, das ebenfalls aus zwei langen Tracks bestand. Die Länge gehört hier zur Komposition: Ein Stück kann seinen rhythmischen Charakter wechseln, ohne zu Ende zu gehen.\n\nIn Shy Occult tauchen zerschnittene Stimmen zwischen zuckenden Breakbeats auf. Laters geht von R&B-Gesang aus und bewegt sich zum Schluss in Richtung Jungle. Gerade dort kommt das Format zur Geltung. Stimme und Rhythmus können einen eigenen Raum aufbauen, bevor das Finale den Puls verändert. Jungle ist das Ziel, das der Track erst gegen Ende erreicht."
-      ],
-      "sources": [
-        {
-          "url": "https://burial.bandcamp.com/album/shy-occult",
-          "label": "Burial · Bandcamp"
-        },
-        {
-          "url": "https://mixmag.net/read/burial-surprise-releases-two-new-tracks-hyperdub-news",
-          "label": "Mixmag · Tracks and background"
-        },
-        {
-          "url": "https://ra.co/news/86527",
-          "label": "Resident Advisor · Release"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a3114524490_5.jpg",
-        "credit": "https://burial.bandcamp.com/album/shy-occult",
-        "caption": "Shy Occult / Laters · Hyperdub"
       }
     }
   ]
