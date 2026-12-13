@@ -76,18 +76,12 @@ render();refresh();
       ['Lyt til, hvordan et genkendeligt omkvæd kan skifte stemningen i rummet. Det er ofte dér, fyraften bliver til en fest.', 'Listen for the familiar chorus that changes the mood in the room. That is often when the end of work becomes a party.', 'Achte darauf, wie ein vertrauter Refrain die Stimmung im Raum verändert. Genau da wird aus Feierabend oft eine Party.'],
       ['Hvad er din sang, når arbejdsugen er slut?', 'What’s your song for the end of the working week?', 'Was ist dein Song zum Feierabend am Freitag?'],
     ],
-    'good-morning-twitch': [
-      ['Læg mærke til, hvordan de første numre åbner morgenen: en tydelig vokal, lidt luft omkring beatet og gradvist mere bevægelse.', 'Notice how the opening tracks wake up the morning: a clear voice, room around the beat and gradually more movement.', 'Achte darauf, wie die ersten Songs den Morgen öffnen: eine klare Stimme, Platz um den Beat und allmählich mehr Bewegung.'],
-      ['Hvilken sang må gerne afløse dit vækkeur?', 'Which song would you let replace your alarm clock?', 'Welcher Song dürfte deinen Wecker ersetzen?'],
-    ],
+
     weekend: [
       ['Følg stemningen gennem genreskiftene. En basgang, en vokal eller bare et godt omkvæd kan være det, der binder to vidt forskellige numre sammen.', 'Follow the mood through the genre changes. A bassline, a voice or a good chorus can connect two very different tracks.', 'Folge der Stimmung durch die Genrewechsel. Eine Basslinie, eine Stimme oder ein guter Refrain kann zwei ganz unterschiedliche Songs verbinden.'],
       ['Køkkenfest, biltur eller langsom søndag: hvor passer dagens musik ind hos dig?', 'Kitchen party, road trip or slow Sunday: where does today’s music fit for you?', 'Küchenparty, Autofahrt oder ruhiger Sonntag: Wohin passt die heutige Musik bei dir?'],
     ],
-    'nu-disco': [
-      ['Følg basgangen, når hi-hatten åbner, eller strygerne kommer ind. Små ændringer i lagene får ofte et groove til at føles helt nyt.', 'Follow the bassline when the hi-hat opens or the strings enter. Small changes in the layers often make a groove feel new.', 'Folge der Basslinie, wenn sich die Hi-Hat öffnet oder die Streicher einsetzen. Kleine Veränderungen können einen Groove ganz neu wirken lassen.'],
-      ['Hvilken basgang får dig til at vippe med foden med det samme?', 'Which bassline makes your foot tap immediately?', 'Bei welcher Basslinie wippst du sofort mit dem Fuß?'],
-    ],
+
     'pop-up': [
       ['Lyt efter, hvad der forbinder to numre, selv når de kommer fra vidt forskellige år. Måske er det rytmen, måske en stemning, der hænger ved.', 'Listen for what connects tracks from very different years. It might be the rhythm or simply a mood that lingers.', 'Hör darauf, was Stücke aus ganz unterschiedlichen Jahren verbindet. Vielleicht ist es der Rhythmus oder einfach eine Stimmung, die bleibt.'],
       ['Hvilken musikalsk omvej skal vi tage næste gang?', 'What musical detour should we take next time?', 'Welchen musikalischen Umweg sollen wir nächstes Mal nehmen?'],

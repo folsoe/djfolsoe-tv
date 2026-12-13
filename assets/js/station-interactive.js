@@ -6,10 +6,10 @@
     'trance-tuesday':['electronic'],
     eurodance:['electronic','retro'],
     'retro-hits':['retro','relaxed'],
-    'good-morning-twitch':['relaxed'],
+
     fredagsbar:['party'],
     weekend:['party'],
-    'nu-disco':['electronic','party'],
+
     'pop-up':['party','relaxed']
   };
   const common = {
