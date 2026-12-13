@@ -1,7 +1,50 @@
 {
   "schema": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "stories": [
+    {
+      "id": "kid-cudi-rager-visions-in-the-night-2026",
+      "date": "2026-12-13",
+      "kind": "release",
+      "title": [
+        "Kid Cudi genopliver Rager som producer på sit første dancealbum",
+        "Kid Cudi revives Rager as a producer on his first dance album",
+        "Kid Cudi kehrt auf seinem ersten Dance-Album als Produzent Rager zurück"
+      ],
+      "intro": [
+        "En figur fra Kid Cudis rapkatalog får en ny rolle på Visions in the Night. Albummet blev indspillet over to dage i Paris og præsenteret ved en rave i Los Angeles.",
+        "A character from Kid Cudi’s rap catalogue takes on a new role on Visions in the Night. The album was recorded over two days in Paris and previewed at a Los Angeles rave.",
+        "Eine Figur aus Kid Cudis Rap-Katalog bekommt auf Visions in the Night eine neue Rolle. Das Album entstand an zwei Tagen in Paris und wurde bei einem Rave in Los Angeles vorgestellt."
+      ],
+      "story": [
+        "På Visions in the Night træder Kid Cudi frem som producer under navnet RAGER. Navnet peger tilbage på figuren fra Man on the Moon II: The Legend of Mr. Rager fra 2010. På det nye album er størstedelen af numrene instrumentale. Hvor figuren før var knyttet til en rapfortælling, samler den nu et helt projekt bygget til dansegulvet.\n\nIfølge EDM.com indspillede Cudi albummet 14. og 15. november i Paris. BURNS, Diplo og A-Trak er blandt hans medproducere, mens CASANDRA synger på både Somehow It’ll Be Alright og Trust in Love. Complex skriver, at hele albummet blev præsenteret ved Ragerville i Los Angeles 9. december, to dage før udgivelsen. Cudis musik har før fundet vej til klubberne, især gennem Crookers’ remix af Day ’n’ Nite. Med RAGER kommer et helt dancealbum fra Cudi selv, og han lod et ravepublikum høre det samlet først.",
+        "On Visions in the Night, Kid Cudi takes the producer’s chair as RAGER. The name goes back to the character in his 2010 album Man on the Moon II: The Legend of Mr. Rager. Most of the new record is instrumental. A persona once tied to a rap narrative now gives its name to an entire project built for the dance floor.\n\nEDM.com reports that Cudi recorded the album in Paris on 14 and 15 November. BURNS, Diplo and A-Trak are among his co-producers, while CASANDRA sings on Somehow It’ll Be Alright and Trust in Love. According to Complex, the full album was played at Ragerville in Los Angeles on 9 December, two days before release. Cudi’s music had already found its way into clubs through records such as Crookers’ remix of Day ’n’ Nite. With RAGER, he has made a dance album of his own and given a rave crowd the first chance to hear it in full.",
+        "Auf Visions in the Night tritt Kid Cudi unter dem Namen RAGER als Produzent auf. Der Name geht auf die Figur aus seinem Album Man on the Moon II: The Legend of Mr. Rager von 2010 zurück. Die meisten Stücke der neuen Platte sind instrumental. Aus der Figur einer Rap-Erzählung wird der Namensgeber eines ganzen Projekts für die Tanzfläche.\n\nLaut EDM.com nahm Cudi das Album am 14. und 15. November in Paris auf. Zu den Koproduzenten zählen BURNS, Diplo und A-Trak. CASANDRA singt auf Somehow It’ll Be Alright und Trust in Love. Complex zufolge wurde das komplette Album am 9. Dezember beim Ragerville-Rave in Los Angeles vorgestellt, zwei Tage vor der Veröffentlichung. Cudis Musik hatte bereits über Titel wie den Crookers-Remix von Day ’n’ Nite ihren Weg in die Clubs gefunden. Als RAGER hat er ein eigenes Dance-Album produziert und es zuerst einem Rave-Publikum in voller Länge vorgespielt."
+      ],
+      "sources": [
+        {
+          "url": "https://music.apple.com/in/album/visions-in-the-night/6843135946",
+          "label": "Apple Music · Visions in the Night"
+        },
+        {
+          "url": "https://edm.com/music-releases/kid-cudi-dance-album-visions-in-the-night/",
+          "label": "EDM.com · Paris sessions and RAGER"
+        },
+        {
+          "url": "https://www.complex.com/music/a/will-lavin/kid-cudi-visions-night-album-rager-listen-everything-need-to-know",
+          "label": "Complex · Ragerville and credits"
+        },
+        {
+          "url": "https://snapshot.apple.com/us/person/6621249197",
+          "label": "Apple · Artist background"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/bb/b7/9bbbb77a-2a75-c05f-15ef-5481ae465c8b/1200220597154.jpg/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/in/album/visions-in-the-night/6843135946",
+        "caption": "Visions in the Night · RAGER · Cover: Bush Mill / Neen"
+      }
+    },
     {
       "id": "asot-year-mix-2026-pete-tong",
       "date": "2026-12-12",
@@ -199,45 +242,6 @@
         "url": "https://f4.bcbits.com/img/a0732310897_5.jpg",
         "credit": "https://iboga-beatspace.bandcamp.com/album/ticon-i-love-you-who-are-you-iboga-records",
         "caption": "Ticon · I Love You, Who Are You? · Iboga Records"
-      }
-    },
-    {
-      "id": "fcukers-lucky2-uffie-cassius-2026",
-      "kind": "release",
-      "date": "2026-12-07",
-      "title": [
-        "Fra Los Angeles og Paris til lucky2 med Fcukers",
-        "How club nights in Los Angeles and Paris led to Fcukers’ lucky2",
-        "Wie Clubnächte in Los Angeles und Paris zu Fcukers’ lucky2 führten"
-      ],
-      "intro": [
-        "Uffie spillede til Fcukers’ første koncert som hovednavn i Los Angeles. Et remix førte duoen til Cassius i Paris. Nu mødes begge forbindelser på en ny version af L.U.C.K.Y.",
-        "Uffie DJed at Fcukers’ first Los Angeles headline show. A remix brought the duo to Cassius in Paris. Both connections now meet on a new version of L.U.C.K.Y.",
-        "Uffie legte bei Fcukers’ erster Headliner-Show in Los Angeles auf. Ein Remix brachte das Duo in Paris mit Cassius zusammen. In einer neuen Fassung von L.U.C.K.Y kommen beide Verbindungen zusammen."
-      ],
-      "story": [
-        "Da Fcukers udgav lucky2 den 1. december, samlede New York-duoen to samarbejder, der var begyndt bag DJ-pulten og i studiet. Uffie spillede til Shanny Wise og Jackson Walker Lewis’ første koncert som hovednavn i Los Angeles i oktober 2024. Forbindelsen til Cassius begyndte med Fcukers’ remix af Feeling For You. Det førte til en dag med Hubert Boombass i Motorbass-studiet i Paris og et fælles DJ-sæt på Silencio samme aften.\n\nPå lucky2 vender duoen tilbage til L.U.C.K.Y. fra debutalbummet Ö med Uffie og Cassius som gæster. Nummeret åbner Ö.2, der udkommer 18. december på Ninja Tune. De øvrige numre følger samme spor. Dylan Brady, der var med til at skrive og producere Beatback, vender tilbage som remixer, og Beck medvirker på en ny udgave af Feel The Real efter at have spillet nummeret med duoen på Rock en Seine. På den måde fortæller udgivelsen også historien om de musikere, Fcukers har mødt og arbejdet med undervejs.",
-        "With lucky2, released on 1 December, New York duo Fcukers brought together two relationships forged in DJ booths and studios. Uffie played at Shanny Wise and Jackson Walker Lewis’s first Los Angeles headline show in October 2024. Their connection to Cassius began with Fcukers’ remix of Feeling For You, which led to a day with Hubert Boombass at Paris’s Motorbass studio and a joint DJ set at Silencio that evening.\n\nOn lucky2 the duo revisit L.U.C.K.Y. from their debut album Ö, joined by Uffie and Cassius. The single opens Ö.2, due on Ninja Tune on 18 December. The rest of the record follows that thread. Dylan Brady, who co-wrote and helped produce Beatback, returns to remix it, while Beck appears on a new version of Feel The Real after performing the song with the duo at Rock en Seine. The release traces the relationships Fcukers built along the way.",
-        "Für lucky2, erschienen am 1. Dezember, bringt das New Yorker Duo Fcukers zwei Verbindungen zusammen, die am DJ-Pult und im Studio entstanden. Uffie legte im Oktober 2024 bei der ersten Headliner-Show von Shanny Wise und Jackson Walker Lewis in Los Angeles auf. Der Kontakt zu Cassius begann mit Fcukers’ Remix von Feeling For You. Darauf folgten ein Tag mit Hubert Boombass im Pariser Motorbass-Studio und ein gemeinsames DJ-Set im Silencio am selben Abend.\n\nMit Uffie und Cassius kehrt das Duo auf lucky2 zu L.U.C.K.Y. vom Debütalbum Ö zurück. Die Single eröffnet Ö.2, das am 18. Dezember bei Ninja Tune erscheint. Auch die übrigen Titel greifen frühere Begegnungen auf. Dylan Brady, der an Beatback als Autor und Produzent beteiligt war, steuert einen Remix bei. Beck ist auf einer neuen Fassung von Feel The Real zu hören, nachdem er das Stück mit dem Duo bei Rock en Seine aufgeführt hatte. So zeichnet die Veröffentlichung nach, mit wem Fcukers auf ihrem bisherigen Weg zusammengearbeitet haben."
-      ],
-      "sources": [
-        {
-          "url": "https://downloads.ninjatune.net/release/fcukers/o-2",
-          "label": "Ninja Tune · Ö.2"
-        },
-        {
-          "url": "https://femmusic.com/2026/12/01/fcukers-ft-uffie-cassius-lucky2/",
-          "label": "FEMMUSIC · Collaboration and photo"
-        },
-        {
-          "url": "https://northerntransmissions.com/fcukers-return-with-new-track-lucky2/",
-          "label": "Northern Transmissions · Background"
-        }
-      ],
-      "image": {
-        "url": "https://bunny-wp-pullzone-qbcmv8y9wp.b-cdn.net/wp-content/uploads/2026/12/Fcukers-by-Yazz-Jensen.jpg",
-        "credit": "https://femmusic.com/2026/12/01/fcukers-ft-uffie-cassius-lucky2/",
-        "caption": "Fcukers · Yazz Jensen"
       }
     }
   ]
