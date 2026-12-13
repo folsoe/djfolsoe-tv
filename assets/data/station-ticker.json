@@ -64,9 +64,9 @@
       "href": "https://djcosmo.dk/juleshow-2026/",
       "until": "2026-12-24T18:00:00+01:00",
       "text": [
-        "DJ Cosmos Juleshow · julemusik, gavehjul og livekonkurrencer · se programmet",
-        "DJ Cosmo’s Christmas show · festive music, prize wheel and live giveaways · see the programme",
-        "DJ Cosmos Weihnachtsshow · Musik, Glücksrad und Gewinnrunden · zum Programm"
+        "DJ Cosmo · Lav et julekort, eller skriv !deltag i hans Twitch-chat, når runden er åben",
+        "DJ Cosmo · Make a Christmas card or type !deltag in his Twitch chat during an open round",
+        "DJ Cosmo · Gestalte eine Weihnachtskarte oder schreib bei offener Runde !deltag in seinen Twitch-Chat"
       ]
     },
     {
@@ -97,17 +97,6 @@
         "DJ Kesse DK · se sendeplanen på Twitch",
         "DJ Kesse DK · check the Twitch schedule",
         "DJ Kesse DK · Twitch-Sendeplan ansehen"
-      ]
-    },
-    {
-      "id": "2026-w50-weekend",
-      "kind": "community",
-      "href": "https://open.spotify.com/playlist/2SA8ex8yS4XrIOg9PmVutg",
-      "until": "2026-12-12T12:00:00+01:00",
-      "text": [
-        "Weekend Pop-up · lørdag 08–12 · nyere dansk pop og 15 julesange",
-        "Weekend Pop-up · Saturday 08:00–12:00 · new Danish pop and 15 Christmas songs",
-        "Weekend Pop-up · Samstag 08–12 Uhr · neuer dänischer Pop und 15 Weihnachtslieder"
       ]
     },
     {
@@ -153,26 +142,54 @@
         "Sofolu · another place to find Danish-language DJ streams",
         "Sofolu · hier findest du weitere dänischsprachige DJ-Streams"
       ]
+    },
+    {
+      "text": [
+        "Trance Tuesday · Gåsehud i pausen eller ved droppet?",
+        "Trance Tuesday · Goosebumps in the break or at the drop?",
+        "Trance Tuesday · Gänsehaut im Break oder beim Drop?"
+      ],
+      "href": "https://www.twitch.tv/djfolsoe",
+      "kind": "community",
+      "id": "w51-chat-0",
+      "until": "2026-12-15T21:30:00+01:00"
+    },
+    {
+      "text": [
+        "Classic Dance · Hvilket klubhit fortjener et julemix?",
+        "Classic Dance · Which club hit deserves a Christmas remix?",
+        "Classic Dance · Welcher Clubhit braucht einen Weihnachtsmix?"
+      ],
+      "href": "https://www.twitch.tv/djfolsoe",
+      "kind": "community",
+      "id": "w51-chat-1",
+      "until": "2026-12-17T22:00:00+01:00"
+    },
+    {
+      "text": [
+        "Retro Hits · Hvilken plade satte I på fjerde søndag i advent?",
+        "Retro Hits · Which record did you play on the fourth Sunday of Advent?",
+        "Retro Hits · Welche Platte lief bei euch am vierten Advent?"
+      ],
+      "href": "https://www.twitch.tv/djfolsoe",
+      "kind": "community",
+      "id": "w51-chat-2",
+      "until": "2026-12-20T12:00:00+01:00"
     }
   ],
   "breaking": [],
   "schedule": [
     {
       "title": "Trance Tuesday",
-      "at": "2026-12-08T18:30:00+01:00"
+      "at": "2026-12-15T18:30:00+01:00"
     },
     {
       "title": "Classic Dance #90 #00",
-      "at": "2026-12-10T19:00:00+01:00"
-    },
-    {
-      "title": "Weekend Pop-up",
-      "at": "2026-12-12T08:00:00+01:00",
-      "href": "https://www.twitch.tv/djfolsoe"
+      "at": "2026-12-17T19:00:00+01:00"
     },
     {
       "title": "Retro Hits",
-      "at": "2026-12-13T08:00:00+01:00"
+      "at": "2026-12-20T08:00:00+01:00"
     }
   ]
 }

@@ -281,7 +281,38 @@ html[data-station-network] #main .station-christmas-switch .station-christmas-vi
 `;
   document.head.append(sizing);
   wrapper.append(controls,viewport);
-  hero.before(wrapper);
+function winterDial(host,mini=false){
+const panel=document.createElement('div');panel.className='djfAurora';panel.hidden=true;
+const style=document.createElement('style');style.textContent=`
+.djfAurora:not([hidden]){display:flex;isolation:isolate;position:relative;overflow:hidden;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 26px;padding:18px 8px;border-radius:20px;border:1px solid #ffc96a99;background:radial-gradient(ellipse at 12% 100%,#00877c,transparent 58%),radial-gradient(ellipse at 95% 0%,#b22a63,transparent 52%),#100e30;color:#fff;font:800 clamp(15px,2vw,24px)/1.1 Arial;text-transform:uppercase;letter-spacing:1px;text-align:center;margin:10px auto;max-width:100%;box-sizing:border-box}
+.djfAurora b{font:900 clamp(28px,4vw,54px)/1 Arial;font-variant-numeric:tabular-nums;letter-spacing:1px;color:#ffe7a0;text-shadow:0 2px 0 #8e440c,0 0 15px #ffa82a77}
+.djfAurora i{position:absolute;left:var(--x);top:-24px;z-index:-1;color:#fff9;font:normal 16px Arial;animation:djfDrift var(--t) linear var(--delay) infinite}
+.djfAurora:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(112deg,transparent 35%,#fff3 50%,transparent 65%);animation:djfWave 6s ease infinite}
+.djfAurora:after{content:"";position:absolute;bottom:0;left:0;width:var(--p);height:4px;background:linear-gradient(90deg,#61f5e2,#ffdc77);box-shadow:0 0 10px gold}
+.djfAurora.small:not([hidden]){position:absolute;inset:0;margin:0;gap:8px;flex-wrap:nowrap;border-radius:0;font:800 14px Arial;letter-spacing:0;padding:0 5px}
+.djfAurora.small b{font-size:23px}
+@keyframes djfDrift{to{transform:translate(24px,145px) rotate(170deg)}}
+@keyframes djfWave{from{transform:translateX(-110%)}60%,to{transform:translateX(110%)}}
+@media(prefers-reduced-motion:reduce){.djfAurora i,.djfAurora:before{animation:none}.djfAurora i{top:12%}}`;
+document.head.append(style);if(mini)panel.classList.add('small');
+const cap=document.createElement('span'),digits=document.createElement('b');panel.append(cap,digits);
+for(let k=0;k<(mini?9:24);k++){const flake=document.createElement('i');flake.setAttribute('aria-hidden','true');flake.textContent=k%3?'✦':'❄';flake.style.cssText='--x:'+((k*37)%99)+'%;--t:'+(5+k%5)+'s;--delay:-'+(k*1.73)+'s';panel.append(flake)}
+host.append(panel);
+return function draw(lang,now,active=true){
+const end=Date.parse('2026-12-24T00:00:00+01:00'),left=Math.ceil((end-now)/1000);
+panel.hidden=!active||now< Date.parse('2026-11-29T00:00:00+01:00')||now>=end+86400000;
+if(panel.hidden)return;
+const d=Math.floor(left/86400);
+cap.textContent=left>0?['✦ Til juleaften','✦ Christmas Eve','✦ Bis Heiligabend'][lang]:'✦ 24 · 12 ✦';
+digits.textContent=left<=0?['Glædelig jul!','Merry Christmas!','Frohe Weihnachten!'][lang]:d+['d ','d ','T '][lang]+[3600,60,1].map((v,i)=>String(Math.floor(left/v)%(i?60:24)).padStart(2,'0')).join(':');
+panel.style.setProperty('--p',Math.min(100,100*(1-left/2160000))+'%');
+panel.style.backgroundColor=left<=0?'#802035':'#100e30';
+}}
+const winterSlot=node('div');wrapper.before(winterSlot);
+const drawWinter=winterDial(winterSlot);
+let winterLang=0;
+setInterval(()=>{if(!document.hidden)drawWinter(winterLang,Date.now())},1000);
+  hero.before(winterSlot,wrapper);
 
   const promoEnds = Date.parse('2026-12-24T18:00:00+01:00');
   let available = false;
@@ -333,7 +364,7 @@ html[data-station-network] #main .station-christmas-switch .station-christmas-vi
   function update() {
     const day = today();
     const locale = document.documentElement.lang.slice(0,2);
-    const index = Math.max(0,languages.indexOf(locale));
+    const index = Math.max(0,languages.indexOf(locale));winterLang=index;drawWinter(index,Date.now());
     const format = new Intl.DateTimeFormat(locales[index],{day:'numeric',month:'short',timeZone:zone});
     const base = '/jul/?lang=' + languages[index];
     languageIndex = index;
@@ -360,11 +391,7 @@ html[data-station-network] #main .station-christmas-switch .station-christmas-vi
     cosmoTab.textContent = ['DJ Cosmos juleshow','DJ Cosmo’s Christmas shows','DJ Cosmos Weihnachtsshows'][index];
     cosmoTitle.textContent = ['DJ Cosmos Juleshow · se med og vær med','DJ Cosmo’s Christmas Show · watch and join in','DJ Cosmos Weihnachtsshow · zuschauen und mitmachen'][index];
     cosmoTime.textContent = ['1.–24. december 2026 · man.–fre. kl. 16–18 · lør.–søn. fra kl. 12 (dansk tid)','1–24 December 2026 · Mon–Fri 16:00–18:00 · Sat–Sun from 12:00 (Copenhagen time)','1.–24. Dezember 2026 · Mo.–Fr. 16–18 Uhr · Sa.–So. ab 12 Uhr (Kopenhagener Zeit)'][index];
-    cosmoDescription.textContent = [
-      'Sæt eftermiddagen af til DJ Cosmo: julemusik, livekonkurrencer og fællesskab i Twitch-chatten. Når Cosmo åbner en konkurrencerunde, kan du skrive !deltag i chatten.',
-      'Spend the afternoon with DJ Cosmo for Christmas music, live giveaways and company in Twitch chat. Type !deltag in chat when Cosmo opens a competition round.',
-      'Verbring den Nachmittag mit DJ Cosmo: Weihnachtsmusik, Gewinnrunden und Gesellschaft im Twitch-Chat. Wenn Cosmo eine Runde eröffnet, schreib !deltag in den Chat.'
-    ][index];
+    cosmoDescription.textContent = ['Skriv !deltag i DJ Cosmos Twitch-chat, når en runde er åben. Tilmeld dig igen i hver runde, og svar inden to minutter, hvis du vinder.','Type !deltag in DJ Cosmo’s Twitch chat when entries open. Enter each round separately and reply within two minutes if you win.','Schreib !deltag in DJ Cosmos Twitch-Chat, sobald die Runde offen ist. Melde dich jede Runde neu an und antworte bei einem Gewinn innerhalb von zwei Minuten.'][index];
     cosmoInvitation.textContent = [
       'På djcosmo.dk finder du hele programmet, gavehjulet og juleværkstedet. Lav din egen nisse eller send et personligt julepostkort, inden du hopper ind på DJCOSMODK.',
       'Visit djcosmo.dk for the full schedule, prize wheel and Christmas workshop. Make your own elf or send a personalised Christmas card before joining DJCOSMODK.',
