@@ -4,7 +4,7 @@
   "shows": {
     "retro": {
       "name": "Retro Hits",
-      "id": "6AJdhvoru8DaiXwdkrzotr",
+      "id": "3gp19CqbTMevU7Gt897ZVi",
       "path": "/shows/retro-hits/",
       "schedule": {
         "day": "SU",
@@ -18,7 +18,7 @@
     },
     "trance": {
       "name": "Trance Tuesday",
-      "id": "7wrQx1vftuqG5RnC70RLUh",
+      "id": "5KvzozpTWcozPzzZZiPSYn",
       "path": "/shows/trance-tuesday/",
       "schedule": {
         "day": "TU",
@@ -32,7 +32,7 @@
     },
     "eurodance": {
       "name": "Classic Dance #90 #00",
-      "id": "0WGjuLJam91qz93Tpt7Ts3",
+      "id": "0gU5vIHvGvWlpcCh0vZJMj",
       "path": "/shows/eurodance/",
       "schedule": {
         "day": "TH",
@@ -45,23 +45,23 @@
       }
     }
   },
-  "week": "2026-W50",
+  "week": "2026-W51",
   "profile": {
     "url": "https://open.spotify.com/user/31zkska3hvge6bxpu6mon3kova7m",
     "archive": {
-      "week": "2026-W49",
+      "week": "2026-W50",
       "shows": {
         "retro": {
           "name": "Retro Hits",
-          "id": "1gNgdOTfke0M7Z0QQWllLe"
+          "id": "6AJdhvoru8DaiXwdkrzotr"
         },
         "trance": {
           "name": "Trance Tuesday",
-          "id": "1ffjG4RGKK2Qqz8X447VGX"
+          "id": "7wrQx1vftuqG5RnC70RLUh"
         },
         "eurodance": {
           "name": "Classic Dance #90 #00",
-          "id": "3I6dyZsq5YpPeTZymerHFG"
+          "id": "0WGjuLJam91qz93Tpt7Ts3"
         }
       }
     },
@@ -79,5 +79,675 @@
         "id": "1mbFM7Pemv8404vCmKuOew"
       }
     ]
-  }
+  },
+  "orders": [
+    {
+      "id": "5KvzozpTWcozPzzZZiPSYn",
+      "name": "Trance Tuesday",
+      "tracks": [
+        {
+          "name": "Sasha · Xpander – Edit",
+          "seconds": 202
+        },
+        {
+          "name": "Chicane · Offshore",
+          "seconds": 268
+        },
+        {
+          "name": "Way Out West · Mindcircus",
+          "seconds": 347
+        },
+        {
+          "name": "Gabriel & Dresden · Tracking Treasure Down",
+          "seconds": 189
+        },
+        {
+          "name": "Above & Beyond · Alone Tonight",
+          "seconds": 383
+        },
+        {
+          "name": "OceanLab · Satellite – Radio Edit",
+          "seconds": 197
+        },
+        {
+          "name": "Luminary · Amsterdam – Smith & Pledger Remix",
+          "seconds": 466
+        },
+        {
+          "name": "Andain · Beautiful Things – Radio Edit",
+          "seconds": 197
+        },
+        {
+          "name": "Motorcycle · As The Rush Comes",
+          "seconds": 212
+        },
+        {
+          "name": "Rank 1 · Such Is Life",
+          "seconds": 219
+        },
+        {
+          "name": "System F · Out Of The Blue",
+          "seconds": 233
+        },
+        {
+          "name": "Gouryella · Ligaya – Vocal Mix",
+          "seconds": 210
+        },
+        {
+          "name": "Ferry Corsten · Punk",
+          "seconds": 219
+        },
+        {
+          "name": "Push · Strange World – Remastered 2000 Remake",
+          "seconds": 475
+        },
+        {
+          "name": "Solarstone · Seven Cities – Original Atlantis Mix",
+          "seconds": 535
+        },
+        {
+          "name": "Cygnus X · Superstring – Rank 1 Radio Edit",
+          "seconds": 187
+        },
+        {
+          "name": "Ralphie B · Massive",
+          "seconds": 559
+        },
+        {
+          "name": "Armin van Buuren · Communication",
+          "seconds": 199
+        },
+        {
+          "name": "Aly & Fila · We Control The Sunlight",
+          "seconds": 226
+        },
+        {
+          "name": "Bryan Kearney · All Over Again",
+          "seconds": 250
+        },
+        {
+          "name": "Gareth Emery · Concrete Angel – Radio Edit",
+          "seconds": 234
+        },
+        {
+          "name": "RAM · RAMsterdam – Jorn van Deynhoven Extended Remix",
+          "seconds": 455
+        },
+        {
+          "name": "Giuseppe Ottaviani · Through Your Eyes – Original Mix",
+          "seconds": 483
+        },
+        {
+          "name": "Paul van Dyk · For An Angel – PvD Angel In Heaven Radio Edit",
+          "seconds": 233
+        },
+        {
+          "name": "Delerium feat. Sarah McLachlan · Silence – DJ Tiësto’s In Search of Sunrise Remix",
+          "seconds": 693
+        },
+        {
+          "name": "The Thrillseekers · Synaesthesia – En-Motion Remix",
+          "seconds": 241
+        },
+        {
+          "name": "Agnelli & Nelson · El Nino – Mix Cut",
+          "seconds": 234
+        },
+        {
+          "name": "Airbase · Escape – Radio Edit",
+          "seconds": 194
+        },
+        {
+          "name": "Andy Moor · Halcyon – Alex M.O.R.P.H. Remix",
+          "seconds": 514
+        },
+        {
+          "name": "Sean Tyas · Lift – Extended Mix",
+          "seconds": 505
+        },
+        {
+          "name": "Ferry Corsten & Gouryella · Anahera – Extended Mix",
+          "seconds": 459
+        },
+        {
+          "name": "Alex M.O.R.P.H. · Sunset Boulevard",
+          "seconds": 468
+        },
+        {
+          "name": "GAIA · Tuvan",
+          "seconds": 170
+        }
+      ]
+    },
+    {
+      "id": "0gU5vIHvGvWlpcCh0vZJMj",
+      "name": "Classic Dance #90 #00",
+      "tracks": [
+        {
+          "name": "DJ Sammy, Yanou & Do · Heaven",
+          "seconds": 235
+        },
+        {
+          "name": "Basshunter · Jingle Bells – Bass",
+          "seconds": 165
+        },
+        {
+          "name": "Whigfield · Another Day",
+          "seconds": 246
+        },
+        {
+          "name": "E-Type · This Is The Way – Radio Edit",
+          "seconds": 235
+        },
+        {
+          "name": "Real McCoy · Run Away",
+          "seconds": 244
+        },
+        {
+          "name": "Haddaway · What Is Love – Tour De Trance-Mix",
+          "seconds": 362
+        },
+        {
+          "name": "DJ BoBo · Chihuahua",
+          "seconds": 180
+        },
+        {
+          "name": "Sash! · Encore Une Fois",
+          "seconds": 390
+        },
+        {
+          "name": "Milk Inc. · Walk On Water – H2O Radio Mix",
+          "seconds": 192
+        },
+        {
+          "name": "Groove Coverage · Poison – Radio Edit",
+          "seconds": 187
+        },
+        {
+          "name": "Masterboy · Land of Dreaming",
+          "seconds": 243
+        },
+        {
+          "name": "Rednex · The Spirit of the Hawk",
+          "seconds": 237
+        },
+        {
+          "name": "Crazy Frog · Last Christmas",
+          "seconds": 191
+        },
+        {
+          "name": "Special D. · Come With Me – Radio Edit",
+          "seconds": 185
+        },
+        {
+          "name": "Jan Wayne · Because The Night – Club Mix",
+          "seconds": 372
+        },
+        {
+          "name": "Dune · Hand In Hand",
+          "seconds": 274
+        },
+        {
+          "name": "Scooter · How Much Is The Fish?",
+          "seconds": 227
+        },
+        {
+          "name": "The KLF · Justified & Ancient",
+          "seconds": 228
+        },
+        {
+          "name": "Twenty 4 Seven · Slave To The Music",
+          "seconds": 244
+        },
+        {
+          "name": "Dr. Alban · Let the Beat Go On – Long",
+          "seconds": 330
+        },
+        {
+          "name": "La Bouche · Sweet Dreams",
+          "seconds": 204
+        },
+        {
+          "name": "Culture Beat · Got to Get It",
+          "seconds": 321
+        },
+        {
+          "name": "Captain Hollywood Project · More And More – Underground Mix",
+          "seconds": 359
+        },
+        {
+          "name": "SNAP! · The Power",
+          "seconds": 344
+        },
+        {
+          "name": "Whigfield · Last Christmas",
+          "seconds": 255
+        },
+        {
+          "name": "DJ Ötzi · Hey Baby – Radio Mix",
+          "seconds": 219
+        },
+        {
+          "name": "Baracuda · Damn! (Remember the Time) – Original Radio",
+          "seconds": 220
+        },
+        {
+          "name": "Kate Ryan · Désenchantée",
+          "seconds": 218
+        },
+        {
+          "name": "Hampenberg · Grab That Thing",
+          "seconds": 207
+        },
+        {
+          "name": "Cartoons · Santa Claus Is Coming to Town",
+          "seconds": 165
+        },
+        {
+          "name": "Vengaboys · We Like To Party! (The Vengabus)",
+          "seconds": 222
+        },
+        {
+          "name": "Aqua · My Oh My",
+          "seconds": 204
+        },
+        {
+          "name": "Me & My · Dub-I-Dub",
+          "seconds": 205
+        },
+        {
+          "name": "Toy-Box · Best Friend",
+          "seconds": 212
+        },
+        {
+          "name": "DJ BoBo · It's Time for Christmas – Christmas Mix",
+          "seconds": 237
+        },
+        {
+          "name": "Banaroo · Coming Home for Christmas – Radio Version",
+          "seconds": 203
+        },
+        {
+          "name": "Steps · Heartbeat",
+          "seconds": 264
+        },
+        {
+          "name": "Alice Deejay · Back in My Life",
+          "seconds": 209
+        },
+        {
+          "name": "Lasgo · Alone",
+          "seconds": 241
+        },
+        {
+          "name": "Sylver · Turn the Tide",
+          "seconds": 480
+        },
+        {
+          "name": "Floorfilla · Anthem #2",
+          "seconds": 206
+        },
+        {
+          "name": "Fragma · Toca Me",
+          "seconds": 215
+        },
+        {
+          "name": "Cascada · Let It Snow",
+          "seconds": 110
+        },
+        {
+          "name": "ATB · 9 PM – Till I Come",
+          "seconds": 328
+        }
+      ]
+    },
+    {
+      "id": "4DTWjhUgQTw3NCJ8Vk2Sza",
+      "name": "Good Morning Twitch",
+      "tracks": [
+        {
+          "name": "Kelly Clarkson · Underneath the Tree",
+          "seconds": 229
+        },
+        {
+          "name": "Tobias Rahim · Stor Mand",
+          "seconds": 182
+        },
+        {
+          "name": "Sia · Snowman",
+          "seconds": 165
+        },
+        {
+          "name": "Dua Lipa · Levitating",
+          "seconds": 203
+        },
+        {
+          "name": "Burhan G & Frida Brygmann · Tinka",
+          "seconds": 201
+        },
+        {
+          "name": "Ariana Grande · Santa Tell Me",
+          "seconds": 204
+        },
+        {
+          "name": "George Ezra · Green Green Grass",
+          "seconds": 167
+        },
+        {
+          "name": "Rasmus Seebach · Lille Store Verden",
+          "seconds": 208
+        },
+        {
+          "name": "Bobby Helms · Jingle Bell Rock",
+          "seconds": 130
+        },
+        {
+          "name": "Miley Cyrus · Flowers",
+          "seconds": 200
+        },
+        {
+          "name": "Kylie Minogue · Santa Baby",
+          "seconds": 201
+        },
+        {
+          "name": "Lukas Graham · HERE (For Christmas)",
+          "seconds": 240
+        },
+        {
+          "name": "Bruno Mars · Treasure",
+          "seconds": 178
+        },
+        {
+          "name": "Leona Lewis · One More Sleep",
+          "seconds": 239
+        },
+        {
+          "name": "Justin Bieber · Mistletoe",
+          "seconds": 182
+        },
+        {
+          "name": "Malte Ebert · Julehjertets Hemmelighed",
+          "seconds": 189
+        },
+        {
+          "name": "Train · Shake Up Christmas",
+          "seconds": 232
+        },
+        {
+          "name": "Drew Sycamore · 45 Fahrenheit Girl",
+          "seconds": 155
+        },
+        {
+          "name": "Michael Bublé · Holly Jolly Christmas",
+          "seconds": 121
+        },
+        {
+          "name": "Taylor Swift · Christmas Tree Farm",
+          "seconds": 228
+        },
+        {
+          "name": "Harry Styles · As It Was",
+          "seconds": 167
+        },
+        {
+          "name": "Mariah Carey · All I Want For Christmas Is You",
+          "seconds": 241
+        },
+        {
+          "name": "Ed Sheeran & Elton John · Merry Christmas",
+          "seconds": 208
+        },
+        {
+          "name": "Andreas Odbjerg · Hjem Fra Fabrikken",
+          "seconds": 208
+        },
+        {
+          "name": "Coldplay · Christmas Lights",
+          "seconds": 242
+        },
+        {
+          "name": "Meghan Trainor · My Kind Of Present",
+          "seconds": 161
+        }
+      ]
+    },
+    {
+      "id": "3gp19CqbTMevU7Gt897ZVi",
+      "name": "Retro Hits",
+      "tracks": [
+        {
+          "name": "Shakin' Stevens · Merry Christmas Everyone",
+          "seconds": 220
+        },
+        {
+          "name": "Daryl Hall · You Make My Dreams",
+          "seconds": 190
+        },
+        {
+          "name": "Ray Dee Ohh · Elskes Af Dig",
+          "seconds": 309
+        },
+        {
+          "name": "Chris Rea · Driving Home For Christmas",
+          "seconds": 240
+        },
+        {
+          "name": "Pretenders · 2000 Miles",
+          "seconds": 219
+        },
+        {
+          "name": "Tøsedrengene · Sig Du Ka’ Li’ Mig",
+          "seconds": 230
+        },
+        {
+          "name": "Billy Ocean · Caribbean Queen",
+          "seconds": 244
+        },
+        {
+          "name": "Gnags · Gnags’ Julesang",
+          "seconds": 216
+        },
+        {
+          "name": "Fleetwood Mac · Little Lies",
+          "seconds": 218
+        },
+        {
+          "name": "Annie Lennox · Why",
+          "seconds": 293
+        },
+        {
+          "name": "Boney M · Feliz Navidad",
+          "seconds": 188
+        },
+        {
+          "name": "Rocazino · All My Love",
+          "seconds": 214
+        },
+        {
+          "name": "Paul McCartney · Wonderful Christmastime – Edited Version",
+          "seconds": 227
+        },
+        {
+          "name": "Erasure · A Little Respect",
+          "seconds": 211
+        },
+        {
+          "name": "Sanne Salomonsen · Kærligheden Kalder",
+          "seconds": 265
+        },
+        {
+          "name": "The Waitresses · Christmas Wrapping",
+          "seconds": 320
+        },
+        {
+          "name": "Chic · Good Times",
+          "seconds": 495
+        },
+        {
+          "name": "Whitney Houston · So Emotional",
+          "seconds": 277
+        },
+        {
+          "name": "The Pointer Sisters · Jump",
+          "seconds": 267
+        },
+        {
+          "name": "Elton John · Step Into Christmas",
+          "seconds": 272
+        },
+        {
+          "name": "Dodo & the Dodos · Vi Gør Det Vi Kan Li",
+          "seconds": 289
+        },
+        {
+          "name": "The Beach Boys · Little Saint Nick",
+          "seconds": 130
+        },
+        {
+          "name": "Kim Wilde · You Keep Me Hangin' On",
+          "seconds": 255
+        },
+        {
+          "name": "Johnny Madsen · Færgemanden",
+          "seconds": 245
+        },
+        {
+          "name": "Slade · Merry Xmas Everybody",
+          "seconds": 223
+        },
+        {
+          "name": "Toto · Hold The Line",
+          "seconds": 235
+        },
+        {
+          "name": "MC Einar · Jul Det’ Cool",
+          "seconds": 359
+        },
+        {
+          "name": "TV-2 · Bag Duggede Ruder",
+          "seconds": 237
+        },
+        {
+          "name": "The Pogues · Fairytale Of New York",
+          "seconds": 272
+        },
+        {
+          "name": "Cyndi Lauper · Time After Time",
+          "seconds": 245
+        },
+        {
+          "name": "John Lennon · Happy Xmas",
+          "seconds": 214
+        },
+        {
+          "name": "Level 42 · Lessons In Love",
+          "seconds": 246
+        },
+        {
+          "name": "Shu-bi-dua · Den Himmelblå",
+          "seconds": 193
+        },
+        {
+          "name": "Madonna · Into The Groove",
+          "seconds": 283
+        },
+        {
+          "name": "The Human League · Don't You Want Me",
+          "seconds": 238
+        },
+        {
+          "name": "Donna Summer · Hot Stuff",
+          "seconds": 314
+        },
+        {
+          "name": "Duran Duran · Hungry Like The Wolf – Night Version",
+          "seconds": 311
+        },
+        {
+          "name": "Wizzard · I Wish It Could Be Christmas Everyday",
+          "seconds": 278
+        },
+        {
+          "name": "Anne Linnet · Tusind Stykker",
+          "seconds": 261
+        },
+        {
+          "name": "Bryan Ferry · Slave To Love",
+          "seconds": 266
+        },
+        {
+          "name": "Greg Lake · I Believe In Father Christmas",
+          "seconds": 212
+        },
+        {
+          "name": "Tears For Fears · Everybody Wants To Rule The World",
+          "seconds": 251
+        },
+        {
+          "name": "Kim Larsen · Juletræet Med Sin Pynt",
+          "seconds": 122
+        },
+        {
+          "name": "Roxette · The Look",
+          "seconds": 237
+        },
+        {
+          "name": "George Michael · Faith",
+          "seconds": 198
+        },
+        {
+          "name": "Eurythmics · Thorn In My Side",
+          "seconds": 253
+        },
+        {
+          "name": "Pet Shop Boys · Always On My Mind",
+          "seconds": 234
+        },
+        {
+          "name": "Danseorkestret · Kom Tilbage Nu",
+          "seconds": 300
+        },
+        {
+          "name": "Darlene Love · Christmas (Baby Please Come Home)",
+          "seconds": 170
+        },
+        {
+          "name": "ABBA · Take A Chance On Me",
+          "seconds": 243
+        },
+        {
+          "name": "Queen · Don't Stop Me Now",
+          "seconds": 209
+        },
+        {
+          "name": "Cliff Richard · Mistletoe And Wine",
+          "seconds": 245
+        },
+        {
+          "name": "Simple Minds · Alive And Kicking",
+          "seconds": 289
+        },
+        {
+          "name": "Kim Larsen · Papirsklip",
+          "seconds": 202
+        },
+        {
+          "name": "Billy Joel · Uptown Girl",
+          "seconds": 198
+        },
+        {
+          "name": "Electric Light Orchestra · Last Train to London",
+          "seconds": 272
+        },
+        {
+          "name": "Wham! · Freedom",
+          "seconds": 302
+        },
+        {
+          "name": "Brenda Lee · Rockin’ Around The Christmas Tree",
+          "seconds": 126
+        }
+      ]
+    }
+  ]
 }
