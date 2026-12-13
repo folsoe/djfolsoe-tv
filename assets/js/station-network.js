@@ -19,7 +19,7 @@
     '/guides/90s-eurodance-guide/':'rave-1992'
   };
   const selectorCovers = {trance:'trance', eurodance:'classic-booth', retro:'retro-deck'};
-  const playlistCovers = {retro:'vinyl', trance:'sasha-solo', eurodance:'dj-1994'};
+  
 
   function editorialPicture(key, img = document.createElement('img')) {
     img.classList.add('station-picture');
@@ -198,18 +198,6 @@
   if (weekly) {
     new MutationObserver(addWeeklyPhotos).observe(weekly, {childList:true});
     addWeeklyPhotos();
-  }
-
-  const playlists = document.getElementById('show-playlists');
-  const addPlaylistPhotos = () => {
-    for (const card of playlists.querySelectorAll('.djf-playlist-card[id^="playlist-"]')) {
-      const key = playlistCovers[card.id.slice(9)];
-      if (key && !card.querySelector('.station-picture')) card.prepend(editorialPicture(key));
-    }
-  };
-  if (playlists) {
-    new MutationObserver(addPlaylistPhotos).observe(playlists, {childList:true, subtree:true});
-    addPlaylistPhotos();
   }
 
   const paths = [
