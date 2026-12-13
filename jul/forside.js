@@ -303,7 +303,7 @@ const end=Date.parse('2026-12-24T00:00:00+01:00'),left=Math.ceil((end-now)/1000)
 panel.hidden=!active||now< Date.parse('2026-11-29T00:00:00+01:00')||now>=end+86400000;
 if(panel.hidden)return;
 const d=Math.floor(left/86400);
-cap.textContent=left>0?['✦ Til juleaften','✦ Christmas Eve','✦ Bis Heiligabend'][lang]:'✦ 24 · 12 ✦';
+cap.textContent=left>0?['✦ Glædelig jul','✦ Merry Christmas','✦ Frohe Weihnachten'][lang]:'✦ 24 · 12 ✦';
 digits.textContent=left<=0?['Glædelig jul!','Merry Christmas!','Frohe Weihnachten!'][lang]:d+['d ','d ','T '][lang]+[3600,60,1].map((v,i)=>String(Math.floor(left/v)%(i?60:24)).padStart(2,'0')).join(':');
 panel.style.setProperty('--p',Math.min(100,100*(1-left/2160000))+'%');
 panel.style.backgroundColor=left<=0?'#802035':'#100e30';
