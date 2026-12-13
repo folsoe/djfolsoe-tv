@@ -7,15 +7,15 @@
     '/shows/trance-tuesday/':'trance',
     '/shows/eurodance/':'classic-booth',
     '/shows/retro-hits/':'retro-deck',
-    '/shows/good-morning-twitch/':'radio-history',
+
     '/shows/fredagsbar/':'club-crowd',
     '/shows/weekend/':'weekend-dj',
-    '/shows/nu-disco/':'disco-ball',
+
     '/shows/pop-up/':'popup-booth'
   };
   const pageCovers = {
-    '/shows/good-morning-twitch/':'radio-history',
-    '/shows/nu-disco/':'live-club',
+
+
     '/guides/90s-eurodance-guide/':'rave-1992'
   };
   const selectorCovers = {trance:'trance', eurodance:'classic-booth', retro:'retro-deck'};

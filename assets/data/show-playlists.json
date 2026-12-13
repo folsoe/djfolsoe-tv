@@ -43,6 +43,11 @@
         "confirmedBy": "user",
         "confirmedAt": "2026-12-13"
       }
+    },
+    "weekend": {
+      "name": "Weekend",
+      "path": "/shows/weekend/",
+      "id": "4DTWjhUgQTw3NCJ8Vk2Sza"
     }
   },
   "week": "2026-W51",
@@ -403,7 +408,7 @@
     },
     {
       "id": "4DTWjhUgQTw3NCJ8Vk2Sza",
-      "name": "Good Morning Twitch",
+      "name": "Weekend",
       "tracks": [
         {
           "name": "Kelly Clarkson · Underneath the Tree",

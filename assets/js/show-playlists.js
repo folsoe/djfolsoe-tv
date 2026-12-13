@@ -1,8 +1,8 @@
 /* Official Spotify embeds only. No playback API, tokens, autoplay or track scraping. */
 (()=>{'use strict';
 const mounts=[...document.querySelectorAll('[data-djf-playlists]')];if(!mounts.length)return;
-const languages=['da','en','de'],accents={retro:'#f7cd7d',trance:'#9bf9ff',eurodance:'#eaff46'};
-const copy={
+const languages=['da','en','de'],accents={weekend:'#ff8236',retro:'#f7cd7d',trance:'#9bf9ff',eurodance:'#eaff46'};
+const copy={weekend:["Hver lørdag eftermiddag spiller Sune nyere pop, dance og aktuelle hits. Hvilket nummer har du haft på repeat i denne uge?","Newer pop, dance and current hits every Saturday afternoon. What have you had on repeat this week?","Jeden Samstagnachmittag gibt es neueren Pop, Dance und aktuelle Hits. Was lief bei dir diese Woche in Dauerschleife?"],
  musicOrder:['Spilleorden','Running order','Titelfolge'],
  spotifyOfficial:['Officiel Spotify-afspiller','Official Spotify player','Offizieller Spotify-Player'],
  runningOrder:['Se spilleorden og sanghistorier ↓','See running order and track stories ↓','Spielreihenfolge und Geschichten ↓'],
@@ -63,7 +63,7 @@ function spotifyProfile(profile,selected){
 }
 function build(mount,data){
  const {shows,profile}=data;
- const selected=mount.dataset.playlistShow,keys=selected?[selected]:['retro','trance','eurodance'];
+ const selected=mount.dataset.playlistShow,keys=selected?[selected]:['trance','eurodance','weekend','retro'];
  const heading=node('div','djf-playlist-heading'),intro=node('div');intro.append(translated('p','eyebrow','tag'),translated('h2','','heading'),translated('p','',selected?'showLead':'lead'));heading.append(intro);
  const grid=node('div','djf-playlist-grid');
  for(const key of keys){const show=shows[key];if(!show||!accents[key]||!(/^[a-zA-Z0-9]{22}$/).test(show.id))continue;
@@ -102,6 +102,6 @@ function build(mount,data){
  }
 }
 const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
-fetch('/assets/data/show-playlists.json',{credentials:'omit',cache:'no-cache',signal:controller.signal}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(data=>{if(data.schema!==1||!data.shows)throw Error('Invalid data');mounts.forEach(m=>build(m,data));refresh();const key=location.hash.slice(1);if(/^playlist-(retro|trance|eurodance)$/.test(key))document.getElementById(key)?.scrollIntoView({block:'start'});}).catch(()=>mounts.forEach(m=>m.replaceChildren(translated('p','djf-playlist-error','unavailable')))).finally(()=>clearTimeout(timeout));
+fetch('/assets/data/show-playlists.json',{credentials:'omit',cache:'no-cache',signal:controller.signal}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(data=>{if(data.schema!==1||!data.shows)throw Error('Invalid data');mounts.forEach(m=>build(m,data));refresh();const key=location.hash.slice(1);if(/^playlist-(retro|trance|eurodance|weekend)$/.test(key))document.getElementById(key)?.scrollIntoView({block:'start'});}).catch(()=>mounts.forEach(m=>m.replaceChildren(translated('p','djf-playlist-error','unavailable')))).finally(()=>clearTimeout(timeout));
 window.addEventListener('djf:languagechange',refresh);new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();

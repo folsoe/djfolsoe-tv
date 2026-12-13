@@ -45,7 +45,7 @@
   const listening = {
     release: ['trance', '/music/trance/'],
     set: ['weekend', '/shows/weekend/'],
-    ep: ['nudisco', '/music/nu-disco/'],
+    ep: ['weekend', '/shows/weekend/'],
     archive: ['retro', '/archive/retro-hits/'],
     upcoming: ['popup', '/shows/']
   };
