@@ -13,7 +13,7 @@ const copy={weekend:["Hver lørdag eftermiddag spiller Sune nyere pop, dance og 
  collections:['Flere playlister fra DJ FOLSOE','More playlists by DJ FOLSOE','Weitere Playlists von DJ FOLSOE'],
  tag:['MUSIKKEN FORTSÆTTER','KEEP THE MUSIC GOING','DIE MUSIK GEHT WEITER'],
  heading:['Ugens playlister','This week’s playlists','Die Playlists der Woche'],
- lead:['Find nye favoritter fra Retro Hits, Trance Tuesday og Classic Dance. Hvert show har sin egen Spotify-playliste.','Discover favourites from Retro Hits, Trance Tuesday and Classic Dance. Each show has its own Spotify playlist.','Entdecke Lieblingssongs aus Retro Hits, Trance Tuesday und Classic Dance. Jede Show hat ihre eigene Spotify-Playlist.'],
+ lead:['Find ugens musik fra Trance Tuesday, Classic Dance, Weekend og Retro Hits på Spotify.','Explore this week’s Spotify playlists for Trance Tuesday, Classic Dance, Weekend and Retro Hits.','Entdecke die Spotify-Playlists der Woche für Trance Tuesday, Classic Dance, Weekend und Retro Hits.'],
  showLead:['Tag musikken med videre. Find showets aktuelle udvalg på Spotify.','Take the music with you. Discover the show’s current selection on Spotify.','Nimm die Musik mit. Entdecke die aktuelle Auswahl der Show auf Spotify.'],
  retro:['70’ere, 80’ere og tidlige 90’ere. Danske favoritter, internationale hits og glemte perler.','The ’70s, ’80s and early ’90s. Danish favourites, international hits and forgotten gems.','70er, 80er und frühe 90er. Dänische Favoriten, internationale Hits und vergessene Perlen.'],
  trance:['Melodier, lange opbygninger og uplifting energi. En rejse ind i trancen.','Melodies, long builds and uplifting energy. A journey into trance.','Melodien, lange Spannungsbögen und Uplifting-Energie. Eine Reise in den Trance.'],
@@ -68,7 +68,7 @@ function build(mount,data){
  const grid=node('div','djf-playlist-grid');
  for(const key of keys){const show=shows[key];if(!show||!accents[key]||!(/^[a-zA-Z0-9]{22}$/).test(show.id))continue;
   const card=node('article','djf-playlist-card');card.id='playlist-'+key;card.style.setProperty('--playlist-accent',accents[key]);
-  const motif=node('div','djf-playlist-motif');motif.setAttribute('aria-hidden','true');motif.append(node('span','','DJ FOLSOE / SELECTED'));
+  const motif=node('div','djf-show-emblem'),logo=node('img','');logo.alt='';logo.src='/assets/folsoe/'+key+'.webp';motif.append(logo);
   const actions=node('div','djf-playlist-actions'),button=translated('button','','open'),link=translated('a','','link');button.type='button';button.dataset.playlistToggle=key;button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls','spotify-frame-'+key);
   link.href='https://open.spotify.com/playlist/'+show.id;link.target='_blank';link.rel='noopener noreferrer';
   const disclosure=node('p','djf-playlist-disclosure'),privacy=translated('a','','privacy');privacy.href='https://www.spotify.com/legal/privacy-policy/';privacy.target='_blank';privacy.rel='noopener noreferrer';disclosure.append(translated('span','','disclosure'),document.createTextNode(' '),privacy);
