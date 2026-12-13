@@ -22,12 +22,12 @@
       "path": "/shows/trance-tuesday/",
       "schedule": {
         "day": "TU",
-        "start": "18:30",
-        "end": "21:30",
+        "start": "18:00",
+        "end": "21:00",
         "timezone": "Europe/Copenhagen",
         "durationMinutes": 180,
         "confirmedBy": "user",
-        "confirmedAt": "2026-11-01"
+        "confirmedAt": "2026-12-13"
       }
     },
     "eurodance": {
@@ -36,12 +36,12 @@
       "path": "/shows/eurodance/",
       "schedule": {
         "day": "TH",
-        "start": "19:00",
-        "end": "22:00",
+        "start": "18:00",
+        "end": "21:00",
         "timezone": "Europe/Copenhagen",
         "durationMinutes": 180,
         "confirmedBy": "user",
-        "confirmedAt": "2026-12-06"
+        "confirmedAt": "2026-12-13"
       }
     }
   },

@@ -152,7 +152,7 @@
       "href": "https://www.twitch.tv/djfolsoe",
       "kind": "community",
       "id": "w51-chat-0",
-      "until": "2026-12-15T21:30:00+01:00"
+      "until": "2026-12-15T21:00:00+01:00"
     },
     {
       "text": [
@@ -163,7 +163,7 @@
       "href": "https://www.twitch.tv/djfolsoe",
       "kind": "community",
       "id": "w51-chat-1",
-      "until": "2026-12-17T22:00:00+01:00"
+      "until": "2026-12-17T21:00:00+01:00"
     },
     {
       "text": [
@@ -181,11 +181,11 @@
   "schedule": [
     {
       "title": "Trance Tuesday",
-      "at": "2026-12-15T18:30:00+01:00"
+      "at": "2026-12-15T18:00:00+01:00"
     },
     {
       "title": "Classic Dance #90 #00",
-      "at": "2026-12-17T19:00:00+01:00"
+      "at": "2026-12-17T18:00:00+01:00"
     },
     {
       "title": "Retro Hits",
