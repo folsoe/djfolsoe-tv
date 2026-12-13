@@ -19,7 +19,7 @@
     community: ['DANSKE DJS','DANISH DJS','DÄNISCHE DJS'],
     video: ['TWITCH-VIDEO','TWITCH VIDEO','TWITCH-VIDEO'],
     channel: ['TWITCH','TWITCH','TWITCH'],
-    support: ['VIPPS / MOBILEPAY','VIPPS / MOBILEPAY','VIPPS / MOBILEPAY'],
+    support: ['Vipps','Vipps','Vipps'],
     social: ['SOCIALE MEDIER','SOCIAL MEDIA','SOCIAL MEDIA'],
     facebook: ['FACEBOOK','FACEBOOK','FACEBOOK'],
     breaking: ['BREAKING','BREAKING','BREAKING']
@@ -64,7 +64,7 @@
     const confirmed = (config.schedule || []).filter(row => Date.parse(row.at) > Date.now()).sort((a,b) => Date.parse(a.at) - Date.parse(b.at))[0];
     const dateFormat = new Intl.DateTimeFormat(local(['da-DK','en-GB','de-DE']), {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Copenhagen'});
     const nextShow = confirmed ? confirmed.title + ' · ' + dateFormat.format(new Date(confirmed.at)) :
-      window.DJF_BRIDGE?.next(lang()) || local(['Tirsdag 18.30 · torsdag 19.00 · søndag 08.00','Tuesday 18:30 · Thursday 19:00 · Sunday 08:00','Dienstag 18:30 · Donnerstag 19:00 · Sonntag 08:00']);
+      window.DJF_BRIDGE?.next(lang()) || local(['Tirsdag 18.00 · torsdag 18.00 · søndag 08.00','Tuesday 18:00 · Thursday 18:00 · Sunday 08:00','Dienstag 18:00 · Donnerstag 18:00 · Sonntag 08:00']);
     const community = communityFeed();
     const sequence = [...community.live];
     if (own.live && Date.now() - own.received < 120000) sequence.push({id:'own-live',kind:'live',href:twitchUrl('djfolsoe'),text:own.title ? 'DJ FOLSOE · '+own.title : 'DJ FOLSOE'});
@@ -113,6 +113,7 @@
       if (!breaking) activeId = row.id;
       root.dataset.mode = row.kind;
       tag.textContent = labels[row.kind]?.[lang()] || labels.newest[lang()];
+      if(row.kind==='support'){const icon=document.createElement('img');icon.src='/assets/img/vipps-dk-blue.png';icon.alt='';icon.width=20;icon.height=20;icon.style.cssText='vertical-align:middle;margin-right:6px';tag.prepend(icon);}
       message.textContent = short(row.text);
       const href = safeUrl(row.href);
       if (href) item.href = href;

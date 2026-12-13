@@ -411,8 +411,8 @@ html[data-djf-station][data-station-network] body > header .station-header-extra
 .station-header-card > :is(a,div) {display:grid;gap:.15rem;padding:.35rem .6rem;line-height:1.16}
 .station-header-card strong {font-size:.71rem;text-transform:uppercase;letter-spacing:.04em}
 .station-header-card span {font-size:.78rem;color:#483755;overflow-wrap:anywhere}
-.station-header-card[data-kind="vipps"] {background:#ffe6d9}
-.station-header-card[data-kind="vipps"] strong {color:#80321b}
+.station-header-card[data-kind="vipps"] {background:#e8edff}
+.station-header-card[data-kind="vipps"] strong {color:#182d89}
 html[data-station-network] body button.station-header-pause {
   min-height:0;min-width:34px;padding:0;border:none;border-left:1px solid #ddd1e6;
   color:#44296a;background:#f0e8f7;font-size:.85rem;cursor:pointer;
@@ -622,8 +622,8 @@ html[data-station-network] body .station-header-card[data-kind="tiktok"] {--card
 html[data-station-network] body .station-header-card[data-kind="instagram"] {--card-signal:#a5476b}
 html[data-station-network] body .station-header-card[data-kind="facebook"] {--card-signal:#4a62a4}
 html[data-station-network] body .station-header-card[data-kind="vipps"] {
-  --card-signal:#af4b29;
-  background:linear-gradient(108deg,#fff4ec,#f9e5d9);
+  --card-signal:#2946b8;
+  background:linear-gradient(108deg,#f3f6ff,#e1e8ff);
 }
 html[data-station-network] body .station-header-card > :is(a,div) {
   position:relative;
