@@ -100,50 +100,6 @@
       ]
     },
     {
-      "id": "daily-2026-12-13-djbeckzumofficial",
-      "kind": "community",
-      "href": "https://www.twitch.tv/djbeckzumofficial",
-      "until": "2026-12-14T12:00:00+01:00",
-      "text": [
-        "DJ Beckzum · gamle danske og engelske sange i nye remixversioner",
-        "DJ Beckzum · older Danish and English songs in new remixes",
-        "DJ Beckzum · ältere dänische und englische Songs in neuen Remixen"
-      ]
-    },
-    {
-      "id": "daily-2026-12-13-dj-don-hunter",
-      "kind": "community",
-      "href": "https://www.twitch.tv/dj_don_hunter",
-      "until": "2026-12-14T12:00:00+01:00",
-      "text": [
-        "DJ Don Hunter · find en dansksproget kanal i Twitchs DJ-kategori",
-        "DJ Don Hunter · find a Danish-language channel in Twitch’s DJs category",
-        "DJ Don Hunter · ein dänischsprachiger Kanal in der Twitch-DJ-Kategorie"
-      ]
-    },
-    {
-      "id": "daily-2026-12-13-otto-skov",
-      "kind": "community",
-      "href": "https://www.twitch.tv/otto_skov",
-      "until": "2026-12-14T12:00:00+01:00",
-      "text": [
-        "Otto Skov · opdag en dansksproget DJ-kanal på Twitch",
-        "Otto Skov · discover a Danish-language DJ channel on Twitch",
-        "Otto Skov · entdecke einen dänischsprachigen DJ-Kanal auf Twitch"
-      ]
-    },
-    {
-      "id": "daily-2026-12-13-sofolu",
-      "kind": "community",
-      "href": "https://www.twitch.tv/sofolu",
-      "until": "2026-12-14T12:00:00+01:00",
-      "text": [
-        "Sofolu · endnu et sted at finde dansksprogede DJ-streams",
-        "Sofolu · another place to find Danish-language DJ streams",
-        "Sofolu · hier findest du weitere dänischsprachige DJ-Streams"
-      ]
-    },
-    {
       "text": [
         "Trance Tuesday · Gåsehud i pausen eller ved droppet?",
         "Trance Tuesday · Goosebumps in the break or at the drop?",
@@ -175,6 +131,50 @@
       "kind": "community",
       "id": "w51-chat-2",
       "until": "2026-12-20T12:00:00+01:00"
+    },
+    {
+      "id": "daily-2026-12-14-djgulvbass",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djgulvbass",
+      "until": "2026-12-15T12:00:00+01:00",
+      "text": [
+        "DjGulvBasS · find en dansksproget kanal i Twitchs DJ-kategori",
+        "DjGulvBasS · find a Danish-language channel in Twitch’s DJs category",
+        "DjGulvBasS · finde einen dänischsprachigen Kanal in der Twitch-DJ-Kategorie"
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-vearkstedet",
+      "kind": "community",
+      "href": "https://www.twitch.tv/vearkstedet",
+      "until": "2026-12-15T12:00:00+01:00",
+      "text": [
+        "Vearkstedet · opdag en dansksproget Twitch-kanal fra DJ-miljøet",
+        "Vearkstedet · discover a Danish-language channel from Twitch’s DJ community",
+        "Vearkstedet · entdecke einen dänischsprachigen Kanal aus der Twitch-DJ-Szene"
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-kaptajndk",
+      "kind": "community",
+      "href": "https://www.twitch.tv/kaptajndk",
+      "until": "2026-12-15T12:00:00+01:00",
+      "text": [
+        "KaptajnDK · et kanaltip til dig, der leder efter danske DJ-streams",
+        "KaptajnDK · a channel to explore if you’re looking for Danish DJ streams",
+        "KaptajnDK · ein Kanaltipp für Fans dänischsprachiger DJ-Streams"
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-dj-karma",
+      "kind": "community",
+      "href": "https://www.twitch.tv/dj__karma",
+      "until": "2026-12-15T12:00:00+01:00",
+      "text": [
+        "DJ Karma · gå på opdagelse i den dansksprogede DJ-kanal på Twitch",
+        "DJ Karma · explore this Danish-language DJ channel on Twitch",
+        "DJ Karma · entdecke diesen dänischsprachigen DJ-Kanal auf Twitch"
+      ]
     }
   ],
   "breaking": [],
