@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "stories": [
+    {
+      "id": "justice-gta-vi-score-2026",
+      "date": "2026-12-14",
+      "kind": "release",
+      "title": [
+        "Justice skrev til spillets scener og udgav musikken som album",
+        "Justice wrote for game scenes and turned the score into an album",
+        "Justice schrieben für Spielszenen und machten daraus ein Album"
+      ],
+      "intro": [
+        "Musikken til Grand Theft Auto VI udkom 11. december. Arbejdet med spillets åbningsscene førte den franske duo sammen med Michael McDonald.",
+        "The Grand Theft Auto VI score came out on 11 December. Writing for the game’s opening scene brought the French duo together with Michael McDonald.",
+        "Die Musik zu Grand Theft Auto VI erschien am 11. Dezember. Die Arbeit an der Eröffnungsszene brachte das französische Duo mit Michael McDonald zusammen."
+      ],
+      "story": [
+        "Da Justice havde skrevet en instrumental demo til åbningsscenen i Grand Theft Auto VI, hørte de en plads til Michael McDonalds stemme. Xavier de Rosnay fortæller til British GQ, at de indspillede Starting from Zero med ham i en stue i Los Feliz i Los Angeles. Til Pusher var opgaven en anden. Musikken skulle få spilleren til at mærke panikken, når en bestemt mission satte ind. Her arbejdede duoen med Gesaffelstein.\n\nRockstar beskriver musikken som et adaptivt score, der kan ændre sig undervejs i spillet. På albummet, der udkom 11. december, kan de samme kompositioner høres i en fast rækkefølge. De to samarbejder viser, hvor forskelligt Justice greb scenerne an. Åbningen fik en sangstemme, mens Pusher skulle sætte spilleren under pres gennem selve lyden.",
+        "After writing an instrumental demo for the opening scene of Grand Theft Auto VI, Justice heard a place for Michael McDonald’s voice. Xavier de Rosnay told British GQ that they recorded Starting from Zero with him in a living room in Los Feliz, Los Angeles. Pusher called for a different approach. The music was meant to make the player feel panic as a particular mission began, and the duo worked with Gesaffelstein on that track.\n\nRockstar describes the score as adaptive, with the music changing as the game unfolds. On the album released on 11 December, the compositions can be heard in a fixed sequence. The two collaborations show how differently Justice approached those scenes. The opening called for a singing voice, while Pusher was designed to put the player under pressure through sound.",
+        "Nach dem Instrumental-Demo für die Eröffnungsszene von Grand Theft Auto VI hörten Justice darin Platz für Michael McDonalds Stimme. Xavier de Rosnay erzählte der britischen GQ, dass sie Starting from Zero mit ihm in einem Wohnzimmer in Los Feliz in Los Angeles aufnahmen. Bei Pusher war die Aufgabe eine andere. Die Musik sollte zu Beginn einer bestimmten Mission Panik auslösen. Dafür arbeitete das Duo mit Gesaffelstein zusammen.\n\nRockstar beschreibt die Musik als adaptiven Score, der sich dem Spielverlauf anpasst. Auf dem am 11. Dezember erschienenen Album lassen sich die Kompositionen in einer festen Reihenfolge hören. Die beiden Kooperationen zeigen, wie unterschiedlich Justice an die Szenen heranging. Für den Auftakt kam eine Gesangsstimme hinzu, während Pusher allein durch seinen Klang Druck aufbauen sollte."
+      ],
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134",
+          "label": "Apple Music · Original Score"
+        },
+        {
+          "url": "https://www.gq-magazine.co.uk/article/justice-gq-hype-interview-07-12-26",
+          "label": "British GQ · Justice interview"
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice",
+          "label": "Rockstar Games · Adaptive score"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134",
+        "caption": "Justice · Grand Theft Auto VI: Original Score"
+      }
+    },
     {
       "id": "kid-cudi-rager-visions-in-the-night-2026",
       "date": "2026-12-13",
@@ -199,49 +238,6 @@
         "url": "https://f4.bcbits.com/img/a0635137923_5.jpg",
         "credit": "https://kruderanddorfmeister.bandcamp.com/album/inside",
         "caption": "Kruder & Dorfmeister · INSIDE"
-      }
-    },
-    {
-      "id": "iboga-ticon-oresund-culture-box-2026",
-      "kind": "upcoming",
-      "date": "2026-12-08",
-      "title": [
-        "Før broen tog trancefolket færgen til Malmö",
-        "Before the bridge, trance ravers took the ferry to Malmö",
-        "Vor der Brücke nahmen Trance-Fans die Fähre nach Malmö"
-      ],
-      "intro": [
-        "Ticon og Emok deler program på Culture Box 11. december. Det er en anledning til at se tilbage på de klubforbindelser over Øresund, som prægede Iboga Records.",
-        "Ticon and Emok share a bill at Culture Box on 11 December, revisiting a club connection across the Øresund that helped shape Iboga Records.",
-        "Ticon und Emok stehen am 11. Dezember im Culture Box auf demselben Programm. Der Abend erinnert an die Clubverbindungen über den Öresund, die Iboga Records prägten."
-      ],
-      "story": [
-        "Før Øresundsbroen tog Mikael Dahlgaard og Michael Abel Larsen færgen fra København til raves i Malmö. De to Iboga-stiftere, kendt som Emok og Banel, havde mødt hinanden til Kenneth Bagers Coma-fester. I Beatportals interview beskriver de en københavnsk scene, hvor forskellige elektroniske stilarter fandtes på samme dansegulv. Turene til Malmö blev en del af den udveksling.\n\nDen svenske duo Ticon kom til Iboga ad en anden vej. I et interview med Analogik fortalte Filip Mardberg og Fredrik Gilenholt, at de allerede havde haft numre på selskabet og kendt Emok og Banel i årevis, da de valgte Iboga til deres første album på labelen. I Love You, Who Are You? udkom 10. marts 2011. De havde arbejdet på det i næsten to et halvt år og beskrev numrene som mere kluborienterede end på deres forrige album. Iboga fremhævede både progressive house, techno og trance i musikken.\n\nFredag den 11. december står Ticon og Emok igen på samme program, denne gang i Culture Box’ Black Box i København. Dørene åbner kl. 22.00. Bag navnene på plakaten ligger en forbindelse, der begyndte med klubbesøg på tværs af sundet og siden blev til pladeudgivelser.",
-        "Before the Øresund Bridge, Mikael Dahlgaard and Michael Abel Larsen took the ferry from Copenhagen to raves in Malmö. The two Iboga founders, known as Emok and Banel, had met at Kenneth Bager’s Coma parties. In a Beatportal interview they describe a Copenhagen scene where different strains of electronic music shared a dance floor. The trips to Malmö became part of that exchange.\n\nSwedish duo Ticon came to Iboga by a different route. Filip Mardberg and Fredrik Gilenholt told Analogik that they had already contributed tracks to the label and known Emok and Banel for years when they chose Iboga for their first album on the imprint. I Love You, Who Are You? came out on 10 March 2011. They had worked on it for nearly two and a half years and described it as more club-oriented than their previous album. Iboga singled out progressive house, techno and trance among its influences.\n\nOn Friday 11 December, Ticon and Emok share a bill at Culture Box’s Black Box in Copenhagen. Doors open at 22:00. Behind the names on the bill is a relationship that grew out of club nights across the strait and found its way onto records.",
-        "Vor dem Bau der Öresundbrücke fuhren Mikael Dahlgaard und Michael Abel Larsen mit der Fähre von Kopenhagen zu Raves in Malmö. Die beiden Iboga-Gründer, bekannt als Emok und Banel, hatten sich auf Kenneth Bagers Coma-Partys kennengelernt. Im Gespräch mit Beatportal beschreiben sie eine Kopenhagener Szene, in der verschiedene Spielarten elektronischer Musik auf derselben Tanzfläche zusammenkamen. Die Fahrten nach Malmö wurden Teil dieses Austauschs.\n\nDas schwedische Duo Ticon fand auf einem anderen Weg zu Iboga. Filip Mardberg und Fredrik Gilenholt erzählten Analogik, dass sie bereits einzelne Stücke auf dem Label veröffentlicht hatten und Emok und Banel seit Jahren kannten, bevor sie dort ihr erstes Album herausbrachten. I Love You, Who Are You? erschien am 10. März 2011. Fast zweieinhalb Jahre hatten sie daran gearbeitet. Das Duo beschrieb die Stücke als stärker auf den Club ausgerichtet als auf dem Vorgängeralbum. Iboga hob darin unter anderem Progressive House, Techno und Trance hervor.\n\nAm Freitag, dem 11. Dezember, stehen Ticon und Emok gemeinsam im Programm der Black Box im Kopenhagener Culture Box. Einlass ist um 22 Uhr. Hinter den Namen auf dem Programm steckt eine Verbindung, die auf Clubnächten beiderseits des Öresunds wuchs und später auf Platten zu hören war."
-      ],
-      "sources": [
-        {
-          "url": "https://www.beatportal.com/articles/1017290-label-of-the-month-iboga-records",
-          "label": "Beatportal · Emok & Banel"
-        },
-        {
-          "url": "https://analogik.com/articles/19161/ticon-interview",
-          "label": "Analogik · Ticon interview"
-        },
-        {
-          "url": "https://iboga-beatspace.bandcamp.com/album/ticon-i-love-you-who-are-you-iboga-records",
-          "label": "Iboga Records · Album"
-        },
-        {
-          "url": "https://culture-box.com/event/fri-11-december-2026/",
-          "label": "Culture Box · Programme"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a0732310897_5.jpg",
-        "credit": "https://iboga-beatspace.bandcamp.com/album/ticon-i-love-you-who-are-you-iboga-records",
-        "caption": "Ticon · I Love You, Who Are You? · Iboga Records"
       }
     }
   ]
