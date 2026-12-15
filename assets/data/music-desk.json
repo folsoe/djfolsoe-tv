@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "stories": [
+    {
+      "id": "goldfish-sand-johannesburg-2026",
+      "date": "2026-12-15",
+      "kind": "release",
+      "title": [
+        "Et skolekor fra Johannesburg gav GoldFishs Sand nyt liv",
+        "A Johannesburg school choir brought GoldFish’s Sand back to life",
+        "Ein Schulchor aus Johannesburg gab GoldFishs Sand neues Leben"
+      ],
+      "intro": [
+        "En skitse fra et studie i Amsterdam lå på harddisken, indtil GoldFish fik idéen til et kor på zulu. Nu er samarbejdet med Watermät med på The 33rd Parallel South.",
+        "A sketch from an Amsterdam studio sat on a hard drive until GoldFish imagined it with a choir singing in Zulu. The Watermät collaboration now appears on The 33rd Parallel South.",
+        "Eine Studioskizze aus Amsterdam blieb auf der Festplatte liegen, bis GoldFish auf die Idee mit einem Chor kamen, der auf Zulu singt. Die Zusammenarbeit mit Watermät ist jetzt auf The 33rd Parallel South zu hören."
+      ],
+      "story": [
+        "GoldFishs Sand begyndte i et studie i Amsterdam med den franske producer Watermät. Skitsen blev liggende, indtil duoen fik idéen til at lade et børnekor synge på zulu. GoldFish fortæller til Magnetic Magazine, at deres mangeårige samarbejdspartner Sakhile Moleshe satte dem i kontakt med musiklederen på Auckland Park Preparatory School i Johannesburg. En zuluunderviser hjalp med teksten, og et kor fra femte klasse indspillede vokalen.\n\nDa optagelsen kom tilbage, tog produktionen fart igen. Watermät lagde en Moog-synth og stortromme ind i nummerets drop. På den færdige udgivelse synger koret på både zulu og engelsk. Sand er med på The 33rd Parallel South, som udkom 4. december på duoens eget label, 33 Degrees. Titlen peger tilbage mod Sydafrika, hvor GoldFish begyndte. På Sand er den forbindelse konkret: en skitse fra Amsterdam fandt sin stemme i et skolekor i Johannesburg.",
+        "GoldFish’s Sand began in an Amsterdam studio with French producer Watermät. The sketch sat unfinished until the duo thought of asking a children’s choir to sing in Zulu. GoldFish told Magnetic Magazine that longtime collaborator Sakhile Moleshe put them in touch with the head of music at Auckland Park Preparatory School in Johannesburg. A Zulu teacher helped with the words, and a fifth-grade choir recorded the vocal.\n\nWhen the recording came back, production picked up again. Watermät added a Moog synth and kick drum to the drop. On the finished track, the choir sings in Zulu and English. Sand appears on The 33rd Parallel South, released on 4 December through the duo’s own 33 Degrees label. The title points back to South Africa, where GoldFish got their start. On Sand that connection is tangible: a sketch from Amsterdam found its voice in a Johannesburg school choir.",
+        "GoldFishs Sand begann in einem Amsterdamer Studio mit dem französischen Produzenten Watermät. Die Skizze blieb liegen, bis das Duo auf die Idee kam, einen Kinderchor auf Zulu singen zu lassen. GoldFish erzählten Magnetic Magazine, dass ihr langjähriger Weggefährte Sakhile Moleshe den Kontakt zur Musikleitung der Auckland Park Preparatory School in Johannesburg herstellte. Eine Lehrkraft für Zulu half beim Text, und ein Chor der fünften Klasse nahm den Gesang auf.\n\nAls die Aufnahme zurückkam, nahm die Produktion wieder Fahrt auf. Watermät ergänzte den Drop mit einem Moog-Synthesizer und einer Bassdrum. In der fertigen Fassung singt der Chor auf Zulu und Englisch. Sand ist auf The 33rd Parallel South zu hören, das am 4. Dezember auf dem eigenen Label 33 Degrees erschien. Der Titel verweist auf Südafrika, wo GoldFish anfingen. Auf Sand wird dieser Bezug hörbar: Eine Skizze aus Amsterdam fand ihre Stimme in einem Schulchor aus Johannesburg."
+      ],
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/album/the-33rd-parallel-south/6828876234",
+          "label": "Apple Music · The 33rd Parallel South"
+        },
+        {
+          "url": "https://magneticmag.com/2026/12/goldfish-interview/",
+          "label": "Magnetic Magazine · GoldFish interview"
+        },
+        {
+          "url": "https://edm.com/music-releases/goldfish-33rd-parallel-south/",
+          "label": "EDM.com · Release and background"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/83/66/398366d5-6932-ed96-4c1a-ebc24004a602/193436493284_GFEPrdParallelSOUTHv.jpg/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/the-33rd-parallel-south/6828876234",
+        "caption": "GoldFish · The 33rd Parallel South · 33 Degrees"
+      }
+    },
     {
       "id": "justice-gta-vi-score-2026",
       "date": "2026-12-14",
@@ -203,41 +242,6 @@
         "url": "https://vielsker.dk/wp-content/uploads/2025/11/Barcode-Brothers-2025-1024x517.jpg",
         "credit": "https://vielsker.dk/barcode-brothers/",
         "caption": "Barcode Brothers · Vi Elsker"
-      }
-    },
-    {
-      "id": "kruder-dorfmeister-inside-2027",
-      "kind": "upcoming",
-      "date": "2026-12-09",
-      "title": [
-        "Efter årtier med DJ-mix har Kruder & Dorfmeister indspillet INSIDE",
-        "After decades of DJ mixes, Kruder & Dorfmeister record INSIDE",
-        "Nach Jahrzehnten mit DJ-Mixen nehmen Kruder & Dorfmeister INSIDE auf"
-      ],
-      "intro": [
-        "Den østrigske duo udgiver et nyindspillet studiealbum 16. april 2027. På den første single, Play With Me, synger Valerie Etienne.",
-        "The Austrian duo’s newly recorded studio album arrives on 16 April 2027. Valerie Etienne sings on the lead single, Play With Me.",
-        "Das österreichische Duo veröffentlicht am 16. April 2027 ein neu aufgenommenes Studioalbum. Auf der ersten Single Play With Me singt Valerie Etienne."
-      ],
-      "story": [
-        "Under den seneste K&D Sessions-turné spillede Peter Kruder og Richard Dorfmeister med livemusikere. Ifølge duoens egen albumtekst hæftede de sig ved, hvor opmærksomt publikum fulgte koncertens mest stille passager. Samspillet med musikere og arbejdet med sange og stemmer blev også en del af arbejdet i studiet på INSIDE.\n\nDuoen fik sit gennembrud som fortolkere af andres musik med DJ-Kicks-mixet i 1996 og The K&D Sessions i 1998. Da de udgav 1995 i 2020, var det optagelser fra arkivet. INSIDE er et nyindspillet studiealbum med blandt andre Valerie Etienne, Alice Russell og Ras Tweed. På Play With Me er det Etiennes stemme, der introducerer det nye album. Skiftet fra DJ-mix til et album bygget op om egne kompositioner og gæstestemmer giver den velkendte, afdæmpede lyd en ny ramme.",
-        "On their recent K&D Sessions tour, Peter Kruder and Richard Dorfmeister played with live musicians. In the duo’s notes for INSIDE, they recall how closely audiences followed the quietest passages. That interplay with musicians, along with a focus on songs and voices, carried into the studio.\n\nThe pair made their name interpreting other people’s music on their 1996 DJ-Kicks mix and 1998’s The K&D Sessions. When they released 1995 in 2020, it drew on archive recordings. INSIDE is a newly recorded studio album featuring guests including Valerie Etienne, Alice Russell and Ras Tweed. Etienne’s voice introduces the record on Play With Me. Moving from DJ mixes to an album built around their own compositions and guest voices gives their familiar restraint a different setting.",
-        "Auf ihrer jüngsten K&D-Sessions-Tour spielten Peter Kruder und Richard Dorfmeister mit Live-Musikern. In ihrem Begleittext zu INSIDE erinnern sie sich daran, wie aufmerksam das Publikum gerade den leisesten Passagen folgte. Das Zusammenspiel mit den Musikern und die Arbeit mit Songs und Stimmen setzten sich im Studio fort.\n\nBekannt wurde das Duo mit seinen Interpretationen fremder Musik im DJ-Kicks-Mix von 1996 und auf The K&D Sessions von 1998. Das 2020 veröffentlichte Album 1995 griff auf Archivaufnahmen zurück. Für INSIDE entstanden neue Studioaufnahmen mit Gästen wie Valerie Etienne, Alice Russell und Ras Tweed. Auf Play With Me führt Etiennes Stimme in das Album ein. Eigene Kompositionen und Gaststimmen geben dem vertrauten zurückhaltenden Klang des Duos einen neuen Rahmen."
-      ],
-      "sources": [
-        {
-          "url": "https://kruderanddorfmeister.bandcamp.com/album/inside",
-          "label": "Kruder & Dorfmeister · INSIDE"
-        },
-        {
-          "url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
-          "label": "Pitchfork · Announcement and discography"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a0635137923_5.jpg",
-        "credit": "https://kruderanddorfmeister.bandcamp.com/album/inside",
-        "caption": "Kruder & Dorfmeister · INSIDE"
       }
     }
   ]
