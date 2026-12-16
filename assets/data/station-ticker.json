@@ -133,47 +133,47 @@
       "until": "2026-12-20T12:00:00+01:00"
     },
     {
-      "id": "daily-2026-12-15-dennisdbdk",
+      "id": "daily-2026-12-16-weekend",
       "kind": "community",
-      "href": "https://www.twitch.tv/dennisdbdk",
-      "until": "2026-12-16T12:00:00+01:00",
+      "href": "https://folsoetv.dk/shows/weekend/",
+      "until": "2026-12-17T12:00:00+01:00",
       "text": [
-        "DennisDBDK · find de danske Bassarm-udsendelser på Twitch",
-        "DennisDBDK · discover the Danish Bassarm streams on Twitch",
-        "DennisDBDK · entdecke die dänischen Bassarm-Streams auf Twitch"
+        "DJ FOLSOE · Weekend lørdag 19. dec. om eftermiddagen med nyere pop, dance og aktuelle hits",
+        "DJ FOLSOE · Weekend on Saturday afternoon, 19 Dec, with recent pop, dance and current hits",
+        "DJ FOLSOE · Weekend am Samstagnachmittag, 19. Dez., mit neuerem Pop, Dance und aktuellen Hits"
       ]
     },
     {
-      "id": "daily-2026-12-15-lasse-roland",
+      "id": "daily-2026-12-16-djkiehndk",
       "kind": "community",
-      "href": "https://www.twitch.tv/lasse__roland",
-      "until": "2026-12-16T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djkiehndk/about",
+      "until": "2026-12-17T12:00:00+01:00",
       "text": [
-        "Lasse Roland · gå på opdagelse i den dansksprogede DJ-kanal",
-        "Lasse Roland · explore a Danish-language DJ channel",
-        "Lasse Roland · entdecke einen dänischsprachigen DJ-Kanal"
+        "Kanalportræt · DJ Kiehn DK spiller blandet musik på dansk Twitch",
+        "Channel spotlight · DJ Kiehn DK plays a mix of music on Danish Twitch",
+        "Kanalporträt · DJ Kiehn DK spielt einen Musikmix auf dänischem Twitch"
       ]
     },
     {
-      "id": "daily-2026-12-15-djskorpionen",
+      "id": "daily-2026-12-16-randidj",
       "kind": "community",
-      "href": "https://www.twitch.tv/djskorpionen",
-      "until": "2026-12-16T12:00:00+01:00",
+      "href": "https://www.twitch.tv/randidj",
+      "until": "2026-12-17T12:00:00+01:00",
       "text": [
-        "DJ Skorpionen · et kanaltip fra Twitchs danske DJ-miljø",
-        "DJ Skorpionen · a channel to explore in Twitch’s Danish DJ scene",
-        "DJ Skorpionen · ein Kanaltipp aus der dänischen Twitch-DJ-Szene"
+        "Kanalportræt · RandiDJ blander musik og fuglekamera på dansk Twitch",
+        "Channel spotlight · RandiDJ mixes music and a bird cam on Danish Twitch",
+        "Kanalporträt · RandiDJ verbindet auf dänischem Twitch Musik und Vogelkamera"
       ]
     },
     {
-      "id": "daily-2026-12-15-ltornbo",
+      "id": "daily-2026-12-16-dj-pommergaard",
       "kind": "community",
-      "href": "https://www.twitch.tv/ltornbo",
-      "until": "2026-12-16T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_pommergaard",
+      "until": "2026-12-17T12:00:00+01:00",
       "text": [
-        "LTornbo · find flere dansksprogede DJ-udsendelser på Twitch",
-        "LTornbo · find more Danish-language DJ streams on Twitch",
-        "LTornbo · finde weitere dänischsprachige DJ-Streams auf Twitch"
+        "Kanalguide · Find DJ Pommergaard fra Twitchs dansksprogede DJ-miljø",
+        "Channel guide · Find DJ Pommergaard from Twitch’s Danish-language DJ scene",
+        "Kanaltipp · Entdecke DJ Pommergaard aus der dänischsprachigen Twitch-DJ-Szene"
       ]
     }
   ],
