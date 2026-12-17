@@ -133,58 +133,58 @@
       "until": "2026-12-20T12:00:00+01:00"
     },
     {
-      "id": "daily-2026-12-16-weekend",
+      "id": "daily-2026-12-17-classic",
       "kind": "community",
-      "href": "https://folsoetv.dk/shows/weekend/",
-      "until": "2026-12-17T12:00:00+01:00",
+      "href": "https://folsoetv.dk/shows/eurodance/",
+      "until": "2026-12-17T18:00:00+01:00",
       "text": [
-        "DJ FOLSOE · Weekend lørdag 19. dec. om eftermiddagen med nyere pop, dance og aktuelle hits",
-        "DJ FOLSOE · Weekend on Saturday afternoon, 19 Dec, with recent pop, dance and current hits",
-        "DJ FOLSOE · Weekend am Samstagnachmittag, 19. Dez., mit neuerem Pop, Dance und aktuellen Hits"
+        "Classic Dance #90 #00 · Torsdag 17. dec. kl. 18–21 dansk tid · Eurodance, house og klubklassikere",
+        "Classic Dance #90 #00 · Thu 17 Dec, 18:00–21:00 Danish time · Eurodance, house and club classics",
+        "Classic Dance #90 #00 · Do., 17. Dez., 18–21 Uhr dänischer Zeit · Eurodance, House und Clubklassiker"
       ]
     },
     {
-      "id": "daily-2026-12-16-djkiehndk",
+      "id": "daily-2026-12-17-prophecy",
       "kind": "community",
-      "href": "https://www.twitch.tv/djkiehndk/about",
-      "until": "2026-12-17T12:00:00+01:00",
+      "href": "https://www.twitch.tv/prophecyfestival",
+      "until": "2026-12-18T12:00:00+01:00",
       "text": [
-        "Kanalportræt · DJ Kiehn DK spiller blandet musik på dansk Twitch",
-        "Channel spotlight · DJ Kiehn DK plays a mix of music on Danish Twitch",
-        "Kanalporträt · DJ Kiehn DK spielt einen Musikmix auf dänischem Twitch"
+        "Kanalportræt · Prophecy Festival bruger Twitch til DJ-sæt og kig bag festivalens kulisser",
+        "Channel spotlight · Prophecy Festival uses Twitch for DJ sets and a look behind the scenes",
+        "Kanalporträt · Prophecy Festival bietet auf Twitch DJ-Sets und Einblicke hinter die Kulissen"
       ]
     },
     {
-      "id": "daily-2026-12-16-randidj",
+      "id": "daily-2026-12-17-dj-slug",
       "kind": "community",
-      "href": "https://www.twitch.tv/randidj",
-      "until": "2026-12-17T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_slug",
+      "until": "2026-12-18T12:00:00+01:00",
       "text": [
-        "Kanalportræt · RandiDJ blander musik og fuglekamera på dansk Twitch",
-        "Channel spotlight · RandiDJ mixes music and a bird cam on Danish Twitch",
-        "Kanalporträt · RandiDJ verbindet auf dänischem Twitch Musik und Vogelkamera"
+        "Kanaltip · Find DJ Slug fra Twitchs dansksprogede DJ-miljø",
+        "Channel tip · Discover DJ Slug from Twitch’s Danish-language DJ scene",
+        "Kanaltipp · Entdecke DJ Slug aus der dänischsprachigen Twitch-DJ-Szene"
       ]
     },
     {
-      "id": "daily-2026-12-16-dj-pommergaard",
+      "id": "daily-2026-12-17-disko-kaj",
       "kind": "community",
-      "href": "https://www.twitch.tv/dj_pommergaard",
-      "until": "2026-12-17T12:00:00+01:00",
+      "href": "https://www.twitch.tv/disko_kaj",
+      "until": "2026-12-18T12:00:00+01:00",
       "text": [
-        "Kanalguide · Find DJ Pommergaard fra Twitchs dansksprogede DJ-miljø",
-        "Channel guide · Find DJ Pommergaard from Twitch’s Danish-language DJ scene",
-        "Kanaltipp · Entdecke DJ Pommergaard aus der dänischsprachigen Twitch-DJ-Szene"
+        "Kanaltip · Se profilen for Disko Kaj, som har spillet i Twitchs dansksprogede DJ-kategori",
+        "Channel tip · Explore Disko Kaj’s profile, featured in Twitch’s Danish-language DJ category",
+        "Kanaltipp · Entdecke Disko Kaj aus der dänischsprachigen Twitch-DJ-Kategorie"
       ]
     },
     {
-      "id": "daily-2026-12-16-what-happens",
+      "id": "daily-2026-12-17-volume-village",
       "kind": "community",
-      "href": "https://www.facebook.com/events/1475015114568029",
-      "until": "2026-12-17T09:00:00+01:00",
+      "href": "https://www.facebook.com/events/1460054285665852/",
+      "until": "2026-12-18T09:00:00+01:00",
       "text": [
-        "19. dec. kl. 22.00 · Culture Box, København · What Happens med Tim Andresen, Lean Robotti, Rexie Lex, Larsh og Eusherr",
-        "19 Dec, 22:00 · Culture Box, Copenhagen · What Happens with Tim Andresen, Lean Robotti, Rexie Lex, Larsh and Eusherr",
-        "19. Dez., 22:00 Uhr · Culture Box, Kopenhagen · What Happens mit Tim Andresen, Lean Robotti, Rexie Lex, Larsh und Eusherr"
+        "19. dec. kl. 22 · Volume Village, Aarhus · 12 DJs of Christmas med bl.a. Noratheexplorer og Julianism",
+        "19 Dec, 22:00 · Volume Village, Aarhus · 12 DJs of Christmas with Noratheexplorer, Julianism and more",
+        "19. Dez., 22 Uhr · Volume Village, Aarhus · 12 DJs of Christmas mit Noratheexplorer, Julianism und weiteren DJs"
       ]
     }
   ],
