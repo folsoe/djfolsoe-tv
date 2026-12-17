@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "stories": [
+    {
+      "id": "fifi-forte-paul-c-one-beat-2026",
+      "date": "2026-12-17",
+      "kind": "ep",
+      "title": [
+        "Et møde i Padova førte FIFI FORTE og Paul C til One Beat",
+        "A meeting in Padova led FIFI FORTE and Paul C to One Beat",
+        "Aus einer Begegnung in Padua wurde One Beat von FIFI FORTE und Paul C"
+      ],
+      "intro": [
+        "De to producere sendte skitser frem og tilbage efter en kluboptræden i Italien. Resultatet er FIFI FORTEs debut på Manchester-labelen Kaluki Musik.",
+        "The two producers traded sketches after a club appearance in Italy. The result is FIFI FORTE’s debut on Manchester label Kaluki Musik.",
+        "Nach einem Clubauftritt in Italien tauschten die beiden Entwürfe aus. Daraus entstand FIFI FORTEs Debüt beim Manchester-Label Kaluki Musik."
+      ],
+      "story": [
+        "FIFI FORTE mødte Paul C efter et spillejob i Padova i 2025. De begyndte at sende musik til hinanden, og udvekslingen blev til deres første fælles EP, One Beat. Den udkom 11. december på Kaluki Musik. For den London-baserede DJ og producer er det første udgivelse på Manchester-labelen, som hun fortæller til Dancing Astronaut, at hun længe har fulgt.\n\nSamarbejdet begyndte med tidlige skitser. Begge arbejdede videre med arrangementerne og trommerne, indtil de havde to færdige numre. FIFI FORTE fortæller, at hun spillede dem på klubber og festivaler inden udgivelsen. På titelnummeret bærer de rullende trommer og bassen fremdriften. På You And Me har de skåret arrangementet ned, så rytmen får mere plads. EP’en samler dermed to måder at bruge klubbens energi på, udviklet i det samme samarbejde.",
+        "FIFI FORTE met Paul C after a set in Padova in 2025. They began sending music back and forth, and the exchange became their first joint EP, One Beat. It came out on 11 December on Kaluki Musik. For the London-based DJ and producer, it is her first release on the Manchester label she told Dancing Astronaut she had long admired.\n\nThe collaboration began with early sketches. Both producers worked on the arrangements and drums until they had two finished tracks. FIFI FORTE says she played them in clubs and at festivals before release. On the title track, rolling drums and bass provide the momentum. On You And Me, the arrangement is pared back to give the rhythm more space. The EP captures two ways of working with the energy of a club, developed in the same collaboration.",
+        "FIFI FORTE lernte Paul C nach einem Auftritt in Padua im Jahr 2025 kennen. Die beiden schickten sich Musik, und aus dem Austausch entstand ihre erste gemeinsame EP One Beat. Sie erschien am 11. Dezember bei Kaluki Musik. Für die in London ansässige DJ und Produzentin ist es die erste Veröffentlichung bei dem Label aus Manchester, dessen Arbeit sie laut Dancing Astronaut schon lange verfolgt.\n\nAm Anfang standen frühe Skizzen. Beide arbeiteten an Arrangements und Schlagzeug, bis zwei fertige Stücke vorlagen. FIFI FORTE erzählt, dass sie beide schon vor der Veröffentlichung in Clubs und auf Festivals spielte. Im Titelstück sorgen rollende Drums und der Bass für den Vorwärtsdrang. Bei You And Me ist das Arrangement schlanker, sodass der Rhythmus mehr Raum bekommt. Die EP versammelt zwei Ansätze für die Tanzfläche, die aus derselben Zusammenarbeit entstanden."
+      ],
+      "sources": [
+        {
+          "url": "https://open.spotify.com/album/67MnUc1f1CyQgxUB8gzTJw",
+          "label": "Spotify · One Beat EP"
+        },
+        {
+          "url": "https://dancingastronaut.com/2026/12/fifi-forte-and-paul-c-link-up-for-one-beat-her-kaluki-debut/",
+          "label": "Dancing Astronaut · FIFI FORTE interview"
+        },
+        {
+          "url": "https://electric-mode.co.uk/2026/12/11/fifi-forte-makes-kaluki-debut-alongside-paul-c-with-one-beat/",
+          "label": "Electric Mode · Release"
+        }
+      ],
+      "image": {
+        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255c9ccb2ab17efd3a08d68d4",
+        "credit": "https://open.spotify.com/album/67MnUc1f1CyQgxUB8gzTJw",
+        "caption": "Paul C & FIFI FORTE · One Beat EP · Kaluki Musik"
+      }
+    },
     {
       "id": "aqua-roses-are-red-dansk-klubradio-1996",
       "kind": "archive",
@@ -207,49 +246,6 @@
         "url": "https://f4.bcbits.com/img/a3090304915_5.jpg",
         "credit": "https://arminvanbuuren.bandcamp.com/album/a-state-of-trance-year-mix-2026-mixed-by-armin-van-buuren",
         "caption": "A State of Trance Year Mix 2026 · Armin van Buuren"
-      }
-    },
-    {
-      "id": "de-nattergale-stovle-dance-turne-2026",
-      "kind": "upcoming",
-      "date": "2026-12-11",
-      "title": [
-        "Da nisserne fandt deres stemme, fandt De Nattergale sangene",
-        "How the elves’ voices gave De Nattergale their songs",
-        "Wie die Stimmen der Wichtel De Nattergale zu ihren Liedern führten"
-      ],
-      "intro": [
-        "Et forsøg på at opfinde et nissesprog strandede. Blandingen af dansk og engelsk gjorde sangene lettere at skrive, og The Støvle Dance er stadig med, når The Julekalender spiller i Vejle 11.–12. december.",
-        "An attempt to invent a language for the elves stalled. Mixing Danish and English unlocked the songwriting, and The Støvle Dance is still part of The Julekalender as it plays Vejle on 11–12 December.",
-        "Der Versuch, eine Wichtelsprache zu erfinden, verlief im Sand. Die Mischung aus Dänisch und Englisch erleichterte das Schreiben der Lieder. The Støvle Dance gehört auch in Vejle am 11. und 12. Dezember zur Bühnenfassung."
-      ],
-      "story": [
-        "De Nattergale havde tænkt sig at give nisserne i The Julekalender et sprog helt for sig selv. Da arbejdet gik i stå, fandt trioen en anden vej. Uffe Rørbæk Madsen fortæller i et interview med Herning Ny Teater, at tv-sketches med Per Pallesen og Tommy Kenter inspirerede dem til at blande dansk og engelsk. Viggo Sommer husker, at sange og tekster blev sjove at skrive, da blandingen først var på plads. Figurerne havde fået en måde at tale på, som trioen kunne skrive videre med i musikken.\n\nI teaterudgaven er 24 tv-afsnit samlet i én forestilling. Gordon Kennedy fortæller til Aarhus Inside, hvordan publikum ofte ved, hvilken replik der kommer, og stadig glæder sig til at høre den. Sangene blev bevaret, blandt dem The Støvle Dance. Det er et sted, hvor det sprog, trioen fandt til manuskriptet, kan genkendes med det samme i musikken. Kennedy spiller sammen med Niels Olsen og Christian Damsgaard i Vejle Musikteater 11.–12. december 2026. Turnéen fortsætter til Aalborg og Odense.",
-        "De Nattergale set out to give the elves in The Julekalender a language of their own. When that effort stalled, the trio found another approach. Uffe Rørbæk Madsen tells Herning Ny Teater that television sketches by Per Pallesen and Tommy Kenter inspired their blend of Danish and English. Viggo Sommer recalls that writing songs and lyrics became a pleasure once the mixture was in place. The characters had a way of speaking that the trio could carry into the music.\n\nThe stage adaptation brings 24 television episodes into one performance. Speaking to Aarhus Inside, Gordon Kennedy describes how audiences often know a line is coming and still look forward to hearing it. The adaptation keeps the songs, including The Støvle Dance, where the characters’ speech is immediately recognisable in the music. Kennedy performs with Niels Olsen and Christian Damsgaard at Vejle Musikteater on 11–12 December 2026. The tour continues to Aalborg and Odense.",
-        "De Nattergale wollten den Wichteln in The Julekalender eine eigene Sprache geben. Als sie damit nicht weiterkamen, fand das Trio einen anderen Ansatz. Uffe Rørbæk Madsen erzählt im Interview mit Herning Ny Teater, dass Fernsehsketche mit Per Pallesen und Tommy Kenter sie dazu brachten, Dänisch und Englisch zu mischen. Viggo Sommer erinnert sich, wie viel Spaß das Schreiben von Liedern und Texten machte, sobald diese Mischung stand. Die Figuren hatten eine eigene Stimme gefunden, die das Trio in die Musik übertragen konnte.\n\nDie Bühnenfassung bündelt 24 Fernsehfolgen in einer Vorstellung. Gordon Kennedy schildert Aarhus Inside, wie das Publikum viele Repliken bereits kennt und sich trotzdem darauf freut. Die Lieder sind geblieben, darunter The Støvle Dance. In diesem Stück erkennt man die Sprache der Figuren sofort in der Musik wieder. Kennedy spielt mit Niels Olsen und Christian Damsgaard am 11. und 12. Dezember 2026 im Vejle Musikteater. Danach führt die Tour nach Aalborg und Odense."
-      ],
-      "sources": [
-        {
-          "url": "https://herningnyteater.dk/the-julekalender-de-nattergale/",
-          "label": "Herning Ny Teater · De Nattergale"
-        },
-        {
-          "url": "https://aarhusinside.dk/the-julekalender-i-musikhuset-aarhus/",
-          "label": "Aarhus Inside · Gordon Kennedy"
-        },
-        {
-          "url": "https://www.vejlemusikteater.dk/program/the-julekalender/",
-          "label": "Vejle Musikteater · 11.–12. december"
-        },
-        {
-          "url": "https://lionmusicals.dk/julekalender/koeb-billet/",
-          "label": "Lion Musicals · Turné"
-        }
-      ],
-      "image": {
-        "url": "https://www.scenen.dk/wp-content/uploads/2026/03/Mark-Winkelmann.jpg",
-        "credit": "https://www.scenen.dk/turne/the-julekalender-2/",
-        "caption": "The Julekalender · Sceneholdet / stage cast / Bühnenensemble · Mark Winkelmann"
       }
     }
   ]
