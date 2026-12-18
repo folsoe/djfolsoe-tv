@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "stories": [
+    {
+      "id": "armin-avira-vannelli-play-with-the-voice-2026",
+      "date": "2026-12-18",
+      "kind": "release",
+      "title": [
+        "Armin van Buuren og AVIRA tager Joe T. Vannellis houseklassiker med ind i trance",
+        "Armin van Buuren and AVIRA take Joe T. Vannelli’s house classic into trance",
+        "Armin van Buuren und AVIRA holen Joe T. Vannellis House-Klassiker in den Trance"
+      ],
+      "intro": [
+        "Play with the Voice begyndte som en italiensk houseudgivelse i 1993. Joe T. Vannelli står selv blandt de tre krediterede kunstnere på den nye version, der udkom 18. december.",
+        "Play with the Voice began as an Italian house record in 1993. Joe T. Vannelli himself is one of the three credited artists on the new version, released on 18 December.",
+        "Play with the Voice erschien 1993 als italienische House-Platte. Joe T. Vannelli ist selbst einer der drei genannten Künstler der neuen Fassung vom 18. Dezember."
+      ],
+      "story": [
+        "Joe T. Vannellis Play with the Voice har bevæget sig mellem flere klublyde siden 1993. På originalen var Csilla krediteret som vokalist. Da John Digweed og Nick Muir senere tog nummeret op, lod de ifølge Armada Music hendes stemme løbe gennem et progressivt arrangement. Den version viser, at forbindelsen mellem Vannellis house og en mere progressiv klublyd var der længe før den nye udgivelse.\n\nPå versionen, der udkom 18. december på Armada Music, står Vannelli sammen med Armin van Buuren og AVIRA. De to producere har arbejdet sammen siden 2020, blandt andet på Hollow med Be No Rain og senere på Offshore med Chicane. Med Play with the Voice går de tilbage til en anden del af 90’ernes klubhistorie. Forbindelsen til originalen står denne gang også i kunstnerkrediteringen, hvor Vannelli deler pladsen med dem på den nye tranceudgivelse.",
+        "Joe T. Vannelli’s Play with the Voice has passed through several club sounds since 1993. The original credited Csilla as vocalist. When John Digweed and Nick Muir revisited the track, Armada Music says they threaded her voice through a progressive arrangement. That version shows how Vannelli’s house had already found its way into a more progressive club sound before the latest release.\n\nOn the version released by Armada Music on 18 December, Vannelli is billed alongside Armin van Buuren and AVIRA. The two producers have worked together since 2020, including on Hollow with Be No Rain and later on Offshore with Chicane. Play with the Voice takes them back to a different part of 1990s club history. This time the link to the original is right there in the artist credits, where Vannelli shares the billing on the new trance release.",
+        "Joe T. Vannellis Play with the Voice hat seit 1993 mehrere Clubstile durchlaufen. Auf dem Original war Csilla als Sängerin genannt. Als John Digweed und Nick Muir das Stück später aufgriffen, ließen sie ihre Stimme laut Armada Music in ein progressives Arrangement einfließen. Schon diese Fassung zeigt, wie Vannellis House seinen Weg in einen progressiveren Clubsound fand.\n\nAuf der am 18. Dezember bei Armada Music erschienenen Version steht Vannellis Name neben Armin van Buuren und AVIRA. Die beiden Produzenten arbeiten seit 2020 zusammen, etwa auf Hollow mit Be No Rain und später auf Offshore mit Chicane. Mit Play with the Voice greifen sie ein anderes Kapitel der Clubgeschichte der Neunziger auf. Die Verbindung zum Original steht diesmal auch in den Credits, in denen Vannelli neben den beiden auf der neuen Trance-Veröffentlichung genannt wird."
+      ],
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/album/play-with-the-voice-single/6842484592",
+          "label": "Apple Music · New single"
+        },
+        {
+          "url": "https://www.armadamusic.com/music/joe-t-vannelli-feat.-csilla-play-with-the-voice-john-digweed-nick-muir-twisted-vocal-mix",
+          "label": "Armada Music · Original and remix history"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwmusic/article/Armin-van-Buuren-and-AVIRA-to-Release-Play-With-The-Voice-with-Joe-T-Vannelli-20261217",
+          "label": "BroadwayWorld · Collaboration"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/96/c3/a596c36a-fbcf-d7a9-542d-8d21035f6986/8718522638770.png/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/play-with-the-voice-single/6842484592",
+        "caption": "Play with the Voice · Armin van Buuren, AVIRA & Joe T. Vannelli"
+      }
+    },
     {
       "id": "fifi-forte-paul-c-one-beat-2026",
       "date": "2026-12-17",
@@ -207,45 +246,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/bb/b7/9bbbb77a-2a75-c05f-15ef-5481ae465c8b/1200220597154.jpg/1200x630wp-60.jpg",
         "credit": "https://music.apple.com/in/album/visions-in-the-night/6843135946",
         "caption": "Visions in the Night · RAGER · Cover: Bush Mill / Neen"
-      }
-    },
-    {
-      "id": "asot-year-mix-2026-pete-tong",
-      "date": "2026-12-12",
-      "kind": "set",
-      "title": [
-        "Pete Tong åbner Armin van Buurens jubilæumsmix med 120 numre",
-        "Pete Tong opens Armin van Buuren’s 120-track anniversary mix",
-        "Pete Tong eröffnet Armin van Buurens Jubiläumsmix mit 120 Tracks"
-      ],
-      "intro": [
-        "Lytternes årsstemmer og Armin van Buurens egne favoritter mødes i et to timer langt mix, der runder 25 år med A State of Trance af.",
-        "Listener votes and Armin van Buuren’s own favourites meet in a two-hour mix marking 25 years of A State of Trance.",
-        "Publikumsstimmen und Armin van Buurens eigene Favoriten treffen in einem zweistündigen Mix zum 25-jährigen Jubiläum von A State of Trance aufeinander."
-      ],
-      "story": [
-        "Pete Tongs talte intro åbner det årsmix, Armin van Buuren lavede til afsnit 1310 af sit radioprogram. A State of Trance Year Mix 2026 udkom 11. december og runder programmets jubilæumsår af. Ifølge Armada Music brugte van Buuren 14 dage i studiet på at få 120 numre til at hænge sammen over to timer. Det er første gang i årsmixets historie, at han har samlet så mange numre på den tid.\n\nUdvalget samler lytternes stemmer til Tune of the Year og værtens egne favoritter. På tracklisten står bl.a. Joris Voorns Don’t Be Afraid og Oliver Smiths remix af Atlantis’ Fiji. De korte uddrag gør rækkefølgen til en del af fortællingen om året. Pete Tong sætter jubilæet i perspektiv i åbningen, og afslutningen, The Feeling Goes With You, samler tråden op fra hans intro.",
-        "Pete Tong’s spoken introduction opens the year mix Armin van Buuren made for episode 1310 of his radio show. Released on 11 December, A State of Trance Year Mix 2026 closes out the show’s anniversary year. Armada Music says van Buuren spent 14 days in the studio fitting 120 tracks into a continuous two hours, a first for the annual series.\n\nThe selection draws on listeners’ Tune of the Year votes and the host’s own favourites. The tracklist includes Joris Voorn’s Don’t Be Afraid and Oliver Smith’s remix of Atlantis’ Fiji. With such short excerpts, the running order becomes part of the story the mix tells about the year. Tong sets the anniversary in context at the opening, and the closing piece, The Feeling Goes With You, picks up the thread from his introduction.",
-        "Pete Tongs gesprochenes Intro eröffnet den Jahresmix, den Armin van Buuren für Folge 1310 seiner Radiosendung zusammengestellt hat. A State of Trance Year Mix 2026 erschien am 11. Dezember und beschließt das Jubiläumsjahr der Sendung. Laut Armada Music arbeitete van Buuren 14 Tage im Studio daran, 120 Tracks zu einem durchgehenden zweistündigen Mix zu verbinden. Für die Reihe ist das eine Premiere.\n\nDie Auswahl beruht auf den Stimmen des Publikums für Tune of the Year und den Favoriten des Moderators. Auf der Trackliste stehen unter anderem Joris Voorns Don’t Be Afraid und Oliver Smiths Remix von Atlantis’ Fiji. Bei den kurzen Ausschnitten erzählt auch die Reihenfolge etwas über das vergangene Jahr. Tong ordnet das Jubiläum zu Beginn ein, und das Schlussstück The Feeling Goes With You greift den Gedanken seines Intros wieder auf."
-      ],
-      "sources": [
-        {
-          "url": "https://arminvanbuuren.bandcamp.com/album/a-state-of-trance-year-mix-2026-mixed-by-armin-van-buuren",
-          "label": "Armin van Buuren · Tracklist"
-        },
-        {
-          "url": "https://www.armadamusic.com/news/a-state-of-trance-year-mix-2026-mixed-by-armin-van-buuren",
-          "label": "Armada Music · Year Mix 2026"
-        },
-        {
-          "url": "https://weraveyou.com/2026/12/armin-van-buuren-a-state-of-trance-year-mix-2026/",
-          "label": "We Rave You · Release"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a3090304915_5.jpg",
-        "credit": "https://arminvanbuuren.bandcamp.com/album/a-state-of-trance-year-mix-2026-mixed-by-armin-van-buuren",
-        "caption": "A State of Trance Year Mix 2026 · Armin van Buuren"
       }
     }
   ]
