@@ -61,7 +61,7 @@
   const timeZone = 'Europe/Copenhagen';
   const copenhagenDay = new Intl.DateTimeFormat('sv-SE', {timeZone,year:'numeric',month:'2-digit',day:'2-digit'});
   function feed() {
-    const confirmed = (config.schedule || []).filter(row => Date.parse(row.at) > Date.now()).sort((a,b) => Date.parse(a.at) - Date.parse(b.at))[0];
+    const confirmed = (config.schedule || []).filter(row => (!row.from || Date.parse(row.from)<=Date.now()) && Date.parse(row.at) > Date.now()).sort((a,b) => Date.parse(a.at) - Date.parse(b.at))[0];
     const dateFormat = new Intl.DateTimeFormat(local(['da-DK','en-GB','de-DE']), {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Copenhagen'});
     const nextShow = confirmed ? confirmed.title + ' · ' + dateFormat.format(new Date(confirmed.at)) :
       window.DJF_BRIDGE?.next(lang()) || local(['Tirsdag 18.00 · torsdag 18.00 · søndag 08.00','Tuesday 18:00 · Thursday 18:00 · Sunday 08:00','Dienstag 18:00 · Donnerstag 18:00 · Sonntag 08:00']);
