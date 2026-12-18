@@ -43,7 +43,8 @@ const holiday2026=[{"title":"Trance Tuesday","at":"2026-12-22T18:00:00+01:00","e
  const s=holiday2026.find(x=>Date.parse(x.at)>now);
  events.clear();events.set(0,{name:s.title,t:Date.parse(s.at),end:Date.parse(s.end)});
  }
-  const evt=[...events.values()].sort((a,b)=>a.t-b.t)[0];
+  if(now>=Date.parse("2026-12-27T12:00:00+01:00")&&now<Date.parse("2027-01-01T00:00:00+01:00")){const list=[{"title":"Trance Tuesday","at":"2026-12-29T18:00:00+01:00","end":"2026-12-29T21:00:00+01:00"}];const n=list.find(x=>Date.parse(x.at)>now);if(now<Date.parse("2026-12-28T12:00:00+01:00"))return ["God Morgen","28/12"];events.clear();if(n)events.set(0,{name:n.title,t:Date.parse(n.at),end:Date.parse(n.end)});}
+ const evt=[...events.values()].sort((a,b)=>a.t-b.t)[0];
   if(!evt)return ['DJ FOLSOE',['Se min Twitch-plan','Check my schedule','Mein Twitch-Plan'][l]];
   const locale=['da-DK','en-GB','de-DE'][l],zone={timeZone:'Europe/Copenhagen'};
   const date=new Intl.DateTimeFormat(locale,{...zone,weekday:'short',day:'numeric',month:'short'}).format(evt.t);
