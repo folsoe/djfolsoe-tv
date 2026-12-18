@@ -49,6 +49,42 @@
   },
   "editorial": [
     {
+      "id": "road27-0",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djfolsoe",
+      "from": "2026-12-27T12:00:00+01:00",
+      "until": "2026-12-28T12:00:00+01:00",
+      "text": [
+        "På vej mod 2027 · God Morgen 28/12 · Trance Tuesday 29/12 kl. 18–21",
+        "On the way to 2027 · God Morgen 28/12 · Trance Tuesday 29/12 18–21 CET",
+        "Auf dem Weg ins Jahr 2027 · God Morgen 28.12. · Trance Tuesday 29.12. 18–21 Uhr"
+      ]
+    },
+    {
+      "id": "road27-1",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djfolsoe",
+      "from": "2026-12-28T12:00:00+01:00",
+      "until": "2026-12-29T21:00:00+01:00",
+      "text": [
+        "På vej mod 2027 · Trance Tuesday 29/12 kl. 18–21",
+        "On the way to 2027 · Trance Tuesday 29/12 18–21 CET",
+        "Auf dem Weg ins Jahr 2027 · Trance Tuesday 29.12. 18–21 Uhr"
+      ]
+    },
+    {
+      "id": "road27-2",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djfolsoe",
+      "from": "2026-12-29T21:00:00+01:00",
+      "until": "2027-01-01T00:00:00+01:00",
+      "text": [
+        "På vej mod 2027 · Tak for i år og godt nytår fra DJ FOLSOE!",
+        "On the way to 2027 · Happy New Year from DJ FOLSOE!",
+        "Auf dem Weg ins Jahr 2027 · Guten Rutsch von DJ FOLSOE!"
+      ]
+    },
+    {
       "id": "jul-2026-pause",
       "kind": "community",
       "href": "https://www.twitch.tv/djfolsoe",
@@ -194,6 +230,11 @@
     {
       "title": "Retro Hits",
       "at": "2026-12-27T08:00:00+01:00"
+    },
+    {
+      "title": "Trance Tuesday",
+      "at": "2026-12-29T18:00:00+01:00",
+      "from": "2026-12-28T12:00:00+01:00"
     }
   ]
 }
