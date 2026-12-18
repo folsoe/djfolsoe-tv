@@ -88,11 +88,11 @@
       "id": "jul-2026-pause",
       "kind": "community",
       "href": "https://www.twitch.tv/djfolsoe",
-      "until": "2026-12-22T18:00:00+01:00",
+      "until": "2026-12-20T12:00:00+01:00",
       "text": [
-        "Juletravlhed på julemandens værksted! Weekend 19/12 og Retro Hits 20/12 udgår. Vi ses til Trance Tuesday 22/12 kl. 18.",
-        "Santa’s workshop is busy! No shows on 19 or 20 Dec. Back with Trance Tuesday on 22 Dec at 18:00 CET.",
-        "Hochbetrieb beim Weihnachtsmann! Am 19. und 20.12. sendefrei. Trance Tuesday am 22.12. ab 18 Uhr."
+        "Weekend 19/12 udgår. Retro Hits søndag 20/12 kl. 08–12 som normalt!",
+        "No Weekend on 19 Dec. Retro Hits as usual on 20 Dec, 08–12 CET.",
+        "Weekend am 19.12. entfällt. Retro Hits am 20.12. wie gewohnt von 08 bis 12 Uhr."
       ]
     },
     {
@@ -215,6 +215,10 @@
   ],
   "breaking": [],
   "schedule": [
+    {
+      "title": "Retro Hits",
+      "at": "2026-12-20T08:00:00+01:00"
+    },
     {
       "title": "Trance Tuesday",
       "at": "2026-12-22T18:00:00+01:00"
