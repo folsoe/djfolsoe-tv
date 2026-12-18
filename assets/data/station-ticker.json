@@ -49,6 +49,17 @@
   },
   "editorial": [
     {
+      "id": "jul-2026-pause",
+      "kind": "community",
+      "href": "https://www.twitch.tv/djfolsoe",
+      "until": "2026-12-22T18:00:00+01:00",
+      "text": [
+        "Juletravlhed på julemandens værksted! Weekend 19/12 og Retro Hits 20/12 udgår. Vi ses til Trance Tuesday 22/12 kl. 18.",
+        "Santa’s workshop is busy! No shows on 19 or 20 Dec. Back with Trance Tuesday on 22 Dec at 18:00 CET.",
+        "Hochbetrieb beim Weihnachtsmann! Am 19. und 20.12. sendefrei. Trance Tuesday am 22.12. ab 18 Uhr."
+      ]
+    },
+    {
       "id": "djfolsoe-discord-community",
       "kind": "community",
       "href": "https://folsoetv.dk/discord/",
@@ -122,17 +133,6 @@
       "until": "2026-12-17T21:00:00+01:00"
     },
     {
-      "text": [
-        "Retro Hits · Hvilken plade satte I på fjerde søndag i advent?",
-        "Retro Hits · Which record did you play on the fourth Sunday of Advent?",
-        "Retro Hits · Welche Platte lief bei euch am vierten Advent?"
-      ],
-      "href": "https://www.twitch.tv/djfolsoe",
-      "kind": "community",
-      "id": "w51-chat-2",
-      "until": "2026-12-20T12:00:00+01:00"
-    },
-    {
       "id": "daily-2026-12-18-retro",
       "kind": "community",
       "href": "https://folsoetv.dk/shows/retro-hits/",
@@ -181,15 +181,19 @@
   "schedule": [
     {
       "title": "Trance Tuesday",
-      "at": "2026-12-15T18:00:00+01:00"
+      "at": "2026-12-22T18:00:00+01:00"
     },
     {
-      "title": "Classic Dance #90 #00",
-      "at": "2026-12-17T18:00:00+01:00"
+      "title": "Julehits",
+      "at": "2026-12-23T18:00:00+01:00"
+    },
+    {
+      "title": "Jule Retro Hits",
+      "at": "2026-12-25T08:00:00+01:00"
     },
     {
       "title": "Retro Hits",
-      "at": "2026-12-20T08:00:00+01:00"
+      "at": "2026-12-27T08:00:00+01:00"
     }
   ]
 }
