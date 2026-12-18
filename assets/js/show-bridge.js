@@ -12,6 +12,11 @@ function liveState(raw,now=Date.now()){
  return 'unknown';
 }
 function nextShow(raw,now=Date.now()){
+ const holiday2026=[{"title":"Trance Tuesday","at":"2026-12-22T18:00:00+01:00","end":"2026-12-22T21:00:00+01:00"},{"title":"Julehits","at":"2026-12-23T18:00:00+01:00","end":"2026-12-23T22:00:00+01:00"},{"title":"Jule Retro Hits","at":"2026-12-25T08:00:00+01:00","end":"2026-12-25T11:00:00+01:00"},{"title":"Retro Hits","at":"2026-12-27T08:00:00+01:00","end":"2026-12-27T12:00:00+01:00"}];
+ if(now>=Date.parse('2026-12-18T00:00:00+01:00') && now<Date.parse(holiday2026[3].at)){
+ const s=holiday2026.find(x=>Date.parse(x.at)>now);
+ return {state:"ready",title:s.title,at:Date.parse(s.at)};
+ }
  if(!raw||typeof raw!=='object'||raw.error)return {state:'error'};
  const stamp=raw.generatedAt;if(stamp&&(!Number.isFinite(Date.parse(stamp))||now-Date.parse(stamp)>86400000))return {state:'error'};
  const d=unwrap(raw);if(!d||d.error)return {state:'error'};
