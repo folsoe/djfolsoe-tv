@@ -12,7 +12,7 @@ function liveState(raw,now=Date.now()){
  return 'unknown';
 }
 function nextShow(raw,now=Date.now()){
- if(now>=Date.parse("2026-12-27T12:00:00+01:00")&&now<Date.parse("2027-01-01T00:00:00+01:00")){const list=[{"title":"Trance Tuesday","at":"2026-12-29T18:00:00+01:00","end":"2026-12-29T21:00:00+01:00"}];const n=list.find(x=>Date.parse(x.at)>now);if(now<Date.parse("2026-12-28T12:00:00+01:00"))return {state:"undated",title:"God Morgen"};return n?{state:"ready",title:n.title,at:Date.parse(n.at)}:{state:"empty"};}
+ if(now>=Date.parse("2026-12-27T12:00:00+01:00")&&now<Date.parse("2027-01-01T00:00:00+01:00")){const list=[{"title":"God Morgen","at":"2026-12-28T08:00:00+01:00","end":"2026-12-28T12:00:00+01:00"},{"title":"Trance Tuesday","at":"2026-12-29T18:00:00+01:00","end":"2026-12-29T21:00:00+01:00"}];const n=list.find(x=>Date.parse(x.at)>now);return n?{state:"ready",title:n.title,at:Date.parse(n.at)}:{state:"empty"};}
  const holiday2026=[{"title":"Trance Tuesday","at":"2026-12-22T18:00:00+01:00","end":"2026-12-22T21:00:00+01:00"},{"title":"Julehits","at":"2026-12-23T18:00:00+01:00","end":"2026-12-23T22:00:00+01:00"},{"title":"Jule Retro Hits","at":"2026-12-25T08:00:00+01:00","end":"2026-12-25T11:00:00+01:00"},{"title":"Retro Hits","at":"2026-12-27T08:00:00+01:00","end":"2026-12-27T12:00:00+01:00"}];
  if(now>=Date.parse('2026-12-18T00:00:00+01:00') && now<Date.parse(holiday2026[3].at)){
  const s=holiday2026.find(x=>Date.parse(x.at)>now);
@@ -31,7 +31,7 @@ function nextShow(raw,now=Date.now()){
 const fallback=['Se næste besøg i Twitch-programmet.','Find your next visit in the Twitch schedule.','Finde deinen nächsten Besuch im Twitch-Programm.'];
 const locales=['da-DK','en-GB','de-DE'];
 function canonical(title){return /^(eurodance|classic dance(?: #90 #00)?)$/i.test(title.trim())?'Classic Dance #90 #00':title;}
-function nextText(raw,i=0,now=Date.now()){const n=nextShow(raw,now);if(n.state==="undated")return "God Morgen · 28/12";return n.state==='ready'?canonical(n.title)+' · '+new Intl.DateTimeFormat(locales[i],{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Copenhagen',timeZoneName:'short'}).format(n.at):fallback[i];}
+function nextText(raw,i=0,now=Date.now()){const n=nextShow(raw,now);return n.state==='ready'?canonical(n.title)+' · '+new Intl.DateTimeFormat(locales[i],{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Copenhagen',timeZoneName:'short'}).format(n.at):fallback[i];}
 function chartRows(raw,key){if(!raw||raw.error||!key)return [];const stamp=raw.generatedAt||raw.updatedAt;if(stamp&&(!Number.isFinite(Date.parse(stamp))||Date.now()-Date.parse(stamp)>86400000))return [];const u=raw.chartUniverse||raw;return Array.isArray(u[key])?u[key].filter(x=>x&&typeof x.artist==='string'&&x.artist.trim()&&typeof x.title==='string'&&x.title.trim()).slice(0,20):[];}
 window.DJF_BRIDGE?.stop?.();
 let schedule=null,charts=null,received=0,busy=false,timer,epoch=0;const controllers=new Set();
