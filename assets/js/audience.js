@@ -38,6 +38,11 @@ function audience(){
    if(x?.cancelled||x?.canceled){events.delete(t);continue}
    if(t>now&&t<Date.parse(d.until)&&!skip.has(t)&&!events.has(t)&&typeof x.title==='string'&&x.title.trim())events.set(t,{t,end:Date.parse(x.end),name:x.title.trim()});
   }
+const holiday2026=[{"title":"Trance Tuesday","at":"2026-12-22T18:00:00+01:00","end":"2026-12-22T21:00:00+01:00"},{"title":"Julehits","at":"2026-12-23T18:00:00+01:00","end":"2026-12-23T22:00:00+01:00"},{"title":"Jule Retro Hits","at":"2026-12-25T08:00:00+01:00","end":"2026-12-25T11:00:00+01:00"},{"title":"Retro Hits","at":"2026-12-27T08:00:00+01:00","end":"2026-12-27T12:00:00+01:00"}];
+ if(now>=Date.parse('2026-12-18T00:00:00+01:00') && now<Date.parse(holiday2026[3].at)){
+ const s=holiday2026.find(x=>Date.parse(x.at)>now);
+ events.clear();events.set(0,{name:s.title,t:Date.parse(s.at),end:Date.parse(s.end)});
+ }
   const evt=[...events.values()].sort((a,b)=>a.t-b.t)[0];
   if(!evt)return ['DJ FOLSOE',['Se min Twitch-plan','Check my schedule','Mein Twitch-Plan'][l]];
   const locale=['da-DK','en-GB','de-DE'][l],zone={timeZone:'Europe/Copenhagen'};
