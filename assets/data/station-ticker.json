@@ -169,47 +169,58 @@
       "until": "2026-12-17T21:00:00+01:00"
     },
     {
-      "id": "daily-2026-12-18-retro",
+      "id": "daily-2026-12-19-trance",
       "kind": "community",
-      "href": "https://folsoetv.dk/shows/retro-hits/",
-      "until": "2026-12-19T12:00:00+01:00",
+      "href": "https://folsoetv.dk/shows/trance-tuesday/",
+      "until": "2026-12-20T12:00:00+01:00",
       "text": [
-        "Retro Hits · Søndag 20. dec. kl. 08–12 dansk tid · Gå på opdagelse i gamle hitlister",
-        "Retro Hits · Sun 20 Dec, 08:00–12:00 Danish time · Rediscover songs from the charts",
-        "Retro Hits · So., 20. Dez., 08–12 Uhr dänischer Zeit · Entdecke Songs aus alten Hitlisten"
+        "Trance Tuesday · 22. dec. kl. 18–21 dansk tid · Uplifting, progressiv trance og klassikere",
+        "Trance Tuesday · 22 Dec, 18:00–21:00 Danish time · Uplifting, progressive trance and classics",
+        "Trance Tuesday · 22. Dez., 18–21 Uhr dänischer Zeit · Uplifting, Progressive Trance und Klassiker"
       ]
     },
     {
-      "id": "daily-2026-12-18-thomaz",
+      "id": "daily-2026-12-19-slackmusic",
       "kind": "community",
-      "href": "https://www.twitch.tv/djthomazdk",
-      "until": "2026-12-19T12:00:00+01:00",
+      "href": "https://www.twitch.tv/slackmusic",
+      "until": "2026-12-20T12:00:00+01:00",
       "text": [
-        "DJ Thomaz DK · DJ’en bag Classic Eurodance Vol. 62 spiller også sæt på Twitch",
-        "DJ Thomaz DK · The DJ behind Classic Eurodance Vol. 62 also plays sets on Twitch",
-        "DJ Thomaz DK · Der DJ hinter Classic Eurodance Vol. 62 spielt auch Sets auf Twitch"
+        "Kanalportræt · Hans fra SlackMusic blander pop og rolige toner med chat på dansk og engelsk",
+        "Channel spotlight · Hans from SlackMusic mixes pop and chilled tunes with Danish and English chat",
+        "Kanalporträt · Hans von SlackMusic mischt Pop und entspannte Musik mit dänischem und englischem Chat"
       ]
     },
     {
-      "id": "daily-2026-12-18-webiteit",
+      "id": "daily-2026-12-19-dj-flint",
       "kind": "community",
-      "href": "https://www.twitch.tv/webiteit",
-      "until": "2026-12-19T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_flint",
+      "until": "2026-12-20T12:00:00+01:00",
       "text": [
-        "Kanaltip · Find WeBiteIt i det dansksprogede DJ-miljø på Twitch",
-        "Channel tip · Discover WeBiteIt from Twitch’s Danish-language DJ scene",
-        "Kanaltipp · Entdecke WeBiteIt aus der dänischsprachigen Twitch-DJ-Szene"
+        "Kanalportræt · DJ Flint mixer eurodance og hands up fra 90’erne og 00’erne på Twitch",
+        "Channel spotlight · DJ Flint mixes ’90s and ’00s eurodance and hands up on Twitch",
+        "Kanalporträt · DJ Flint mixt auf Twitch Eurodance und Hands Up aus den 90ern und 2000ern"
       ]
     },
     {
-      "id": "daily-2026-12-18-elevate",
+      "id": "daily-2026-12-19-kfinnour",
       "kind": "community",
-      "href": "https://www.facebook.com/events/2081471952477242",
-      "until": "2026-12-18T22:00:00+01:00",
+      "href": "https://www.twitch.tv/kfinnour",
+      "until": "2026-12-20T12:00:00+01:00",
       "text": [
-        "18. dec. kl. 22 · Culture Box, København · Elevate Bass Rave med bl.a. Asta Mari, Deb Foam og Sana",
-        "18 Dec, 22:00 · Culture Box, Copenhagen · Elevate Bass Rave with Asta Mari, Deb Foam, Sana and more",
-        "18. Dez., 22 Uhr · Culture Box, Kopenhagen · Elevate Bass Rave mit u. a. Asta Mari, Deb Foam und Sana"
+        "Kanaltip · Find vendelboen KFinnour i Twitchs dansksprogede DJ-miljø",
+        "Channel tip · Discover KFinnour from Vendsyssel in Twitch’s Danish-language DJ scene",
+        "Kanaltipp · Entdecke KFinnour aus Vendsyssel in der dänischsprachigen Twitch-DJ-Szene"
+      ]
+    },
+    {
+      "id": "daily-2026-12-19-train",
+      "kind": "community",
+      "href": "https://www.facebook.com/events/1037111302621522",
+      "until": "2026-12-19T20:00:00+01:00",
+      "text": [
+        "19. dec. kl. 20 · TRAIN, Aarhus · TooManyLeftHands med support fra Heliograph og Jombo",
+        "19 Dec, 20:00 · TRAIN, Aarhus · TooManyLeftHands with support from Heliograph and Jombo",
+        "19. Dez., 20 Uhr · TRAIN, Aarhus · TooManyLeftHands mit Heliograph und Jombo als Support"
       ]
     }
   ],
