@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "stories": [
+    {
+      "id": "chainsmokers-crankdat-the-middle-2026",
+      "date": "2026-12-19",
+      "kind": "release",
+      "title": [
+        "Fra en Ultra-åbner til The Middle med The Chainsmokers og Crankdat",
+        "From an Ultra opener to The Middle with The Chainsmokers and Crankdat",
+        "Vom Ultra-Auftakt zu The Middle mit The Chainsmokers und Crankdat"
+      ],
+      "intro": [
+        "The Chainsmokers åbnede deres Ultra-sæt i 2016 med Crankdats Game Over. Ti år senere udgiver de deres første originale samarbejde.",
+        "The Chainsmokers opened their 2016 Ultra set with Crankdat’s Game Over. A decade later, they have released their first original collaboration.",
+        "The Chainsmokers eröffneten ihr Ultra-Set 2016 mit Crankdats Game Over. Zehn Jahre später erscheint ihre erste gemeinsame Eigenproduktion."
+      ],
+      "story": [
+        "Da The Chainsmokers åbnede deres Ultra Music Festival-sæt i 2016, valgte de Game Over, en tidlig udgivelse fra den unge producer Crankdat. Nummeret blev ifølge The Garnette Report en del af duoens sæt det år. Crankdat remixede siden deres Closer, og 18. december 2026 udgav de The Middle, deres første originale nummer sammen. Forbindelsen begyndte altså med et nummer, duoen valgte til sit eget sæt, længe før de skrev musik sammen.\n\nThe Middle er med på Light Year, en EP på The Chainsmokers’ eget selskab Secondhand Happiness. Apple Music beskriver udgivelsen som første del af en EP-serie efter duoens skifte til at udgive uafhængigt. Hvor Take What You Need og Baby trækker mod synthpræget indiepop, bygger samarbejdet med Crankdat op til et markant drop. På en EP, hvor duoen flere steder holder igen, giver historien fra Ultra genlyd i netop det nummer, der er mest direkte rettet mod festivalscenen.",
+        "When The Chainsmokers opened their Ultra Music Festival set in 2016, they chose Game Over, an early release by the young producer Crankdat. The Garnette Report says it became a fixture in their sets that year. Crankdat later remixed their hit Closer, and on 18 December 2026 they released The Middle, their first original track together. The relationship began with a record the duo chose for their own set, years before they made one together.\n\nThe Middle appears on Light Year, an EP on The Chainsmokers’ own Secondhand Happiness imprint. Apple Music describes it as the first in a series of EPs following their move to independent releases. Take What You Need and Baby lean towards synth-led indie pop, while the Crankdat collaboration builds towards a pronounced drop. On a record where the duo often hold back, the history with Ultra echoes most clearly in the track that reaches most directly for the festival stage.",
+        "Als The Chainsmokers 2016 ihr Set beim Ultra Music Festival eröffneten, wählten sie Game Over, eine frühe Veröffentlichung des jungen Produzenten Crankdat. Laut The Garnette Report wurde der Track in jenem Jahr fester Bestandteil ihrer Sets. Später remixte Crankdat ihren Hit Closer. Am 18. Dezember 2026 erschien mit The Middle ihr erstes gemeinsames Original. Die Verbindung begann mit einem Track, den das Duo für sein eigenes Set auswählte, Jahre bevor sie zusammen Musik machten.\n\nThe Middle steht auf Light Year, einer EP auf dem eigenen Label Secondhand Happiness. Apple Music beschreibt sie als Auftakt einer EP-Reihe nach dem Wechsel zu unabhängigen Veröffentlichungen. Take What You Need und Baby tendieren zu synthgeprägtem Indiepop, während die Zusammenarbeit mit Crankdat auf einen markanten Drop zusteuert. Auf einer EP, auf der sich das Duo oft zurücknimmt, klingt die Geschichte von Ultra gerade in dem Stück nach, das am deutlichsten auf die Festivalbühne zielt."
+      ],
+      "sources": [
+        {
+          "url": "https://thechainsmokers.bandcamp.com/track/the-middle",
+          "label": "The Chainsmokers · Bandcamp"
+        },
+        {
+          "url": "https://music.apple.com/us/album/light-year-ep/6845313372",
+          "label": "Apple Music · Light Year"
+        },
+        {
+          "url": "https://thegarnettereport.com/art/music/the-chainsmokers-crankdat-meet-iin-the-middle/",
+          "label": "The Garnette Report · Collaboration history"
+        }
+      ],
+      "image": {
+        "url": "https://f4.bcbits.com/img/a4019851379_5.jpg",
+        "credit": "https://thechainsmokers.bandcamp.com/track/the-middle",
+        "caption": "The Middle · The Chainsmokers & Crankdat"
+      }
+    },
     {
       "id": "armin-avira-vannelli-play-with-the-voice-2026",
       "date": "2026-12-18",
@@ -203,49 +242,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/1200x630wp-60.jpg",
         "credit": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134",
         "caption": "Justice · Grand Theft Auto VI: Original Score"
-      }
-    },
-    {
-      "id": "kid-cudi-rager-visions-in-the-night-2026",
-      "date": "2026-12-13",
-      "kind": "release",
-      "title": [
-        "Kid Cudi genopliver Rager som producer på sit første dancealbum",
-        "Kid Cudi revives Rager as a producer on his first dance album",
-        "Kid Cudi kehrt auf seinem ersten Dance-Album als Produzent Rager zurück"
-      ],
-      "intro": [
-        "En figur fra Kid Cudis rapkatalog får en ny rolle på Visions in the Night. Albummet blev indspillet over to dage i Paris og præsenteret ved en rave i Los Angeles.",
-        "A character from Kid Cudi’s rap catalogue takes on a new role on Visions in the Night. The album was recorded over two days in Paris and previewed at a Los Angeles rave.",
-        "Eine Figur aus Kid Cudis Rap-Katalog bekommt auf Visions in the Night eine neue Rolle. Das Album entstand an zwei Tagen in Paris und wurde bei einem Rave in Los Angeles vorgestellt."
-      ],
-      "story": [
-        "På Visions in the Night træder Kid Cudi frem som producer under navnet RAGER. Navnet peger tilbage på figuren fra Man on the Moon II: The Legend of Mr. Rager fra 2010. På det nye album er størstedelen af numrene instrumentale. Hvor figuren før var knyttet til en rapfortælling, samler den nu et helt projekt bygget til dansegulvet.\n\nIfølge EDM.com indspillede Cudi albummet 14. og 15. november i Paris. BURNS, Diplo og A-Trak er blandt hans medproducere, mens CASANDRA synger på både Somehow It’ll Be Alright og Trust in Love. Complex skriver, at hele albummet blev præsenteret ved Ragerville i Los Angeles 9. december, to dage før udgivelsen. Cudis musik har før fundet vej til klubberne, især gennem Crookers’ remix af Day ’n’ Nite. Med RAGER kommer et helt dancealbum fra Cudi selv, og han lod et ravepublikum høre det samlet først.",
-        "On Visions in the Night, Kid Cudi takes the producer’s chair as RAGER. The name goes back to the character in his 2010 album Man on the Moon II: The Legend of Mr. Rager. Most of the new record is instrumental. A persona once tied to a rap narrative now gives its name to an entire project built for the dance floor.\n\nEDM.com reports that Cudi recorded the album in Paris on 14 and 15 November. BURNS, Diplo and A-Trak are among his co-producers, while CASANDRA sings on Somehow It’ll Be Alright and Trust in Love. According to Complex, the full album was played at Ragerville in Los Angeles on 9 December, two days before release. Cudi’s music had already found its way into clubs through records such as Crookers’ remix of Day ’n’ Nite. With RAGER, he has made a dance album of his own and given a rave crowd the first chance to hear it in full.",
-        "Auf Visions in the Night tritt Kid Cudi unter dem Namen RAGER als Produzent auf. Der Name geht auf die Figur aus seinem Album Man on the Moon II: The Legend of Mr. Rager von 2010 zurück. Die meisten Stücke der neuen Platte sind instrumental. Aus der Figur einer Rap-Erzählung wird der Namensgeber eines ganzen Projekts für die Tanzfläche.\n\nLaut EDM.com nahm Cudi das Album am 14. und 15. November in Paris auf. Zu den Koproduzenten zählen BURNS, Diplo und A-Trak. CASANDRA singt auf Somehow It’ll Be Alright und Trust in Love. Complex zufolge wurde das komplette Album am 9. Dezember beim Ragerville-Rave in Los Angeles vorgestellt, zwei Tage vor der Veröffentlichung. Cudis Musik hatte bereits über Titel wie den Crookers-Remix von Day ’n’ Nite ihren Weg in die Clubs gefunden. Als RAGER hat er ein eigenes Dance-Album produziert und es zuerst einem Rave-Publikum in voller Länge vorgespielt."
-      ],
-      "sources": [
-        {
-          "url": "https://music.apple.com/in/album/visions-in-the-night/6843135946",
-          "label": "Apple Music · Visions in the Night"
-        },
-        {
-          "url": "https://edm.com/music-releases/kid-cudi-dance-album-visions-in-the-night/",
-          "label": "EDM.com · Paris sessions and RAGER"
-        },
-        {
-          "url": "https://www.complex.com/music/a/will-lavin/kid-cudi-visions-night-album-rager-listen-everything-need-to-know",
-          "label": "Complex · Ragerville and credits"
-        },
-        {
-          "url": "https://snapshot.apple.com/us/person/6621249197",
-          "label": "Apple · Artist background"
-        }
-      ],
-      "image": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/bb/b7/9bbbb77a-2a75-c05f-15ef-5481ae465c8b/1200220597154.jpg/1200x630wp-60.jpg",
-        "credit": "https://music.apple.com/in/album/visions-in-the-night/6843135946",
-        "caption": "Visions in the Night · RAGER · Cover: Bush Mill / Neen"
       }
     }
   ]
