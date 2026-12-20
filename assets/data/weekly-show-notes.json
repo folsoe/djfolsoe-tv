@@ -7,7 +7,7 @@
   "shows": {
     "trance": [
       {
-        "id": "2026-W52-trance-5",
+        "id": "2026-W52-trance-4",
         "artist": "Above & Beyond, Richard Bedford",
         "title": "Northern Soul - Extended Mix",
         "headline": [
@@ -28,12 +28,12 @@
         "sources": [
           "https://edmidentity.com/2017/11/03/above-beyond-northern-soul/"
         ],
-        "trackId": "trance-5",
+        "trackId": "trance-4",
         "show": "trance",
         "week": "2026-W52",
         "validFrom": "2026-12-20T00:00:00+01:00",
         "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-5",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-4",
         "image": {
           "url": "https://i.scdn.co/image/ab67616d00001e024352cd19d87a256fec131379",
           "credit": "https://open.spotify.com/track/7yzNpXnAFfqFkeOuEF3CUV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
@@ -75,7 +75,7 @@
         }
       },
       {
-        "id": "2026-W52-trance-11",
+        "id": "2026-W52-trance-10",
         "artist": "Super8 & Tab",
         "title": "Helsinki Scorchin'",
         "headline": [
@@ -96,12 +96,12 @@
         "sources": [
           "https://anjunabeats.com/us/products/616100-helsinki-scorchin-20"
         ],
-        "trackId": "trance-11",
+        "trackId": "trance-10",
         "show": "trance",
         "week": "2026-W52",
         "validFrom": "2026-12-20T00:00:00+01:00",
         "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-11",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-10",
         "image": {
           "url": "https://i.scdn.co/image/ab67616d00001e02972afcd0b247b1d7394025aa",
           "credit": "https://open.spotify.com/track/6qwNFvZMerUWmwfuFWv08E?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
@@ -110,40 +110,6 @@
       }
     ],
     "retro": [
-      {
-        "id": "2026-W52-retro-11",
-        "artist": "ABBA",
-        "title": "Voulez-Vous",
-        "headline": [
-          "ABBA tager til Miami",
-          "ABBA goes to Miami",
-          "ABBA zieht es nach Miami"
-        ],
-        "text": [
-          "Benny og Björn fandt inspiration til Voulez-Vous på Bahamas. De tog til Criteria Studios i Miami for at indspille nummerets grundspor i 1979.",
-          "Benny and Björn found inspiration for Voulez-Vous in the Bahamas. In 1979 they went to Criteria Studios in Miami to record its backing track.",
-          "Benny und Björn fanden auf den Bahamas Inspiration für Voulez-Vous. 1979 nahmen sie die musikalische Grundlage des Songs in den Criteria Studios in Miami auf."
-        ],
-        "longText": [
-          "Benny og Björn fandt inspiration til Voulez-Vous på Bahamas. De tog til Criteria Studios i Miami for at indspille nummerets grundspor i 1979.",
-          "Benny and Björn found inspiration for Voulez-Vous in the Bahamas. In 1979 they went to Criteria Studios in Miami to record its backing track.",
-          "Benny und Björn fanden auf den Bahamas Inspiration für Voulez-Vous. 1979 nahmen sie die musikalische Grundlage des Songs in den Criteria Studios in Miami auf."
-        ],
-        "sources": [
-          "https://abbasite.com/articles/voulez-vous-in-focus/"
-        ],
-        "trackId": "retro-11",
-        "show": "retro",
-        "week": "2026-W52",
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-11",
-        "image": {
-          "url": "https://i.scdn.co/image/ab67616d00001e02aa22899360d8ba6704732dec",
-          "credit": "https://open.spotify.com/track/17OqI90oTFZ3J8PVu6j07V?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
-          "caption": "Voulez-Vous · Spotify"
-        }
-      },
       {
         "id": "2026-W52-retro-19",
         "artist": "Queen",
@@ -216,7 +182,7 @@
     "eurodance": [],
     "christmas": [
       {
-        "id": "2026-W52-christmas-25",
+        "id": "2026-W52-christmas-45",
         "artist": "Britney Spears",
         "title": "My Only Wish (This Year)",
         "headline": [
@@ -237,7 +203,7 @@
         "sources": [
           "https://www.youtube.com/watch?v=qx7LlwBhZoE"
         ],
-        "trackId": "christmas-25",
+        "trackId": "christmas-45",
         "show": "christmas",
         "week": "2026-W52",
         "validFrom": "2026-12-20T00:00:00+01:00",
@@ -252,7 +218,7 @@
     ],
     "christmasRetro": [
       {
-        "id": "2026-W52-christmasRetro-12",
+        "id": "2026-W52-christmasRetro-15",
         "artist": "Bing Crosby, David Bowie",
         "title": "Peace On Earth / Little Drummer Boy",
         "headline": [
@@ -273,7 +239,7 @@
         "sources": [
           "https://music.si.edu/story/smithsonian-year-music-object-day-december-14-david-bowie-and-bing-crosby-christmas-single"
         ],
-        "trackId": "christmasRetro-12",
+        "trackId": "christmasRetro-15",
         "show": "christmasRetro",
         "week": "2026-W52",
         "validFrom": "2026-12-20T00:00:00+01:00",
@@ -1286,8 +1252,8 @@
       },
       {
         "id": "trance-2",
-        "artist": "YORK, Quake",
-        "title": "The Awakening - Quake Remix"
+        "artist": "Ciaran McAuley",
+        "title": "Destiny"
       },
       {
         "id": "trance-3",
@@ -1296,11 +1262,6 @@
       },
       {
         "id": "trance-4",
-        "artist": "DT8 Project, Andrea Britton",
-        "title": "Winter - Original Vocal Mix"
-      },
-      {
-        "id": "trance-5",
         "artist": "Above & Beyond, Richard Bedford",
         "title": "Northern Soul - Extended Mix",
         "year": 2017,
@@ -1312,6 +1273,11 @@
         "sources": [
           "https://edmidentity.com/2017/11/03/above-beyond-northern-soul/"
         ]
+      },
+      {
+        "id": "trance-5",
+        "artist": "Sophie Sugar",
+        "title": "Somewhere Like A Star - Extended Mix"
       },
       {
         "id": "trance-6",
@@ -1334,21 +1300,16 @@
       },
       {
         "id": "trance-8",
-        "artist": "Above & Beyond, OceanLab",
-        "title": "On A Good Day - Above & Beyond Club Mix"
+        "artist": "Asteroid, Mark Wilks",
+        "title": "Free Your Mind"
       },
       {
         "id": "trance-9",
-        "artist": "Andy Moor",
-        "title": "Fake Awake - The Blizzard Remix"
-      },
-      {
-        "id": "trance-10",
         "artist": "Tritonal, Soto",
         "title": "Piercing Quiet"
       },
       {
-        "id": "trance-11",
+        "id": "trance-10",
         "artist": "Super8 & Tab",
         "title": "Helsinki Scorchin'",
         "year": 2006,
@@ -1362,6 +1323,11 @@
         ]
       },
       {
+        "id": "trance-11",
+        "artist": "Chris Metcalfe, Sue McLaren",
+        "title": "Universal Healing - Extended Mix"
+      },
+      {
         "id": "trance-12",
         "artist": "Armin van Buuren, Justine Suissa",
         "title": "Burned With Desire - Rising Star Vocal Mix"
@@ -1373,8 +1339,8 @@
       },
       {
         "id": "trance-14",
-        "artist": "Markus Schulz",
-        "title": "The New World - Album Mix"
+        "artist": "Stoneface & Terminal",
+        "title": "Nira - Extended Mix"
       },
       {
         "id": "trance-15",
@@ -1383,18 +1349,18 @@
       },
       {
         "id": "trance-16",
-        "artist": "Svenson & Gielen, Johan Gielen",
-        "title": "Twisted - Original Single Edit"
-      },
-      {
-        "id": "trance-17",
         "artist": "The Thrillseekers, Fisher",
         "title": "The Last Time"
       },
       {
-        "id": "trance-18",
+        "id": "trance-17",
         "artist": "Aly & Fila",
         "title": "Beyond The Lights - Extended Mix"
+      },
+      {
+        "id": "trance-18",
+        "artist": "Nitrous Oxide, tjam",
+        "title": "Different Places - Extended Mix"
       },
       {
         "id": "trance-19",
@@ -1413,18 +1379,18 @@
       },
       {
         "id": "trance-22",
-        "artist": "GAIA",
-        "title": "Aisha - Original Mix"
+        "artist": "Mauro Picotto, Giuseppe Ottaviani, Dan Cooper",
+        "title": "Ibiza Dream - Dan Cooper Extended Remix"
       },
       {
         "id": "trance-23",
-        "artist": "Giuseppe Ottaviani",
-        "title": "Linking People - Original Mix"
+        "artist": "John O'Callaghan, Audrey Gallagher, Agnelli & Nelson",
+        "title": "Big Sky - Agnelli & Nelson Extended Remix"
       },
       {
         "id": "trance-24",
-        "artist": "John O'Callaghan, Audrey Gallagher, Agnelli & Nelson",
-        "title": "Big Sky - Agnelli & Nelson Extended Remix"
+        "artist": "Armin van Buuren, SACHA, W&W",
+        "title": "Everlasting - W&W Out-A-Space Extended Remix"
       },
       {
         "id": "trance-25",
@@ -1433,28 +1399,28 @@
       },
       {
         "id": "trance-26",
-        "artist": "Simon Patterson",
-        "title": "Miss You"
+        "artist": "XiJaro & Pitch, Driftmoon",
+        "title": "Rebirth - Extended Mix"
       },
       {
         "id": "trance-27",
-        "artist": "Sean Tyas",
-        "title": "Drop - Extended Mix"
-      },
-      {
-        "id": "trance-28",
         "artist": "Paul van Dyk, Hemstock & Jennings",
         "title": "Nothing But You - PvD Radio Mix"
       },
       {
-        "id": "trance-29",
+        "id": "trance-28",
         "artist": "Factor B, Cat Martin",
         "title": "Crashing Over"
       },
       {
-        "id": "trance-30",
+        "id": "trance-29",
         "artist": "Cold Blue",
         "title": "Once in Time - Original Mix"
+      },
+      {
+        "id": "trance-30",
+        "artist": "Asteroid, Will Rees",
+        "title": "Feel the Pressure - Extended Mix"
       },
       {
         "id": "trance-31",
@@ -1473,13 +1439,13 @@
       },
       {
         "id": "trance-34",
-        "artist": "Yoel Lewis, Gareth Emery",
-        "title": "St Mary's - Yoel Lewis Remix"
+        "artist": "Paul van Dyk, Key4050, Ronski Speed",
+        "title": "Walk On The Sun"
       },
       {
         "id": "trance-35",
-        "artist": "dj try, sølare",
-        "title": "Believe In More"
+        "artist": "Yoel Lewis, Gareth Emery",
+        "title": "St Mary's - Yoel Lewis Remix"
       }
     ],
     "retro": [
@@ -1500,8 +1466,8 @@
       },
       {
         "id": "retro-4",
-        "artist": "Sister Sledge, Bernard Edwards, Nile Rodgers",
-        "title": "Lost in Music (1984 Bernard Edwards & Nile Rodgers Remix) - 1995 Remaster"
+        "artist": "Kool & The Gang",
+        "title": "Fresh - Original 12\" Remix"
       },
       {
         "id": "retro-5",
@@ -1544,17 +1510,8 @@
       },
       {
         "id": "retro-11",
-        "artist": "ABBA",
-        "title": "Voulez-Vous",
-        "year": 1979,
-        "story": [
-          "Benny og Björn fandt inspiration til Voulez-Vous på Bahamas. De tog til Criteria Studios i Miami for at indspille nummerets grundspor i 1979.",
-          "Benny and Björn found inspiration for Voulez-Vous in the Bahamas. In 1979 they went to Criteria Studios in Miami to record its backing track.",
-          "Benny und Björn fanden auf den Bahamas Inspiration für Voulez-Vous. 1979 nahmen sie die musikalische Grundlage des Songs in den Criteria Studios in Miami auf."
-        ],
-        "sources": [
-          "https://abbasite.com/articles/voulez-vous-in-focus/"
-        ]
+        "artist": "Rick James",
+        "title": "Super Freak - 12\" Version"
       },
       {
         "id": "retro-12",
@@ -1568,8 +1525,8 @@
       },
       {
         "id": "retro-14",
-        "artist": "Bee Gees",
-        "title": "You Should Be Dancing"
+        "artist": "The Pointer Sisters",
+        "title": "Automatic - 12\" Special Remix"
       },
       {
         "id": "retro-15",
@@ -1578,8 +1535,8 @@
       },
       {
         "id": "retro-16",
-        "artist": "Diana Ross",
-        "title": "Upside Down"
+        "artist": "Bananarama",
+        "title": "Venus - Extended Version"
       },
       {
         "id": "retro-17",
@@ -1588,8 +1545,8 @@
       },
       {
         "id": "retro-18",
-        "artist": "Michael Jackson",
-        "title": "Rock with You - Single Version"
+        "artist": "Rocazino",
+        "title": "Elsk Mig I Nat"
       },
       {
         "id": "retro-19",
@@ -1707,8 +1664,8 @@
       },
       {
         "id": "retro-40",
-        "artist": "Level 42",
-        "title": "Running In The Family - 7\" Version"
+        "artist": "The Communards, Sarah Jane Morris",
+        "title": "Don't Leave Me This Way - 35 Year Remaster"
       },
       {
         "id": "retro-41",
@@ -1775,126 +1732,226 @@
     "christmas": [
       {
         "id": "christmas-1",
+        "artist": "Rasmus Seebach",
+        "title": "Lille Store Verden"
+      },
+      {
+        "id": "christmas-2",
+        "artist": "Kelly Clarkson",
+        "title": "Underneath the Tree"
+      },
+      {
+        "id": "christmas-3",
+        "artist": "Gulddreng",
+        "title": "Guld Jul"
+      },
+      {
+        "id": "christmas-4",
+        "artist": "Pil",
+        "title": "En Af Dig (I Nissernes Tjeneste)"
+      },
+      {
+        "id": "christmas-5",
+        "artist": "Burhan G",
+        "title": "Så Blev Det Jul"
+      },
+      {
+        "id": "christmas-6",
         "artist": "Kelly Clarkson",
         "title": "Christmas Isn't Canceled (Just You)"
       },
       {
-        "id": "christmas-2",
+        "id": "christmas-7",
         "artist": "Sia",
         "title": "Candy Cane Lane"
       },
       {
-        "id": "christmas-3",
+        "id": "christmas-8",
         "artist": "Sabrina Carpenter",
         "title": "santa doesn’t know you like i do"
       },
       {
-        "id": "christmas-4",
-        "artist": "Darlene Love",
-        "title": "A Marshmallow World"
-      },
-      {
-        "id": "christmas-5",
+        "id": "christmas-9",
         "artist": "Leona Lewis",
         "title": "Your Hallelujah"
       },
       {
-        "id": "christmas-6",
+        "id": "christmas-10",
+        "artist": "Kylie Minogue",
+        "title": "XMAS"
+      },
+      {
+        "id": "christmas-11",
+        "artist": "Malte Ebert",
+        "title": "Christmas Without You"
+      },
+      {
+        "id": "christmas-12",
+        "artist": "Clara Sofie",
+        "title": "Når Sneen Smelter"
+      },
+      {
+        "id": "christmas-13",
+        "artist": "AYA MAI",
+        "title": "December"
+      },
+      {
+        "id": "christmas-14",
+        "artist": "Ed Sheeran, Elton John",
+        "title": "Merry Christmas"
+      },
+      {
+        "id": "christmas-15",
         "artist": "Pyrus",
         "title": "Cool Jul"
       },
       {
-        "id": "christmas-7",
+        "id": "christmas-16",
         "artist": "Jonas Brothers",
         "title": "I Need You Christmas"
       },
       {
-        "id": "christmas-8",
-        "artist": "The Ronettes",
-        "title": "Frosty the Snowman"
-      },
-      {
-        "id": "christmas-9",
+        "id": "christmas-17",
         "artist": "Michael Bublé",
         "title": "Cold December Night"
       },
       {
-        "id": "christmas-10",
+        "id": "christmas-18",
         "artist": "The Killers, Ryan Pardey",
         "title": "Don't Shoot Me Santa"
       },
       {
-        "id": "christmas-11",
+        "id": "christmas-19",
         "artist": "Anders Matthesen",
         "title": "Jul På Vesterbro"
       },
       {
-        "id": "christmas-12",
+        "id": "christmas-20",
+        "artist": "Asger",
+        "title": "Verden er kold"
+      },
+      {
+        "id": "christmas-21",
+        "artist": "Bro",
+        "title": "Igen I År"
+      },
+      {
+        "id": "christmas-22",
+        "artist": "Joey Moe",
+        "title": "Tanken Der Tæller"
+      },
+      {
+        "id": "christmas-23",
+        "artist": "Perrie",
+        "title": "Christmas Magic"
+      },
+      {
+        "id": "christmas-24",
+        "artist": "Sissal, Danish National Symphony Orchestra",
+        "title": "All I Want For Christmas"
+      },
+      {
+        "id": "christmas-25",
         "artist": "Kacey Musgraves",
         "title": "Christmas Makes Me Cry"
       },
       {
-        "id": "christmas-13",
+        "id": "christmas-26",
         "artist": "De Nattergale",
         "title": "The Støvle Dance"
       },
       {
-        "id": "christmas-14",
-        "artist": "Bryan Adams",
-        "title": "Christmas Time"
-      },
-      {
-        "id": "christmas-15",
+        "id": "christmas-27",
         "artist": "Brett Eldredge",
         "title": "Glow"
       },
       {
-        "id": "christmas-16",
+        "id": "christmas-28",
         "artist": "Caroline Castell, DR1",
         "title": "Tidsrejsen"
       },
       {
-        "id": "christmas-17",
-        "artist": "Band Aid",
-        "title": "Do They Know It's Christmas? - 1984 Version"
-      },
-      {
-        "id": "christmas-18",
-        "artist": "The Killers, Toni Halliday",
-        "title": "A Great Big Sled"
-      },
-      {
-        "id": "christmas-19",
+        "id": "christmas-29",
         "artist": "John Legend",
         "title": "Bring Me Love"
       },
       {
-        "id": "christmas-20",
+        "id": "christmas-30",
+        "artist": "Leona Lewis",
+        "title": "One More Sleep"
+      },
+      {
+        "id": "christmas-31",
+        "artist": "Maaneland",
+        "title": "Lys Hvor End Man Går Forbi"
+      },
+      {
+        "id": "christmas-32",
+        "artist": "Sys Bjerre",
+        "title": "Det'cember - Radio Edit"
+      },
+      {
+        "id": "christmas-33",
+        "artist": "Mattias Kolstrup",
+        "title": "Don't Know What It Is About Christmas"
+      },
+      {
+        "id": "christmas-34",
+        "artist": "Meghan Trainor",
+        "title": "Christmas Party"
+      },
+      {
+        "id": "christmas-35",
         "artist": "Melanie Thornton",
         "title": "Wonderful Dream (Holidays Are Coming) - Radio Version"
       },
       {
-        "id": "christmas-21",
+        "id": "christmas-36",
         "artist": "George Michael",
         "title": "December Song (I Dreamed Of Christmas)"
       },
       {
-        "id": "christmas-22",
+        "id": "christmas-37",
         "artist": "Sia",
         "title": "Santa's Coming for Us"
       },
       {
-        "id": "christmas-23",
+        "id": "christmas-38",
         "artist": "Mads Langer",
         "title": "I En Stjerneregn Af Sne - Fra julekalenderen 'Tvillingerne og Julemanden'"
       },
       {
-        "id": "christmas-24",
+        "id": "christmas-39",
         "artist": "Justin Bieber, Boyz II Men",
         "title": "Fa La La"
       },
       {
-        "id": "christmas-25",
+        "id": "christmas-40",
+        "artist": "Matilde Emilie",
+        "title": "Den Første Jul"
+      },
+      {
+        "id": "christmas-41",
+        "artist": "Mads Christian",
+        "title": "Jeg Ved Ik' Hvad Jul Er"
+      },
+      {
+        "id": "christmas-42",
+        "artist": "Me & My",
+        "title": "Too Much Christmas"
+      },
+      {
+        "id": "christmas-43",
+        "artist": "Coldplay",
+        "title": "Christmas Lights"
+      },
+      {
+        "id": "christmas-44",
+        "artist": "Michael Falch",
+        "title": "Tænd December"
+      },
+      {
+        "id": "christmas-45",
         "artist": "Britney Spears",
         "title": "My Only Wish (This Year)",
         "year": 2000,
@@ -1908,252 +1965,172 @@
         ]
       },
       {
-        "id": "christmas-26",
+        "id": "christmas-46",
         "artist": "Taylor Swift",
         "title": "Christmases When You Were Mine"
       },
       {
-        "id": "christmas-27",
+        "id": "christmas-47",
         "artist": "Oh Land",
         "title": "Julefeber"
       },
       {
-        "id": "christmas-28",
+        "id": "christmas-48",
         "artist": "Ed Sheeran",
         "title": "Under the Tree (from “That Christmas”)"
       },
       {
-        "id": "christmas-29",
+        "id": "christmas-49",
         "artist": "Queen",
         "title": "Thank God It's Christmas"
       },
       {
-        "id": "christmas-30",
+        "id": "christmas-50",
+        "artist": "Tina Dickow",
+        "title": "Save A Seat"
+      },
+      {
+        "id": "christmas-51",
+        "artist": "Jonas Brothers, Disney, Kenny G",
+        "title": "Coming Home This Christmas - From \"A Very Jonas Christmas Movie\""
+      },
+      {
+        "id": "christmas-52",
+        "artist": "Siné",
+        "title": "En smule til"
+      },
+      {
+        "id": "christmas-53",
+        "artist": "NOAH",
+        "title": "På Vej Hjem"
+      },
+      {
+        "id": "christmas-54",
+        "artist": "Lindsey Stirling, Becky G",
+        "title": "Christmas C’mon"
+      },
+      {
+        "id": "christmas-55",
         "artist": "Nissebanden",
         "title": "Risengrød"
       },
       {
-        "id": "christmas-31",
+        "id": "christmas-56",
         "artist": "D-A-D",
         "title": "Sad Sad X-Mas"
       },
       {
-        "id": "christmas-32",
+        "id": "christmas-57",
         "artist": "Katy Perry",
         "title": "Cozy Little Christmas"
       },
       {
-        "id": "christmas-33",
+        "id": "christmas-58",
         "artist": "Ava Max",
         "title": "Christmas Without You"
       },
       {
-        "id": "christmas-34",
-        "artist": "Mariah Carey",
-        "title": "Christmas Time Is In The Air Again"
-      },
-      {
-        "id": "christmas-35",
+        "id": "christmas-59",
         "artist": "Gwen Stefani, Blake Shelton",
         "title": "You Make It Feel Like Christmas (feat. Blake Shelton)"
       },
       {
-        "id": "christmas-36",
+        "id": "christmas-60",
+        "artist": "Jeppe Loftager",
+        "title": "Nu Er Det Jul"
+      },
+      {
+        "id": "christmas-61",
+        "artist": "Zophia",
+        "title": "Har Du Set Ham?"
+      },
+      {
+        "id": "christmas-62",
+        "artist": "Lau Højen",
+        "title": "Hold Mig Tæt"
+      },
+      {
+        "id": "christmas-63",
+        "artist": "Myles Smith",
+        "title": "Nice To Meet You - Mistletoe Version"
+      },
+      {
+        "id": "christmas-64",
+        "artist": "Søren Huss",
+        "title": "Julen Er En Indre Fortælling"
+      },
+      {
+        "id": "christmas-65",
         "artist": "Cher",
         "title": "DJ Play A Christmas Song"
       },
       {
-        "id": "christmas-37",
-        "artist": "Boney M.",
-        "title": "Mary's Boy Child / Oh My Lord"
-      },
-      {
-        "id": "christmas-38",
+        "id": "christmas-66",
         "artist": "Mariah Carey",
         "title": "Oh Santa!"
       },
       {
-        "id": "christmas-39",
-        "artist": "Michael Bublé",
-        "title": "It's Beginning to Look a Lot like Christmas"
-      },
-      {
-        "id": "christmas-40",
-        "artist": "Andy Williams",
-        "title": "It's the Most Wonderful Time of the Year"
-      },
-      {
-        "id": "christmas-41",
+        "id": "christmas-67",
         "artist": "Drengene Fra Angora",
         "title": "Jul i Angora"
       },
       {
-        "id": "christmas-42",
-        "artist": "Dolly Parton",
-        "title": "Hard Candy Christmas"
-      },
-      {
-        "id": "christmas-43",
-        "artist": "Gene Autry",
-        "title": "Rudolph the Red-Nosed Reindeer"
-      },
-      {
-        "id": "christmas-44",
-        "artist": "Dean Martin",
-        "title": "Let It Snow! Let It Snow! Let It Snow!"
-      },
-      {
-        "id": "christmas-45",
-        "artist": "Frank Sinatra",
-        "title": "Mistletoe And Holly"
-      },
-      {
-        "id": "christmas-46",
-        "artist": "Ella Fitzgerald",
-        "title": "The Secret Of Christmas"
-      },
-      {
-        "id": "christmas-47",
+        "id": "christmas-68",
         "artist": "Otto Brandenburg",
         "title": "Søren Banjomus"
       },
       {
-        "id": "christmas-48",
-        "artist": "The Beach Boys",
-        "title": "Merry Christmas, Baby - Stereo Version"
-      },
-      {
-        "id": "christmas-49",
-        "artist": "Stevie Wonder",
-        "title": "What Christmas Means To Me"
-      },
-      {
-        "id": "christmas-50",
-        "artist": "The Jackson 5",
-        "title": "I Saw Mommy Kissing Santa Claus"
-      },
-      {
-        "id": "christmas-51",
-        "artist": "Eagles",
-        "title": "Please Come Home for Christmas - 2013 Remaster"
-      },
-      {
-        "id": "christmas-52",
+        "id": "christmas-69",
         "artist": "Kylie Minogue, Dannii Minogue",
         "title": "100 Degrees (with Dannii Minogue)"
       },
       {
-        "id": "christmas-53",
-        "artist": "Konservatoriets Børnekor",
-        "title": "Jul i Gammelby"
+        "id": "christmas-70",
+        "artist": "Sarah Connor",
+        "title": "Not So Silent Night"
       },
       {
-        "id": "christmas-54",
-        "artist": "Carpenters, Royal Philharmonic Orchestra",
-        "title": "Merry Christmas, Darling"
+        "id": "christmas-71",
+        "artist": "Thomas Rhett",
+        "title": "Christmas In The Country"
       },
       {
-        "id": "christmas-55",
-        "artist": "Cliff Richard",
-        "title": "Little Town"
+        "id": "christmas-72",
+        "artist": "Alessia Cara",
+        "title": "Make It To Christmas"
       },
       {
-        "id": "christmas-56",
-        "artist": "Jona Lewie",
-        "title": "Stop The Cavalry"
+        "id": "christmas-73",
+        "artist": "Lauren Spencer Smith",
+        "title": "Single On The 25th"
       },
       {
-        "id": "christmas-57",
+        "id": "christmas-74",
+        "artist": "JoJo",
+        "title": "December Baby"
+      },
+      {
+        "id": "christmas-75",
         "artist": "Anne Linnet",
         "title": "Lille Messias"
       },
       {
-        "id": "christmas-58",
-        "artist": "Nat King Cole",
-        "title": "The Christmas Song (Merry Christmas To You)"
-      },
-      {
-        "id": "christmas-59",
-        "artist": "Bing Crosby",
-        "title": "White Christmas"
-      },
-      {
-        "id": "christmas-60",
-        "artist": "Elvis Presley",
-        "title": "Blue Christmas"
-      },
-      {
-        "id": "christmas-61",
-        "artist": "Céline Dion",
-        "title": "O Holy Night"
-      },
-      {
-        "id": "christmas-62",
-        "artist": "Run–D.M.C.",
-        "title": "Christmas In Hollis"
-      },
-      {
-        "id": "christmas-63",
-        "artist": "The Temptations",
-        "title": "Silent Night"
-      },
-      {
-        "id": "christmas-64",
+        "id": "christmas-76",
         "artist": "Sia",
         "title": "Underneath the Mistletoe"
       },
       {
-        "id": "christmas-65",
-        "artist": "Kim Larsen",
-        "title": "Sikke en voldsom trængsel og alarm - 2011 - Remaster"
-      },
-      {
-        "id": "christmas-66",
-        "artist": "Johnny Cash",
-        "title": "The Little Drummer Boy"
-      },
-      {
-        "id": "christmas-67",
-        "artist": "Ella Fitzgerald",
-        "title": "Have Yourself A Merry Little Christmas"
-      },
-      {
-        "id": "christmas-68",
+        "id": "christmas-77",
         "artist": "Sam Ryder",
         "title": "You’re Christmas To Me"
       },
       {
-        "id": "christmas-69",
-        "artist": "Chris de Burgh",
-        "title": "A Spaceman Came Travelling"
-      },
-      {
-        "id": "christmas-70",
+        "id": "christmas-78",
         "artist": "Dan + Shay",
         "title": "Take Me Home For Christmas"
       },
       {
-        "id": "christmas-71",
-        "artist": "Vince Guaraldi Trio",
-        "title": "Christmas Time Is Here"
-      },
-      {
-        "id": "christmas-72",
-        "artist": "Stevie Wonder",
-        "title": "Someday At Christmas"
-      },
-      {
-        "id": "christmas-73",
-        "artist": "Mud",
-        "title": "Lonely This Christmas"
-      },
-      {
-        "id": "christmas-74",
-        "artist": "Tom Petty and the Heartbreakers",
-        "title": "Christmas All Over Again"
-      },
-      {
-        "id": "christmas-75",
+        "id": "christmas-79",
         "artist": "Sofie1998",
         "title": "Den Store Julefortælling"
       }
@@ -2161,61 +2138,76 @@
     "christmasRetro": [
       {
         "id": "christmasRetro-1",
+        "artist": "Rasmus Seebach",
+        "title": "Der' Noget I December"
+      },
+      {
+        "id": "christmasRetro-2",
+        "artist": "Ariana Grande",
+        "title": "Santa Tell Me"
+      },
+      {
+        "id": "christmasRetro-3",
+        "artist": "Malte Ebert",
+        "title": "Julehjertets Hemmelighed"
+      },
+      {
+        "id": "christmasRetro-4",
+        "artist": "Anne Linnet, Xander Linnet",
+        "title": "Endelig December Igen"
+      },
+      {
+        "id": "christmasRetro-5",
         "artist": "The Beach Boys",
         "title": "Santa's Beard - 1991 Remix"
       },
       {
-        "id": "christmasRetro-2",
-        "artist": "The Pointer Sisters",
-        "title": "Neutron Dance"
-      },
-      {
-        "id": "christmasRetro-3",
-        "artist": "Elton John",
-        "title": "Cold As Christmas (In The Middle Of The Year)"
-      },
-      {
-        "id": "christmasRetro-4",
+        "id": "christmasRetro-6",
         "artist": "ABBA",
         "title": "Super Trouper"
       },
       {
-        "id": "christmasRetro-5",
+        "id": "christmasRetro-7",
         "artist": "Boney M.",
         "title": "Zion's Daughter"
       },
       {
-        "id": "christmasRetro-6",
+        "id": "christmasRetro-8",
         "artist": "Shu-Bi-Dua",
         "title": "Rap Jul"
       },
       {
-        "id": "christmasRetro-7",
-        "artist": "Chris Rea",
-        "title": "On the Beach"
-      },
-      {
-        "id": "christmasRetro-8",
-        "artist": "Paul McCartney",
-        "title": "Pipes Of Peace"
-      },
-      {
         "id": "christmasRetro-9",
-        "artist": "Wham!",
-        "title": "Everything She Wants"
+        "artist": "Burhan G, Frida Brygmann",
+        "title": "Tinka"
       },
       {
         "id": "christmasRetro-10",
+        "artist": "Taylor Swift",
+        "title": "Christmas Tree Farm"
+      },
+      {
+        "id": "christmasRetro-11",
+        "artist": "andreas odbjerg",
+        "title": "god jul - fra julekalenderen \"Kometernes Jul\""
+      },
+      {
+        "id": "christmasRetro-12",
+        "artist": "Mumle",
+        "title": "Julefred"
+      },
+      {
+        "id": "christmasRetro-13",
         "artist": "Queen",
         "title": "A Winter's Tale"
       },
       {
-        "id": "christmasRetro-11",
+        "id": "christmasRetro-14",
         "artist": "Tommy Seebach",
         "title": "Du' det dejligste - 1998 Digital Remaster"
       },
       {
-        "id": "christmasRetro-12",
+        "id": "christmasRetro-15",
         "artist": "Bing Crosby, David Bowie",
         "title": "Peace On Earth / Little Drummer Boy",
         "story": [
@@ -2228,224 +2220,833 @@
         ]
       },
       {
-        "id": "christmasRetro-13",
+        "id": "christmasRetro-16",
         "artist": "Jethro Tull",
         "title": "Ring Out, Solstice Bells - 2003 Remaster"
       },
       {
-        "id": "christmasRetro-14",
-        "artist": "Diana Ross",
-        "title": "I'm Coming Out"
-      },
-      {
-        "id": "christmasRetro-15",
+        "id": "christmasRetro-17",
         "artist": "Eurythmics",
         "title": "Winter Wonderland"
       },
       {
-        "id": "christmasRetro-16",
+        "id": "christmasRetro-18",
         "artist": "Alison Moyet",
         "title": "The Coventry Carol"
       },
       {
-        "id": "christmasRetro-17",
-        "artist": "Bifrost",
-        "title": "Hej Maria (Luk Vinduet Op)"
-      },
-      {
-        "id": "christmasRetro-18",
-        "artist": "Chris de Burgh",
-        "title": "The Lady In Red"
-      },
-      {
         "id": "christmasRetro-19",
+        "artist": "Danser Med Piger",
+        "title": "December Med Dig"
+      },
+      {
+        "id": "christmasRetro-20",
+        "artist": "Jonas Brothers",
+        "title": "Like It's Christmas"
+      },
+      {
+        "id": "christmasRetro-21",
+        "artist": "Ida Laurberg",
+        "title": "Vintermiraklet - Valdes Jul"
+      },
+      {
+        "id": "christmasRetro-22",
+        "artist": "Mona Moroni, DR1",
+        "title": "Glimt Af En Tid (Fra DRs julekalender \"Den Store Julefortælling\")"
+      },
+      {
+        "id": "christmasRetro-23",
         "artist": "Roy Orbison",
         "title": "Pretty Paper"
       },
       {
-        "id": "christmasRetro-20",
-        "artist": "Slade",
-        "title": "Far Far Away"
-      },
-      {
-        "id": "christmasRetro-21",
+        "id": "christmasRetro-24",
         "artist": "The Jackson 5",
         "title": "Give Love On Christmas Day"
       },
       {
-        "id": "christmasRetro-22",
-        "artist": "Barry White",
-        "title": "You're The First, The Last, My Everything"
-      },
-      {
-        "id": "christmasRetro-23",
+        "id": "christmasRetro-25",
         "artist": "The Emotions",
         "title": "What Do The Lonely Do At Christmas?"
       },
       {
-        "id": "christmasRetro-24",
+        "id": "christmasRetro-26",
         "artist": "Donny Hathaway",
         "title": "This Christmas"
       },
       {
-        "id": "christmasRetro-25",
-        "artist": "TV-2",
-        "title": "Alt Hvad Hun Ville Var At Danse"
+        "id": "christmasRetro-27",
+        "artist": "Joey Moe",
+        "title": "Hey Mor"
       },
       {
-        "id": "christmasRetro-26",
+        "id": "christmasRetro-28",
+        "artist": "Alphabeat",
+        "title": "X-Mas (Let's Do It Again)"
+      },
+      {
+        "id": "christmasRetro-29",
+        "artist": "Lukas Graham",
+        "title": "HERE (For Christmas)"
+      },
+      {
+        "id": "christmasRetro-30",
+        "artist": "Sigrid",
+        "title": "Home To You (This Christmas)"
+      },
+      {
+        "id": "christmasRetro-31",
         "artist": "The Beach Boys",
         "title": "The Man With All The Toys - 1991 Remix"
       },
       {
-        "id": "christmasRetro-27",
+        "id": "christmasRetro-32",
         "artist": "Elvis Presley",
         "title": "Santa Claus Is Back In Town"
       },
       {
-        "id": "christmasRetro-28",
+        "id": "christmasRetro-33",
         "artist": "Brenda Lee",
         "title": "Christmas Will Be Just Another Lonely Day"
       },
       {
-        "id": "christmasRetro-29",
+        "id": "christmasRetro-34",
         "artist": "The Supremes",
         "title": "My Favorite Things"
       },
       {
-        "id": "christmasRetro-30",
-        "artist": "Michael Jackson",
-        "title": "One Day In Your Life"
-      },
-      {
-        "id": "christmasRetro-31",
-        "artist": "GNAGS",
-        "title": "Vilde Kaniner"
-      },
-      {
-        "id": "christmasRetro-32",
+        "id": "christmasRetro-35",
         "artist": "Johnny Mathis",
         "title": "When a Child Is Born"
       },
       {
-        "id": "christmasRetro-33",
+        "id": "christmasRetro-36",
+        "artist": "Fyr Og Flamme",
+        "title": "Her Hos Mig"
+      },
+      {
+        "id": "christmasRetro-37",
+        "artist": "Sys Bjerre",
+        "title": "Mer Marzipan"
+      },
+      {
+        "id": "christmasRetro-38",
+        "artist": "Hjalmer",
+        "title": "Kongespil - Tinka og Kongespillet"
+      },
+      {
+        "id": "christmasRetro-39",
+        "artist": "Alexander Oscar",
+        "title": "This Christmas"
+      },
+      {
+        "id": "christmasRetro-40",
         "artist": "Cliff Richard",
         "title": "Saviour's Day"
       },
       {
-        "id": "christmasRetro-34",
+        "id": "christmasRetro-41",
         "artist": "Frankie Goes To Hollywood",
         "title": "The Power Of Love"
       },
       {
-        "id": "christmasRetro-35",
+        "id": "christmasRetro-42",
         "artist": "Roxette",
         "title": "It Must Have Been Love (Christmas for the Broken Hearted)"
       },
       {
-        "id": "christmasRetro-36",
-        "artist": "Søs Fenger",
-        "title": "Inderst inde"
-      },
-      {
-        "id": "christmasRetro-37",
-        "artist": "The Bangles, Susanna Hoffs",
-        "title": "Eternal Flame"
-      },
-      {
-        "id": "christmasRetro-38",
+        "id": "christmasRetro-43",
         "artist": "Chuck Berry",
         "title": "Run Rudolph Run"
       },
       {
-        "id": "christmasRetro-39",
+        "id": "christmasRetro-44",
         "artist": "James Brown",
         "title": "Santa Claus Go Straight To The Ghetto"
       },
       {
-        "id": "christmasRetro-40",
+        "id": "christmasRetro-45",
         "artist": "Bobby Darin",
         "title": "Christmas Auld Lang Syne"
       },
       {
-        "id": "christmasRetro-41",
-        "artist": "Bamses Venner",
-        "title": "I En Lille Båd Der Gynger"
+        "id": "christmasRetro-46",
+        "artist": "Cisilia, Hasan Shah",
+        "title": "Kold December"
       },
       {
-        "id": "christmasRetro-42",
-        "artist": "Paul Young",
-        "title": "Love of the Common People"
+        "id": "christmasRetro-47",
+        "artist": "Aqua",
+        "title": "Spin Me A Christmas"
       },
       {
-        "id": "christmasRetro-43",
-        "artist": "The Christians",
-        "title": "Harvest For The World"
+        "id": "christmasRetro-48",
+        "artist": "C21",
+        "title": "HJERTERUM"
       },
       {
-        "id": "christmasRetro-44",
+        "id": "christmasRetro-49",
+        "artist": "Sabrina Carpenter",
+        "title": "A Nonsense Christmas"
+      },
+      {
+        "id": "christmasRetro-50",
         "artist": "Dan Fogelberg",
         "title": "Same Old Lang Syne"
       },
       {
-        "id": "christmasRetro-45",
-        "artist": "Billy Joel",
-        "title": "She's Always a Woman"
-      },
-      {
-        "id": "christmasRetro-46",
+        "id": "christmasRetro-51",
         "artist": "Doris Day",
         "title": "Silver Bells"
       },
       {
-        "id": "christmasRetro-47",
+        "id": "christmasRetro-52",
         "artist": "Louis Armstrong, Benny Carter",
         "title": "Christmas Night In Harlem"
       },
       {
-        "id": "christmasRetro-48",
+        "id": "christmasRetro-53",
         "artist": "Nat King Cole",
         "title": "Caroling, Caroling"
       },
       {
-        "id": "christmasRetro-49",
+        "id": "christmasRetro-54",
+        "artist": "Caroline Henderson",
+        "title": "Vil Du Være Min I Nat"
+      },
+      {
+        "id": "christmasRetro-55",
+        "artist": "Poul Krebs, Søs Fenger",
+        "title": "Magiske Snefnug"
+      },
+      {
+        "id": "christmasRetro-56",
+        "artist": "Nabiha",
+        "title": "Holiday Feels"
+      },
+      {
+        "id": "christmasRetro-57",
+        "artist": "Olivia Dean",
+        "title": "The Christmas Song"
+      },
+      {
+        "id": "christmasRetro-58",
         "artist": "Gasolin'",
         "title": "Kvinde Min"
       },
       {
-        "id": "christmasRetro-50",
+        "id": "christmasRetro-59",
         "artist": "Carpenters",
         "title": "The Christmas Waltz - 2024 Mix"
       },
       {
-        "id": "christmasRetro-51",
+        "id": "christmasRetro-60",
         "artist": "Billy Squier",
         "title": "Christmas Is The Time To Say \"I Love You\""
       },
       {
-        "id": "christmasRetro-52",
+        "id": "christmasRetro-61",
         "artist": "The Kinks",
         "title": "Father Christmas"
       },
       {
-        "id": "christmasRetro-53",
+        "id": "christmasRetro-62",
         "artist": "Bruce Springsteen, The E Street Band",
         "title": "Merry Christmas Baby"
       },
       {
-        "id": "christmasRetro-54",
+        "id": "christmasRetro-63",
         "artist": "Stevie Wonder",
         "title": "One Little Christmas Tree"
+      }
+    ],
+    "popup": [
+      {
+        "id": "popup-1",
+        "artist": "Christopher, Benjamin Hav",
+        "title": "Larger Than Life ft. Benjamin Hav"
       },
       {
-        "id": "christmasRetro-55",
-        "artist": "Darlene Love",
-        "title": "All Alone on Christmas"
+        "id": "popup-2",
+        "artist": "Ashe",
+        "title": "Stop The Wedding!"
       },
       {
-        "id": "christmasRetro-56",
-        "artist": "La Bouche",
-        "title": "Be My Lover"
+        "id": "popup-3",
+        "artist": "URO",
+        "title": "Nirvana"
+      },
+      {
+        "id": "popup-4",
+        "artist": "Ariana Grande",
+        "title": "petal"
+      },
+      {
+        "id": "popup-5",
+        "artist": "Jamie Miller",
+        "title": "Babydoll"
+      },
+      {
+        "id": "popup-6",
+        "artist": "Berg",
+        "title": "Hvem er det der græder nu?"
+      },
+      {
+        "id": "popup-7",
+        "artist": "Corinne Bailey Rae",
+        "title": "Put Your Records On"
+      },
+      {
+        "id": "popup-8",
+        "artist": "Jason Mraz",
+        "title": "I'm Yours"
+      },
+      {
+        "id": "popup-9",
+        "artist": "Lukas Graham",
+        "title": "Love Someone"
+      },
+      {
+        "id": "popup-10",
+        "artist": "Colbie Caillat",
+        "title": "Bubbly"
+      },
+      {
+        "id": "popup-11",
+        "artist": "George Ezra",
+        "title": "Budapest"
+      },
+      {
+        "id": "popup-12",
+        "artist": "Taylor Swift",
+        "title": "Patient Zero"
+      },
+      {
+        "id": "popup-13",
+        "artist": "Jada",
+        "title": "Dreaming Of You, Dreaming Of Me"
+      },
+      {
+        "id": "popup-14",
+        "artist": "SIENNA SPIRO",
+        "title": "Great Expectation"
+      },
+      {
+        "id": "popup-15",
+        "artist": "KATSEYE",
+        "title": "Animal"
+      },
+      {
+        "id": "popup-16",
+        "artist": "Burhan G",
+        "title": "Supernar"
+      },
+      {
+        "id": "popup-17",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]"
+      },
+      {
+        "id": "popup-18",
+        "artist": "Mads Langer",
+        "title": "You're Not Alone"
+      },
+      {
+        "id": "popup-19",
+        "artist": "James Morrison",
+        "title": "You Give Me Something"
+      },
+      {
+        "id": "popup-20",
+        "artist": "Tina Dickow",
+        "title": "Count To Ten"
+      },
+      {
+        "id": "popup-21",
+        "artist": "Hjalmer",
+        "title": "Istedgade (Uhh)"
+      },
+      {
+        "id": "popup-22",
+        "artist": "John Mayer",
+        "title": "New Light"
+      },
+      {
+        "id": "popup-23",
+        "artist": "Milow",
+        "title": "Ayo Technology"
+      },
+      {
+        "id": "popup-24",
+        "artist": "Mille",
+        "title": "GØR NOGET"
+      },
+      {
+        "id": "popup-25",
+        "artist": "Olivia Rodrigo",
+        "title": "stupid song"
+      },
+      {
+        "id": "popup-26",
+        "artist": "Shakira, Burna Boy",
+        "title": "Dai Dai"
+      },
+      {
+        "id": "popup-27",
+        "artist": "Katinka",
+        "title": "Jeg har ik tabt mig"
+      },
+      {
+        "id": "popup-28",
+        "artist": "Tate McRae",
+        "title": "Housewife"
+      },
+      {
+        "id": "popup-29",
+        "artist": "Malte Ebert, Mumle",
+        "title": "Vagabond"
+      },
+      {
+        "id": "popup-30",
+        "artist": "Take That",
+        "title": "Shine"
+      },
+      {
+        "id": "popup-31",
+        "artist": "Christopher",
+        "title": "Bad"
+      },
+      {
+        "id": "popup-32",
+        "artist": "Rasmus Seebach, Ankerstjerne",
+        "title": "Millionær"
+      },
+      {
+        "id": "popup-33",
+        "artist": "OneRepublic",
+        "title": "Counting Stars"
+      },
+      {
+        "id": "popup-34",
+        "artist": "Train",
+        "title": "Hey, Soul Sister"
+      },
+      {
+        "id": "popup-35",
+        "artist": "sombr",
+        "title": "Homewrecker"
+      },
+      {
+        "id": "popup-36",
+        "artist": "STELLA LEFTY",
+        "title": "Boston"
+      },
+      {
+        "id": "popup-37",
+        "artist": "Karoline Mousing",
+        "title": "Sygt jeg stadig savner dig"
+      },
+      {
+        "id": "popup-38",
+        "artist": "ADÉLA",
+        "title": "Nicole Kidman"
+      },
+      {
+        "id": "popup-39",
+        "artist": "Tyla, Zara Larsson",
+        "title": "SHE DID IT AGAIN (feat. Zara Larsson)"
+      },
+      {
+        "id": "popup-40",
+        "artist": "Kundo",
+        "title": "Shen Mao"
+      },
+      {
+        "id": "popup-41",
+        "artist": "Medina",
+        "title": "Vi To"
+      },
+      {
+        "id": "popup-42",
+        "artist": "Justin Timberlake",
+        "title": "CAN'T STOP THE FEELING! (from DreamWorks Animation's \"TROLLS\")"
+      },
+      {
+        "id": "popup-43",
+        "artist": "Tobias Rahim",
+        "title": "Mucki Bar"
+      },
+      {
+        "id": "popup-44",
+        "artist": "Dua Lipa",
+        "title": "Dance The Night"
+      },
+      {
+        "id": "popup-45",
+        "artist": "Bruno Mars",
+        "title": "Locked out of Heaven"
+      },
+      {
+        "id": "popup-46",
+        "artist": "andreas odbjerg",
+        "title": "i morgen er der også en dag"
+      },
+      {
+        "id": "popup-47",
+        "artist": "Tame Impala, JENNIE",
+        "title": "Dracula (with JENNIE)"
+      },
+      {
+        "id": "popup-48",
+        "artist": "Svea S, Hanna Ferm, Oochie",
+        "title": "Vill Ha Dig (Feat. Hanna Ferm)"
+      },
+      {
+        "id": "popup-49",
+        "artist": "KAROL G, Judeline, rusowsky",
+        "title": "BbY WOW"
+      },
+      {
+        "id": "popup-50",
+        "artist": "Finn Askew",
+        "title": "Music All Over Her Body"
+      },
+      {
+        "id": "popup-51",
+        "artist": "DJ Goja, Jason Derulo, Melody",
+        "title": "Mi Chico - Official - Jason Derulo x Melody"
+      },
+      {
+        "id": "popup-52",
+        "artist": "Olivia Dean",
+        "title": "Man I Need"
+      },
+      {
+        "id": "popup-53",
+        "artist": "Katy Perry",
+        "title": "Firework"
+      },
+      {
+        "id": "popup-54",
+        "artist": "MIKA",
+        "title": "Grace Kelly"
+      },
+      {
+        "id": "popup-55",
+        "artist": "P!nk",
+        "title": "Raise Your Glass"
+      },
+      {
+        "id": "popup-56",
+        "artist": "Blæst",
+        "title": "Juice"
+      },
+      {
+        "id": "popup-57",
+        "artist": "Coldplay",
+        "title": "Adventure of a Lifetime"
+      },
+      {
+        "id": "popup-58",
+        "artist": "Bruno Mars",
+        "title": "I Just Might"
+      },
+      {
+        "id": "popup-59",
+        "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+        "title": "Golden"
+      },
+      {
+        "id": "popup-60",
+        "artist": "Sigala, Bryn Christopher",
+        "title": "Sweet Lovin' - Radio Edit"
+      },
+      {
+        "id": "popup-61",
+        "artist": "Carly Rae Jepsen",
+        "title": "Run Away With Me"
+      },
+      {
+        "id": "popup-62",
+        "artist": "Post Malone",
+        "title": "Circles"
+      },
+      {
+        "id": "popup-63",
+        "artist": "Niall Horan",
+        "title": "Slow Hands"
+      },
+      {
+        "id": "popup-64",
+        "artist": "Daft Punk, Pharrell Williams, Nile Rodgers",
+        "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)"
+      },
+      {
+        "id": "popup-65",
+        "artist": "Fedde Le Grand, Ida Corr",
+        "title": "Let Me Think About It - Radio Edit"
+      },
+      {
+        "id": "popup-66",
+        "artist": "Mark Ronson, Bruno Mars",
+        "title": "Uptown Funk (feat. Bruno Mars)"
+      },
+      {
+        "id": "popup-67",
+        "artist": "Avicii",
+        "title": "The Nights"
+      },
+      {
+        "id": "popup-68",
+        "artist": "Beyoncé",
+        "title": "Love On Top"
+      },
+      {
+        "id": "popup-69",
+        "artist": "Burhan G",
+        "title": "Jeg' I Live"
+      },
+      {
+        "id": "popup-70",
+        "artist": "The Minds Of 99",
+        "title": "Et Barn Af Min Tid"
+      },
+      {
+        "id": "popup-71",
+        "artist": "Ulige Numre",
+        "title": "København"
+      },
+      {
+        "id": "popup-72",
+        "artist": "Alphabeat",
+        "title": "Fascination"
+      },
+      {
+        "id": "popup-73",
+        "artist": "Jung",
+        "title": "Blitz, Baby"
+      },
+      {
+        "id": "popup-74",
+        "artist": "Justin Bieber",
+        "title": "DAISIES"
+      },
+      {
+        "id": "popup-75",
+        "artist": "Jonas Blue, Malive",
+        "title": "Edge of Desire"
+      },
+      {
+        "id": "popup-76",
+        "artist": "Ed Sheeran",
+        "title": "Bad Habits"
+      },
+      {
+        "id": "popup-77",
+        "artist": "Clean Bandit, Jess Glynne",
+        "title": "Rather Be"
+      },
+      {
+        "id": "popup-78",
+        "artist": "Jung",
+        "title": "Hun Kommer Tilbage"
+      },
+      {
+        "id": "popup-79",
+        "artist": "Harry Styles",
+        "title": "Watermelon Sugar"
+      },
+      {
+        "id": "popup-80",
+        "artist": "Miley Cyrus",
+        "title": "Midnight Sky"
+      },
+      {
+        "id": "popup-81",
+        "artist": "The Weeknd",
+        "title": "Blinding Lights"
+      }
+    ],
+    "tranceYearEnd": [
+      {
+        "id": "tranceYearEnd-1",
+        "artist": "BT",
+        "title": "Flaming June"
+      },
+      {
+        "id": "tranceYearEnd-2",
+        "artist": "Way Out West, Joanna Law",
+        "title": "The Gift (feat. Joanna Law)"
+      },
+      {
+        "id": "tranceYearEnd-3",
+        "artist": "YORK, Bella Claxton, Mike Momburg",
+        "title": "On The Beach - Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-4",
+        "artist": "Gabriel & Dresden, Jan Burton, Gabriel, Dresden",
+        "title": "Dangerous Power - Original Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-5",
+        "artist": "Andrew Bayer",
+        "title": "Once Lydian"
+      },
+      {
+        "id": "tranceYearEnd-6",
+        "artist": "Roman Messer, Sue McLaren",
+        "title": "Light Years"
+      },
+      {
+        "id": "tranceYearEnd-7",
+        "artist": "Above & Beyond, Richard Bedford",
+        "title": "Sun & Moon - Above & Beyond Extended Club Mix"
+      },
+      {
+        "id": "tranceYearEnd-8",
+        "artist": "ARTY, Mat Zo",
+        "title": "Rebound - Original Mix"
+      },
+      {
+        "id": "tranceYearEnd-9",
+        "artist": "Push",
+        "title": "Universal Nation"
+      },
+      {
+        "id": "tranceYearEnd-10",
+        "artist": "Will Lewis",
+        "title": "The First Vibration"
+      },
+      {
+        "id": "tranceYearEnd-11",
+        "artist": "JARR Head",
+        "title": "Café Del Mar - Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-12",
+        "artist": "System F",
+        "title": "Cry"
+      },
+      {
+        "id": "tranceYearEnd-13",
+        "artist": "Veracocha, Ferry Corsten",
+        "title": "Carte Blanche"
+      },
+      {
+        "id": "tranceYearEnd-14",
+        "artist": "Oxia, Space 92",
+        "title": "Domino - Space 92 Extended Remix"
+      },
+      {
+        "id": "tranceYearEnd-15",
+        "artist": "William Orbit, Ferry Corsten",
+        "title": "Barber's Adagio for Strings - Ferry Corsten Remix"
+      },
+      {
+        "id": "tranceYearEnd-16",
+        "artist": "Robert Miles",
+        "title": "Children - Dream Version"
+      },
+      {
+        "id": "tranceYearEnd-17",
+        "artist": "Karla Blum",
+        "title": "Ce Soir - Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-18",
+        "artist": "Lange, Skye",
+        "title": "Drifting Away"
+      },
+      {
+        "id": "tranceYearEnd-19",
+        "artist": "Ralph Fridge",
+        "title": "Angel - Club Mix"
+      },
+      {
+        "id": "tranceYearEnd-20",
+        "artist": "Doppenberg",
+        "title": "So Far Away"
+      },
+      {
+        "id": "tranceYearEnd-21",
+        "artist": "Kamaya Painters",
+        "title": "Endless Wave"
+      },
+      {
+        "id": "tranceYearEnd-22",
+        "artist": "Ferry Corsten, Betsie Larkin",
+        "title": "Made Of Love"
+      },
+      {
+        "id": "tranceYearEnd-23",
+        "artist": "Daniel Kandi",
+        "title": "Child - Original Mix"
+      },
+      {
+        "id": "tranceYearEnd-24",
+        "artist": "Ben Gold",
+        "title": "Alright, Here We Go! - Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-25",
+        "artist": "Aly & Fila, Luke Bond, Audrey Gallagher",
+        "title": "Million Voices"
+      },
+      {
+        "id": "tranceYearEnd-26",
+        "artist": "Armin van Buuren, Susana",
+        "title": "Shivers - Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-27",
+        "artist": "Gareth Emery, STANDERWICK, HALIENE",
+        "title": "Saving Light"
+      },
+      {
+        "id": "tranceYearEnd-28",
+        "artist": "Sneijder, Billy Gillies, Renegade System",
+        "title": "Rhino - Renegade System Extended Remix"
+      },
+      {
+        "id": "tranceYearEnd-29",
+        "artist": "John O'Callaghan, Sarah Howells",
+        "title": "Find Yourself"
+      },
+      {
+        "id": "tranceYearEnd-30",
+        "artist": "Giuseppe Ottaviani",
+        "title": "Till The Sunrise"
+      },
+      {
+        "id": "tranceYearEnd-31",
+        "artist": "Young Parisians, Ben Lost, Omar Sherif",
+        "title": "Jump The Next Train - Omar Sherif Extended Remix"
+      },
+      {
+        "id": "tranceYearEnd-32",
+        "artist": "Paul van Dyk, Vega4",
+        "title": "Time of Our Lives"
+      },
+      {
+        "id": "tranceYearEnd-33",
+        "artist": "Gouryella, Ferry Corsten",
+        "title": "Gouryella - Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-34",
+        "artist": "Orjan Nilsen",
+        "title": "La Guitarra"
+      },
+      {
+        "id": "tranceYearEnd-35",
+        "artist": "Armin van Buuren",
+        "title": "The Prophet - Extended Mix"
+      },
+      {
+        "id": "tranceYearEnd-36",
+        "artist": "Above & Beyond, OceanLab, Armin van Buuren",
+        "title": "Sky Falls Down - Armin van Buuren Remix"
       }
     ]
   },
@@ -2454,6 +3055,8 @@
     "retro": "6TLkczsc3Zdu14GA7Vgwom",
     "christmas": "39EMxdIrObemshtBTM2qhH",
     "christmasRetro": "5Lx0vqzmkXDomPD1xukE77",
-    "eurodance": "0gU5vIHvGvWlpcCh0vZJMj"
+    "eurodance": "0gU5vIHvGvWlpcCh0vZJMj",
+    "popup": "4utJcHeXFEB4BqVVPgc4B6",
+    "tranceYearEnd": "06ysaeialO17YsnCgzS1gf"
   }
 }
