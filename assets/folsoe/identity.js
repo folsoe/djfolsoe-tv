@@ -49,8 +49,8 @@ function render(){
  const words=L(question);
 const picks=[
 ['Progressive','Uplifting','Sasha · Xpander','RAM · RAMsterdam'],
-['90s','00s','Whigfield · Another Day','Groove Coverage · Poison'],
-['Pop','Dance','Sabrina Carpenter · Espresso','Lady Gaga · Abracadabra'],
+['90s Club','00s Clubland','Livin’ Joy · Dreamer','Flip & Fill · I Wanna Dance With Somebody'],
+['House','EDM','ANOTR · Talk To You','G-POL, MORTEN · We Don’t Need'],
 ['Disco','Synthpop','Chic · Good Times','Erasure · A Little Respect'],
 ['Overrask mig|Surprise me|Überrasch mich','Klassiker|Classic|Klassiker','Yello · The Race','Faithless · Insomnia'],
 ['Fællessang|Singalong|Mitsingen','Funk','ABBA · Dancing Queen','Kool & The Gang · Get Down On It']
