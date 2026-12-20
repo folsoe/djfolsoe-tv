@@ -1,1114 +1,1013 @@
 {
   "schema": 1,
-  "week": "2026-W50",
+  "week": "2026-W52",
   "status": "published",
-  "publishedAt": "2026-12-06T00:00:00+01:00",
-  "expiresAt": "2026-12-13T19:00:00+01:00",
+  "publishedAt": "2026-12-20T00:00:00+01:00",
+  "expiresAt": "2026-12-27T19:00:00+01:00",
   "shows": {
-    "trance": [
-      {
-        "id": "2026-W50-trance-24",
-        "artist": "Rank 1",
-        "title": "Airwave",
-        "headline": [
-          "Rank 1 skrev Airwave",
-          "Rank 1 wrote Airwave",
-          "Rank 1 schrieben Airwave"
-        ],
-        "text": [
-          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
-          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
-          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
-        ],
-        "longText": [
-          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
-          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
-          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
-        ],
-        "questionText": [
-          "Hvilket trancebreak ville du høre igen for første gang?",
-          "Which trance breakdown would you hear again for the first time?",
-          "Welchen Trance-Break würdest du gern noch einmal zum ersten Mal hören?"
-        ],
-        "sources": [
-          "https://dutchcharts.nl/showitem.asp?cat=s&interpret=Rank+1&titel=Airwave"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-24",
-        "trackId": "trance-24",
-        "show": "trance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-trance-28",
-        "artist": "Binary Finary, Paul van Dyk",
-        "title": "1998 - Paul van Dyk Remix",
-        "headline": [
-          "Paul van Dyk på 1998",
-          "Paul van Dyk on 1998",
-          "Paul van Dyk auf 1998"
-        ],
-        "text": [
-          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
-          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
-          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
-        ],
-        "longText": [
-          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
-          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
-          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
-        ],
-        "questionText": [
-          "Hvilket trancebreak ville du høre igen for første gang?",
-          "Which trance breakdown would you hear again for the first time?",
-          "Welchen Trance-Break würdest du gern noch einmal zum ersten Mal hören?"
-        ],
-        "sources": [
-          "https://shop.armadamusic.com/collections/music/products/binary-finary-1998"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-28",
-        "trackId": "trance-28",
-        "show": "trance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      }
-    ],
-    "eurodance": [
-      {
-        "id": "2026-W50-eurodance-30",
-        "artist": "Cascada",
-        "title": "Last Christmas",
-        "headline": [
-          "Cascada i juleformat",
-          "Cascada gets festive",
-          "Cascada im Weihnachtsformat"
-        ],
-        "text": [
-          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
-          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
-          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
-        ],
-        "longText": [
-          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
-          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
-          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
-        ],
-        "questionText": [
-          "Hvilket julemix skal ud på dansegulvet?",
-          "Which festive mix belongs on the dance floor?",
-          "Welcher Weihnachtsmix gehört auf die Tanzfläche?"
-        ],
-        "sources": [
-          "https://open.spotify.com/album/47N6FEIC4BKWWDn3UfjPeh"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-30",
-        "trackId": "eurodance-30",
-        "show": "eurodance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-eurodance-33",
-        "artist": "Vengaboys",
-        "title": "Boom, Boom, Boom, Boom!! - Snowtek Mix",
-        "headline": [
-          "Vengaboys gav klubhittet vintermix",
-          "Vengaboys gave their club hit a winter mix",
-          "Vengaboys gaben ihrem Clubhit einen Wintermix"
-        ],
-        "text": [
-          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
-          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
-          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
-        ],
-        "longText": [
-          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
-          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
-          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
-        ],
-        "questionText": [
-          "Hvilket julemix skal ud på dansegulvet?",
-          "Which festive mix belongs on the dance floor?",
-          "Welcher Weihnachtsmix gehört auf die Tanzfläche?"
-        ],
-        "sources": [
-          "https://vengaboys.com/music/xmas-party-album/"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/eurodance/#nummer-eurodance-33",
-        "trackId": "eurodance-33",
-        "show": "eurodance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      }
-    ],
-    "retro": [
-      {
-        "id": "2026-W50-retro-1",
-        "artist": "Queen",
-        "title": "Thank God It's Christmas",
-        "headline": [
-          "Queen i december 1984",
-          "Queen in December 1984",
-          "Queen im Dezember 1984"
-        ],
-        "text": [
-          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
-          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
-          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
-        ],
-        "longText": [
-          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
-          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
-          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
-        ],
-        "questionText": [
-          "Hvilken julesang hører til din søndag morgen?",
-          "Which Christmas song belongs on your Sunday morning?",
-          "Welches Weihnachtslied gehört zu deinem Sonntagmorgen?"
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/queen-thank-god-its-christmas/"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-1",
-        "trackId": "retro-1",
-        "show": "retro",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-retro-4",
-        "artist": "Gasolin'",
-        "title": "Endelig Jul Igen",
-        "headline": [
-          "Gasolin’ på en julesingle",
-          "Gasolin’ on a Christmas single",
-          "Gasolin’ auf einer Weihnachtssingle"
-        ],
-        "text": [
-          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
-          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
-          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
-        ],
-        "longText": [
-          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
-          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
-          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
-        ],
-        "questionText": [
-          "Hvilken julesang hører til din søndag morgen?",
-          "Which Christmas song belongs on your Sunday morning?",
-          "Welches Weihnachtslied gehört zu deinem Sonntagmorgen?"
-        ],
-        "sources": [
-          "https://vinylpladen.dk/vinyl/gasolin/endelig-jul-igen-get-on-the-train-LP"
-        ],
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-4",
-        "trackId": "retro-4",
-        "show": "retro",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      }
-    ]
+    "trance": [],
+    "retro": [],
+    "eurodance": []
   },
   "ticker": {
     "trance": [
       {
-        "id": "2026-W50-trance-24-fact",
-        "kind": "fact",
-        "text": [
-          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
-          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
-          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
-        ],
-        "sources": [
-          "https://dutchcharts.nl/showitem.asp?cat=s&interpret=Rank+1&titel=Airwave"
-        ],
+        "id": "2026-W52-trance-1",
+        "week": "2026-W52",
         "show": "trance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-trance-28-fact",
-        "kind": "fact",
-        "text": [
-          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
-          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
-          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
-        ],
-        "sources": [
-          "https://shop.armadamusic.com/collections/music/products/binary-finary-1998"
-        ],
-        "show": "trance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-trance-chat",
         "kind": "question",
         "text": [
-          "Hvilket trancebreak ville du høre igen for første gang?",
-          "Which trance breakdown would you hear again for the first time?",
-          "Welchen Trance-Break würdest du gern noch einmal zum ersten Mal hören?"
+          "Hvilken tranceklassiker giver dig stadig gåsehud?",
+          "Which trance classic still gives you goosebumps?",
+          "Bei welchem Trance-Klassiker bekommst du noch immer Gänsehaut?"
         ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-2",
+        "week": "2026-W52",
         "show": "trance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      }
-    ],
-    "eurodance": [
-      {
-        "id": "2026-W50-eurodance-30-fact",
-        "kind": "fact",
-        "text": [
-          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
-          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
-          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
-        ],
-        "sources": [
-          "https://open.spotify.com/album/47N6FEIC4BKWWDn3UfjPeh"
-        ],
-        "show": "eurodance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-eurodance-33-fact",
-        "kind": "fact",
-        "text": [
-          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
-          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
-          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
-        ],
-        "sources": [
-          "https://vengaboys.com/music/xmas-party-album/"
-        ],
-        "show": "eurodance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-eurodance-chat",
         "kind": "question",
         "text": [
-          "Hvilket julemix skal ud på dansegulvet?",
-          "Which festive mix belongs on the dance floor?",
-          "Welcher Weihnachtsmix gehört auf die Tanzfläche?"
+          "Hvilken sang skal på, hvis du selv må vælge?",
+          "Which song would you put on if you had the decks?",
+          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
         ],
-        "show": "eurodance",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-3",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "humour",
+        "text": [
+          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
+          "Coffee in the cup, rhythm in our feet. The studio is ready!",
+          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-4",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Hvilket nummer får dig til at skrue op?",
+          "Which track makes you turn up the volume?",
+          "Bei welchem Track drehst du lauter?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-5",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "humour",
+        "text": [
+          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
+          "Dance at your own risk. The sofa is no exemption!",
+          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-6",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Hvem lytter med? Skriv, hvor du er med fra.",
+          "Who’s listening? Tell us where you’re tuning in from.",
+          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-7",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Vælg én emote til dit humør lige nu.",
+          "Pick one emote to match your mood right now.",
+          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-8",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "humour",
+        "text": [
+          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
+          "The DJ promises good music. The dance moves are up to you.",
+          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-9",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Hvilket omkvæd kan du udenad?",
+          "Which chorus do you know by heart?",
+          "Welchen Refrain kannst du auswendig?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-10",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Hvilken sang minder dig om en rigtig god aften?",
+          "Which song takes you back to a brilliant night out?",
+          "Welcher Song erinnert dich an einen richtig schönen Abend?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-11",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "humour",
+        "text": [
+          "Advarsel: Der kan forekomme spontant fodvip.",
+          "Warning: spontaneous foot-tapping may occur.",
+          "Achtung: Spontanes Fußwippen möglich."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-12",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Hvilken sang fortjener en tur mere på pladespilleren?",
+          "Which track deserves another spin?",
+          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-trance-13",
+        "week": "2026-W52",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Hvem vil du sende en musikalsk hilsen til?",
+          "Who deserves a musical shout-out from you?",
+          "Wem möchtest du einen musikalischen Gruß schicken?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
       }
     ],
     "retro": [
       {
-        "id": "2026-W50-retro-1-fact",
-        "kind": "fact",
-        "text": [
-          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
-          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
-          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/queen-thank-god-its-christmas/"
-        ],
+        "id": "2026-W52-retro-1",
+        "week": "2026-W52",
         "show": "retro",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-retro-4-fact",
-        "kind": "fact",
-        "text": [
-          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
-          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
-          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
-        ],
-        "sources": [
-          "https://vinylpladen.dk/vinyl/gasolin/endelig-jul-igen-get-on-the-train-LP"
-        ],
-        "show": "retro",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W50-retro-chat",
         "kind": "question",
         "text": [
-          "Hvilken julesang hører til din søndag morgen?",
-          "Which Christmas song belongs on your Sunday morning?",
-          "Welches Weihnachtslied gehört zu deinem Sonntagmorgen?"
+          "Hvilket retrohit fik dig først ud på dansegulvet?",
+          "Which retro hit first got you on the dance floor?",
+          "Welcher Retrohit hat dich zum ersten Mal auf die Tanzfläche gelockt?"
         ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-2",
+        "week": "2026-W52",
         "show": "retro",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00"
+        "kind": "question",
+        "text": [
+          "Hvilken sang skal på, hvis du selv må vælge?",
+          "Which song would you put on if you had the decks?",
+          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-3",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "humour",
+        "text": [
+          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
+          "Coffee in the cup, rhythm in our feet. The studio is ready!",
+          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-4",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Hvilket nummer får dig til at skrue op?",
+          "Which track makes you turn up the volume?",
+          "Bei welchem Track drehst du lauter?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-5",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "humour",
+        "text": [
+          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
+          "Dance at your own risk. The sofa is no exemption!",
+          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-6",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Hvem lytter med? Skriv, hvor du er med fra.",
+          "Who’s listening? Tell us where you’re tuning in from.",
+          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-7",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Vælg én emote til dit humør lige nu.",
+          "Pick one emote to match your mood right now.",
+          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-8",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "humour",
+        "text": [
+          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
+          "The DJ promises good music. The dance moves are up to you.",
+          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-9",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Hvilket omkvæd kan du udenad?",
+          "Which chorus do you know by heart?",
+          "Welchen Refrain kannst du auswendig?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-10",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Hvilken sang minder dig om en rigtig god aften?",
+          "Which song takes you back to a brilliant night out?",
+          "Welcher Song erinnert dich an einen richtig schönen Abend?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-11",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "humour",
+        "text": [
+          "Advarsel: Der kan forekomme spontant fodvip.",
+          "Warning: spontaneous foot-tapping may occur.",
+          "Achtung: Spontanes Fußwippen möglich."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-12",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Hvilken sang fortjener en tur mere på pladespilleren?",
+          "Which track deserves another spin?",
+          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-retro-13",
+        "week": "2026-W52",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Hvem vil du sende en musikalsk hilsen til?",
+          "Who deserves a musical shout-out from you?",
+          "Wem möchtest du einen musikalischen Gruß schicken?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      }
+    ],
+    "eurodance": [
+      {
+        "id": "2026-W52-eurodance-1",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvilken sang skal på, hvis du selv må vælge?",
+          "Which song would you put on if you had the decks?",
+          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-2",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "humour",
+        "text": [
+          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
+          "Coffee in the cup, rhythm in our feet. The studio is ready!",
+          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-3",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvilket nummer får dig til at skrue op?",
+          "Which track makes you turn up the volume?",
+          "Bei welchem Track drehst du lauter?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-4",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "humour",
+        "text": [
+          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
+          "Dance at your own risk. The sofa is no exemption!",
+          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-5",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvem lytter med? Skriv, hvor du er med fra.",
+          "Who’s listening? Tell us where you’re tuning in from.",
+          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-6",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Vælg én emote til dit humør lige nu.",
+          "Pick one emote to match your mood right now.",
+          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-7",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "humour",
+        "text": [
+          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
+          "The DJ promises good music. The dance moves are up to you.",
+          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-8",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvilket omkvæd kan du udenad?",
+          "Which chorus do you know by heart?",
+          "Welchen Refrain kannst du auswendig?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-9",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvilken sang minder dig om en rigtig god aften?",
+          "Which song takes you back to a brilliant night out?",
+          "Welcher Song erinnert dich an einen richtig schönen Abend?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-10",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "humour",
+        "text": [
+          "Advarsel: Der kan forekomme spontant fodvip.",
+          "Warning: spontaneous foot-tapping may occur.",
+          "Achtung: Spontanes Fußwippen möglich."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-11",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvilken sang fortjener en tur mere på pladespilleren?",
+          "Which track deserves another spin?",
+          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-eurodance-12",
+        "week": "2026-W52",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvem vil du sende en musikalsk hilsen til?",
+          "Who deserves a musical shout-out from you?",
+          "Wem möchtest du einen musikalischen Gruß schicken?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      }
+    ],
+    "fredagsbar": [
+      {
+        "id": "2026-W52-fredagsbar-1",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Hvilken sang skal på, hvis du selv må vælge?",
+          "Which song would you put on if you had the decks?",
+          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-2",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "humour",
+        "text": [
+          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
+          "Coffee in the cup, rhythm in our feet. The studio is ready!",
+          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-3",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Hvilket nummer får dig til at skrue op?",
+          "Which track makes you turn up the volume?",
+          "Bei welchem Track drehst du lauter?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-4",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "humour",
+        "text": [
+          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
+          "Dance at your own risk. The sofa is no exemption!",
+          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-5",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Hvem lytter med? Skriv, hvor du er med fra.",
+          "Who’s listening? Tell us where you’re tuning in from.",
+          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-6",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Vælg én emote til dit humør lige nu.",
+          "Pick one emote to match your mood right now.",
+          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-7",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "humour",
+        "text": [
+          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
+          "The DJ promises good music. The dance moves are up to you.",
+          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-8",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Hvilket omkvæd kan du udenad?",
+          "Which chorus do you know by heart?",
+          "Welchen Refrain kannst du auswendig?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-9",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Hvilken sang minder dig om en rigtig god aften?",
+          "Which song takes you back to a brilliant night out?",
+          "Welcher Song erinnert dich an einen richtig schönen Abend?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-10",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "humour",
+        "text": [
+          "Advarsel: Der kan forekomme spontant fodvip.",
+          "Warning: spontaneous foot-tapping may occur.",
+          "Achtung: Spontanes Fußwippen möglich."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-11",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Hvilken sang fortjener en tur mere på pladespilleren?",
+          "Which track deserves another spin?",
+          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-fredagsbar-12",
+        "week": "2026-W52",
+        "show": "fredagsbar",
+        "kind": "question",
+        "text": [
+          "Hvem vil du sende en musikalsk hilsen til?",
+          "Who deserves a musical shout-out from you?",
+          "Wem möchtest du einen musikalischen Gruß schicken?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
       }
     ],
     "weekend": [
       {
-        "id": "2026-W50-weekend-pop-up",
+        "id": "2026-W52-weekend-1",
+        "week": "2026-W52",
         "show": "weekend",
-        "week": "2026-W50",
-        "validFrom": "2026-12-06T00:00:00+01:00",
-        "validUntil": "2026-12-13T19:00:00+01:00",
         "kind": "question",
         "text": [
-          "Lørdag 08–12 · Mumle, Søn og 15 julesange i Weekend.",
-          "Saturday 08:00–12:00 · Mumle, Søn and 15 Christmas songs on Weekend.",
-          "Samstag 08–12 Uhr · Mumle, Søn und 15 Weihnachtslieder im Weekend."
-        ]
+          "Hvilken sang skal på, hvis du selv må vælge?",
+          "Which song would you put on if you had the decks?",
+          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-2",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "humour",
+        "text": [
+          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
+          "Coffee in the cup, rhythm in our feet. The studio is ready!",
+          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-3",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvilket nummer får dig til at skrue op?",
+          "Which track makes you turn up the volume?",
+          "Bei welchem Track drehst du lauter?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-4",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "humour",
+        "text": [
+          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
+          "Dance at your own risk. The sofa is no exemption!",
+          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-5",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvem lytter med? Skriv, hvor du er med fra.",
+          "Who’s listening? Tell us where you’re tuning in from.",
+          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-6",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Vælg én emote til dit humør lige nu.",
+          "Pick one emote to match your mood right now.",
+          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-7",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "humour",
+        "text": [
+          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
+          "The DJ promises good music. The dance moves are up to you.",
+          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-8",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvilket omkvæd kan du udenad?",
+          "Which chorus do you know by heart?",
+          "Welchen Refrain kannst du auswendig?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-9",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvilken sang minder dig om en rigtig god aften?",
+          "Which song takes you back to a brilliant night out?",
+          "Welcher Song erinnert dich an einen richtig schönen Abend?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-10",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "humour",
+        "text": [
+          "Advarsel: Der kan forekomme spontant fodvip.",
+          "Warning: spontaneous foot-tapping may occur.",
+          "Achtung: Spontanes Fußwippen möglich."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-11",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvilken sang fortjener en tur mere på pladespilleren?",
+          "Which track deserves another spin?",
+          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-weekend-12",
+        "week": "2026-W52",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvem vil du sende en musikalsk hilsen til?",
+          "Who deserves a musical shout-out from you?",
+          "Wem möchtest du einen musikalischen Gruß schicken?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      }
+    ],
+    "popup": [
+      {
+        "id": "2026-W52-popup-1",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvilken julesang må aldrig mangle lillejuleaften?",
+          "Which Christmas song belongs on 23 December?",
+          "Welches Weihnachtslied darf am 23. Dezember nicht fehlen?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-24T00:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-2",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvilken sang skal på, hvis du selv må vælge?",
+          "Which song would you put on if you had the decks?",
+          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-3",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "humour",
+        "text": [
+          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
+          "Coffee in the cup, rhythm in our feet. The studio is ready!",
+          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-4",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvilket nummer får dig til at skrue op?",
+          "Which track makes you turn up the volume?",
+          "Bei welchem Track drehst du lauter?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-5",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "humour",
+        "text": [
+          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
+          "Dance at your own risk. The sofa is no exemption!",
+          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-6",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvem lytter med? Skriv, hvor du er med fra.",
+          "Who’s listening? Tell us where you’re tuning in from.",
+          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-7",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Vælg én emote til dit humør lige nu.",
+          "Pick one emote to match your mood right now.",
+          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-8",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "humour",
+        "text": [
+          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
+          "The DJ promises good music. The dance moves are up to you.",
+          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-9",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvilket omkvæd kan du udenad?",
+          "Which chorus do you know by heart?",
+          "Welchen Refrain kannst du auswendig?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-10",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvilken sang minder dig om en rigtig god aften?",
+          "Which song takes you back to a brilliant night out?",
+          "Welcher Song erinnert dich an einen richtig schönen Abend?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-11",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "humour",
+        "text": [
+          "Advarsel: Der kan forekomme spontant fodvip.",
+          "Warning: spontaneous foot-tapping may occur.",
+          "Achtung: Spontanes Fußwippen möglich."
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-12",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvilken sang fortjener en tur mere på pladespilleren?",
+          "Which track deserves another spin?",
+          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W52-popup-13",
+        "week": "2026-W52",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvem vil du sende en musikalsk hilsen til?",
+          "Who deserves a musical shout-out from you?",
+          "Wem möchtest du einen musikalischen Gruß schicken?"
+        ],
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00"
       }
     ]
   },
   "columns": [],
   "tracks": {
-    "trance": [
-      {
-        "id": "trance-1",
-        "artist": "BT",
-        "title": "Remember"
-      },
-      {
-        "id": "trance-2",
-        "artist": "Quivver",
-        "title": "One Last Time - Lee Coombs Remix"
-      },
-      {
-        "id": "trance-3",
-        "artist": "Probspot",
-        "title": "Blueberry"
-      },
-      {
-        "id": "trance-4",
-        "artist": "Leama",
-        "title": "Melodica"
-      },
-      {
-        "id": "trance-5",
-        "artist": "Perry O'Neil",
-        "title": "Wave Force - Original Mix"
-      },
-      {
-        "id": "trance-6",
-        "artist": "James Holden",
-        "title": "Horizons"
-      },
-      {
-        "id": "trance-7",
-        "artist": "Airwave",
-        "title": "Alone In The dark"
-      },
-      {
-        "id": "trance-8",
-        "artist": "Fire & Ice",
-        "title": "Souvenir De Chine"
-      },
-      {
-        "id": "trance-9",
-        "artist": "Yahel, Eyal Barkan",
-        "title": "Voyage"
-      },
-      {
-        "id": "trance-10",
-        "artist": "Svenson & Gielen, Johan Gielen",
-        "title": "Twisted - Original Single Edit"
-      },
-      {
-        "id": "trance-11",
-        "artist": "Plastic Boy",
-        "title": "Silver Bath"
-      },
-      {
-        "id": "trance-12",
-        "artist": "The Digital Blonde",
-        "title": "Legato - Original Mix"
-      },
-      {
-        "id": "trance-13",
-        "artist": "Marco V",
-        "title": "Godd"
-      },
-      {
-        "id": "trance-14",
-        "artist": "Signum",
-        "title": "The Timelord - Original Mix"
-      },
-      {
-        "id": "trance-15",
-        "artist": "Adam Sheridan",
-        "title": "Lektrik [ASOT 123] - Original Mix"
-      },
-      {
-        "id": "trance-16",
-        "artist": "Nu NRG",
-        "title": "Dreamland"
-      },
-      {
-        "id": "trance-17",
-        "artist": "OceanLab, Nitrous Oxide",
-        "title": "Beautiful Together - Nitrous Oxide Remix Edit"
-      },
-      {
-        "id": "trance-18",
-        "artist": "John O'Callaghan, Bryan Kearney",
-        "title": "Exactly"
-      },
-      {
-        "id": "trance-19",
-        "artist": "GTR",
-        "title": "Mistral"
-      },
-      {
-        "id": "trance-20",
-        "artist": "Matt Darey, Marcella Woods",
-        "title": "Beautiful - 1999 Mix"
-      },
-      {
-        "id": "trance-21",
-        "artist": "Orkidea, Solarstone",
-        "title": "Unity - Solarstone Pure Mix"
-      },
-      {
-        "id": "trance-22",
-        "artist": "M.I.K.E.",
-        "title": "Sunrise At Palamos - Original Mix"
-      },
-      {
-        "id": "trance-23",
-        "artist": "Vincent de Moor",
-        "title": "Fly Away"
-      },
-      {
-        "id": "trance-24",
-        "artist": "Rank 1",
-        "title": "Airwave",
-        "story": [
-          "Piet Bervoets og Benno de Goeij står bag Airwave, der udkom i 1999. Nummeret fik senere en vokaludgave som Breathing (Airwave).",
-          "Piet Bervoets and Benno de Goeij wrote Airwave, released in 1999. It later received a vocal version as Breathing (Airwave).",
-          "Piet Bervoets und Benno de Goeij schrieben Airwave, das 1999 erschien. Später folgte die Gesangsversion Breathing (Airwave)."
-        ],
-        "sources": [
-          "https://dutchcharts.nl/showitem.asp?cat=s&interpret=Rank+1&titel=Airwave"
-        ],
-        "year": 1999
-      },
-      {
-        "id": "trance-25",
-        "artist": "Push",
-        "title": "The Legacy - Club Mix"
-      },
-      {
-        "id": "trance-26",
-        "artist": "System F",
-        "title": "Cry"
-      },
-      {
-        "id": "trance-27",
-        "artist": "Veracocha, Ferry Corsten",
-        "title": "Carte Blanche"
-      },
-      {
-        "id": "trance-28",
-        "artist": "Binary Finary, Paul van Dyk",
-        "title": "1998 - Paul van Dyk Remix",
-        "story": [
-          "Armadas vinyludgave af 1998 lægger Paul van Dyks remix på B-siden. A-siden rummer Original Mix og Matt Dareys remix.",
-          "Armada’s vinyl edition of 1998 puts the Paul van Dyk remix on side B. Side A features the original and the Matt Darey remix.",
-          "Auf Armadas Vinyl-Ausgabe von 1998 liegt Paul van Dyks Remix auf der B-Seite. Auf Seite A stehen das Original und Matt Dareys Remix."
-        ],
-        "sources": [
-          "https://shop.armadamusic.com/collections/music/products/binary-finary-1998"
-        ]
-      }
-    ],
-    "eurodance": [
-      {
-        "id": "eurodance-1",
-        "artist": "Livin' Joy",
-        "title": "Don't Stop Movin'"
-      },
-      {
-        "id": "eurodance-2",
-        "artist": "Reel 2 Real, The Mad Stuntman",
-        "title": "Go on Move (feat. The Mad Stuntman)"
-      },
-      {
-        "id": "eurodance-3",
-        "artist": "Rozalla",
-        "title": "Are You Ready to Fly"
-      },
-      {
-        "id": "eurodance-4",
-        "artist": "Cappella",
-        "title": "Move On Baby"
-      },
-      {
-        "id": "eurodance-5",
-        "artist": "DJ Quicksilver",
-        "title": "Free - Club Mix"
-      },
-      {
-        "id": "eurodance-6",
-        "artist": "Gouryella, Ferry Corsten",
-        "title": "Gouryella - Extended Mix"
-      },
-      {
-        "id": "eurodance-7",
-        "artist": "Blockster",
-        "title": "You Should Be... - Radio Edit"
-      },
-      {
-        "id": "eurodance-8",
-        "artist": "Lock 'N Load",
-        "title": "Blow Ya Mind"
-      },
-      {
-        "id": "eurodance-9",
-        "artist": "Sash!",
-        "title": "La Primavera - UK Radio Edit"
-      },
-      {
-        "id": "eurodance-10",
-        "artist": "Uniting Nations",
-        "title": "Out of Touch - Radio Edit"
-      },
-      {
-        "id": "eurodance-11",
-        "artist": "Angel City, Lara McAllen",
-        "title": "Love Me Right (Oh Sheila) (feat. Lara McAllen) - Extended Mix"
-      },
-      {
-        "id": "eurodance-12",
-        "artist": "Milk Inc.",
-        "title": "In My Eyes - Radio Edit"
-      },
-      {
-        "id": "eurodance-13",
-        "artist": "Sylver",
-        "title": "Forgiven"
-      },
-      {
-        "id": "eurodance-14",
-        "artist": "Fragma, Maria Rubia",
-        "title": "Everytime You Need Me - Radio Version"
-      },
-      {
-        "id": "eurodance-15",
-        "artist": "N-Force, Ultrabeat",
-        "title": "Right By Your Side"
-      },
-      {
-        "id": "eurodance-16",
-        "artist": "Basshunter",
-        "title": "All I Ever Wanted - Radio Edit"
-      },
-      {
-        "id": "eurodance-17",
-        "artist": "Scooter",
-        "title": "Posse (I Need You On The Floor)"
-      },
-      {
-        "id": "eurodance-18",
-        "artist": "Kelly Llorenna",
-        "title": "Heart Of Gold"
-      },
-      {
-        "id": "eurodance-19",
-        "artist": "Darren Styles",
-        "title": "Save Me"
-      },
-      {
-        "id": "eurodance-20",
-        "artist": "Special D.",
-        "title": "Come With Me - Radio Edit"
-      },
-      {
-        "id": "eurodance-21",
-        "artist": "Jan Wayne",
-        "title": "Because The Night (Radio Edit)"
-      },
-      {
-        "id": "eurodance-22",
-        "artist": "DJ Sammy, Loona, Mel",
-        "title": "The Boys of Summer"
-      },
-      {
-        "id": "eurodance-23",
-        "artist": "Boogie Pimps",
-        "title": "Somebody to Love - Main Club Mix"
-      },
-      {
-        "id": "eurodance-24",
-        "artist": "Public Domain",
-        "title": "Operation Blade (7\" Radio Edit)"
-      },
-      {
-        "id": "eurodance-25",
-        "artist": "Warp Brothers",
-        "title": "We Will Survive"
-      },
-      {
-        "id": "eurodance-26",
-        "artist": "Safri Duo",
-        "title": "Played-A-Live (The Bongo Song) - Radio Edit"
-      },
-      {
-        "id": "eurodance-27",
-        "artist": "ATB",
-        "title": "9 PM (Till I Come) - Club Mix"
-      },
-      {
-        "id": "eurodance-28",
-        "artist": "DJ Jean",
-        "title": "The Launch - Original Mix"
-      },
-      {
-        "id": "eurodance-29",
-        "artist": "Darude",
-        "title": "Feel The Beat - Original Mix"
-      },
-      {
-        "id": "eurodance-30",
-        "artist": "Cascada",
-        "title": "Last Christmas",
-        "story": [
-          "Cascada udgav deres version af Last Christmas som single i 2006. Den varer 3:52 i Spotifys singleudgave.",
-          "Cascada released their take on Last Christmas as a single in 2006. Spotify’s single version runs for 3:52.",
-          "Cascada veröffentlichten ihre Version von Last Christmas 2006 als Single. Die Singleversion bei Spotify dauert 3:52."
-        ],
-        "sources": [
-          "https://open.spotify.com/album/47N6FEIC4BKWWDn3UfjPeh"
-        ],
-        "year": 2006
-      },
-      {
-        "id": "eurodance-31",
-        "artist": "Aqua",
-        "title": "Spin Me A Christmas"
-      },
-      {
-        "id": "eurodance-32",
-        "artist": "Basshunter",
-        "title": "Jingle Bells - Bass"
-      },
-      {
-        "id": "eurodance-33",
-        "artist": "Vengaboys",
-        "title": "Boom, Boom, Boom, Boom!! - Snowtek Mix",
-        "story": [
-          "Snowtek-mixet ligger på Vengaboys’ Xmas Party Album fra 2014. På samme album ligger DJ Hardbell-versionen af We Like To Party!, som også er med i torsdagens spilleorden.",
-          "The Snowtek mix appears on the 2014 Xmas Party Album. It also features the DJ Hardbell mix of We Like To Party!, which is in Thursday’s running order too.",
-          "Der Snowtek Mix steht auf dem Xmas Party Album von 2014. Darauf findet sich auch der DJ Hardbell Mix von We Like To Party!, ebenfalls im Programm am Donnerstag."
-        ],
-        "sources": [
-          "https://vengaboys.com/music/xmas-party-album/"
-        ],
-        "year": 2014
-      },
-      {
-        "id": "eurodance-34",
-        "artist": "Scooter",
-        "title": "Stuff The Turkey"
-      },
-      {
-        "id": "eurodance-35",
-        "artist": "Brooklyn Bounce",
-        "title": "Get ready to Bounce - Club Attack"
-      },
-      {
-        "id": "eurodance-36",
-        "artist": "Delerium, Sarah McLachlan, Airscape",
-        "title": "Silence - Airscape Remix Edit"
-      },
-      {
-        "id": "eurodance-37",
-        "artist": "Robert Miles",
-        "title": "Fable - Dream Version"
-      },
-      {
-        "id": "eurodance-38",
-        "artist": "Vengaboys",
-        "title": "We Like To Party! (The Vengabus) - DJ Hardbell Mix"
-      },
-      {
-        "id": "eurodance-39",
-        "artist": "Gala, Molella, Phil Jay",
-        "title": "Freed From Desire"
-      },
-      {
-        "id": "eurodance-40",
-        "artist": "Booka Shade",
-        "title": "Body Language - Interpretation"
-      }
-    ],
-    "retro": [
-      {
-        "id": "retro-1",
-        "artist": "Queen",
-        "title": "Thank God It's Christmas",
-        "story": [
-          "Thank God It’s Christmas gik ind på den britiske singleliste 8. december 1984. Ugens Retro Hits åbner med nummeret.",
-          "Thank God It’s Christmas entered the UK singles chart on 8 December 1984. This week’s Retro Hits opens with the track.",
-          "Thank God It’s Christmas stieg am 8. Dezember 1984 in die britischen Singlecharts ein. Die aktuelle Retro-Hits-Ausgabe beginnt mit dem Lied."
-        ],
-        "sources": [
-          "https://www.officialcharts.com/songs/queen-thank-god-its-christmas/"
-        ],
-        "year": 1984
-      },
-      {
-        "id": "retro-2",
-        "artist": "KC & The Sunshine Band",
-        "title": "Give It Up"
-      },
-      {
-        "id": "retro-3",
-        "artist": "Mr. Mister",
-        "title": "Kyrie"
-      },
-      {
-        "id": "retro-4",
-        "artist": "Gasolin'",
-        "title": "Endelig Jul Igen",
-        "story": [
-          "Gasolin’ udgav Endelig Jul Igen i 1977 på en single med Get On the Train på den anden side.",
-          "Gasolin’ released Endelig Jul Igen in 1977 on a single backed with Get On the Train.",
-          "Gasolin’ veröffentlichten Endelig Jul Igen 1977 als Single mit Get On the Train auf der Rückseite."
-        ],
-        "sources": [
-          "https://vinylpladen.dk/vinyl/gasolin/endelig-jul-igen-get-on-the-train-LP"
-        ],
-        "year": 1977
-      },
-      {
-        "id": "retro-5",
-        "artist": "Fiction Factory",
-        "title": "(Feels Like) Heaven"
-      },
-      {
-        "id": "retro-6",
-        "artist": "Alison Moyet",
-        "title": "Is This Love?"
-      },
-      {
-        "id": "retro-7",
-        "artist": "Jermaine Stewart",
-        "title": "We Don't Have To Take Our Clothes Off"
-      },
-      {
-        "id": "retro-8",
-        "artist": "Boney M.",
-        "title": "Mary's Boy Child"
-      },
-      {
-        "id": "retro-9",
-        "artist": "Hanne Boel",
-        "title": "Don't Know Much About Love"
-      },
-      {
-        "id": "retro-10",
-        "artist": "UB40",
-        "title": "Red Red Wine"
-      },
-      {
-        "id": "retro-11",
-        "artist": "Jona Lewie",
-        "title": "Stop The Cavalry"
-      },
-      {
-        "id": "retro-12",
-        "artist": "Eurythmics, Annie Lennox, Dave Stewart",
-        "title": "There Must Be an Angel (Playing With My Heart)"
-      },
-      {
-        "id": "retro-13",
-        "artist": "John Farnham",
-        "title": "You're the Voice"
-      },
-      {
-        "id": "retro-14",
-        "artist": "The Pointer Sisters",
-        "title": "Automatic"
-      },
-      {
-        "id": "retro-15",
-        "artist": "De Nattergale",
-        "title": "The Støvle Dance"
-      },
-      {
-        "id": "retro-16",
-        "artist": "Talking Heads",
-        "title": "And She Was - 2005 Remaster"
-      },
-      {
-        "id": "retro-17",
-        "artist": "INXS",
-        "title": "New Sensation"
-      },
-      {
-        "id": "retro-18",
-        "artist": "Band Aid",
-        "title": "Do They Know It's Christmas? - 1984 Version"
-      },
-      {
-        "id": "retro-19",
-        "artist": "Sneakers",
-        "title": "Skt. Peders Engle"
-      },
-      {
-        "id": "retro-20",
-        "artist": "Orchestral Manoeuvres In The Dark",
-        "title": "Locomotion"
-      },
-      {
-        "id": "retro-21",
-        "artist": "Howard Jones",
-        "title": "Things Can Only Get Better - 2018 Remaster"
-      },
-      {
-        "id": "retro-22",
-        "artist": "Darlene Love",
-        "title": "All Alone on Christmas"
-      },
-      {
-        "id": "retro-23",
-        "artist": "Tom Petty and the Heartbreakers",
-        "title": "Learning To Fly"
-      },
-      {
-        "id": "retro-24",
-        "artist": "The Bangles, Susanna Hoffs",
-        "title": "In Your Room"
-      },
-      {
-        "id": "retro-25",
-        "artist": "Nissebanden",
-        "title": "Det er Risengrød"
-      },
-      {
-        "id": "retro-26",
-        "artist": "Supertramp",
-        "title": "The Logical Song"
-      },
-      {
-        "id": "retro-27",
-        "artist": "Peter Gabriel",
-        "title": "Big Time - Remastered"
-      },
-      {
-        "id": "retro-28",
-        "artist": "The Style Council",
-        "title": "Shout To The Top"
-      },
-      {
-        "id": "retro-29",
-        "artist": "The Cars",
-        "title": "Magic"
-      },
-      {
-        "id": "retro-30",
-        "artist": "Eurythmics",
-        "title": "Winter Wonderland"
-      },
-      {
-        "id": "retro-31",
-        "artist": "The Hooters",
-        "title": "And We Danced"
-      },
-      {
-        "id": "retro-32",
-        "artist": "Nena",
-        "title": "99 Luftballons (2009)"
-      },
-      {
-        "id": "retro-33",
-        "artist": "Duran Duran",
-        "title": "The Reflex"
-      },
-      {
-        "id": "retro-34",
-        "artist": "Huey Lewis & The News",
-        "title": "The Heart Of Rock & Roll - Single Edit"
-      },
-      {
-        "id": "retro-35",
-        "artist": "Lis Sørensen, Sebastian",
-        "title": "Fuld Af Nattens Stjerner"
-      },
-      {
-        "id": "retro-36",
-        "artist": "Tom Petty and the Heartbreakers",
-        "title": "Christmas All Over Again"
-      },
-      {
-        "id": "retro-37",
-        "artist": "Pet Shop Boys",
-        "title": "Suburbia"
-      },
-      {
-        "id": "retro-38",
-        "artist": "Frankie Goes To Hollywood",
-        "title": "Two Tribes"
-      },
-      {
-        "id": "retro-39",
-        "artist": "The Kinks",
-        "title": "Father Christmas"
-      },
-      {
-        "id": "retro-40",
-        "artist": "The Trammps",
-        "title": "Disco Inferno"
-      },
-      {
-        "id": "retro-41",
-        "artist": "The Human League",
-        "title": "Human - Edit"
-      },
-      {
-        "id": "retro-42",
-        "artist": "Phil Lynott",
-        "title": "Yellow Pearl"
-      },
-      {
-        "id": "retro-43",
-        "artist": "D-A-D",
-        "title": "Sad Sad X-Mas"
-      },
-      {
-        "id": "retro-44",
-        "artist": "Blondie",
-        "title": "Atomic"
-      },
-      {
-        "id": "retro-45",
-        "artist": "Pyrus",
-        "title": "Cool Jul"
-      },
-      {
-        "id": "retro-46",
-        "artist": "Sparks",
-        "title": "When I'm With You"
-      },
-      {
-        "id": "retro-47",
-        "artist": "Billy Ocean",
-        "title": "Get Outta My Dreams, Get Into My Car"
-      },
-      {
-        "id": "retro-48",
-        "artist": "Bruce Springsteen",
-        "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975"
-      },
-      {
-        "id": "retro-49",
-        "artist": "Roxette",
-        "title": "Church Of Your Heart"
-      },
-      {
-        "id": "retro-50",
-        "artist": "Kim Larsen",
-        "title": "Midt om natten"
-      },
-      {
-        "id": "retro-51",
-        "artist": "Bryan Adams",
-        "title": "Christmas Time"
-      },
-      {
-        "id": "retro-52",
-        "artist": "Tears For Fears",
-        "title": "Change"
-      },
-      {
-        "id": "retro-53",
-        "artist": "Electric Light Orchestra",
-        "title": "Don't Bring Me Down"
-      },
-      {
-        "id": "retro-54",
-        "artist": "Cutting Crew",
-        "title": "(I Just) Died In Your Arms"
-      },
-      {
-        "id": "retro-55",
-        "artist": "Paul Young",
-        "title": "Love of the Common People"
-      },
-      {
-        "id": "retro-56",
-        "artist": "A Flock Of Seagulls",
-        "title": "I Ran (So Far Away)"
-      },
-      {
-        "id": "retro-57",
-        "artist": "Roxy Music",
-        "title": "Avalon"
-      },
-      {
-        "id": "retro-58",
-        "artist": "Kim Wilde",
-        "title": "Cambodia"
-      },
-      {
-        "id": "retro-59",
-        "artist": "Simply Red",
-        "title": "Holding Back the Years - 2008 Remaster"
-      },
-      {
-        "id": "retro-60",
-        "artist": "Crowded House",
-        "title": "Don't Dream It's Over"
-      },
-      {
-        "id": "retro-61",
-        "artist": "Sade",
-        "title": "Smooth Operator - Single Version"
-      },
-      {
-        "id": "retro-62",
-        "artist": "Peter Schilling",
-        "title": "Major Tom (...völlig losgelöst)"
-      },
-      {
-        "id": "retro-63",
-        "artist": "Boston",
-        "title": "More Than a Feeling"
-      },
-      {
-        "id": "retro-64",
-        "artist": "Starship",
-        "title": "Nothing's Gonna Stop Us Now"
-      },
-      {
-        "id": "retro-65",
-        "artist": "Mike + The Mechanics",
-        "title": "All I Need Is A Miracle"
-      },
-      {
-        "id": "retro-66",
-        "artist": "Whitney Houston",
-        "title": "How Will I Know"
-      }
-    ]
+    "trance": [],
+    "retro": [],
+    "eurodance": []
   },
   "playlistIds": {
-    "trance": "7wrQx1vftuqG5RnC70RLUh",
-    "eurodance": "0WGjuLJam91qz93Tpt7Ts3",
-    "retro": "6AJdhvoru8DaiXwdkrzotr"
+    "trance": "4jkc3mJxZYuC2UvI3kXMTs",
+    "retro": "6TLkczsc3Zdu14GA7Vgwom",
+    "christmas": "39EMxdIrObemshtBTM2qhH",
+    "christmasRetro": "5Lx0vqzmkXDomPD1xukE77"
   }
 }
