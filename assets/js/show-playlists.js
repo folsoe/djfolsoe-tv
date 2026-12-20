@@ -1,8 +1,8 @@
 /* Official Spotify embeds only. No playback API, tokens, autoplay or track scraping. */
 (()=>{'use strict';
 const mounts=[...document.querySelectorAll('[data-djf-playlists]')];if(!mounts.length)return;
-const languages=['da','en','de'],accents={weekend:'#ff8236',retro:'#f7cd7d',trance:'#9bf9ff',eurodance:'#eaff46'};
-const copy={weekend:["Hver lørdag eftermiddag spiller Sune nyere pop, dance og aktuelle hits. Hvilket nummer har du haft på repeat i denne uge?","Newer pop, dance and current hits every Saturday afternoon. What have you had on repeat this week?","Jeden Samstagnachmittag gibt es neueren Pop, Dance und aktuelle Hits. Was lief bei dir diese Woche in Dauerschleife?"],
+const languages=['da','en','de'],accents={weekend:'#ff8236',retro:'#f7cd7d',trance:'#9bf9ff',eurodance:'#eaff46',christmas:'#ff9784',christmasRetro:'#f7cd7d'};
+const copy={christmas:['Fire timer med julemusik til de sidste juleforberedelser.','Four hours of Christmas music for the final festive preparations.','Vier Stunden Weihnachtsmusik für die letzten Festvorbereitungen.'],christmasRetro:['Julemorgen med retrohits og julefavoritter.','Christmas morning with retro hits and festive favourites.','Weihnachtsmorgen mit Retrohits und Weihnachtsklassikern.'],holidayLead:['Fire særlige spillelister til juleugen 21.–27. december.','Four special playlists for Christmas week, 21–27 December.','Vier besondere Playlists für die Weihnachtswoche vom 21. bis 27. Dezember.'],archived:['Fra sidste uge – ingen udsendelse i juleugen.','From last week – no broadcast this Christmas week.','Aus der Vorwoche – keine Sendung in der Weihnachtswoche.'],weekend:["Hver lørdag eftermiddag spiller Sune nyere pop, dance og aktuelle hits. Hvilket nummer har du haft på repeat i denne uge?","Newer pop, dance and current hits every Saturday afternoon. What have you had on repeat this week?","Jeden Samstagnachmittag gibt es neueren Pop, Dance und aktuelle Hits. Was lief bei dir diese Woche in Dauerschleife?"],
  musicOrder:['Spilleorden','Running order','Titelfolge'],
  spotifyOfficial:['Officiel Spotify-afspiller','Official Spotify player','Offizieller Spotify-Player'],
  runningOrder:['Se spilleorden og sanghistorier ↓','See running order and track stories ↓','Trackliste und Songgeschichten ↓'],
@@ -63,12 +63,12 @@ function spotifyProfile(profile,selected){
 }
 function build(mount,data){
  const {shows,profile}=data;
- const selected=mount.dataset.playlistShow,keys=selected?[selected]:['trance','eurodance','weekend','retro'];
- const heading=node('div','djf-playlist-heading'),intro=node('div');intro.append(translated('p','eyebrow','tag'),translated('h2','','heading'),translated('p','',selected?'showLead':'lead'));heading.append(intro);
+ const selected=mount.dataset.playlistShow,keys=selected?(selected==='retro'&&shows.christmasRetro?['christmasRetro','retro']:[selected]):data.week==='2026-W52'?['trance','christmas','christmasRetro','retro']:['trance','eurodance','weekend','retro'];
+ const heading=node('div','djf-playlist-heading'),intro=node('div');intro.append(translated('p','eyebrow','tag'),translated('h2','','heading'),translated('p','',selected?'showLead':data.week==='2026-W52'?'holidayLead':'lead'));heading.append(intro);
  const grid=node('div','djf-playlist-grid');
  for(const key of keys){const show=shows[key];if(!show||!accents[key]||!(/^[a-zA-Z0-9]{22}$/).test(show.id))continue;
   const card=node('article','djf-playlist-card');card.id='playlist-'+key;card.style.setProperty('--playlist-accent',accents[key]);
-  const motif=node('div','djf-show-emblem'),logo=node('img','');logo.alt='';logo.src='/assets/folsoe/'+key+'.webp';motif.append(logo);
+  const motif=node('div','djf-show-emblem'),logo=node('img','');logo.alt='';if(key==='christmas'){motif.textContent='🎄';motif.style.fontSize='58px';}else{logo.src='/assets/folsoe/'+(key==='christmasRetro'?'retro':key)+'.webp';motif.append(logo);}
   const actions=node('div','djf-playlist-actions'),button=translated('button','','open'),link=translated('a','','link');button.type='button';button.dataset.playlistToggle=key;button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls','spotify-frame-'+key);
   link.href='https://open.spotify.com/playlist/'+show.id;link.target='_blank';link.rel='noopener noreferrer';
   const disclosure=node('p','djf-playlist-disclosure'),privacy=translated('a','','privacy');privacy.href='https://www.spotify.com/legal/privacy-policy/';privacy.target='_blank';privacy.rel='noopener noreferrer';disclosure.append(translated('span','','disclosure'),document.createTextNode(' '),privacy);
@@ -77,7 +77,7 @@ function build(mount,data){
    if(open){const iframe=document.createElement('iframe');iframe.title='Spotify · '+show.name;iframe.src='https://open.spotify.com/embed/playlist/'+show.id;iframe.width='100%';iframe.height='352';iframe.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';iframe.allowFullscreen=true;iframe.loading='lazy';frame.replaceChildren(iframe);}else frame.replaceChildren();
   });
   actions.append(button,link);
-  if(selected&&!data.orders){const order=translated('a','djf-playlist-order','runningOrder');order.href='#ugens-spilleliste';actions.append(order);}card.append(motif,node('p','eyebrow','DJ FOLSOE · SPOTIFY'),node('h3','',show.name));const schedule=show.schedule;if(days[schedule?.day]&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.start)&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.end)){const time=node('p','djf-playlist-time');time.dataset.playlistDay=schedule.day;time.dataset.playlistTime=schedule.start+'–'+schedule.end;card.append(time);}card.append(translated('p','',key),actions,disclosure,frame);grid.append(card);
+  if(selected&&!data.orders){const order=translated('a','djf-playlist-order','runningOrder');order.href='#ugens-spilleliste';actions.append(order);}card.append(motif,node('p','eyebrow','DJ FOLSOE · SPOTIFY'),node('h3','',show.name));if(show.date){const time=node('p','djf-playlist-time',show.date.slice(8)+'/'+show.date.slice(5,7)+' · '+show.start+'–'+show.end+' CET');card.append(time);}if(show.archive)card.append(translated('p','','archived'));const schedule=show.archive?null:show.schedule;if(days[schedule?.day]&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.start)&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(schedule.end)){const time=node('p','djf-playlist-time');time.dataset.playlistDay=schedule.day;time.dataset.playlistTime=schedule.start+'–'+schedule.end;card.append(time);}card.append(translated('p','',key),actions,disclosure,frame);grid.append(card);
  }
  if(!grid.children.length)throw Error('No valid playlists');const help=translated('p','djf-playlist-help','help');
  const profileCard=spotifyProfile(profile,selected);
@@ -90,7 +90,7 @@ function build(mount,data){
   if(profileCard)mount.append(profileCard);
  }
  if(Array.isArray(data.orders))for(const item of data.orders){
- if(!/^[a-zA-Z0-9]{22}$/.test(item.id)||!item.tracks?.length||selected&&item.id!==shows[selected]?.id)continue;
+ if(!/^[a-zA-Z0-9]{22}$/.test(item.id)||!item.tracks?.length||selected&&!keys.some(k=>item.id===shows[k]?.id))continue;
  const panel=node('details'),head=node('summary'),ol=node('ol'),go=translated('a','','link');
  panel.style.cssText='padding:14px 18px;margin:8px 0;border-radius:14px;background:#17132d;color:#fff;grid-column:1/-1';
  head.style.cssText='cursor:pointer;font-weight:800;line-height:1.55;color:#ffe193';
