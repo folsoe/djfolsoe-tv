@@ -10,11 +10,11 @@ function audience(){
  load();setInterval(load,300000);
  const tw='https://www.twitch.tv/djfolsoe',fb='https://www.facebook.com/profile.php?id=61550472850742';
  const chat=[
- ['Vis os dit dansegulv med én emote. Sofadans tæller også!','Show us your dance floor with one emote. Sofa dancing counts!','Zeig uns deine Tanzfläche mit einem Emote. Sofatanzen zählt!'],
- ['Første gang? Skriv HEJ! Fast gæst? Giv den næste i chatten en highfive.','New here? Say HI! Regular? High-five the next person in chat.','Neu hier? Sag HALLO! Stammgast? Begrüße die nächste Person im Chat.'],
+ ['Vis med én emote, hvordan du danser i dag. Sofadans tæller også!','Show us your dance moves with one emote. Dancing on the sofa counts too!','Zeig uns mit einem Emote, wie du heute tanzt. Auch auf dem Sofa!'],
+ ['Første gang? Skriv HEJ! Fast gæst? Giv den næste i chatten en highfive!','New here? Say HI! Regular? High-five the next person in chat.','Neu hier? Sag HALLO! Schon öfter hier? Gib der nächsten Person im Chat ein High Five.'],
  ['Beskriv dit humør med tre emotes. Kan DJ’en gætte det?','Describe your mood in three emotes. Can the DJ guess it?','Zeig deine Stimmung mit drei Emotes. Errät der DJ sie?'],
- ['Kan du omkvædet? Skriv LA LA LA! Kan du det ikke? Samme tekst!','Know the chorus? Type LA LA LA! No idea? Same lyrics!','Kennst du den Refrain? Schreib LA LA LA! Keine Ahnung? Gleicher Text!']];
- const love=[['Vi rykker sammen! Giv DJ FOLSOE et kæmpe like på Facebook.','Room for one more? Always! Like DJ FOLSOE on Facebook.','Wir rücken zusammen! Gib DJ FOLSOE ein Like auf Facebook.'],['Vi har gemt en plads til dig. Følg DJ FOLSOE på Twitch, og slå klokken til!','Your spot is saved! Follow DJ FOLSOE on Twitch and turn on notifications.','Dein Platz ist frei! Folge DJ FOLSOE auf Twitch und aktiviere die Glocke.']];
+ ['Kan du omkvædet? Skriv LA LA LA! Kan du det ikke? Samme tekst!','Know the chorus? Type LA LA LA! No idea? Same lyrics!','Kennst du den Refrain? Schreib LA LA LA! Keine Ahnung? Dann sing einfach genauso mit!']];
+ const love=[['Her er altid plads til én til! Giv DJ FOLSOE et kæmpe like på Facebook.','Room for one more? Always! Like DJ FOLSOE on Facebook.','Hier ist immer Platz für noch jemanden! Gib DJ FOLSOE ein Like auf Facebook.'],['Vi har gemt en plads til dig. Følg DJ FOLSOE på Twitch, og slå klokken til!','Your spot is saved! Follow DJ FOLSOE on Twitch and turn on notifications.','Wir haben einen Platz für dich freigehalten! Folge DJ FOLSOE auf Twitch und aktiviere die Glocke.']];
  let twitch=[],fetched=0;
  async function refreshPlan(){
   try{
@@ -45,7 +45,7 @@ const holiday2026=[{"title":"Retro Hits","at":"2026-12-20T08:00:00+01:00","end":
  }
   if(now>=Date.parse("2026-12-27T12:00:00+01:00")&&now<Date.parse("2027-01-01T00:00:00+01:00")){const list=[{"title":"God Morgen","at":"2026-12-28T08:00:00+01:00","end":"2026-12-28T12:00:00+01:00"},{"title":"Trance Tuesday","at":"2026-12-29T18:00:00+01:00","end":"2026-12-29T21:00:00+01:00"}];const n=list.find(x=>Date.parse(x.at)>now);events.clear();if(n)events.set(0,{name:n.title,t:Date.parse(n.at),end:Date.parse(n.end)});}
  const evt=[...events.values()].sort((a,b)=>a.t-b.t)[0];
-  if(!evt)return ['DJ FOLSOE',['Se min Twitch-plan','Check my schedule','Mein Twitch-Plan'][l]];
+  if(!evt)return ['DJ FOLSOE',['Se min sendeplan på Twitch','Check my schedule','Mein Twitch-Sendeplan'][l]];
   const locale=['da-DK','en-GB','de-DE'][l],zone={timeZone:'Europe/Copenhagen'};
   const date=new Intl.DateTimeFormat(locale,{...zone,weekday:'short',day:'numeric',month:'short'}).format(evt.t);
   const clock=new Intl.DateTimeFormat(locale,{...zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
@@ -57,10 +57,10 @@ const holiday2026=[{"title":"Retro Hits","at":"2026-12-20T08:00:00+01:00","end":
  const stamp=new Date(local(now));stamp.setUTCHours(0,0,0,0);
  const n=k+Math.floor((+stamp+3*86400000)/604800000),alt=k%2, xmas=i!==2&&festive()&&sheet;
  const pool=i?love:chat,custom=d?.[i?'community':'chat']?.[l];
- const invite=[['Jeg har gemt en plads til dig. Slå klokken til, så ses vi i chatten!','I saved you a spot! Follow me on Twitch and turn on notifications. See you in chat!','Ich habe dir einen Platz freigehalten! Folge mir auf Twitch und aktiviere die Glocke.'],['Jeg tager musikken med. Tager du dit bedste humør med? Vi ses i chatten!','I’ll bring the music. You bring the good vibes. See you in chat!','Ich bringe die Musik mit. Bringst du gute Laune mit? Bis gleich im Chat!']];
+ const invite=[['Jeg har gemt en plads til dig. Følg mig på Twitch, og slå notifikationer til. Vi ses i chatten!','I saved you a spot! Follow me on Twitch and turn on notifications. See you in chat!','Ich habe dir einen Platz freigehalten! Folge mir auf Twitch, aktiviere die Benachrichtigungen – und wir sehen uns im Chat!'],['Jeg tager musikken med. Tager du dit bedste humør med? Vi ses i chatten!','I’ll bring the music. You bring the good vibes. See you in chat!','Ich bringe die Musik mit. Bringst du gute Laune mit? Bis bald im Chat!']];
  const body=i===2?love[0][l]:i===1?(k%3===2&&d?.personal===true&&typeof custom==='string'&&custom.length<=85?custom:invite[k%2][l]):!(k%2)&&typeof custom==='string'&&custom.length<=88?custom:chat[n%4][l];
  const [title,when]=i===1?nextShow(now,d,l):['',''];
- return {body,head:(i===2?['GIV ET|KÆMPE LIKE!','SEND A|BIG LIKE!','GIB UNS|EIN LIKE!']:i?['VI SES PÅ|TWITCH!','SEE YOU ON|TWITCH!','BIS BALD AUF|TWITCH!']:['SIG HEJ,|DIN NINJA!','SAY HI,|NINJA!','SAG HALLO,|NINJA!'])[l],url:i===2?fb:tw,
+ return {body,head:(i===2?['GIV ET|KÆMPE LIKE!','GIVE US|A LIKE!','LASS EIN|LIKE DA!']:i?['VI SES PÅ|TWITCH!','SEE YOU ON|TWITCH!','BIS BALD AUF|TWITCH!']:['SIG HEJ,|DIN NINJA!','SAY HI,|NINJA!','SAG HALLO,|NINJA!'])[l],url:i===2?fb:tw,
  label:i===2?['Like DJ FOLSOE på Facebook','Like DJ FOLSOE on Facebook','DJ FOLSOE auf Facebook liken'][l]:i?['Følg mig på Twitch','Follow me on Twitch','Folge mir auf Twitch'][l]:['Sig hej på Twitch','Say hi on Twitch','Sag Hallo auf Twitch'][l],
  left:i===2?'FACEBOOK':i?title:['CHATFEST','CHAT PARTY','CHATPARTY'][l],right:i===2?'DJ FOLSOE':i?when:['3 · 2 · 1  FYR LØS!','3 · 2 · 1  GO!','3 · 2 · 1  LOS!'][l],
  art:xmas||base+'/assets/img/'+(i===2?'folsoe-facebook.svg':i?'dj-folsoe-portrait.png':'discord-record-promo.jpg'),pos:xmas?((i?[2,1,3]:[0,3,1])[k%3]*100/3)+'% 100%':i?'center 18%':'center',size:xmas?'400% 200%':'cover',xmas:!!xmas}
