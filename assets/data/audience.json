@@ -1,31 +1,41 @@
 {
-  "from": "2026-12-13T19:00:00+01:00",
-  "until": "2026-12-20T19:00:00+01:00",
+  "from": "2026-12-20T00:00:00+01:00",
+  "until": "2026-12-27T19:00:00+01:00",
   "chat": [
-    "Kan du gætte en julesang ud fra tre emotes? Giv chatten en gåde!",
-    "Can you name a Christmas song in three emotes? Let chat guess!",
-    "Ein Weihnachtslied in drei Emotes? Lass den Chat raten!"
+    "Hvilken sang kan få dig op af sofaen? Svar med en emote og et musikønske!",
+    "Which song gets you off the sofa? Drop an emote and a request!",
+    "Welcher Song holt dich vom Sofa? Schick ein Emote und einen Musikwunsch!"
   ],
   "community": [
-    "Jeg vil gerne høre dit musikønske. Følg mig på Twitch, og sig hej!",
-    "I’d love to hear your song request. Follow me on Twitch and say hi!",
-    "Ich bin gespannt auf deinen Musikwunsch. Folge mir auf Twitch und sag Hallo!"
+    "Jeg har gemt en plads til dig. Følg mig på Twitch, og kom ind og sig hej!",
+    "I've saved you a spot. Follow me on Twitch and come say hello!",
+    "Ich habe dir einen Platz freigehalten. Folge mir auf Twitch und sag Hallo!"
   ],
   "shows": [
     {
-      "title": "Trance Tuesday",
-      "start": "2026-12-15T18:00:00+01:00",
-      "end": "2026-12-15T21:00:00+01:00"
+      "title": "Retro Hits",
+      "start": "2026-12-20T12:00:00+01:00",
+      "end": "2026-12-20T16:00:00+01:00"
     },
     {
-      "title": "Classic Dance #90 #00",
-      "start": "2026-12-17T18:00:00+01:00",
-      "end": "2026-12-17T21:00:00+01:00"
+      "title": "Trance Tuesday",
+      "start": "2026-12-22T18:00:00+01:00",
+      "end": "2026-12-22T21:00:00+01:00"
+    },
+    {
+      "title": "Julehits",
+      "start": "2026-12-23T18:00:00+01:00",
+      "end": "2026-12-23T22:00:00+01:00"
+    },
+    {
+      "title": "Jule Retro Hits",
+      "start": "2026-12-25T08:00:00+01:00",
+      "end": "2026-12-25T11:00:00+01:00"
     },
     {
       "title": "Retro Hits",
-      "start": "2026-12-20T08:00:00+01:00",
-      "end": "2026-12-20T12:00:00+01:00"
+      "start": "2026-12-27T08:00:00+01:00",
+      "end": "2026-12-27T12:00:00+01:00"
     }
   ],
   "personal": true
