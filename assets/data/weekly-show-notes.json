@@ -36,8 +36,8 @@
         "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-4",
         "image": {
           "url": "https://i.scdn.co/image/ab67616d00001e024352cd19d87a256fec131379",
-          "credit": "https://open.spotify.com/track/7yzNpXnAFfqFkeOuEF3CUV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
-          "caption": "Northern Soul · Spotify"
+          "credit": "https://open.spotify.com/track/7yzNpXnAFfqFkeOuEF3CUV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=5e0a4787-d5f6-45f0-ac0f-0ce340280f94",
+          "caption": "Northern Soul - Extended Mix · Spotify"
         }
       },
       {
@@ -70,14 +70,14 @@
         "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-7",
         "image": {
           "url": "https://i.scdn.co/image/ab67616d00001e027a3f37650db27b8ebb02d1e7",
-          "credit": "https://open.spotify.com/track/3BBioBvGxikn3mVT2hhrEm?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
-          "caption": "L.E.F. · Spotify"
+          "credit": "https://open.spotify.com/track/3BBioBvGxikn3mVT2hhrEm?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=5e0a4787-d5f6-45f0-ac0f-0ce340280f94",
+          "caption": "Beautiful · Spotify"
         }
       },
       {
         "id": "2026-W52-trance-10",
         "artist": "Super8 & Tab",
-        "title": "Helsinki Scorchin'",
+        "title": "Helsinki Scorchin' - Extended Mix",
         "headline": [
           "20 år med Helsinki Scorchin’",
           "Twenty years of Helsinki Scorchin’",
@@ -103,9 +103,9 @@
         "validUntil": "2026-12-27T19:00:00+01:00",
         "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-10",
         "image": {
-          "url": "https://i.scdn.co/image/ab67616d00001e02972afcd0b247b1d7394025aa",
-          "credit": "https://open.spotify.com/track/6qwNFvZMerUWmwfuFWv08E?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
-          "caption": "In Search of Sunrise 5 (Los Angeles) mixed by Tiësto · Spotify"
+          "url": "https://i.scdn.co/image/ab67616d00001e0229e452a68c0898f35ff5dba2",
+          "credit": "https://open.spotify.com/track/50NAEeTV7LMQiMC5mRqYUd?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=5e0a4787-d5f6-45f0-ac0f-0ce340280f94",
+          "caption": "Helsinki Scorchin' - Extended Mix · Spotify"
         }
       }
     ],
@@ -1311,7 +1311,7 @@
       {
         "id": "trance-10",
         "artist": "Super8 & Tab",
-        "title": "Helsinki Scorchin'",
+        "title": "Helsinki Scorchin' - Extended Mix",
         "year": 2006,
         "story": [
           "Super8 & Tabs Helsinki Scorchin’ udkom på Anjunabeats i 2006. Tyve år senere markerede duoen jubilæet med en særudgave på vinyl.",
@@ -1365,7 +1365,7 @@
       {
         "id": "trance-19",
         "artist": "Craig Connelly, Christina Novelli",
-        "title": "Black Hole"
+        "title": "Black Hole - Original Mix"
       },
       {
         "id": "trance-20",
@@ -2891,7 +2891,7 @@
       {
         "id": "tranceYearEnd-5",
         "artist": "Andrew Bayer",
-        "title": "Once Lydian"
+        "title": "Once Lydian - Original Mix"
       },
       {
         "id": "tranceYearEnd-6",
