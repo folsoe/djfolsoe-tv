@@ -26,14 +26,14 @@
   {
     "id": "trance",
     "name": "Trance Tuesday",
-    "target": 50,
+    "target": 30,
     "years": [
       1990,
       2100
     ],
     "bpm": [
-      124,
-      144
+      125,
+      145
     ],
     "energy": [
       5,
@@ -42,8 +42,9 @@
     "genres": [
       "trance",
       "progressive trance",
-      "uplifting trance",
-      "eurotrance"
+      "melodic trance",
+      "vocal trance",
+      "uplifting trance"
     ]
   },
   {
@@ -99,28 +100,30 @@
   },
   {
     "id": "retro",
-    "name": "Retro Hits 70/80",
-    "target": 45,
+    "name": "Retro Hits",
+    "target": 53,
     "years": [
-      1970,
-      1989
+      1975,
+      1993
     ],
     "bpm": [
-      65,
-      155
+      70,
+      140
     ],
     "energy": [
       3,
-      9
+      8
     ],
     "genres": [
       "70s",
       "80s",
+      "early 90s",
       "disco",
+      "soul",
       "pop",
       "rock",
-      "soul",
-      "new wave"
+      "synthpop",
+      "danish pop"
     ]
   },
   {

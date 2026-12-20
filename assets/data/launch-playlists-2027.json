@@ -9,6 +9,20 @@
       "start": "16:00",
       "end": "19:00"
     },
+    "retro": {
+      "name": "Retro Hits",
+      "id": "5m8X1pe8atn71qY7gpcnVD",
+      "date": "2027-01-03",
+      "start": "08:00",
+      "end": "12:00"
+    },
+    "trance": {
+      "name": "Trance Tuesday",
+      "id": "3GXa6anEwps6sBQmYMyHPW",
+      "date": "2027-01-05",
+      "start": "18:30",
+      "end": "21:30"
+    },
     "eurodance": {
       "name": "Classic Dance #90 #00",
       "id": "0t9308Owg8M9uYuMQyHyDG",
@@ -229,6 +243,334 @@
         {
           "name": "Fabian Mazur, Snavs · Front2Back",
           "seconds": 157
+        }
+      ]
+    },
+    {
+      "id": "5m8X1pe8atn71qY7gpcnVD",
+      "name": "Retro Hits · 03/01",
+      "tracks": [
+        {
+          "name": "Player · Baby Come Back",
+          "seconds": 256
+        },
+        {
+          "name": "Søs Fenger · Inderst inde",
+          "seconds": 187
+        },
+        {
+          "name": "Little River Band · Reminiscing",
+          "seconds": 269
+        },
+        {
+          "name": "Anita Baker · Sweet Love",
+          "seconds": 266
+        },
+        {
+          "name": "Sko/Torp · On A Long Lonely Night",
+          "seconds": 237
+        },
+        {
+          "name": "Starship · Sara",
+          "seconds": 293
+        },
+        {
+          "name": "Eagles · I Can't Tell You Why - 2013 Remaster",
+          "seconds": 295
+        },
+        {
+          "name": "Johnny Hates Jazz · Shattered Dreams",
+          "seconds": 210
+        },
+        {
+          "name": "Michael Falch · I et land uden høje bjerge",
+          "seconds": 280
+        },
+        {
+          "name": "Cock Robin · The Promise You Made",
+          "seconds": 235
+        },
+        {
+          "name": "Al Stewart · Year of the Cat",
+          "seconds": 395
+        },
+        {
+          "name": "Nanna · Buster",
+          "seconds": 217
+        },
+        {
+          "name": "Wilson Phillips · Hold On",
+          "seconds": 267
+        },
+        {
+          "name": "The Style Council · Long Hot Summer - Extended Mix",
+          "seconds": 421
+        },
+        {
+          "name": "Bette Midler · Beast of Burden",
+          "seconds": 226
+        },
+        {
+          "name": "Curiosity Killed The Cat · Down to Earth",
+          "seconds": 231
+        },
+        {
+          "name": "One Two · Hvide løgne",
+          "seconds": 366
+        },
+        {
+          "name": "Scritti Politti · Perfect Way",
+          "seconds": 284
+        },
+        {
+          "name": "T'Pau · Heart And Soul",
+          "seconds": 256
+        },
+        {
+          "name": "The Fixx · One Thing Leads To Another",
+          "seconds": 200
+        },
+        {
+          "name": "Linda Ronstadt · It's so Easy",
+          "seconds": 145
+        },
+        {
+          "name": "Lars H.U.G. · Mon de kan reparere dig - 2003 - Remaster",
+          "seconds": 281
+        },
+        {
+          "name": "The Cars · Just What I Needed",
+          "seconds": 226
+        },
+        {
+          "name": "The Motels · Only The Lonely - Remastered 1999",
+          "seconds": 196
+        },
+        {
+          "name": "The Real Thing · You to Me Are Everything",
+          "seconds": 209
+        },
+        {
+          "name": "Joyce Sims · Come into My Life",
+          "seconds": 470
+        },
+        {
+          "name": "Charles & Eddie · Would I Lie To You?",
+          "seconds": 280
+        },
+        {
+          "name": "Shanice · I Love Your Smile",
+          "seconds": 258
+        },
+        {
+          "name": "Moonjam · Bag De Blå Bjerge",
+          "seconds": 215
+        },
+        {
+          "name": "ABC · When Smokey Sings",
+          "seconds": 259
+        },
+        {
+          "name": "Danser med Drenge · Hvorlænge vil du ydmyge dig?",
+          "seconds": 290
+        },
+        {
+          "name": "Colonel Abrams · Trapped",
+          "seconds": 220
+        },
+        {
+          "name": "Candi Staton · Young Hearts Run Free",
+          "seconds": 248
+        },
+        {
+          "name": "Living In A Box · Living in a Box - Extended Mix",
+          "seconds": 272
+        },
+        {
+          "name": "Cut 'N' Move · Get Serious - Take No Crap",
+          "seconds": 229
+        },
+        {
+          "name": "Alicia Bridges · I Love The Nightlife",
+          "seconds": 337
+        },
+        {
+          "name": "A Taste Of Honey · Boogie Oogie Oogie - Remastered 2004",
+          "seconds": 338
+        },
+        {
+          "name": "Bamses Venner · I En Lille Båd Der Gynger",
+          "seconds": 208
+        },
+        {
+          "name": "Dan Hartman · Instant Replay",
+          "seconds": 320
+        },
+        {
+          "name": "Gonzalez · Haven't Stopped Dancing Yet",
+          "seconds": 252
+        },
+        {
+          "name": "Rockwell · Somebody's Watching Me",
+          "seconds": 299
+        },
+        {
+          "name": "Alphaville · Sounds Like a Melody",
+          "seconds": 285
+        },
+        {
+          "name": "C.V. Jørgensen · Costa Del Sol",
+          "seconds": 239
+        },
+        {
+          "name": "The Outfield · Your Love",
+          "seconds": 222
+        },
+        {
+          "name": "D-A-D · Sleeping My Day Away - 2009 - Remaster",
+          "seconds": 263
+        },
+        {
+          "name": "Camouflage · The Great Commandment - US 12\" Mix",
+          "seconds": 371
+        },
+        {
+          "name": "Lars Lilholt Band · Kald det kærlighed",
+          "seconds": 201
+        },
+        {
+          "name": "En Vogue · My Lovin' (You're Never Gonna Get It)",
+          "seconds": 282
+        },
+        {
+          "name": "Tasmin Archer · Sleeping Satellite - Extended Version",
+          "seconds": 375
+        },
+        {
+          "name": "Kylie Minogue · Better the Devil You Know - The Mad March Hare Mix",
+          "seconds": 427
+        },
+        {
+          "name": "Cathy Dennis · Touch Me (All Night Long) - Club Mix",
+          "seconds": 438
+        },
+        {
+          "name": "Alison Limerick · Where Love Lives",
+          "seconds": 222
+        },
+        {
+          "name": "Billy Idol · Eyes Without A Face",
+          "seconds": 299
+        }
+      ]
+    },
+    {
+      "id": "3GXa6anEwps6sBQmYMyHPW",
+      "name": "Trance Tuesday · 05/01",
+      "tracks": [
+        {
+          "name": "Ferry Corsten, Chris Howard, UUFO · Total Eclipse - UUFO's Progressive Mix Extended",
+          "seconds": 311
+        },
+        {
+          "name": "Eddie Lung · Feeling Me Too - Extended Mix",
+          "seconds": 369
+        },
+        {
+          "name": "Above & Beyond, Justine Suissa · When I Look In Your Eyes - Extended Mix",
+          "seconds": 334
+        },
+        {
+          "name": "Kris O'Neil · Those Mornings - Original Vocal Mix",
+          "seconds": 396
+        },
+        {
+          "name": "BLR, Amber Revival, Hel:sløwed · If You Only Knew x Bonaire - Extended Mix",
+          "seconds": 326
+        },
+        {
+          "name": "Salt Tank, Michael Wood · Eugina - Michael Woods Remix",
+          "seconds": 499
+        },
+        {
+          "name": "Nalin & Kane · Beachball - Extended Vocal Mix",
+          "seconds": 453
+        },
+        {
+          "name": "Adam White, Andy Moor, Whiteroom · The Whiteroom - Extended Mix",
+          "seconds": 552
+        },
+        {
+          "name": "Mike Foyle · Shipwrecked - Mike Foyle Vs John O'Callaghan Club Mix",
+          "seconds": 469
+        },
+        {
+          "name": "Plutian, LESSISLESS, Hazers · Bound To Be Together - Plutian Extended Remix",
+          "seconds": 399
+        },
+        {
+          "name": "Robert Nickson · Spiral - Original Mix",
+          "seconds": 555
+        },
+        {
+          "name": "Daniel Kandi · Nova - Original Rise Mix",
+          "seconds": 465
+        },
+        {
+          "name": "Thomas Bronzwaer · Shadow World - Original Mix",
+          "seconds": 498
+        },
+        {
+          "name": "Ronski Speed, Raz Nitzan, Adrian Broekhuyse · The Space We Are (Original Mix)",
+          "seconds": 489
+        },
+        {
+          "name": "Armin van Buuren, Richard Durand, Dicosis · Always You (A State of Trance 2026 ELEVATION Anthem) - Extended Mix",
+          "seconds": 337
+        },
+        {
+          "name": "Andrew Rayel, EXTASIA, Giuseppe Ottaviani · Dreaming - Giuseppe Ottaviani Remix",
+          "seconds": 197
+        },
+        {
+          "name": "Cofee · Farewell to Summer - Extended Mix",
+          "seconds": 450
+        },
+        {
+          "name": "Darren Shambhala, Dim3nsion · Ascension - DIM3NSION Extended Mix",
+          "seconds": 336
+        },
+        {
+          "name": "Airscape · L'Esperanza - Original Mix",
+          "seconds": 441
+        },
+        {
+          "name": "4 Strings · Acid Phase - Extended Mix",
+          "seconds": 281
+        },
+        {
+          "name": "H3rtz, Lonskii · Eternity - Extended Mix",
+          "seconds": 490
+        },
+        {
+          "name": "Activa · Remember - Club Mix",
+          "seconds": 450
+        },
+        {
+          "name": "John O'Callaghan, Audrey Gallagher, Agnelli & Nelson · Big Sky - Agnelli & Nelson Extended Remix",
+          "seconds": 515
+        },
+        {
+          "name": "Binary Finary, Paul van Dyk · 1998 - Paul van Dyk Extended Remix",
+          "seconds": 589
+        },
+        {
+          "name": "DJ Yanny, XentroniX, DJ Dean · The Secret Of Love - Rave Mix",
+          "seconds": 341
+        },
+        {
+          "name": "DJ Quicksilver · Eisbär - Extended Mix",
+          "seconds": 240
         }
       ]
     },

@@ -3,11 +3,48 @@
   "confirmedAt": "2026-12-20",
   "shows": {
     "trance": {
-      "direction": "Mix new releases and older progressive, melodic and uplifting trance; include Danish productions where suitable.",
-      "requirement": "Do not use an all-classics selection; verify release date and nationality before describing a track as new or Danish."
+      "direction": "Melodic progressive, vocal and uplifting trance. Rising energy, long build-ups, recent chart tracks, recognisable and forgotten classics, Danish productions.",
+      "schedule": "Tuesday 18:30–21:30 Europe/Copenhagen",
+      "durationMinutes": 180,
+      "chartTargetPercent": 30,
+      "otherTargetsPercent": {
+        "melodicProgressiveVocalClassics": 30,
+        "upliftingClassics": 30,
+        "rediscoveriesAndDanish": 10
+      },
+      "versionPreference": "Standalone full original, extended and club mixes. Avoid FSOE branded versions and radio show mixes with presenter speech, including mixed podcast/ASOT/radio cuts. Select alternative standalone clean versions only; verify label where possible and audition before broadcast if speech status is uncertain.",
+      "research": [
+        "Beatport Trance Main Floor Top 100 and Hype charts",
+        "Beatport progressive trance charts and dated label releases",
+        "A State of Trance tracklists as discovery only; use standalone versions, never mixed broadcast cuts",
+        "Official artists and labels; check Spotify availability, date and variant."
+      ],
+      "energy": "18:30 progressive 125–132 BPM, 19:30 melodic/vocal 132–138, 20:30 uplifting 138–142; flexible transitions.",
+      "playlist": "https://open.spotify.com/playlist/3GXa6anEwps6sBQmYMyHPW",
+      "launchDate": "2027-01-05",
+      "launchChartSnapshotDate": "2026-12-20",
+      "chartSnapshotNotes": "8 chart-supported titles of 26 using direct Beatport Hype and secondary 14 December chart compilation; recheck current rankings before 5 January, not a claim about January charts."
     },
     "retro": {
-      "direction": "Late 1970s, all of the 1980s and early 1990s; Danish and international; standard original/single/album versions."
+      "direction": "Professional Sunday morning radio, originally released 1975–1993; 1980s core, disco, soul, pop, rock and synth-pop; early 1990s crossover. Familiar radio hooks and forgotten hits.",
+      "schedule": "Sunday 08:00–12:00 Europe/Copenhagen",
+      "durationMinutes": 240,
+      "eraTargetsPercent": {
+        "late1970s": 25,
+        "1980s": 55,
+        "early1990s": 20
+      },
+      "danishTargetPercent": 25,
+      "forgottenGemsTargetPercent": 20,
+      "versionPreference": "Original album/single versions and period 12-inch or extended versions where musical flow benefits. Avoid radio-show excerpts, karaoke and re-recordings.",
+      "research": [
+        "Danskehitlister.dk historical DR charts",
+        "Official Charts historical archive",
+        "Official artist and label discographies"
+      ],
+      "energy": "08 warm morning pop, 09 Danish hits and discoveries, 10 disco/soul/synth-pop, 11 singalong; interleave Danish tracks throughout.",
+      "playlist": "https://open.spotify.com/playlist/5m8X1pe8atn71qY7gpcnVD",
+      "launchDate": "2027-01-03"
     },
     "eurodance": {
       "direction": "1990–2009 repertoire; UK Clubland, hands up, hard dance, eurodance, club house, Scandinavian/Danish internet-radio atmosphere. Recognisable sing-along bangers plus forgotten club gems; avoid generic radio edits.",
@@ -54,6 +91,6 @@
     }
   },
   "repeatPolicy": "music-repeat-policy.json",
-  "workflow": "Music selection and fixed Spotify playlists first; scripts and public weekly notes must follow the final verified order. In 2027 follow both profiles; check the 365-day artist/title and version history and verify exact track durations, no duplicate playlist for a date, use corresponding show-logo cover where supported. The first Weekend and Classic Dance launch playlists already exist; reuse IDs above, verify freshness before air. Never modify December 2026 lists under this rule.",
+  "workflow": "Music selection and fixed Spotify playlists first; scripts and public weekly notes must follow the final verified order. In 2027 follow both profiles; check the 365-day artist/title and version history and verify exact track durations, no duplicate playlist for a date, use corresponding show-logo cover where supported. The first Weekend and Classic Dance launch playlists already exist; reuse IDs above, verify freshness before air. Never modify December 2026 lists under this rule. Retro and Trance launch IDs above are already created. Reuse 2027 launch IDs. All four shows retain schedule; each date is one playlist.",
   "effectiveFrom": "2027-01-01"
 }
