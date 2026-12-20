@@ -65,7 +65,7 @@ render();refresh();
       ['Hvilket breakdown kunne du blive i lidt længere?', 'Which breakdown would you happily stay in a little longer?', 'In welchem Break würdest du gern etwas länger bleiben?'],
     ],
     eurodance: [
-      ['Prøv at høre forskellen på 90’ernes hurtige skift mellem rap og omkvæd og 00’ernes længere opbygninger. Begge kan få hele gulvet til at synge.', 'Listen for the shift from quick ’90s rap-and-chorus exchanges to longer ’00s builds. Both can get the room singing.', 'Achte auf den Unterschied zwischen dem schnellen Wechsel von Rap und Refrain in den 90ern und den längeren Aufbauten der 00er. Mitsingen geht bei beiden.'],
+      ['Prøv at høre forskellen på 90’ernes hurtige skift mellem rap og omkvæd og 00’ernes længere opbygninger. Begge kan få hele gulvet til at synge.', 'Listen for the shift from quick ’90s rap-and-chorus exchanges to longer ’00s builds. Both can get the room singing.', 'Achte auf den Unterschied zwischen dem schnellen Wechsel von Rap und Refrain in den 90ern und den längeren Spannungsbögen der 2000er. Beide bringen die ganze Tanzfläche zum Mitsingen.'],
       ['Hvilket omkvæd sidder stadig fast fra din første skolefest?', 'Which chorus still takes you back to your first school disco?', 'Welcher Refrain erinnert dich noch an deine erste Schuldisco?'],
     ],
     'retro-hits': [
@@ -73,13 +73,13 @@ render();refresh();
       ['Hvilken sang kunne få dig til at skrue op i bilen, selv om du næsten var hjemme?', 'Which song would make you turn up the radio even when you were almost home?', 'Bei welchem Song würdest du das Radio aufdrehen, obwohl du fast zu Hause bist?'],
     ],
     fredagsbar: [
-      ['Lyt til, hvordan et genkendeligt omkvæd kan skifte stemningen i rummet. Det er ofte dér, fyraften bliver til en fest.', 'Listen for the familiar chorus that changes the mood in the room. That is often when the end of work becomes a party.', 'Achte darauf, wie ein vertrauter Refrain die Stimmung im Raum verändert. Genau da wird aus Feierabend oft eine Party.'],
+      ['Lyt til, hvordan et genkendeligt omkvæd kan skifte stemningen i rummet. Det er ofte dér, fyraften bliver til en fest.', 'Listen for the familiar chorus that changes the mood in the room. That’s often the moment when clocking off turns into a party.', 'Achte darauf, wie ein vertrauter Refrain die Stimmung im Raum verändert. Genau da wird aus Feierabend oft eine Party.'],
       ['Hvad er din sang, når arbejdsugen er slut?', 'What’s your song for the end of the working week?', 'Was ist dein Song zum Feierabend am Freitag?'],
     ],
 
     weekend: [
       ['Følg stemningen gennem genreskiftene. En basgang, en vokal eller bare et godt omkvæd kan være det, der binder to vidt forskellige numre sammen.', 'Follow the mood through the genre changes. A bassline, a voice or a good chorus can connect two very different tracks.', 'Folge der Stimmung durch die Genrewechsel. Eine Basslinie, eine Stimme oder ein guter Refrain kann zwei ganz unterschiedliche Songs verbinden.'],
-      ['Køkkenfest, biltur eller langsom søndag: hvor passer dagens musik ind hos dig?', 'Kitchen party, road trip or slow Sunday: where does today’s music fit for you?', 'Küchenparty, Autofahrt oder ruhiger Sonntag: Wohin passt die heutige Musik bei dir?'],
+      ['Køkkenfest, biltur eller langsom søndag: hvor passer dagens musik ind hos dig?', 'Kitchen party, road trip or slow Sunday: where does today’s music fit for you?', 'Küchenparty, Autofahrt oder ruhiger Sonntag: Was machst du heute, während du unsere Musik hörst?'],
     ],
 
     'pop-up': [
