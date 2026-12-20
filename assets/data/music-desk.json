@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "stories": [
+    {
+      "id": "kaskade-deadmau5-whethan-move-for-me-2026",
+      "date": "2026-12-20",
+      "kind": "release",
+      "title": [
+        "Whethan remixer Kaskade og deadmau5 fra tiden før Kx5",
+        "Whethan remixes a Kaskade and deadmau5 track from before Kx5",
+        "Whethan remixt Kaskade und deadmau5 aus der Zeit vor Kx5"
+      ],
+      "intro": [
+        "Med sit remix af Move for Me vender Whethan tilbage til et samarbejde fra 2008, længe før Kaskade og deadmau5 tog navnet Kx5.",
+        "Whethan’s remix of Move for Me revisits a 2008 collaboration from long before Kaskade and deadmau5 took the name Kx5.",
+        "Mit seinem Remix von Move for Me greift Whethan eine Zusammenarbeit aus dem Jahr 2008 auf, lange bevor sich Kaskade und deadmau5 Kx5 nannten."
+      ],
+      "story": [
+        "Whethan har taget fat i et nummer fra begyndelsen af Kaskade og deadmau5s fælles historie. Hans remix af Move for Me udkom 18. december 2026. Originalen er fra 2008, samme år som de to producere også udgav I Remember. De numre kom længe før navnet Kx5, men de viser, at forbindelsen mellem de to allerede fandtes på deres udgivelser, før den fik sit eget navn.\n\nDer gik mere end et årti, før samarbejdet fik sit eget album. I december 2022 spillede duoen som Kx5 på Los Angeles Memorial Coliseum, og i 2023 udkom debutalbummet Kx5. Hvor koncerten og albummet viste, hvad de to kunne bygge som duo, fører Whethans remix historien tilbage til et enkelt nummer fra 2008. Remixet giver dermed en anledning til at høre Move for Me som en tidlig del af det samarbejde, der siden blev stort nok til at bære sit eget projekt.",
+        "Whethan has picked a track from the beginning of Kaskade and deadmau5’s shared history. His remix of Move for Me came out on 18 December 2026. The original dates to 2008, the same year the producers also released I Remember. Those records predate the Kx5 name by years and show how the partnership took shape on record before it had an identity of its own.\n\nMore than a decade passed before the collaboration had an album to its name. In December 2022 the duo played the Los Angeles Memorial Coliseum as Kx5, and their self-titled debut album followed in 2023. The concert and the album showed what the two could build as a duo. Whethan’s remix brings the story back to a single track from 2008, an early part of a partnership that eventually grew into a project of its own.",
+        "Whethan hat sich einen Track aus der Anfangszeit von Kaskade und deadmau5 vorgenommen. Sein Remix von Move for Me erschien am 18. Dezember 2026. Das Original stammt aus dem Jahr 2008, in dem die beiden Produzenten auch I Remember veröffentlichten. Diese Stücke entstanden Jahre vor dem Namen Kx5 und zeigen, wie die Zusammenarbeit auf Platte Gestalt annahm, bevor sie einen eigenen Namen bekam.\n\nBis zum ersten gemeinsamen Album verging mehr als ein Jahrzehnt. Im Dezember 2022 trat das Duo als Kx5 im Los Angeles Memorial Coliseum auf. 2023 folgte das gleichnamige Debütalbum. Das Konzert und das Album zeigten, was die beiden als Duo aufbauen konnten. Whethans Remix führt zurück zu einem einzelnen Stück aus dem Jahr 2008 und damit zu den Anfängen einer Zusammenarbeit, aus der später ein eigenständiges Projekt wurde."
+      ],
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/album/move-for-me-whethan-remix-single/6847714372",
+          "label": "Apple Music · Move for Me (Whethan Remix)"
+        },
+        {
+          "url": "https://music.apple.com/us/album/kx5/1676361995",
+          "label": "Apple Music · Kx5"
+        },
+        {
+          "url": "https://thedjloversclub.com/news/whethan-remixes-kaskade-deadmau5-move-for-me-18-years-on",
+          "label": "The DJ Lovers Club · Remix and Kx5 history"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/80/50/1c80502d-6eef-a1f6-54e9-a9cb77f6ce33/8721741101635.png/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/move-for-me-whethan-remix-single/6847714372",
+        "caption": "Kaskade & deadmau5 · Move for Me (Whethan Remix)"
+      }
+    },
     {
       "id": "chainsmokers-crankdat-the-middle-2026",
       "date": "2026-12-19",
@@ -203,45 +242,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/83/66/398366d5-6932-ed96-4c1a-ebc24004a602/193436493284_GFEPrdParallelSOUTHv.jpg/1200x630wp-60.jpg",
         "credit": "https://music.apple.com/us/album/the-33rd-parallel-south/6828876234",
         "caption": "GoldFish · The 33rd Parallel South · 33 Degrees"
-      }
-    },
-    {
-      "id": "justice-gta-vi-score-2026",
-      "date": "2026-12-14",
-      "kind": "release",
-      "title": [
-        "Justice skrev til spillets scener og udgav musikken som album",
-        "Justice wrote for game scenes and turned the score into an album",
-        "Justice schrieben für Spielszenen und machten daraus ein Album"
-      ],
-      "intro": [
-        "Musikken til Grand Theft Auto VI udkom 11. december. Arbejdet med spillets åbningsscene førte den franske duo sammen med Michael McDonald.",
-        "The Grand Theft Auto VI score came out on 11 December. Writing for the game’s opening scene brought the French duo together with Michael McDonald.",
-        "Die Musik zu Grand Theft Auto VI erschien am 11. Dezember. Die Arbeit an der Eröffnungsszene brachte das französische Duo mit Michael McDonald zusammen."
-      ],
-      "story": [
-        "Da Justice havde skrevet en instrumental demo til åbningsscenen i Grand Theft Auto VI, hørte de en plads til Michael McDonalds stemme. Xavier de Rosnay fortæller til British GQ, at de indspillede Starting from Zero med ham i en stue i Los Feliz i Los Angeles. Til Pusher var opgaven en anden. Musikken skulle få spilleren til at mærke panikken, når en bestemt mission satte ind. Her arbejdede duoen med Gesaffelstein.\n\nRockstar beskriver musikken som et adaptivt score, der kan ændre sig undervejs i spillet. På albummet, der udkom 11. december, kan de samme kompositioner høres i en fast rækkefølge. De to samarbejder viser, hvor forskelligt Justice greb scenerne an. Åbningen fik en sangstemme, mens Pusher skulle sætte spilleren under pres gennem selve lyden.",
-        "After writing an instrumental demo for the opening scene of Grand Theft Auto VI, Justice heard a place for Michael McDonald’s voice. Xavier de Rosnay told British GQ that they recorded Starting from Zero with him in a living room in Los Feliz, Los Angeles. Pusher called for a different approach. The music was meant to make the player feel panic as a particular mission began, and the duo worked with Gesaffelstein on that track.\n\nRockstar describes the score as adaptive, with the music changing as the game unfolds. On the album released on 11 December, the compositions can be heard in a fixed sequence. The two collaborations show how differently Justice approached those scenes. The opening called for a singing voice, while Pusher was designed to put the player under pressure through sound.",
-        "Nach dem Instrumental-Demo für die Eröffnungsszene von Grand Theft Auto VI hörten Justice darin Platz für Michael McDonalds Stimme. Xavier de Rosnay erzählte der britischen GQ, dass sie Starting from Zero mit ihm in einem Wohnzimmer in Los Feliz in Los Angeles aufnahmen. Bei Pusher war die Aufgabe eine andere. Die Musik sollte zu Beginn einer bestimmten Mission Panik auslösen. Dafür arbeitete das Duo mit Gesaffelstein zusammen.\n\nRockstar beschreibt die Musik als adaptiven Score, der sich dem Spielverlauf anpasst. Auf dem am 11. Dezember erschienenen Album lassen sich die Kompositionen in einer festen Reihenfolge hören. Die beiden Kooperationen zeigen, wie unterschiedlich Justice an die Szenen heranging. Für den Auftakt kam eine Gesangsstimme hinzu, während Pusher allein durch seinen Klang Druck aufbauen sollte."
-      ],
-      "sources": [
-        {
-          "url": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134",
-          "label": "Apple Music · Original Score"
-        },
-        {
-          "url": "https://www.gq-magazine.co.uk/article/justice-gq-hype-interview-07-12-26",
-          "label": "British GQ · Justice interview"
-        },
-        {
-          "url": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice",
-          "label": "Rockstar Games · Adaptive score"
-        }
-      ],
-      "image": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/1200x630wp-60.jpg",
-        "credit": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134",
-        "caption": "Justice · Grand Theft Auto VI: Original Score"
       }
     }
   ]
