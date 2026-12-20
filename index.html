@@ -44,20 +44,22 @@ html[data-station-network] body > footer.djf-footer a:is(:hover,:focus-visible){
 <ul class="julplan-times">
 <li><time datetime="2026-12-22T18:00:00+01:00">22/12 · 18:00–21:00</time><span>Trance Tuesday</span></li>
 <li><time datetime="2026-12-23T18:00:00+01:00">23/12 · 18:00–22:00</time><span data-julplan-show="christmas">Julehits</span></li>
+<li class="sendefri"><time datetime="2026-12-24">24/12</time><span data-julplan-show="off">Sendefri</span></li>
 <li><time datetime="2026-12-25T08:00:00+01:00">25/12 · 08:00–11:00</time><span data-julplan-show="retro">Jule Retro Hits</span></li>
+<li class="sendefri"><time datetime="2026-12-26">26/12</time><span data-julplan-show="off">Sendefri</span></li>
 <li><time datetime="2026-12-27T08:00:00+01:00">27/12 · 08:00–12:00</time><span>Retro Hits</span></li>
 <li><time datetime="2026-12-28T08:00:00+01:00">28/12 · 08:00–12:00</time><span>Pop Up · Morning Hits</span></li>
 <li><time datetime="2026-12-29T18:00:00+01:00">29/12 · 18:00–21:00</time><span>Trance Tuesday</span></li>
-<li class="sendefri"><time datetime="2026-12-30">30/12</time><span data-julplan-show="off">Ingen stream</span></li>
+<li class="sendefri"><time datetime="2026-12-30">30/12</time><span data-julplan-show="off">Sendefri</span></li>
 </ul>
-<p class="julplan-note" data-julplan-note>Sendefri den 24. og 26. december. Alle tider er dansk tid.</p>
+<p class="julplan-note" data-julplan-note>Alle tider er dansk tid.</p>
 </div>
 <figure class="julplan-visual"><img src="/assets/radio-program-dec26.webp" alt="" width="1200" height="600" decoding="async"></figure>
 </section>
 <script>(()=>{const box=document.getElementById('julplan26'),end=Date.parse('2026-12-27T12:00:00+01:00');const copy={
-da:{title:'DJ FOLSOE · Sendeplan frem mod 2027',intro:'Musikken fortsætter året ud. Fra melodisk trance og fire timers julehits til Retro Hits, friske morgenhits og årets sidste Trance Tuesday. Her er resten af december på DJ FOLSOE.',christmas:'Julehits',retro:'Jule Retro Hits',off:'Ingen stream',note:'Sendefri den 24. og 26. december. Alle tider er dansk tid.'},
-en:{title:'DJ FOLSOE · On air towards 2027',intro:'Music takes us through to the end of the year. From melodic trance and four hours of Christmas hits to Retro Hits, fresh morning pop and the final Trance Tuesday of the year. Here is what is on air for the rest of December.',christmas:'Christmas Hits',retro:'Christmas Retro Hits',off:'No stream',note:'No broadcasts on 24 and 26 December. All times CET.'},
-de:{title:'DJ FOLSOE · Sendeplan bis 2027',intro:'Musik bis zum Jahresende: melodischer Trance, vier Stunden Weihnachtshits, Retro Hits, frische Morning Hits und der letzte Trance Tuesday des Jahres. Das ist unser Programm für den restlichen Dezember.',christmas:'Weihnachtshits',retro:'Weihnachts-Retrohits',off:'Sendefrei',note:'Am 24. und 26. Dezember ist sendefrei. Alle Zeiten MEZ.'}
+da:{title:'DJ FOLSOE · Sendeplan frem mod 2027',intro:'Musikken fortsætter året ud. Fra melodisk trance og fire timers julehits til Retro Hits, friske morgenhits og årets sidste Trance Tuesday. Her er resten af december på DJ FOLSOE.',christmas:'Julehits',retro:'Jule Retro Hits',off:'Sendefri',note:'Alle tider er dansk tid.'},
+en:{title:'DJ FOLSOE · On air towards 2027',intro:'Music takes us through to the end of the year. From melodic trance and four hours of Christmas hits to Retro Hits, fresh morning pop and the final Trance Tuesday of the year. Here is what is on air for the rest of December.',christmas:'Christmas Hits',retro:'Christmas Retro Hits',off:'No broadcast',note:'All times CET.'},
+de:{title:'DJ FOLSOE · Sendeplan bis 2027',intro:'Musik bis zum Jahresende: melodischer Trance, vier Stunden Weihnachtshits, Retro Hits, frische Morning Hits und der letzte Trance Tuesday des Jahres. Das ist unser Programm für den restlichen Dezember.',christmas:'Weihnachtshits',retro:'Weihnachts-Retrohits',off:'Sendefrei',note:'Alle Zeiten MEZ.'}
 };const paint=()=>{box.hidden=Date.now()>=end;const t=copy[document.documentElement.lang.slice(0,2)]||copy.da;box.querySelector('#julplan26-title').textContent=t.title;box.querySelector('[data-julplan-intro]').textContent=t.intro;box.querySelector('[data-julplan-note]').textContent=t.note;box.querySelectorAll('[data-julplan-show]').forEach(n=>n.textContent=t[n.dataset.julplanShow])};paint();new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});setInterval(()=>{if(!box.hidden&&Date.now()>=end)box.hidden=true},30000)})();</script><section id="road27" hidden>
 <style>
 #road27[hidden]{display:none!important}
@@ -86,7 +88,7 @@ function draw(){
  const pic=panel.querySelector('img');if(!pic.hasAttribute('src'))pic.src='/assets/nytaar27.svg';
  panel.querySelector('h2').textContent=['På vej mod 2027','On the way to 2027','Auf dem Weg ins Jahr 2027'][l];
  panel.querySelector('p').textContent=["Fra morgenkaffe til årets sidste Trance Tuesday. Vi tæller ned til nytår sammen på Twitch!","From morning coffee to the last Trance Tuesday of the year. Count down to 2027 with us on Twitch!","Vom Morgenkaffee bis zum letzten Trance Tuesday des Jahres. Zählt mit uns auf Twitch ins neue Jahr!"][l];
- panel.querySelector('.dates27').innerHTML=[["28/12 · 08:00–12:00","Pop Up · Morning Hits"],["29/12 · 18:00–21:00","Trance Tuesday"],["30/12",["Ingen stream","No stream","Sendefrei"][l]]].map(([date,title])=>'<div><b>'+date+'</b><span>'+title+'</span></div>').join('');
+ panel.querySelector('.dates27').innerHTML=[["28/12 · 08:00–12:00","Pop Up · Morning Hits"],["29/12 · 18:00–21:00","Trance Tuesday"],["30/12",["Sendefri","No broadcast","Sendefrei"][l]]].map(([date,title])=>'<div><b>'+date+'</b><span>'+title+'</span></div>').join('');
  panel.querySelector('article > a').textContent=['Se med på Twitch →','Watch on Twitch →','Auf Twitch ansehen →'][l];
 }
 function sync(){draw();const now=Date.now(),next=now<start?start:end;if(now<end)setTimeout(sync,Math.min(next-now,60000))}
