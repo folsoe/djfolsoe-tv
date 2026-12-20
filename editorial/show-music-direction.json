@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "confirmedAt": "2026-11-08",
+  "confirmedAt": "2026-12-20",
   "shows": {
     "trance": {
       "direction": "Mix new releases and older progressive, melodic and uplifting trance; include Danish productions where suitable.",
@@ -10,16 +10,50 @@
       "direction": "Late 1970s, all of the 1980s and early 1990s; Danish and international; standard original/single/album versions."
     },
     "eurodance": {
-      "direction": "1990–2009 dance hits: bubblegum pop, eurodance, hard dance, hands up, UK Clubland style and Scandinavian/Danish internet-radio atmosphere.",
+      "direction": "1990–2009 repertoire; UK Clubland, hands up, hard dance, eurodance, club house, Scandinavian/Danish internet-radio atmosphere. Recognisable sing-along bangers plus forgotten club gems; avoid generic radio edits.",
       "userStyleReferences": [
         "Clubland",
         "Radio7 (Sweden)",
         "MM Radio (Denmark)"
       ],
       "qualification": "References express user taste; do not claim documented station airplay without sources.",
-      "versionPreference": "Use remix, club and extended versions rather than radio edits or single versions. Adapt track count to the two-hour Spotify target; verify actual versions and durations. Confirmed by user 2026-11-08."
+      "versionPreference": "Target at least 80% extended, 12-inch, club or energetic remix versions. Verify actual available Spotify version and duration. Remixes of 1990–2009 repertoire may be later if they retain the original show identity.",
+      "schedule": "Thursday 18:30–21:30 Europe/Copenhagen",
+      "durationMinutes": 180,
+      "mixTargetsPercent": {
+        "clublandHandsUpHardDance": 40,
+        "eurodanceRave": 25,
+        "clubHouseDance": 25,
+        "rareAndDanish": 10
+      },
+      "energy": "Rising arc: 125–138 BPM club house/eurodance, 138–150 hands up/Clubland, hard dance peak time; BPM flexible.",
+      "playlist": "https://open.spotify.com/playlist/0t9308Owg8M9uYuMQyHyDG",
+      "launchDate": "2027-01-07"
+    },
+    "weekend": {
+      "direction": "Contemporary EDM, house, tech house, melodic/progressive house, mainstage, dance crossover suitable for the club. No generic pop, retro or oldies rotation.",
+      "schedule": "Saturday 16:00–19:00 Europe/Copenhagen",
+      "durationMinutes": 180,
+      "mixTargetsPercent": {
+        "activeChartHits": 35,
+        "releasesLastFourWeeks": 35,
+        "climbersAndWatchlist": 20,
+        "danish": 10
+      },
+      "research": [
+        "WARM Global Dance Radio Chart",
+        "Official Charts Dance Singles",
+        "Beatport genre charts",
+        "1001Tracklists when available",
+        "EDM Lab and official artists/labels"
+      ],
+      "workflow": "Use dated latest available rankings and publication dates. Track chart position and change where available; do not invent rankings or describe unreleased tracks as playable. Keep upcoming releases separate. Recheck Friday releases before Saturday; reuse weekly playlist IDs; update confirmed order everywhere if edits made.",
+      "energy": "First hour house/tech house, second progressive and dance hits with Danish tracks woven through, final hour mainstage and peak-time climbers.",
+      "playlist": "https://open.spotify.com/playlist/3RoqLJprD1tKjvJYprMzZf",
+      "launchDate": "2027-01-02"
     }
   },
   "repeatPolicy": "music-repeat-policy.json",
-  "workflow": "Music selection and fixed Spotify playlists first; scripts and public weekly notes must follow the final verified order."
+  "workflow": "Music selection and fixed Spotify playlists first; scripts and public weekly notes must follow the final verified order. In 2027 follow both profiles; check the 365-day artist/title and version history and verify exact track durations, no duplicate playlist for a date, use corresponding show-logo cover where supported. The first Weekend and Classic Dance launch playlists already exist; reuse IDs above, verify freshness before air. Never modify December 2026 lists under this rule.",
+  "effectiveFrom": "2027-01-01"
 }

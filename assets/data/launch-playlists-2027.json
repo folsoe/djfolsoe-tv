@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "publishFrom": "2026-12-29",
+  "shows": {
+    "weekend": {
+      "name": "Weekend",
+      "id": "3RoqLJprD1tKjvJYprMzZf",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "end": "19:00"
+    },
+    "eurodance": {
+      "name": "Classic Dance #90 #00",
+      "id": "0t9308Owg8M9uYuMQyHyDG",
+      "date": "2027-01-07",
+      "start": "18:30",
+      "end": "21:30"
+    }
+  },
+  "orders": [
+    {
+      "id": "3RoqLJprD1tKjvJYprMzZf",
+      "name": "Weekend · 02/01",
+      "tracks": [
+        {
+          "name": "Moe Turk · Yelle",
+          "seconds": 254
+        },
+        {
+          "name": "HUGEL, Imael Angel, Ultra Naté · Movin' To The Sun",
+          "seconds": 142
+        },
+        {
+          "name": "Prospa, Cloonee, Sybil · Free Your Mind",
+          "seconds": 202
+        },
+        {
+          "name": "Kölsch, Alex Kennon · Superburro - Extended Mix",
+          "seconds": 295
+        },
+        {
+          "name": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard · Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+          "seconds": 225
+        },
+        {
+          "name": "Lost Frequencies · Don't Forget (About Me)",
+          "seconds": 171
+        },
+        {
+          "name": "Glovibes, Alex Ramos, James Hurr · All Night Long - Extended Mix",
+          "seconds": 322
+        },
+        {
+          "name": "Draxx (ITA), Nick Francis · Believe - Extended Mix",
+          "seconds": 396
+        },
+        {
+          "name": "The Bausa · Magnetic",
+          "seconds": 181
+        },
+        {
+          "name": "ANOTR, 54 Ultra · Talk To You (ft. 54 Ultra)",
+          "seconds": 191
+        },
+        {
+          "name": "FISHER, LAUREL · Staring At The Sun",
+          "seconds": 201
+        },
+        {
+          "name": "Mau P · Just A Little Bit More",
+          "seconds": 214
+        },
+        {
+          "name": "Chris Lorenzo, Chromeo · Fancy Footwork",
+          "seconds": 192
+        },
+        {
+          "name": "D.O.D, Flynn · Promise You",
+          "seconds": 149
+        },
+        {
+          "name": "Sonny Fodera, Becky Hill · Say Something (Extended Mix)",
+          "seconds": 330
+        },
+        {
+          "name": "Kolter · Hey Everybody - Extended Mix",
+          "seconds": 456
+        },
+        {
+          "name": "Dom Dolla, Solomun, Skepta · DANGER DANGER (feat. Skepta)",
+          "seconds": 180
+        },
+        {
+          "name": "SIDEPIECE, 95 South · Can I Ride",
+          "seconds": 164
+        },
+        {
+          "name": "IDEMI · Feel The Power",
+          "seconds": 171
+        },
+        {
+          "name": "Chicago, ESSED · Street Player (ESSED Club Edit)",
+          "seconds": 164
+        },
+        {
+          "name": "Marco Strous, Gabe, Cailin Russo · TRIPLE IT",
+          "seconds": 194
+        },
+        {
+          "name": "Franky Rizardo · Wanting You",
+          "seconds": 155
+        },
+        {
+          "name": "Westend, Lizzy Land, Emmy Adelle · Surrender - Emmy Adelle Remix",
+          "seconds": 198
+        },
+        {
+          "name": "Silva Bumpa · On 2nite - Extended Mix",
+          "seconds": 270
+        },
+        {
+          "name": "BLOND:ISH · glory (new life)",
+          "seconds": 175
+        },
+        {
+          "name": "DJ Seinfeld · U & I",
+          "seconds": 238
+        },
+        {
+          "name": "Kato · I Found You",
+          "seconds": 156
+        },
+        {
+          "name": "G-POL, MORTEN · We Don't Need",
+          "seconds": 143
+        },
+        {
+          "name": "David Guetta, Hypaton · You And I, Me And You - Extended",
+          "seconds": 273
+        },
+        {
+          "name": "Dimitri Vangelis & Wyman, KDH, Frank Walker · Lovers - Extended Version",
+          "seconds": 251
+        },
+        {
+          "name": "Chapter & Verse · Dangerous - Extended Mix",
+          "seconds": 316
+        },
+        {
+          "name": "Armand Van Helden, Tekitha, MEDUZA, Ale De Tuglie · Conscience (feat. Tekitha) - MEDUZA & Ale De Tuglie Remix",
+          "seconds": 172
+        },
+        {
+          "name": "The Killers, Solomun · Somebody Told Me - Solomun Remix",
+          "seconds": 221
+        },
+        {
+          "name": "Miss Monique · The Unknown - Extended Mix",
+          "seconds": 291
+        },
+        {
+          "name": "Argy, Omiki · TIKA",
+          "seconds": 148
+        },
+        {
+          "name": "TELYKAST · More Of Us",
+          "seconds": 200
+        },
+        {
+          "name": "Alok, Cat Dealers · Shawty (Low Low Low)",
+          "seconds": 162
+        },
+        {
+          "name": "IZKO, Keanu Silva, Justin J. Moore · Love Again - Extended Mix",
+          "seconds": 220
+        },
+        {
+          "name": "David Guetta, Seth Hills · Gimme That Shit Hard - Extended Mix",
+          "seconds": 233
+        },
+        {
+          "name": "R3HAB, Vion Konger, Skytech · Ultimate",
+          "seconds": 135
+        },
+        {
+          "name": "Weska, Ekko · Dimma (Rush)",
+          "seconds": 189
+        },
+        {
+          "name": "Faouzia, Anyma · UNETHICAL - Anyma Remix",
+          "seconds": 209
+        },
+        {
+          "name": "The Chainsmokers, Crankdat · The Middle",
+          "seconds": 187
+        },
+        {
+          "name": "Swedish House Mafia, Lykke Li · Happiness Is So Sad",
+          "seconds": 233
+        },
+        {
+          "name": "Jay Hardway · Take Your Pills",
+          "seconds": 191
+        },
+        {
+          "name": "Kaskade, deadmau5, Whethan, Ethan Snoreck · Move for Me - Whethan Remix",
+          "seconds": 197
+        },
+        {
+          "name": "Marshmello, ILLENIUM, SACHA · Close My Eyes (feat. SACHA)",
+          "seconds": 163
+        },
+        {
+          "name": "Tiësto, Cleopard2000, CH4YN · Hard To be Around",
+          "seconds": 176
+        },
+        {
+          "name": "TOOMANYLEFTHANDS, Acid Boyz, BOILERS · BOOM - Extended Mix",
+          "seconds": 219
+        },
+        {
+          "name": "John Summit · LIGHTS GO OUT",
+          "seconds": 158
+        },
+        {
+          "name": "KSHMR, RYOS · Coming Home - VIP Mix",
+          "seconds": 150
+        },
+        {
+          "name": "Fabian Mazur, Snavs · Front2Back",
+          "seconds": 157
+        }
+      ]
+    },
+    {
+      "id": "0t9308Owg8M9uYuMQyHyDG",
+      "name": "Classic Dance #90 #00 · 07/01",
+      "tracks": [
+        {
+          "name": "Michael Gray · The Weekend - Original 12 Inch Mix",
+          "seconds": 473
+        },
+        {
+          "name": "Fedde Le Grand · Put Your Hands Up For Detroit - Club Mix",
+          "seconds": 393
+        },
+        {
+          "name": "Livin' Joy · Dreamer - Re-Original Club Mix",
+          "seconds": 341
+        },
+        {
+          "name": "Eiffel 65, Gabry Ponte · Move Your Body - Gabry Ponte Original Club Mix",
+          "seconds": 355
+        },
+        {
+          "name": "Cappella · U Got 2 Let The Music - Mars Plastic Mix",
+          "seconds": 350
+        },
+        {
+          "name": "Lucid, Marc Kelso · I Cant Help Myself - Kelso Vocal Mix",
+          "seconds": 451
+        },
+        {
+          "name": "Da Hool · Meet Her At The Loveparade - Hooligans 2001 Club Remix",
+          "seconds": 451
+        },
+        {
+          "name": "Zombie Nation · Kernkraft 400 - DJ Gius Mix",
+          "seconds": 366
+        },
+        {
+          "name": "Infernal · Highland Fling",
+          "seconds": 357
+        },
+        {
+          "name": "Angel City, Dee-Luxe · Do You Know (I Go Crazy) - DeeLuxe Club Mix",
+          "seconds": 398
+        },
+        {
+          "name": "Dance Nation · Sunshine - Original Vocal Mix",
+          "seconds": 409
+        },
+        {
+          "name": "Paffendorf, The Real Booty Babes · Where Are You 2007 - Paffendorf vs the Real Booty Babes Club Mix",
+          "seconds": 302
+        },
+        {
+          "name": "Rollergirl, Rocco · Superstar - Rocco Remix",
+          "seconds": 425
+        },
+        {
+          "name": "Dee Dee · Forever - Remastered Original Extended Mix",
+          "seconds": 401
+        },
+        {
+          "name": "Aquagen · Hard To Say I'm Sorry - Extended Mix",
+          "seconds": 466
+        },
+        {
+          "name": "Springbreak · Big Bad Love (Club Mix)",
+          "seconds": 343
+        },
+        {
+          "name": "Topmodelz · Living On a Prayer - Extended Mix",
+          "seconds": 382
+        },
+        {
+          "name": "Flip & Fill · I Wanna Dance With Somebody - Extended Mix",
+          "seconds": 429
+        },
+        {
+          "name": "Cascada · What Hurts The Most - Club Mix",
+          "seconds": 307
+        },
+        {
+          "name": "Eyeopener · Hungry Eyes - Extended Mix",
+          "seconds": 326
+        },
+        {
+          "name": "Scooter · The Logical Song - Extended",
+          "seconds": 369
+        },
+        {
+          "name": "DJ Aligator · The Whistle Song - Club Mix",
+          "seconds": 336
+        },
+        {
+          "name": "Barthezz · On The Move - Original Mix",
+          "seconds": 487
+        },
+        {
+          "name": "Members Of Mayday · Sonic Empire - Extended",
+          "seconds": 429
+        },
+        {
+          "name": "Sunbeam · Outside World - Original Mix",
+          "seconds": 322
+        },
+        {
+          "name": "DJ Gollum, Scarlet · All The Things She Said - Original Mix",
+          "seconds": 321
+        },
+        {
+          "name": "Dune · Hardcore Vibes - South Bound Mix",
+          "seconds": 292
+        },
+        {
+          "name": "Charly Lownoise & Mental Theo · Wonderfull Days - Rotterdam Mix",
+          "seconds": 348
+        },
+        {
+          "name": "Paul Elstak · Rainbow in the Sky - DJ Paul's Forze Extended Mix",
+          "seconds": 270
+        }
+      ]
+    }
+  ]
+}
