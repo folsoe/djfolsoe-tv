@@ -37,5 +37,5 @@ const js=document.createElement('script');js.src='/assets/js/station-2026.js?v=o
 (()=>{if(/(?:admin|overlay|streamelements|twitch-connect)/i.test(location.pathname)||window.DJF_I18N||document.querySelector('script[src*="/site-i18n.js"]'))return;
  const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/css/site-i18n.css?v=1';document.head.append(css);
  const start=()=>{if(window.DJF_I18N)return;const script=document.createElement('script');script.src='/assets/js/site-i18n.js?v=20-29';document.head.append(script);};
- if(window.DJF_SITE_TRANSLATIONS)start();else{const catalog=document.createElement('script');catalog.src='/assets/js/site-i18n-catalog.js?v=20-29';catalog.onload=start;document.head.append(catalog);}
+ if(window.DJF_SITE_TRANSLATIONS)start();else{const catalog=document.createElement('script');catalog.src='/assets/js/site-i18n-catalog.js?v=20261220-sprog';catalog.onload=start;document.head.append(catalog);}
 })();

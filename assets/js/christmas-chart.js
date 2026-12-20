@@ -3,7 +3,7 @@
   const panel = document.getElementById('jule-top-20');
   if (!panel) return;
   const labels = {
-    title: ['Julens 20 på Spotify','Christmas 20 on Spotify','Weihnachts-Top-20 auf Spotify'],
+    title: ['Julens 20 på Spotify','Christmas Top 20 on Spotify','Weihnachts-Top-20 auf Spotify'],
     lead: ['Julehits fra DJ FOLSOEs showplaylister, opdateret hver søndag.','Christmas hits from DJ FOLSOE’s show playlists, updated every Sunday.','Weihnachtshits aus DJ FOLSOEs Showplaylists, jeden Sonntag aktualisiert.'],
     method: ['Rangeringen bygger på dokumenterede globale Spotify-streams for den mest streamede version af samme indspilning i kilderne. Kilderne kan være opdateret på forskellige datoer.','The chart uses documented global Spotify streams for the most-streamed version of each recording in the sources. Sources may have different update dates.','Die Rangliste basiert auf belegten weltweiten Spotify-Streams der meistgestreamten Version derselben Aufnahme in den Quellen. Quellen können unterschiedliche Aktualisierungsdaten haben.'],
     streams: ['Spotify-streams','Spotify streams','Spotify-Streams'],

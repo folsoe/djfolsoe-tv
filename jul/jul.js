@@ -9,12 +9,13 @@ const copy={
  watch:['Kom med på Twitch','Join us on Twitch','Auf Twitch dabei sein'],
  label:['Historien','The story','Die Geschichte'],
  archive:['Vælg afsnit','Choose an episode','Folge auswählen'],
- wait:['Første afsnit åbner 29. november.','The first episode opens on 29 November.','Die erste Folge öffnet am 29. November.']
+ wait:['Første afsnit åbner 29. november.','The first episode opens on 29 November.','Die erste Folge erscheint am 29. November.']
 };
-const cast=[["Knas","Studieteknikeren følger det røde kabel.","The studio technician follows the red cable.","Der Studiotechniker folgt dem roten Kabel."],["Tilde","Hun holder styr på sporene i den blå notesbog.","She keeps track of the clues in her blue notebook.","Sie sammelt die Spuren in ihrem blauen Notizbuch."],["Bøje","Hans vafler er både bevismateriale og fristelse.","His waffles are both evidence and temptation.","Seine Waffeln sind Beweismittel und Versuchung zugleich."],["Mulle","Hun fanger det på kamera, de andre overser.","She catches what the others miss on camera.","Sie hält fest, was die anderen übersehen."],["Mads Minus","Han hører, når et slag eller en pause mangler.","He notices when a beat or a pause is missing.","Ihm fällt auf, wenn ein Schlag oder eine Pause fehlt."],["Ester","De gyldne hovedtelefoner opfanger lyd fra det gamle studie.","Her golden headphones pick up sound from the old studio.","Ihre goldenen Kopfhörer fangen Töne aus dem alten Studio auf."],["Pip","De kedelige ting, han låner, viser sig at være afgørende.","The dull things he borrows turn out to be crucial.","Die langweiligen Dinge, die er ausleiht, erweisen sich als entscheidend."],["Lydprøven","Rensdyret spiser papirfejl og finder spor, der er værd at beholde.","The reindeer eats mistakes on paper and spots clues worth keeping.","Das Rentier frisst Fehler auf Papier und entdeckt wertvolle Spuren."],["Urmageren","Hun passer forsvundne visere og husker den gamle julesending.","She takes care of missing clock hands and remembers the old Christmas broadcast.","Sie hütet verschwundene Uhrzeiger und erinnert sich an die alte Weihnachtssendung."],["Sune / DJ FOLSOE","Han holder udsendelsen i gang og giver chatten plads i mysteriet.","He keeps the show going and gives chat a part in the mystery.","Er hält die Sendung am Laufen und gibt dem Chat eine Rolle im Rätsel."]];
+const cast=[["Knas","Studieteknikeren følger det røde kabel.","The studio technician follows the red cable.","Der Studiotechniker folgt dem roten Kabel."],["Tilde","Hun holder styr på sporene i den blå notesbog.","She keeps track of the clues in her blue notebook.","Sie sammelt die Spuren in ihrem blauen Notizbuch."],["Bøje","Hans vafler er både bevismateriale og fristelse.","His waffles are both evidence and temptation.","Seine Waffeln sind Beweismittel und Versuchung zugleich."],["Mulle","Hun fanger det på kamera, de andre overser.","She catches what the others miss on camera.","Sie hält fest, was die anderen übersehen."],["Mads Minus","Han hører, når et slag eller en pause mangler.","He notices when a beat or a pause is missing.","Ihm fällt auf, wenn ein Schlag oder eine Pause fehlt."],["Ester","De gyldne hovedtelefoner opfanger lyd fra det gamle studie.","Her golden headphones pick up sound from the old studio.","Ihre goldenen Kopfhörer fangen Töne aus dem alten Studio auf."],["Pip","De kedelige ting, han låner, viser sig at være afgørende.","The dull things he borrows turn out to be crucial.","Die unscheinbaren Dinge, die er sich ausleiht, erweisen sich als entscheidend."],["Lydprøven","Rensdyret spiser papirfejl og finder spor, der er værd at beholde.","The reindeer eats mistakes on paper and spots clues worth keeping.","Das Rentier frisst Fehler auf Papier und entdeckt wertvolle Spuren."],["Urmageren","Hun passer forsvundne visere og husker den gamle julesending.","She takes care of missing clock hands and remembers the old Christmas broadcast.","Sie hütet verschwundene Uhrzeiger und erinnert sich an die alte Weihnachtssendung."],["Sune / DJ FOLSOE","Han holder udsendelsen i gang og giver chatten plads i mysteriet.","He keeps the show going and gives chat a part in the mystery.","Er hält die Sendung am Laufen und gibt dem Chat eine Rolle im Rätsel."]];
 let calendar=window.DJF_JUL_EPISODES?.calendar??{};
 const params = new URLSearchParams(location.search);
-let chosen=params.get('episode')||'',lang=Math.max(0,langs.indexOf(params.get('lang')||document.documentElement.lang));
+let stored='';try{stored=localStorage.getItem('djf.site.language.v1')||'';}catch{};
+let chosen=params.get('episode')||'',lang=langs.indexOf([params.get('lang'),stored,navigator.language?.slice(0,2),'da'].find(x=>langs.includes(x)));
 const preview=window.DJF_JUL_PREVIEW === true || location.protocol==='file:';
 const formatter=new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'Europe/Copenhagen'});
 function today(){
@@ -47,7 +48,7 @@ function render(){
  renderCast();
  put('archive-label',copy.archive[lang]);
  const count=record?.advent??0;
- const headline=count?[count+'. søndag i advent','Advent Sunday '+count,count+'. Advent'][lang]:copy.label[lang];
+ const headline=count?[count+'. søndag i advent',['','First','Second','Third','Fourth'][count]+' Sunday of Advent',count+'. Advent'][lang]:copy.label[lang];
  put('episode-label',headline);
  let candleRow=$('advent-lys');
  if(!candleRow){
@@ -66,9 +67,17 @@ function render(){
  choice.replaceChildren(...allowed.map(date=>new Option(date.slice(8)+'.'+date.slice(5,7)+' · '+calendar[date].title[lang],date)));
  if(record)choice.value=chosen;
  put('episode-heading',record?.title[lang]??copy.wait[lang]);
- $('episode-body').replaceChildren(...(record?.body[lang]??[]).map(text=>{const p=document.createElement('p');p.textContent=text;return p;}));
+ const body=$('episode-body');
+ body.replaceChildren(...(record?.body[lang]??[]).map(text=>{const p=document.createElement('p');p.textContent=text;return p;}));
+ if(record&&lang!==0&&(record.body[lang]||[]).join(' ').split(/\s+/).length<100){
+  const note=document.createElement('p');note.setAttribute('role','note');
+  note.textContent=lang===1?'Short summary. The full episode is currently available in Danish. ':'Kurzfassung. Die vollständige Folge ist derzeit auf Dänisch verfügbar. ';
+  const link=document.createElement('a');const url=new URL(location.href);url.searchParams.set('lang','da');url.searchParams.set('episode',chosen);link.href=url.href;
+  link.textContent=lang===1?'Read the full Danish episode →':'Die vollständige dänische Folge lesen →';
+  note.append(link);body.prepend(note);
+ }
 }
-document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{lang=langs.indexOf(b.dataset.lang);render();});
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{lang=langs.indexOf(b.dataset.lang);try{localStorage.setItem('djf.site.language.v1',langs[lang]);}catch{};const url=new URL(location.href);url.searchParams.set('lang',langs[lang]);if(chosen)url.searchParams.set('episode',chosen);history.replaceState(null,'',url);render();});
 $('episode-select').onchange=event=>{chosen=event.currentTarget.value;render();};
 render();
 })();

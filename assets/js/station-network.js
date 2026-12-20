@@ -209,7 +209,7 @@
     {
       href:'/guides/90s-eurodance-guide/', image:'rave-1992',
       title:['Tilbage til 90’ernes dansegulv', 'Back to the ’90s dance floor', 'Zurück auf die Tanzfläche der 90er'],
-      description:['Genfind Eurodance og de klublyde, der præger Classic Dance #90 #00.', 'Rediscover Eurodance and the club sounds behind Classic Dance #90 #00.', 'Entdecke Eurodance und die Clubsounds hinter Classic Dance #90 #00 wieder.']
+      description:['Genfind Eurodance og de klublyde, der præger Classic Dance #90 #00.', 'Rediscover Eurodance and the club sounds behind Classic Dance #90 #00.', 'Entdecke Eurodance und die Clubsounds von Classic Dance #90 #00 wieder.']
     },
     {
       href:'/archive/retro-hits/', image:'record-shop',
@@ -256,7 +256,7 @@
     const language = Math.max(0, ['da','en','de'].indexOf(document.documentElement.lang.slice(0, 2)));
     const hubCopy = {
       title:['Fra sendefladen til dine højttalere','From the show to your speakers','Von der Sendung zu deinen Lautsprechern'],
-      intro:['Find dit show, tag ugens musik med på Spotify, og gå bag om lyden.','Find your show, take this week’s music to Spotify and explore the sound.','Finde deine Show, nimm die Musik der Woche mit auf Spotify und entdecke den Sound.'],
+      intro:['Find dit show, tag ugens musik med på Spotify, og gå bag om lyden.','Find your show, take this week’s music with you on Spotify and explore the sound.','Finde deine Show, nimm die Musik der Woche auf Spotify überallhin mit und entdecke den Sound.'],
       shows:['Vælg dit show','Choose your show','Wähle deine Show'],
       playlists:['Ugens playlister','This week’s playlists','Playlists der Woche'],
       guides:['Lytteguider','Listening guides','Hörtipps']

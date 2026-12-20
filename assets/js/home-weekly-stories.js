@@ -87,7 +87,7 @@
         const sources = [...new Set((story.sources || []).filter(https))];
         sources.forEach((url,i) => actions.append(link(words.source[lang].replace(' ↗','') + (sources.length > 1 ? ' '+(i+1) : '') + ' ↗', url)));
         if (typeof story.trackId === 'string' && /^[a-z]+-\d+$/.test(story.trackId)) {
-          actions.append(link(['Se nummeret i spillelisten →','Find it in the running order →','Zum Track in der Reihenfolge →'][lang], path + '#nummer-' + story.trackId));
+          actions.append(link(['Se nummeret i spillelisten →','Find it in the running order →','Zum Titel in der Trackliste →'][lang], path + '#nummer-' + story.trackId));
         }
         detail.append(actions);
         body.append(detail);
