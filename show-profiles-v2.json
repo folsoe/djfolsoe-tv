@@ -3,22 +3,23 @@
   "show": {
     "id": "trance",
     "name": "Trance Tuesday",
-    "targetTracks": 50,
+    "targetTracks": 30,
     "allowedSourceTags": [
       "trance",
       "progressive",
-      "uplifting",
-      "eurotrance"
+      "melodic",
+      "vocal",
+      "uplifting"
     ],
-    "yearMin": 1995,
+    "yearMin": 1990,
     "yearMax": 2099,
-    "maxPerArtist": 2,
-    "repeatDays": 35,
+    "maxPerArtist": 1,
+    "repeatDays": 365,
     "mix": {
-      "progressive": 25,
-      "uplifting": 35,
-      "classics": 20,
-      "new": 20
+      "currentCharts": 30,
+      "melodicProgressiveVocalClassics": 30,
+      "upliftingClassics": 30,
+      "rediscoveriesAndDanish": 10
     },
     "energyCurve": [
       5,
@@ -27,10 +28,10 @@
       8,
       9,
       10,
-      7
+      9
     ]
   },
-  "updatedAt": "2026-07-19T18:13:58.294Z",
+  "updatedAt": "2026-12-20T20:00:00Z",
   "count": 0,
   "items": []
 }
