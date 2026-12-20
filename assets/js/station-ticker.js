@@ -61,7 +61,7 @@
   const timeZone = 'Europe/Copenhagen';
   const copenhagenDay = new Intl.DateTimeFormat('sv-SE', {timeZone,year:'numeric',month:'2-digit',day:'2-digit'});
   function feed() {
-    const confirmed = (config.schedule || []).filter(row => (!row.from || Date.parse(row.from)<=Date.now()) && Date.parse(row.at) > Date.now()).sort((a,b) => Date.parse(a.at) - Date.parse(b.at))[0];
+    const confirmed = (window.DJF_BRIDGE && Date.now() >= window.DJF_BRIDGE.programmeStart ? [] : (config.schedule || [])).filter(row => (!row.from || Date.parse(row.from)<=Date.now()) && Date.parse(row.at) > Date.now()).sort((a,b) => Date.parse(a.at) - Date.parse(b.at))[0];
     const dateFormat = new Intl.DateTimeFormat(local(['da-DK','en-GB','de-DE']), {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Copenhagen'});
     const nextShow = confirmed ? confirmed.title + ' · ' + dateFormat.format(new Date(confirmed.at)) :
       window.DJF_BRIDGE?.next(lang()) || local(['Tirsdag 18.00 · torsdag 18.00 · søndag 08.00','Tuesday 18:00 · Thursday 18:00 · Sunday 08:00','Dienstag 18:00 · Donnerstag 18:00 · Sonntag 08:00']);
@@ -80,6 +80,7 @@
       sequence.push({id:'schedule',kind:'schedule',href:'https://www.twitch.tv/djfolsoe/schedule',text:nextShow + eta});
       if (confirmed?.href) sequence[sequence.length - 1].href = confirmed.href;
     }
+    if(window.DJF_BRIDGE && Date.now()>=window.DJF_BRIDGE.programmePromo){const p=window.DJF_BRIDGE.programme2027;const prefix=Date.now()<window.DJF_BRIDGE.programmeStart?local(['Fra 1/1 2027','From 1 Jan 2027','Ab 1.1.2027']):local(['Fast program','Weekly line-up','Wochenprogramm']);for(const row of p)sequence.push({id:'programme-'+row.key,kind:'schedule',href:row.path,text:prefix+' · '+row.days[lang()]+' '+row.start+'–'+row.end+' · '+row.title});}
     if (community.status) sequence.push(community.status);
     const today = copenhagenDay.format(new Date());
     const episode = window.DJF_JUL_EPISODES?.calendar?.[today];
