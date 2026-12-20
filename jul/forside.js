@@ -371,6 +371,7 @@ setInterval(()=>{if(!document.hidden)drawWinter(winterLang,Date.now())},1000);
     christmas = day >= '2026-11-28' && day <= '2026-12-24';
     wrapper.hidden = false;
     available = christmas && Date.now() < promoEnds;
+    if(!available && cosmoDetails.open)cosmoDetails.close();
     document.documentElement.classList.toggle('djf-jul-live',christmas);
     discordTitle.textContent = ['Del dit øjeblik','Share your moment','Teile deinen Moment'][index];
     discordIntro.textContent = ["Del et øjeblik fra dit liv på DJ FOLSOEs Discord. Et billede eller en kort video er nok. Det kan være en stor begivenhed eller et lille hverdagsøjeblik, du gerne vil dele.","Share a moment from your life on DJ FOLSOE’s Discord. A photo or a short video is all you need. It could be a big occasion or a little moment from everyday life you’d like to share.","Teile einen Moment aus deinem Leben auf dem Discord-Server von DJ FOLSOE. Ein Foto oder ein kurzes Video reicht. Das kann ein großes Ereignis sein oder ein kleiner Alltagsmoment, den du mit uns teilen möchtest."][index];
@@ -469,6 +470,8 @@ setInterval(()=>{if(!document.hidden)drawWinter(winterLang,Date.now())},1000);
   document.addEventListener('visibilitychange',() => { if (!document.hidden) update(); });
   setInterval(() => { if (!document.hidden) update(); },60000);
   update();
+  const endCampaign=Date.parse('2026-12-25T00:00:00+01:00');
+  if(Date.now()<endCampaign)setTimeout(update,endCampaign-Date.now());
 })();
 
 
