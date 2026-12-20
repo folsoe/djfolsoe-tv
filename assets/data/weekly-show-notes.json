@@ -5,9 +5,287 @@
   "publishedAt": "2026-12-20T00:00:00+01:00",
   "expiresAt": "2026-12-27T19:00:00+01:00",
   "shows": {
-    "trance": [],
-    "retro": [],
-    "eurodance": []
+    "trance": [
+      {
+        "id": "2026-W52-trance-5",
+        "artist": "Above & Beyond, Richard Bedford",
+        "title": "Northern Soul - Extended Mix",
+        "headline": [
+          "Trance med Detroit i hjertet",
+          "A tribute to Detroit",
+          "Trance als Hommage an Detroit"
+        ],
+        "text": [
+          "Above & Beyond skrev Northern Soul som en hyldest til Detroit. Richard Bedfords vokal bærer fortællingen om en by med stor betydning for dansemusikken.",
+          "Above & Beyond made Northern Soul a tribute to Detroit. Richard Bedford sings of the resilience of a city that shaped dance music.",
+          "Above & Beyond widmeten Northern Soul der Stadt Detroit. Richard Bedfords Gesang erzählt vom Durchhaltevermögen einer Stadt, die die Tanzmusik geprägt hat."
+        ],
+        "longText": [
+          "Above & Beyond skrev Northern Soul som en hyldest til Detroit. Richard Bedfords vokal bærer fortællingen om en by med stor betydning for dansemusikken.",
+          "Above & Beyond made Northern Soul a tribute to Detroit. Richard Bedford sings of the resilience of a city that shaped dance music.",
+          "Above & Beyond widmeten Northern Soul der Stadt Detroit. Richard Bedfords Gesang erzählt vom Durchhaltevermögen einer Stadt, die die Tanzmusik geprägt hat."
+        ],
+        "sources": [
+          "https://edmidentity.com/2017/11/03/above-beyond-northern-soul/"
+        ],
+        "trackId": "trance-5",
+        "show": "trance",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-5",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e024352cd19d87a256fec131379",
+          "credit": "https://open.spotify.com/track/7yzNpXnAFfqFkeOuEF3CUV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
+          "caption": "Northern Soul · Spotify"
+        }
+      },
+      {
+        "id": "2026-W52-trance-7",
+        "artist": "Ferry Corsten",
+        "title": "Beautiful",
+        "headline": [
+          "Beautiful på L.E.F.",
+          "Beautiful on L.E.F.",
+          "Beautiful auf L.E.F."
+        ],
+        "text": [
+          "Beautiful var med på Ferry Corstens album L.E.F., der udkom i maj 2006. Albummet er et øjebliksbillede af hans lyd midt i 00’erne.",
+          "Beautiful appeared on Ferry Corsten’s May 2006 album L.E.F., a snapshot of his mid-noughties sound.",
+          "Beautiful erschien im Mai 2006 auf Ferry Corstens Album L.E.F. – ein Einblick in seinen Sound mitten in den Nullerjahren."
+        ],
+        "longText": [
+          "Beautiful var med på Ferry Corstens album L.E.F., der udkom i maj 2006. Albummet er et øjebliksbillede af hans lyd midt i 00’erne.",
+          "Beautiful appeared on Ferry Corsten’s May 2006 album L.E.F., a snapshot of his mid-noughties sound.",
+          "Beautiful erschien im Mai 2006 auf Ferry Corstens Album L.E.F. – ein Einblick in seinen Sound mitten in den Nullerjahren."
+        ],
+        "sources": [
+          "https://ferrycorsten.bandcamp.com/track/beautiful"
+        ],
+        "trackId": "trance-7",
+        "show": "trance",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-7",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e027a3f37650db27b8ebb02d1e7",
+          "credit": "https://open.spotify.com/track/3BBioBvGxikn3mVT2hhrEm?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
+          "caption": "L.E.F. · Spotify"
+        }
+      },
+      {
+        "id": "2026-W52-trance-11",
+        "artist": "Super8 & Tab",
+        "title": "Helsinki Scorchin'",
+        "headline": [
+          "20 år med Helsinki Scorchin’",
+          "Twenty years of Helsinki Scorchin’",
+          "20 Jahre Helsinki Scorchin’"
+        ],
+        "text": [
+          "Super8 & Tabs Helsinki Scorchin’ udkom på Anjunabeats i 2006. Tyve år senere markerede duoen jubilæet med en særudgave på vinyl.",
+          "Anjunabeats released Super8 & Tab’s Helsinki Scorchin’ in 2006. Twenty years on, the duo marked the anniversary with a special vinyl edition.",
+          "Helsinki Scorchin’ von Super8 & Tab erschien 2006 bei Anjunabeats. Zwanzig Jahre später feierte das Duo das Jubiläum mit einer besonderen Vinyl-Ausgabe."
+        ],
+        "longText": [
+          "Super8 & Tabs Helsinki Scorchin’ udkom på Anjunabeats i 2006. Tyve år senere markerede duoen jubilæet med en særudgave på vinyl.",
+          "Anjunabeats released Super8 & Tab’s Helsinki Scorchin’ in 2006. Twenty years on, the duo marked the anniversary with a special vinyl edition.",
+          "Helsinki Scorchin’ von Super8 & Tab erschien 2006 bei Anjunabeats. Zwanzig Jahre später feierte das Duo das Jubiläum mit einer besonderen Vinyl-Ausgabe."
+        ],
+        "sources": [
+          "https://anjunabeats.com/us/products/616100-helsinki-scorchin-20"
+        ],
+        "trackId": "trance-11",
+        "show": "trance",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-11",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e02972afcd0b247b1d7394025aa",
+          "credit": "https://open.spotify.com/track/6qwNFvZMerUWmwfuFWv08E?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=a84b104a-9394-4dd3-b577-959c172b1830",
+          "caption": "In Search of Sunrise 5 (Los Angeles) mixed by Tiësto · Spotify"
+        }
+      }
+    ],
+    "retro": [
+      {
+        "id": "2026-W52-retro-11",
+        "artist": "ABBA",
+        "title": "Voulez-Vous",
+        "headline": [
+          "ABBA tager til Miami",
+          "ABBA goes to Miami",
+          "ABBA zieht es nach Miami"
+        ],
+        "text": [
+          "Benny og Björn fandt inspiration til Voulez-Vous på Bahamas. De tog til Criteria Studios i Miami for at indspille nummerets grundspor i 1979.",
+          "Benny and Björn found inspiration for Voulez-Vous in the Bahamas. In 1979 they went to Criteria Studios in Miami to record its backing track.",
+          "Benny und Björn fanden auf den Bahamas Inspiration für Voulez-Vous. 1979 nahmen sie die musikalische Grundlage des Songs in den Criteria Studios in Miami auf."
+        ],
+        "longText": [
+          "Benny og Björn fandt inspiration til Voulez-Vous på Bahamas. De tog til Criteria Studios i Miami for at indspille nummerets grundspor i 1979.",
+          "Benny and Björn found inspiration for Voulez-Vous in the Bahamas. In 1979 they went to Criteria Studios in Miami to record its backing track.",
+          "Benny und Björn fanden auf den Bahamas Inspiration für Voulez-Vous. 1979 nahmen sie die musikalische Grundlage des Songs in den Criteria Studios in Miami auf."
+        ],
+        "sources": [
+          "https://abbasite.com/articles/voulez-vous-in-focus/"
+        ],
+        "trackId": "retro-11",
+        "show": "retro",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-11",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e02aa22899360d8ba6704732dec",
+          "credit": "https://open.spotify.com/track/17OqI90oTFZ3J8PVu6j07V?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
+          "caption": "Voulez-Vous · Spotify"
+        }
+      },
+      {
+        "id": "2026-W52-retro-19",
+        "artist": "Queen",
+        "title": "Another One Bites The Dust",
+        "headline": [
+          "John Deacons bas overtager dansegulvet",
+          "John Deacon’s bass takes over",
+          "John Deacons Bass erobert die Tanzfläche"
+        ],
+        "text": [
+          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
+          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
+          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+        ],
+        "longText": [
+          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
+          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
+          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=OdurVND-DSs"
+        ],
+        "trackId": "retro-19",
+        "show": "retro",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-19",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
+          "credit": "https://open.spotify.com/track/1KPuohcXPmJYQfdyg9zKmR?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
+          "caption": "The Game · Spotify"
+        }
+      },
+      {
+        "id": "2026-W52-retro-9",
+        "artist": "Donna Summer",
+        "title": "I Feel Love - 12\" Version",
+        "headline": [
+          "Fremtiden lød som en Moog",
+          "The future sounded like a Moog",
+          "Die Zukunft klang nach Moog"
+        ],
+        "text": [
+          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
+          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
+          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+        ],
+        "longText": [
+          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
+          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
+          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+        ],
+        "sources": [
+          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/MoroderInterview.pdf"
+        ],
+        "trackId": "retro-9",
+        "show": "retro",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-9",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e024863c8620f7c3fa135068768",
+          "credit": "https://open.spotify.com/track/7B7lf3sIze5VR2WuYttn18?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
+          "caption": "Bad Girls (Deluxe Edition) · Spotify"
+        }
+      }
+    ],
+    "eurodance": [],
+    "christmas": [
+      {
+        "id": "2026-W52-christmas-25",
+        "artist": "Britney Spears",
+        "title": "My Only Wish (This Year)",
+        "headline": [
+          "Britneys julehit fra år 2000",
+          "Britney’s Christmas hit from 2000",
+          "Britneys Weihnachtshit aus dem Jahr 2000"
+        ],
+        "text": [
+          "My Only Wish (This Year) udkom første gang på samlingen Platinum Christmas i november 2000. Brian Kierulf og Josh Schwartz skrev og producerede nummeret.",
+          "My Only Wish (This Year) first appeared on Platinum Christmas in November 2000. Brian Kierulf and Josh Schwartz wrote and produced the song.",
+          "My Only Wish (This Year) erschien erstmals im November 2000 auf der Compilation Platinum Christmas. Brian Kierulf und Josh Schwartz schrieben und produzierten den Song."
+        ],
+        "longText": [
+          "My Only Wish (This Year) udkom første gang på samlingen Platinum Christmas i november 2000. Brian Kierulf og Josh Schwartz skrev og producerede nummeret.",
+          "My Only Wish (This Year) first appeared on Platinum Christmas in November 2000. Brian Kierulf and Josh Schwartz wrote and produced the song.",
+          "My Only Wish (This Year) erschien erstmals im November 2000 auf der Compilation Platinum Christmas. Brian Kierulf und Josh Schwartz schrieben und produzierten den Song."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=qx7LlwBhZoE"
+        ],
+        "trackId": "christmas-25",
+        "show": "christmas",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=53653bc5-58b2-407d-b9a1-f7f955f8f5c4",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e0216ed688a08ecd351560f4566",
+          "credit": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=53653bc5-58b2-407d-b9a1-f7f955f8f5c4",
+          "caption": "My Only Wish (This Year) · Spotify"
+        }
+      }
+    ],
+    "christmasRetro": [
+      {
+        "id": "2026-W52-christmasRetro-12",
+        "artist": "Bing Crosby, David Bowie",
+        "title": "Peace On Earth / Little Drummer Boy",
+        "headline": [
+          "Bowie og Crosby mødes til jul",
+          "Bowie and Crosby meet at Christmas",
+          "Bowie und Crosby treffen sich zu Weihnachten"
+        ],
+        "text": [
+          "Den usædvanlige duet mellem Bing Crosby og David Bowie blev indspillet til Crosbys julespecial på amerikansk tv i 1977. Smithsonian bevarer historien bag mødet.",
+          "The unlikely duet between Bing Crosby and David Bowie was recorded for Crosby’s 1977 television Christmas special. The Smithsonian documents their meeting.",
+          "Das ungewöhnliche Duett von Bing Crosby und David Bowie entstand 1977 für Crosbys Weihnachts-Fernsehsendung. Das Smithsonian dokumentiert die Geschichte der Begegnung."
+        ],
+        "longText": [
+          "Den usædvanlige duet mellem Bing Crosby og David Bowie blev indspillet til Crosbys julespecial på amerikansk tv i 1977. Smithsonian bevarer historien bag mødet.",
+          "The unlikely duet between Bing Crosby and David Bowie was recorded for Crosby’s 1977 television Christmas special. The Smithsonian documents their meeting.",
+          "Das ungewöhnliche Duett von Bing Crosby und David Bowie entstand 1977 für Crosbys Weihnachts-Fernsehsendung. Das Smithsonian dokumentiert die Geschichte der Begegnung."
+        ],
+        "sources": [
+          "https://music.si.edu/story/smithsonian-year-music-object-day-december-14-david-bowie-and-bing-crosby-christmas-single"
+        ],
+        "trackId": "christmasRetro-12",
+        "show": "christmasRetro",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=9ee23657-c07b-455a-945e-ed198c7cdb41",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e02ccda44d9ae8e08a14a1e51c0",
+          "credit": "https://open.spotify.com/track/5d1ImOkOVGFjhrCHZ9S6qe?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=9ee23657-c07b-455a-945e-ed198c7cdb41",
+          "caption": "Bing Crosby's Christmas Gems · Spotify"
+        }
+      }
+    ]
   },
   "ticker": {
     "trance": [
@@ -1000,14 +1278,1182 @@
   },
   "columns": [],
   "tracks": {
-    "trance": [],
-    "retro": [],
-    "eurodance": []
+    "trance": [
+      {
+        "id": "trance-1",
+        "artist": "Chicane, Justine Suissa, The Thrillseekers",
+        "title": "Autumn Tactics - The Thrillseekers Remix"
+      },
+      {
+        "id": "trance-2",
+        "artist": "YORK, Quake",
+        "title": "The Awakening - Quake Remix"
+      },
+      {
+        "id": "trance-3",
+        "artist": "Solarstone",
+        "title": "Solarcoaster"
+      },
+      {
+        "id": "trance-4",
+        "artist": "DT8 Project, Andrea Britton",
+        "title": "Winter - Original Vocal Mix"
+      },
+      {
+        "id": "trance-5",
+        "artist": "Above & Beyond, Richard Bedford",
+        "title": "Northern Soul - Extended Mix",
+        "year": 2017,
+        "story": [
+          "Above & Beyond skrev Northern Soul som en hyldest til Detroit. Richard Bedfords vokal bærer fortællingen om en by med stor betydning for dansemusikken.",
+          "Above & Beyond made Northern Soul a tribute to Detroit. Richard Bedford sings of the resilience of a city that shaped dance music.",
+          "Above & Beyond widmeten Northern Soul der Stadt Detroit. Richard Bedfords Gesang erzählt vom Durchhaltevermögen einer Stadt, die die Tanzmusik geprägt hat."
+        ],
+        "sources": [
+          "https://edmidentity.com/2017/11/03/above-beyond-northern-soul/"
+        ]
+      },
+      {
+        "id": "trance-6",
+        "artist": "Ilan Bluestone, Giuseppe De Luca",
+        "title": "Frozen Ground - Extended Mix"
+      },
+      {
+        "id": "trance-7",
+        "artist": "Ferry Corsten",
+        "title": "Beautiful",
+        "year": 2006,
+        "story": [
+          "Beautiful var med på Ferry Corstens album L.E.F., der udkom i maj 2006. Albummet er et øjebliksbillede af hans lyd midt i 00’erne.",
+          "Beautiful appeared on Ferry Corsten’s May 2006 album L.E.F., a snapshot of his mid-noughties sound.",
+          "Beautiful erschien im Mai 2006 auf Ferry Corstens Album L.E.F. – ein Einblick in seinen Sound mitten in den Nullerjahren."
+        ],
+        "sources": [
+          "https://ferrycorsten.bandcamp.com/track/beautiful"
+        ]
+      },
+      {
+        "id": "trance-8",
+        "artist": "Above & Beyond, OceanLab",
+        "title": "On A Good Day - Above & Beyond Club Mix"
+      },
+      {
+        "id": "trance-9",
+        "artist": "Andy Moor",
+        "title": "Fake Awake - The Blizzard Remix"
+      },
+      {
+        "id": "trance-10",
+        "artist": "Tritonal, Soto",
+        "title": "Piercing Quiet"
+      },
+      {
+        "id": "trance-11",
+        "artist": "Super8 & Tab",
+        "title": "Helsinki Scorchin'",
+        "year": 2006,
+        "story": [
+          "Super8 & Tabs Helsinki Scorchin’ udkom på Anjunabeats i 2006. Tyve år senere markerede duoen jubilæet med en særudgave på vinyl.",
+          "Anjunabeats released Super8 & Tab’s Helsinki Scorchin’ in 2006. Twenty years on, the duo marked the anniversary with a special vinyl edition.",
+          "Helsinki Scorchin’ von Super8 & Tab erschien 2006 bei Anjunabeats. Zwanzig Jahre später feierte das Duo das Jubiläum mit einer besonderen Vinyl-Ausgabe."
+        ],
+        "sources": [
+          "https://anjunabeats.com/us/products/616100-helsinki-scorchin-20"
+        ]
+      },
+      {
+        "id": "trance-12",
+        "artist": "Armin van Buuren, Justine Suissa",
+        "title": "Burned With Desire - Rising Star Vocal Mix"
+      },
+      {
+        "id": "trance-13",
+        "artist": "Airbase, Floria Ambra",
+        "title": "Denial"
+      },
+      {
+        "id": "trance-14",
+        "artist": "Markus Schulz",
+        "title": "The New World - Album Mix"
+      },
+      {
+        "id": "trance-15",
+        "artist": "Gouryella, Ferry Corsten",
+        "title": "Walhalla - Vocal Mix"
+      },
+      {
+        "id": "trance-16",
+        "artist": "Svenson & Gielen, Johan Gielen",
+        "title": "Twisted - Original Single Edit"
+      },
+      {
+        "id": "trance-17",
+        "artist": "The Thrillseekers, Fisher",
+        "title": "The Last Time"
+      },
+      {
+        "id": "trance-18",
+        "artist": "Aly & Fila",
+        "title": "Beyond The Lights - Extended Mix"
+      },
+      {
+        "id": "trance-19",
+        "artist": "Craig Connelly, Christina Novelli",
+        "title": "Black Hole"
+      },
+      {
+        "id": "trance-20",
+        "artist": "Darren Porter",
+        "title": "Deep Blue - Radio Edit"
+      },
+      {
+        "id": "trance-21",
+        "artist": "Daniel Kandi",
+        "title": "Breathe - Original Mix"
+      },
+      {
+        "id": "trance-22",
+        "artist": "GAIA",
+        "title": "Aisha - Original Mix"
+      },
+      {
+        "id": "trance-23",
+        "artist": "Giuseppe Ottaviani",
+        "title": "Linking People - Original Mix"
+      },
+      {
+        "id": "trance-24",
+        "artist": "John O'Callaghan, Audrey Gallagher, Agnelli & Nelson",
+        "title": "Big Sky - Agnelli & Nelson Extended Remix"
+      },
+      {
+        "id": "trance-25",
+        "artist": "Bryan Kearney, Out of the Dust, Plumb",
+        "title": "Take This"
+      },
+      {
+        "id": "trance-26",
+        "artist": "Simon Patterson",
+        "title": "Miss You"
+      },
+      {
+        "id": "trance-27",
+        "artist": "Sean Tyas",
+        "title": "Drop - Extended Mix"
+      },
+      {
+        "id": "trance-28",
+        "artist": "Paul van Dyk, Hemstock & Jennings",
+        "title": "Nothing But You - PvD Radio Mix"
+      },
+      {
+        "id": "trance-29",
+        "artist": "Factor B, Cat Martin",
+        "title": "Crashing Over"
+      },
+      {
+        "id": "trance-30",
+        "artist": "Cold Blue",
+        "title": "Once in Time - Original Mix"
+      },
+      {
+        "id": "trance-31",
+        "artist": "Ferry Tayle, Poppy, Craig Connelly",
+        "title": "The Way Back Home - Craig Connelly Remix"
+      },
+      {
+        "id": "trance-32",
+        "artist": "Agnelli & Nelson, Lange",
+        "title": "Everyday - Lange Edit"
+      },
+      {
+        "id": "trance-33",
+        "artist": "Tiësto, Kirsty Hawkshaw",
+        "title": "Just Be (feat. Kirsty Hawkshaw) - Antillas Club Mix"
+      },
+      {
+        "id": "trance-34",
+        "artist": "Yoel Lewis, Gareth Emery",
+        "title": "St Mary's - Yoel Lewis Remix"
+      },
+      {
+        "id": "trance-35",
+        "artist": "dj try, sølare",
+        "title": "Believe In More"
+      }
+    ],
+    "retro": [
+      {
+        "id": "retro-1",
+        "artist": "Earth, Wind & Fire",
+        "title": "September"
+      },
+      {
+        "id": "retro-2",
+        "artist": "CHIC",
+        "title": "I Want Your Love"
+      },
+      {
+        "id": "retro-3",
+        "artist": "Danseorkestret",
+        "title": "Regndans"
+      },
+      {
+        "id": "retro-4",
+        "artist": "Sister Sledge, Bernard Edwards, Nile Rodgers",
+        "title": "Lost in Music (1984 Bernard Edwards & Nile Rodgers Remix) - 1995 Remaster"
+      },
+      {
+        "id": "retro-5",
+        "artist": "George Benson",
+        "title": "Give Me the Night"
+      },
+      {
+        "id": "retro-6",
+        "artist": "Shalamar",
+        "title": "A Night to Remember (Single Version)"
+      },
+      {
+        "id": "retro-7",
+        "artist": "Tøsedrengene",
+        "title": "Indianer"
+      },
+      {
+        "id": "retro-8",
+        "artist": "The Whispers",
+        "title": "And the Beat Goes On"
+      },
+      {
+        "id": "retro-9",
+        "artist": "Donna Summer",
+        "title": "I Feel Love - 12\" Version",
+        "year": 1977,
+        "story": [
+          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
+          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
+          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+        ],
+        "sources": [
+          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/MoroderInterview.pdf"
+        ]
+      },
+      {
+        "id": "retro-10",
+        "artist": "Boney M., R3HAB",
+        "title": "Sunny"
+      },
+      {
+        "id": "retro-11",
+        "artist": "ABBA",
+        "title": "Voulez-Vous",
+        "year": 1979,
+        "story": [
+          "Benny og Björn fandt inspiration til Voulez-Vous på Bahamas. De tog til Criteria Studios i Miami for at indspille nummerets grundspor i 1979.",
+          "Benny and Björn found inspiration for Voulez-Vous in the Bahamas. In 1979 they went to Criteria Studios in Miami to record its backing track.",
+          "Benny und Björn fanden auf den Bahamas Inspiration für Voulez-Vous. 1979 nahmen sie die musikalische Grundlage des Songs in den Criteria Studios in Miami auf."
+        ],
+        "sources": [
+          "https://abbasite.com/articles/voulez-vous-in-focus/"
+        ]
+      },
+      {
+        "id": "retro-12",
+        "artist": "Gasolin'",
+        "title": "Rabalderstræde"
+      },
+      {
+        "id": "retro-13",
+        "artist": "Electric Light Orchestra",
+        "title": "Shine a Little Love"
+      },
+      {
+        "id": "retro-14",
+        "artist": "Bee Gees",
+        "title": "You Should Be Dancing"
+      },
+      {
+        "id": "retro-15",
+        "artist": "Blondie",
+        "title": "Heart Of Glass - Disco Version"
+      },
+      {
+        "id": "retro-16",
+        "artist": "Diana Ross",
+        "title": "Upside Down"
+      },
+      {
+        "id": "retro-17",
+        "artist": "Sneakers",
+        "title": "Sui-Sui"
+      },
+      {
+        "id": "retro-18",
+        "artist": "Michael Jackson",
+        "title": "Rock with You - Single Version"
+      },
+      {
+        "id": "retro-19",
+        "artist": "Queen",
+        "title": "Another One Bites The Dust",
+        "year": 1980,
+        "story": [
+          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
+          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
+          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=OdurVND-DSs"
+        ]
+      },
+      {
+        "id": "retro-20",
+        "artist": "The Police",
+        "title": "Every Little Thing She Does Is Magic"
+      },
+      {
+        "id": "retro-21",
+        "artist": "Kim Larsen",
+        "title": "Midt om natten"
+      },
+      {
+        "id": "retro-22",
+        "artist": "Daryl Hall & John Oates",
+        "title": "I Can't Go for That (No Can Do)"
+      },
+      {
+        "id": "retro-23",
+        "artist": "Phil Collins",
+        "title": "Sussudio - Extended Remix"
+      },
+      {
+        "id": "retro-24",
+        "artist": "Duran Duran",
+        "title": "The Reflex - Dance Mix; 2010 Remaster"
+      },
+      {
+        "id": "retro-25",
+        "artist": "Rick Astley",
+        "title": "Together Forever"
+      },
+      {
+        "id": "retro-26",
+        "artist": "Lis Sørensen",
+        "title": "Mine Øjne De Skal Se"
+      },
+      {
+        "id": "retro-27",
+        "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+        "title": "Here Comes the Rain Again - Remastered Version"
+      },
+      {
+        "id": "retro-28",
+        "artist": "Talk Talk, Tim Friese-Greene",
+        "title": "It's My Life - Extended Mix; 2003 Remaster"
+      },
+      {
+        "id": "retro-29",
+        "artist": "Pet Shop Boys",
+        "title": "Suburbia (The Full Horror) - 2018 Remaster"
+      },
+      {
+        "id": "retro-30",
+        "artist": "New Order",
+        "title": "Bizarre Love Triangle - Extended Dance Mix"
+      },
+      {
+        "id": "retro-31",
+        "artist": "Erasure, Vince Clarke, Andy Bell",
+        "title": "Sometimes (12\" Mix) - 12'' Mix - 2011 Remaster"
+      },
+      {
+        "id": "retro-32",
+        "artist": "Alphaville",
+        "title": "Big in Japan - Extended Remix; 2019 Remaster"
+      },
+      {
+        "id": "retro-33",
+        "artist": "Bronski Beat",
+        "title": "Smalltown Boy - 12\" Version"
+      },
+      {
+        "id": "retro-34",
+        "artist": "a-ha",
+        "title": "The Sun Always Shines on T.V. - Extended Version"
+      },
+      {
+        "id": "retro-35",
+        "artist": "Sanne Salomonsen",
+        "title": "Hvis Du Forstod"
+      },
+      {
+        "id": "retro-36",
+        "artist": "Whitney Houston, John \"Jellybean\" Benitez",
+        "title": "How Will I Know - Dance Remix"
+      },
+      {
+        "id": "retro-37",
+        "artist": "Madonna, Michael Barbiero, Steve Thompson",
+        "title": "Open Your Heart - Extended Version"
+      },
+      {
+        "id": "retro-38",
+        "artist": "Sade",
+        "title": "Smooth Operator"
+      },
+      {
+        "id": "retro-39",
+        "artist": "Thomas Helmig",
+        "title": "Det Er Mig Der Står Herude Og Banker På"
+      },
+      {
+        "id": "retro-40",
+        "artist": "Level 42",
+        "title": "Running In The Family - 7\" Version"
+      },
+      {
+        "id": "retro-41",
+        "artist": "Swing Out Sister",
+        "title": "Breakout"
+      },
+      {
+        "id": "retro-42",
+        "artist": "Cutting Crew",
+        "title": "(I Just) Died In Your Arms"
+      },
+      {
+        "id": "retro-43",
+        "artist": "Nik Kershaw",
+        "title": "The Riddle"
+      },
+      {
+        "id": "retro-44",
+        "artist": "TV-2",
+        "title": "Be Bab A Lu La"
+      },
+      {
+        "id": "retro-45",
+        "artist": "Roxette",
+        "title": "Joyride"
+      },
+      {
+        "id": "retro-46",
+        "artist": "Lisa Stansfield",
+        "title": "All Around the World"
+      },
+      {
+        "id": "retro-47",
+        "artist": "Londonbeat",
+        "title": "I've Been Thinking About You"
+      },
+      {
+        "id": "retro-48",
+        "artist": "CeCe Peniston",
+        "title": "Finally - 12\" Choice Mix"
+      },
+      {
+        "id": "retro-49",
+        "artist": "GNAGS",
+        "title": "Mr. Swing King"
+      },
+      {
+        "id": "retro-50",
+        "artist": "George Michael",
+        "title": "Too Funky - Single Edit"
+      },
+      {
+        "id": "retro-51",
+        "artist": "INXS",
+        "title": "Need You Tonight"
+      },
+      {
+        "id": "retro-52",
+        "artist": "TOTO",
+        "title": "Africa"
+      }
+    ],
+    "eurodance": [],
+    "christmas": [
+      {
+        "id": "christmas-1",
+        "artist": "Kelly Clarkson",
+        "title": "Christmas Isn't Canceled (Just You)"
+      },
+      {
+        "id": "christmas-2",
+        "artist": "Sia",
+        "title": "Candy Cane Lane"
+      },
+      {
+        "id": "christmas-3",
+        "artist": "Sabrina Carpenter",
+        "title": "santa doesn’t know you like i do"
+      },
+      {
+        "id": "christmas-4",
+        "artist": "Darlene Love",
+        "title": "A Marshmallow World"
+      },
+      {
+        "id": "christmas-5",
+        "artist": "Leona Lewis",
+        "title": "Your Hallelujah"
+      },
+      {
+        "id": "christmas-6",
+        "artist": "Pyrus",
+        "title": "Cool Jul"
+      },
+      {
+        "id": "christmas-7",
+        "artist": "Jonas Brothers",
+        "title": "I Need You Christmas"
+      },
+      {
+        "id": "christmas-8",
+        "artist": "The Ronettes",
+        "title": "Frosty the Snowman"
+      },
+      {
+        "id": "christmas-9",
+        "artist": "Michael Bublé",
+        "title": "Cold December Night"
+      },
+      {
+        "id": "christmas-10",
+        "artist": "The Killers, Ryan Pardey",
+        "title": "Don't Shoot Me Santa"
+      },
+      {
+        "id": "christmas-11",
+        "artist": "Anders Matthesen",
+        "title": "Jul På Vesterbro"
+      },
+      {
+        "id": "christmas-12",
+        "artist": "Kacey Musgraves",
+        "title": "Christmas Makes Me Cry"
+      },
+      {
+        "id": "christmas-13",
+        "artist": "De Nattergale",
+        "title": "The Støvle Dance"
+      },
+      {
+        "id": "christmas-14",
+        "artist": "Bryan Adams",
+        "title": "Christmas Time"
+      },
+      {
+        "id": "christmas-15",
+        "artist": "Brett Eldredge",
+        "title": "Glow"
+      },
+      {
+        "id": "christmas-16",
+        "artist": "Caroline Castell, DR1",
+        "title": "Tidsrejsen"
+      },
+      {
+        "id": "christmas-17",
+        "artist": "Band Aid",
+        "title": "Do They Know It's Christmas? - 1984 Version"
+      },
+      {
+        "id": "christmas-18",
+        "artist": "The Killers, Toni Halliday",
+        "title": "A Great Big Sled"
+      },
+      {
+        "id": "christmas-19",
+        "artist": "John Legend",
+        "title": "Bring Me Love"
+      },
+      {
+        "id": "christmas-20",
+        "artist": "Melanie Thornton",
+        "title": "Wonderful Dream (Holidays Are Coming) - Radio Version"
+      },
+      {
+        "id": "christmas-21",
+        "artist": "George Michael",
+        "title": "December Song (I Dreamed Of Christmas)"
+      },
+      {
+        "id": "christmas-22",
+        "artist": "Sia",
+        "title": "Santa's Coming for Us"
+      },
+      {
+        "id": "christmas-23",
+        "artist": "Mads Langer",
+        "title": "I En Stjerneregn Af Sne - Fra julekalenderen 'Tvillingerne og Julemanden'"
+      },
+      {
+        "id": "christmas-24",
+        "artist": "Justin Bieber, Boyz II Men",
+        "title": "Fa La La"
+      },
+      {
+        "id": "christmas-25",
+        "artist": "Britney Spears",
+        "title": "My Only Wish (This Year)",
+        "year": 2000,
+        "story": [
+          "My Only Wish (This Year) udkom første gang på samlingen Platinum Christmas i november 2000. Brian Kierulf og Josh Schwartz skrev og producerede nummeret.",
+          "My Only Wish (This Year) first appeared on Platinum Christmas in November 2000. Brian Kierulf and Josh Schwartz wrote and produced the song.",
+          "My Only Wish (This Year) erschien erstmals im November 2000 auf der Compilation Platinum Christmas. Brian Kierulf und Josh Schwartz schrieben und produzierten den Song."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=qx7LlwBhZoE"
+        ]
+      },
+      {
+        "id": "christmas-26",
+        "artist": "Taylor Swift",
+        "title": "Christmases When You Were Mine"
+      },
+      {
+        "id": "christmas-27",
+        "artist": "Oh Land",
+        "title": "Julefeber"
+      },
+      {
+        "id": "christmas-28",
+        "artist": "Ed Sheeran",
+        "title": "Under the Tree (from “That Christmas”)"
+      },
+      {
+        "id": "christmas-29",
+        "artist": "Queen",
+        "title": "Thank God It's Christmas"
+      },
+      {
+        "id": "christmas-30",
+        "artist": "Nissebanden",
+        "title": "Risengrød"
+      },
+      {
+        "id": "christmas-31",
+        "artist": "D-A-D",
+        "title": "Sad Sad X-Mas"
+      },
+      {
+        "id": "christmas-32",
+        "artist": "Katy Perry",
+        "title": "Cozy Little Christmas"
+      },
+      {
+        "id": "christmas-33",
+        "artist": "Ava Max",
+        "title": "Christmas Without You"
+      },
+      {
+        "id": "christmas-34",
+        "artist": "Mariah Carey",
+        "title": "Christmas Time Is In The Air Again"
+      },
+      {
+        "id": "christmas-35",
+        "artist": "Gwen Stefani, Blake Shelton",
+        "title": "You Make It Feel Like Christmas (feat. Blake Shelton)"
+      },
+      {
+        "id": "christmas-36",
+        "artist": "Cher",
+        "title": "DJ Play A Christmas Song"
+      },
+      {
+        "id": "christmas-37",
+        "artist": "Boney M.",
+        "title": "Mary's Boy Child / Oh My Lord"
+      },
+      {
+        "id": "christmas-38",
+        "artist": "Mariah Carey",
+        "title": "Oh Santa!"
+      },
+      {
+        "id": "christmas-39",
+        "artist": "Michael Bublé",
+        "title": "It's Beginning to Look a Lot like Christmas"
+      },
+      {
+        "id": "christmas-40",
+        "artist": "Andy Williams",
+        "title": "It's the Most Wonderful Time of the Year"
+      },
+      {
+        "id": "christmas-41",
+        "artist": "Drengene Fra Angora",
+        "title": "Jul i Angora"
+      },
+      {
+        "id": "christmas-42",
+        "artist": "Dolly Parton",
+        "title": "Hard Candy Christmas"
+      },
+      {
+        "id": "christmas-43",
+        "artist": "Gene Autry",
+        "title": "Rudolph the Red-Nosed Reindeer"
+      },
+      {
+        "id": "christmas-44",
+        "artist": "Dean Martin",
+        "title": "Let It Snow! Let It Snow! Let It Snow!"
+      },
+      {
+        "id": "christmas-45",
+        "artist": "Frank Sinatra",
+        "title": "Mistletoe And Holly"
+      },
+      {
+        "id": "christmas-46",
+        "artist": "Ella Fitzgerald",
+        "title": "The Secret Of Christmas"
+      },
+      {
+        "id": "christmas-47",
+        "artist": "Otto Brandenburg",
+        "title": "Søren Banjomus"
+      },
+      {
+        "id": "christmas-48",
+        "artist": "The Beach Boys",
+        "title": "Merry Christmas, Baby - Stereo Version"
+      },
+      {
+        "id": "christmas-49",
+        "artist": "Stevie Wonder",
+        "title": "What Christmas Means To Me"
+      },
+      {
+        "id": "christmas-50",
+        "artist": "The Jackson 5",
+        "title": "I Saw Mommy Kissing Santa Claus"
+      },
+      {
+        "id": "christmas-51",
+        "artist": "Eagles",
+        "title": "Please Come Home for Christmas - 2013 Remaster"
+      },
+      {
+        "id": "christmas-52",
+        "artist": "Kylie Minogue, Dannii Minogue",
+        "title": "100 Degrees (with Dannii Minogue)"
+      },
+      {
+        "id": "christmas-53",
+        "artist": "Konservatoriets Børnekor",
+        "title": "Jul i Gammelby"
+      },
+      {
+        "id": "christmas-54",
+        "artist": "Carpenters, Royal Philharmonic Orchestra",
+        "title": "Merry Christmas, Darling"
+      },
+      {
+        "id": "christmas-55",
+        "artist": "Cliff Richard",
+        "title": "Little Town"
+      },
+      {
+        "id": "christmas-56",
+        "artist": "Jona Lewie",
+        "title": "Stop The Cavalry"
+      },
+      {
+        "id": "christmas-57",
+        "artist": "Anne Linnet",
+        "title": "Lille Messias"
+      },
+      {
+        "id": "christmas-58",
+        "artist": "Nat King Cole",
+        "title": "The Christmas Song (Merry Christmas To You)"
+      },
+      {
+        "id": "christmas-59",
+        "artist": "Bing Crosby",
+        "title": "White Christmas"
+      },
+      {
+        "id": "christmas-60",
+        "artist": "Elvis Presley",
+        "title": "Blue Christmas"
+      },
+      {
+        "id": "christmas-61",
+        "artist": "Céline Dion",
+        "title": "O Holy Night"
+      },
+      {
+        "id": "christmas-62",
+        "artist": "Run–D.M.C.",
+        "title": "Christmas In Hollis"
+      },
+      {
+        "id": "christmas-63",
+        "artist": "The Temptations",
+        "title": "Silent Night"
+      },
+      {
+        "id": "christmas-64",
+        "artist": "Sia",
+        "title": "Underneath the Mistletoe"
+      },
+      {
+        "id": "christmas-65",
+        "artist": "Kim Larsen",
+        "title": "Sikke en voldsom trængsel og alarm - 2011 - Remaster"
+      },
+      {
+        "id": "christmas-66",
+        "artist": "Johnny Cash",
+        "title": "The Little Drummer Boy"
+      },
+      {
+        "id": "christmas-67",
+        "artist": "Ella Fitzgerald",
+        "title": "Have Yourself A Merry Little Christmas"
+      },
+      {
+        "id": "christmas-68",
+        "artist": "Sam Ryder",
+        "title": "You’re Christmas To Me"
+      },
+      {
+        "id": "christmas-69",
+        "artist": "Chris de Burgh",
+        "title": "A Spaceman Came Travelling"
+      },
+      {
+        "id": "christmas-70",
+        "artist": "Dan + Shay",
+        "title": "Take Me Home For Christmas"
+      },
+      {
+        "id": "christmas-71",
+        "artist": "Vince Guaraldi Trio",
+        "title": "Christmas Time Is Here"
+      },
+      {
+        "id": "christmas-72",
+        "artist": "Stevie Wonder",
+        "title": "Someday At Christmas"
+      },
+      {
+        "id": "christmas-73",
+        "artist": "Mud",
+        "title": "Lonely This Christmas"
+      },
+      {
+        "id": "christmas-74",
+        "artist": "Tom Petty and the Heartbreakers",
+        "title": "Christmas All Over Again"
+      },
+      {
+        "id": "christmas-75",
+        "artist": "Sofie1998",
+        "title": "Den Store Julefortælling"
+      }
+    ],
+    "christmasRetro": [
+      {
+        "id": "christmasRetro-1",
+        "artist": "The Beach Boys",
+        "title": "Santa's Beard - 1991 Remix"
+      },
+      {
+        "id": "christmasRetro-2",
+        "artist": "The Pointer Sisters",
+        "title": "Neutron Dance"
+      },
+      {
+        "id": "christmasRetro-3",
+        "artist": "Elton John",
+        "title": "Cold As Christmas (In The Middle Of The Year)"
+      },
+      {
+        "id": "christmasRetro-4",
+        "artist": "ABBA",
+        "title": "Super Trouper"
+      },
+      {
+        "id": "christmasRetro-5",
+        "artist": "Boney M.",
+        "title": "Zion's Daughter"
+      },
+      {
+        "id": "christmasRetro-6",
+        "artist": "Shu-Bi-Dua",
+        "title": "Rap Jul"
+      },
+      {
+        "id": "christmasRetro-7",
+        "artist": "Chris Rea",
+        "title": "On the Beach"
+      },
+      {
+        "id": "christmasRetro-8",
+        "artist": "Paul McCartney",
+        "title": "Pipes Of Peace"
+      },
+      {
+        "id": "christmasRetro-9",
+        "artist": "Wham!",
+        "title": "Everything She Wants"
+      },
+      {
+        "id": "christmasRetro-10",
+        "artist": "Queen",
+        "title": "A Winter's Tale"
+      },
+      {
+        "id": "christmasRetro-11",
+        "artist": "Tommy Seebach",
+        "title": "Du' det dejligste - 1998 Digital Remaster"
+      },
+      {
+        "id": "christmasRetro-12",
+        "artist": "Bing Crosby, David Bowie",
+        "title": "Peace On Earth / Little Drummer Boy",
+        "story": [
+          "Den usædvanlige duet mellem Bing Crosby og David Bowie blev indspillet til Crosbys julespecial på amerikansk tv i 1977. Smithsonian bevarer historien bag mødet.",
+          "The unlikely duet between Bing Crosby and David Bowie was recorded for Crosby’s 1977 television Christmas special. The Smithsonian documents their meeting.",
+          "Das ungewöhnliche Duett von Bing Crosby und David Bowie entstand 1977 für Crosbys Weihnachts-Fernsehsendung. Das Smithsonian dokumentiert die Geschichte der Begegnung."
+        ],
+        "sources": [
+          "https://music.si.edu/story/smithsonian-year-music-object-day-december-14-david-bowie-and-bing-crosby-christmas-single"
+        ]
+      },
+      {
+        "id": "christmasRetro-13",
+        "artist": "Jethro Tull",
+        "title": "Ring Out, Solstice Bells - 2003 Remaster"
+      },
+      {
+        "id": "christmasRetro-14",
+        "artist": "Diana Ross",
+        "title": "I'm Coming Out"
+      },
+      {
+        "id": "christmasRetro-15",
+        "artist": "Eurythmics",
+        "title": "Winter Wonderland"
+      },
+      {
+        "id": "christmasRetro-16",
+        "artist": "Alison Moyet",
+        "title": "The Coventry Carol"
+      },
+      {
+        "id": "christmasRetro-17",
+        "artist": "Bifrost",
+        "title": "Hej Maria (Luk Vinduet Op)"
+      },
+      {
+        "id": "christmasRetro-18",
+        "artist": "Chris de Burgh",
+        "title": "The Lady In Red"
+      },
+      {
+        "id": "christmasRetro-19",
+        "artist": "Roy Orbison",
+        "title": "Pretty Paper"
+      },
+      {
+        "id": "christmasRetro-20",
+        "artist": "Slade",
+        "title": "Far Far Away"
+      },
+      {
+        "id": "christmasRetro-21",
+        "artist": "The Jackson 5",
+        "title": "Give Love On Christmas Day"
+      },
+      {
+        "id": "christmasRetro-22",
+        "artist": "Barry White",
+        "title": "You're The First, The Last, My Everything"
+      },
+      {
+        "id": "christmasRetro-23",
+        "artist": "The Emotions",
+        "title": "What Do The Lonely Do At Christmas?"
+      },
+      {
+        "id": "christmasRetro-24",
+        "artist": "Donny Hathaway",
+        "title": "This Christmas"
+      },
+      {
+        "id": "christmasRetro-25",
+        "artist": "TV-2",
+        "title": "Alt Hvad Hun Ville Var At Danse"
+      },
+      {
+        "id": "christmasRetro-26",
+        "artist": "The Beach Boys",
+        "title": "The Man With All The Toys - 1991 Remix"
+      },
+      {
+        "id": "christmasRetro-27",
+        "artist": "Elvis Presley",
+        "title": "Santa Claus Is Back In Town"
+      },
+      {
+        "id": "christmasRetro-28",
+        "artist": "Brenda Lee",
+        "title": "Christmas Will Be Just Another Lonely Day"
+      },
+      {
+        "id": "christmasRetro-29",
+        "artist": "The Supremes",
+        "title": "My Favorite Things"
+      },
+      {
+        "id": "christmasRetro-30",
+        "artist": "Michael Jackson",
+        "title": "One Day In Your Life"
+      },
+      {
+        "id": "christmasRetro-31",
+        "artist": "GNAGS",
+        "title": "Vilde Kaniner"
+      },
+      {
+        "id": "christmasRetro-32",
+        "artist": "Johnny Mathis",
+        "title": "When a Child Is Born"
+      },
+      {
+        "id": "christmasRetro-33",
+        "artist": "Cliff Richard",
+        "title": "Saviour's Day"
+      },
+      {
+        "id": "christmasRetro-34",
+        "artist": "Frankie Goes To Hollywood",
+        "title": "The Power Of Love"
+      },
+      {
+        "id": "christmasRetro-35",
+        "artist": "Roxette",
+        "title": "It Must Have Been Love (Christmas for the Broken Hearted)"
+      },
+      {
+        "id": "christmasRetro-36",
+        "artist": "Søs Fenger",
+        "title": "Inderst inde"
+      },
+      {
+        "id": "christmasRetro-37",
+        "artist": "The Bangles, Susanna Hoffs",
+        "title": "Eternal Flame"
+      },
+      {
+        "id": "christmasRetro-38",
+        "artist": "Chuck Berry",
+        "title": "Run Rudolph Run"
+      },
+      {
+        "id": "christmasRetro-39",
+        "artist": "James Brown",
+        "title": "Santa Claus Go Straight To The Ghetto"
+      },
+      {
+        "id": "christmasRetro-40",
+        "artist": "Bobby Darin",
+        "title": "Christmas Auld Lang Syne"
+      },
+      {
+        "id": "christmasRetro-41",
+        "artist": "Bamses Venner",
+        "title": "I En Lille Båd Der Gynger"
+      },
+      {
+        "id": "christmasRetro-42",
+        "artist": "Paul Young",
+        "title": "Love of the Common People"
+      },
+      {
+        "id": "christmasRetro-43",
+        "artist": "The Christians",
+        "title": "Harvest For The World"
+      },
+      {
+        "id": "christmasRetro-44",
+        "artist": "Dan Fogelberg",
+        "title": "Same Old Lang Syne"
+      },
+      {
+        "id": "christmasRetro-45",
+        "artist": "Billy Joel",
+        "title": "She's Always a Woman"
+      },
+      {
+        "id": "christmasRetro-46",
+        "artist": "Doris Day",
+        "title": "Silver Bells"
+      },
+      {
+        "id": "christmasRetro-47",
+        "artist": "Louis Armstrong, Benny Carter",
+        "title": "Christmas Night In Harlem"
+      },
+      {
+        "id": "christmasRetro-48",
+        "artist": "Nat King Cole",
+        "title": "Caroling, Caroling"
+      },
+      {
+        "id": "christmasRetro-49",
+        "artist": "Gasolin'",
+        "title": "Kvinde Min"
+      },
+      {
+        "id": "christmasRetro-50",
+        "artist": "Carpenters",
+        "title": "The Christmas Waltz - 2024 Mix"
+      },
+      {
+        "id": "christmasRetro-51",
+        "artist": "Billy Squier",
+        "title": "Christmas Is The Time To Say \"I Love You\""
+      },
+      {
+        "id": "christmasRetro-52",
+        "artist": "The Kinks",
+        "title": "Father Christmas"
+      },
+      {
+        "id": "christmasRetro-53",
+        "artist": "Bruce Springsteen, The E Street Band",
+        "title": "Merry Christmas Baby"
+      },
+      {
+        "id": "christmasRetro-54",
+        "artist": "Stevie Wonder",
+        "title": "One Little Christmas Tree"
+      },
+      {
+        "id": "christmasRetro-55",
+        "artist": "Darlene Love",
+        "title": "All Alone on Christmas"
+      },
+      {
+        "id": "christmasRetro-56",
+        "artist": "La Bouche",
+        "title": "Be My Lover"
+      }
+    ]
   },
   "playlistIds": {
     "trance": "4jkc3mJxZYuC2UvI3kXMTs",
     "retro": "6TLkczsc3Zdu14GA7Vgwom",
     "christmas": "39EMxdIrObemshtBTM2qhH",
-    "christmasRetro": "5Lx0vqzmkXDomPD1xukE77"
+    "christmasRetro": "5Lx0vqzmkXDomPD1xukE77",
+    "eurodance": "0gU5vIHvGvWlpcCh0vZJMj"
   }
 }
