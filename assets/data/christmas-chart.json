@@ -1,14 +1,15 @@
 {
   "schema": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "songs": [
     {
       "artist": "Mariah Carey",
       "title": "All I Want for Christmas Is You",
-      "streams": 2697970981,
+      "streams": 2738256611,
       "source": "https://kworb.net/spotify/artist/4iHNK0tOyZPYnBU7nGAgpQ_songs.html",
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ]
     },
     {
@@ -18,36 +19,79 @@
         "2026-W48",
         "2026-W50"
       ],
-      "streams": 2417162946,
+      "streams": 2468109609,
       "source": "https://kworb.net/spotify/artist/5lpH0xAS4fVfLkACg9DAuM_songs.html",
       "track": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
     },
     {
+      "artist": "Brenda Lee",
+      "title": "Rockin’ Around the Christmas Tree",
+      "streams": 1710892122,
+      "weeks": [
+        "2026-W51"
+      ],
+      "source": "https://kworb.net/spotify/artist/4cPHsZM98sKzmV26wlwD2W_songs.html",
+      "track": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
+    },
+    {
       "artist": "Ariana Grande",
       "title": "Santa Tell Me",
-      "streams": 1635824112,
+      "streams": 1669055894,
       "source": "https://kworb.net/spotify/artist/66CXWjxzNUsdJxJ2JdwvnR_songs.html",
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ]
     },
     {
       "artist": "Sia",
       "title": "Snowman",
-      "streams": 1628033344,
+      "streams": 1656166392,
       "source": "https://kworb.net/spotify/artist/5WUlDfRSoLAfcVSX1WnrxN_songs.html",
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ]
+    },
+    {
+      "artist": "Bobby Helms",
+      "title": "Jingle Bell Rock",
+      "streams": 1612102024,
+      "weeks": [
+        "2026-W51"
+      ],
+      "source": "https://kworb.net/spotify/artist/38EmEgXkgK51MT2tPY0EoC_songs.html",
+      "track": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+    },
+    {
+      "artist": "Justin Bieber",
+      "title": "Mistletoe",
+      "streams": 1172371581,
+      "weeks": [
+        "2026-W51"
+      ],
+      "source": "https://kworb.net/spotify/artist/1uNFoZAHBGtllmzznpCI3s_songs.html",
+      "track": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA"
     },
     {
       "artist": "Kelly Clarkson",
       "title": "Underneath the Tree",
-      "streams": 1120009269,
+      "streams": 1151483927,
       "source": "https://kworb.net/spotify/artist/3BmGtnKgCSGYIUhmivXKWX_songs.html",
       "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ]
+    },
+    {
+      "artist": "Michael Bublé",
+      "title": "Holly Jolly Christmas",
+      "streams": 989092071,
+      "weeks": [
+        "2026-W51"
+      ],
+      "source": "https://kworb.net/spotify/artist/1GxkXlMwML1oSg5eLPiAz3_songs.html",
+      "track": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
     },
     {
       "title": "Sleigh Ride",
@@ -55,13 +99,23 @@
       "weeks": [
         "2026-W49"
       ],
-      "streams": 884801774,
+      "streams": 910387323,
       "source": "https://kworb.net/spotify/artist/7CyeXFnOrfC1N6z4naIpgo_songs.html"
+    },
+    {
+      "artist": "John Lennon, Yoko Ono",
+      "title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "streams": 870515889,
+      "weeks": [
+        "2026-W51"
+      ],
+      "source": "https://kworb.net/spotify/artist/4x1nvY2FN8jxqAFA0DA02H_songs.html",
+      "track": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b"
     },
     {
       "artist": "Band Aid",
       "title": "Do They Know It's Christmas? - 1984 Version",
-      "streams": 771823825,
+      "streams": 782706793,
       "source": "https://kworb.net/spotify/artist/35S20clEkkSNUo23ViaslZ_songs.html",
       "weeks": [
         "2026-W50"
@@ -73,9 +127,10 @@
       "artist": "Paul McCartney",
       "weeks": [
         "2026-W49",
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
-      "streams": 758866008,
+      "streams": 773564272,
       "source": "https://kworb.net/spotify/artist/4STHEaNw4mPZ2tzheohgXB_songs.html",
       "track": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
     },
@@ -84,9 +139,10 @@
       "artist": "Chris Rea",
       "weeks": [
         "2026-W48",
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
-      "streams": 732754691,
+      "streams": 744815008,
       "source": "https://kworb.net/spotify/artist/5KEG7G8LDYlHgFDqZyEEs2_songs.html",
       "track": "https://open.spotify.com/track/3Z3QhZAZpqwZa1phsbQ3JZ"
     },
@@ -95,19 +151,31 @@
       "artist": "Shakin' Stevens",
       "weeks": [
         "2026-W48",
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ],
-      "streams": 681534010,
+      "streams": 695736922,
       "source": "https://kworb.net/spotify/artist/0wi4yTYlGtEnbGo4ltZTib_songs.html",
       "track": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn"
+    },
+    {
+      "artist": "Darlene Love",
+      "title": "Christmas (Baby Please Come Home)",
+      "streams": 610860152,
+      "weeks": [
+        "2026-W51"
+      ],
+      "source": "https://kworb.net/spotify/artist/391oLRVmoTkumiN79HkTWu_songs.html",
+      "track": "https://open.spotify.com/track/46pF1zFimM582ss1PrMy68"
     },
     {
       "title": "Fairytale of New York (feat. Kirsty MacColl)",
       "artist": "The Pogues, Kirsty MacColl",
       "weeks": [
-        "2026-W48"
+        "2026-W48",
+        "2026-W51"
       ],
-      "streams": 570813477,
+      "streams": 580669583,
       "source": "https://kworb.net/spotify/artist/2wzMOQwNT6ZvVB4amvhFAH_songs.html",
       "track": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK"
     },
@@ -115,84 +183,31 @@
       "title": "Step Into Christmas - Remastered 1995",
       "artist": "Elton John",
       "weeks": [
-        "2026-W49"
+        "2026-W49",
+        "2026-W51"
       ],
-      "streams": 461308886,
+      "streams": 477018186,
       "source": "https://kworb.net/spotify/artist/3PhoLpVuITZKcymswpck5b_songs.html",
       "track": "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK"
     },
     {
+      "artist": "Coldplay",
+      "title": "Christmas Lights",
+      "streams": 448564686,
+      "weeks": [
+        "2026-W51"
+      ],
+      "source": "https://kworb.net/spotify/artist/4gzpq5DPGxSnKTe4SA8HAU_songs.html",
+      "track": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL"
+    },
+    {
       "artist": "Ed Sheeran & Elton John",
       "title": "Merry Christmas",
-      "streams": 424775219,
+      "streams": 437447512,
       "source": "https://kworb.net/spotify/artist/6eUKZXaKkcviH0Ku9w2n3V_songs.html",
       "weeks": [
-        "2026-W50"
-      ]
-    },
-    {
-      "artist": "Bruce Springsteen",
-      "title": "Santa Claus Is Comin' to Town",
-      "streams": 400334603,
-      "source": "https://kworb.net/spotify/artist/3eqjTLE0HfPfh78zjh6TqT_songs.html",
-      "weeks": [
-        "2026-W50"
-      ]
-    },
-    {
-      "title": "Little Saint Nick",
-      "artist": "The Beach Boys",
-      "weeks": [
-        "2026-W49"
-      ],
-      "streams": 396290431,
-      "source": "https://kworb.net/spotify/artist/3oDbviiivRWhXwIE8hxkVV_songs.html"
-    },
-    {
-      "artist": "Queen",
-      "title": "Thank God It's Christmas - 2011 Remaster",
-      "streams": 391604260,
-      "source": "https://kworb.net/spotify/artist/1dfeR4HaWDbWqFHLkxsg1d_songs.html",
-      "weeks": [
-        "2026-W50"
-      ]
-    },
-    {
-      "artist": "Leona Lewis",
-      "title": "One More Sleep",
-      "streams": 293798292,
-      "source": "https://kworb.net/spotify/artist/5lKZWd6HiSCLfnDGrq9RAm_songs.html",
-      "weeks": [
-        "2026-W50"
-      ]
-    },
-    {
-      "title": "I Wish It Could Be Christmas Everyday",
-      "artist": "Wizzard",
-      "weeks": [
-        "2026-W48"
-      ],
-      "streams": 230749176,
-      "source": "https://kworb.net/spotify/artist/7823Dim2TzjiQQ9wRQxyi9_songs.html",
-      "track": "https://open.spotify.com/track/1mH6tZC6iXIHPI6EixCwxw"
-    },
-    {
-      "title": "Merry Xmas Everybody",
-      "artist": "Slade",
-      "weeks": [
-        "2026-W49"
-      ],
-      "streams": 208689007,
-      "source": "https://kworb.net/spotify/artist/10n5lhNDoSMUHWLlnST1yw_songs.html",
-      "track": "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p"
-    },
-    {
-      "artist": "Bryan Adams",
-      "title": "Christmas Time",
-      "streams": 172527166,
-      "source": "https://kworb.net/spotify/artist/3Z02hBLubJxuFJfhacLSDc_songs.html",
-      "weeks": [
-        "2026-W50"
+        "2026-W50",
+        "2026-W51"
       ]
     }
   ],
@@ -221,6 +236,16 @@
       "show": "Weekend Pop-up",
       "week": "2026-W50",
       "url": "https://open.spotify.com/playlist/2SA8ex8yS4XrIOg9PmVutg"
+    },
+    {
+      "show": "Retro Hits",
+      "week": "2026-W51",
+      "url": "https://open.spotify.com/playlist/3gp19CqbTMevU7Gt897ZVi"
+    },
+    {
+      "show": "Weekend (forberedt playliste)",
+      "week": "2026-W51",
+      "url": "https://open.spotify.com/playlist/4DTWjhUgQTw3NCJ8Vk2Sza"
     }
   ]
 }
