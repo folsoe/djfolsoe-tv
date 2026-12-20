@@ -169,58 +169,47 @@
       "until": "2026-12-17T21:00:00+01:00"
     },
     {
-      "id": "daily-2026-12-19-trance",
+      "id": "daily-2026-12-20-martin",
       "kind": "community",
-      "href": "https://folsoetv.dk/shows/trance-tuesday/",
-      "until": "2026-12-20T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_martinhansjensen",
+      "until": "2026-12-21T12:00:00+01:00",
       "text": [
-        "Trance Tuesday · 22. dec. kl. 18–21 dansk tid · Uplifting, progressiv trance og klassikere",
-        "Trance Tuesday · 22 Dec, 18:00–21:00 Danish time · Uplifting, progressive trance and classics",
-        "Trance Tuesday · 22. Dez., 18–21 Uhr dänischer Zeit · Uplifting, Progressive Trance und Klassiker"
+        "Kanalportræt · DJ Martin Hans Jensen spiller house, pop, rock og disco fra vinyl, cd og kassette",
+        "Channel spotlight · DJ Martin Hans Jensen plays house, pop, rock and disco on vinyl, CD and cassette",
+        "Kanalporträt · DJ Martin Hans Jensen spielt House, Pop, Rock und Disco von Vinyl, CD und Kassette"
       ]
     },
     {
-      "id": "daily-2026-12-19-slackmusic",
+      "id": "daily-2026-12-20-hope",
       "kind": "community",
-      "href": "https://www.twitch.tv/slackmusic",
-      "until": "2026-12-20T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djh0pe",
+      "until": "2026-12-21T12:00:00+01:00",
       "text": [
-        "Kanalportræt · Hans fra SlackMusic blander pop og rolige toner med chat på dansk og engelsk",
-        "Channel spotlight · Hans from SlackMusic mixes pop and chilled tunes with Danish and English chat",
-        "Kanalporträt · Hans von SlackMusic mischt Pop und entspannte Musik mit dänischem und englischem Chat"
+        "Kanaltip · Find dansksprogede house-sæt hos djh0pe på Twitch",
+        "Channel tip · Discover Danish-language house sets from djh0pe on Twitch",
+        "Kanaltipp · Entdecke die dänischsprachigen House-Sets von djh0pe auf Twitch"
       ]
     },
     {
-      "id": "daily-2026-12-19-dj-flint",
+      "id": "daily-2026-12-20-dansemus",
       "kind": "community",
-      "href": "https://www.twitch.tv/dj_flint",
-      "until": "2026-12-20T12:00:00+01:00",
+      "href": "https://www.twitch.tv/danse_mus",
+      "until": "2026-12-21T12:00:00+01:00",
       "text": [
-        "Kanalportræt · DJ Flint mixer eurodance og hands up fra 90’erne og 00’erne på Twitch",
-        "Channel spotlight · DJ Flint mixes ’90s and ’00s eurodance and hands up on Twitch",
-        "Kanalporträt · DJ Flint mixt auf Twitch Eurodance und Hands Up aus den 90ern und 2000ern"
+        "Kanaltip · Danse_mus samler musik og hygge i Twitchs dansksprogede DJ-miljø",
+        "Channel tip · Danse_mus brings music and a laid-back atmosphere to Danish-language DJ Twitch",
+        "Kanaltipp · Bei danse_mus gibt es Musik und entspannte Stimmung in der dänischsprachigen Twitch-DJ-Szene"
       ]
     },
     {
-      "id": "daily-2026-12-19-kfinnour",
+      "id": "daily-2026-12-20-opencall",
       "kind": "community",
-      "href": "https://www.twitch.tv/kfinnour",
-      "until": "2026-12-20T12:00:00+01:00",
+      "href": "https://www.facebook.com/events/2005133233500399",
+      "until": "2026-12-21T09:00:00+01:00",
       "text": [
-        "Kanaltip · Find vendelboen KFinnour i Twitchs dansksprogede DJ-miljø",
-        "Channel tip · Discover KFinnour from Vendsyssel in Twitch’s Danish-language DJ scene",
-        "Kanaltipp · Entdecke KFinnour aus Vendsyssel in der dänischsprachigen Twitch-DJ-Szene"
-      ]
-    },
-    {
-      "id": "daily-2026-12-19-train",
-      "kind": "community",
-      "href": "https://www.facebook.com/events/1037111302621522",
-      "until": "2026-12-19T20:00:00+01:00",
-      "text": [
-        "19. dec. kl. 20 · TRAIN, Aarhus · TooManyLeftHands med support fra Heliograph og Jombo",
-        "19 Dec, 20:00 · TRAIN, Aarhus · TooManyLeftHands with support from Heliograph and Jombo",
-        "19. Dez., 20 Uhr · TRAIN, Aarhus · TooManyLeftHands mit Heliograph und Jombo als Support"
+        "26. dec. kl. 22 · Culture Box, København · Open Call med bl.a. a la Monte, Clara Andreis og ITB",
+        "26 Dec, 22:00 · Culture Box, Copenhagen · Open Call with a la Monte, Clara Andreis, ITB and more",
+        "26. Dez., 22 Uhr · Culture Box, Kopenhagen · Open Call mit u. a. a la Monte, Clara Andreis und ITB"
       ]
     }
   ],
