@@ -12,9 +12,9 @@
   const labels = {
     schedule: ['SENDEPLAN','SCHEDULE','SENDEPLAN'],
     live: ['LIVE PÅ TWITCH','LIVE ON TWITCH','LIVE AUF TWITCH'],
-    radar: ['TWITCH LIGE NU','TWITCH RIGHT NOW','TWITCH GERADE'],
+    radar: ['TWITCH LIGE NU','TWITCH RIGHT NOW','TWITCH AKTUELL'],
     advent: ['DAGENS AFSNIT','TODAY’S EPISODE','FOLGE DES TAGES'],
-    newest: ['NYT PÅ SIDEN','NEW ON SITE','NEU AUF DER SITE'],
+    newest: ['NYT PÅ SIDEN','NEW ON THE SITE','NEU AUF DER WEBSITE'],
     playlists: ['SPOTIFY','SPOTIFY','SPOTIFY'],
     community: ['DANSKE DJS','DANISH DJS','DÄNISCHE DJS'],
     video: ['TWITCH-VIDEO','TWITCH VIDEO','TWITCH-VIDEO'],
@@ -24,7 +24,7 @@
     facebook: ['FACEBOOK','FACEBOOK','FACEBOOK'],
     breaking: ['BREAKING','BREAKING','BREAKING']
   };
-  const listText = ['Ugens DJ FOLSOE-playlister og sanghistorier','Weekly DJ FOLSOE playlists and track stories','DJ FOLSOEs Wochenplaylists und Musikgeschichten'];
+  const listText = ['Ugens DJ FOLSOE-playlister og sanghistorier','Weekly DJ FOLSOE playlists and track stories','DJ FOLSOEs Playlists der Woche und Geschichten zur Musik'];
   const siteText = ['Læs musiknyheder på folsoetv.dk','Read the latest music news on folsoetv.dk','Musiknachrichten auf folsoetv.dk lesen'];
   const facebookText = ['Følg DJ FOLSOE på Facebook','Follow DJ FOLSOE on Facebook','DJ FOLSOE auf Facebook folgen'];
   const local = values => values[lang()];
