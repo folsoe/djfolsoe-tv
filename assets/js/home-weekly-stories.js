@@ -3,7 +3,7 @@
   const root = document.querySelector('[data-home-weekly-stories]');
   if (!root) return;
 
-  const shows = [
+  let shows = [
     ['trance', 'Trance Tuesday', '/shows/trance-tuesday/'],
     ['eurodance', 'Classic Dance #90 #00', '/shows/eurodance/'],
     ['retro', 'Retro Hits', '/shows/retro-hits/'],
@@ -87,7 +87,7 @@
         const sources = [...new Set((story.sources || []).filter(https))];
         sources.forEach((url,i) => actions.append(link(words.source[lang].replace(' ↗','') + (sources.length > 1 ? ' '+(i+1) : '') + ' ↗', url)));
         if (typeof story.trackId === 'string' && /^[a-z]+-\d+$/.test(story.trackId)) {
-          actions.append(link(['Se nummeret i spillelisten →','Find it in the running order →','Zum Titel in der Trackliste →'][lang], path + '#nummer-' + story.trackId));
+          actions.append(link(['Se nummeret i spillelisten →','Find it in the running order →','Zum Titel in der Trackliste →'][lang], key==='christmas'||key==='christmasRetro'?story.moreUrl:path + '#nummer-' + story.trackId));
         }
         detail.append(actions);
         body.append(detail);
@@ -108,6 +108,7 @@
   Promise.allSettled([json('/assets/data/weekly-show-notes.json'), json('/assets/data/show-playlists.json')])
     .then(([stories, lists]) => {
       const data = stories.value;
+      if(data?.week==='2026-W52')shows=[['trance','Trance Tuesday','/shows/trance-tuesday/'],['christmas','Julehits','/'],['christmasRetro','Jule Retro Hits','/shows/retro-hits/'],['retro','Retro Hits','/shows/retro-hits/']];
       if (data?.playlistIds && (lists.value?.week !== data.week || shows.some(([show]) => lists.value.shows?.[show]?.id !== data.playlistIds[show]))) return;
       if (data?.schema !== 1 || data.status !== 'published' || !/^\d{4}-W\d{2}$/.test(data.week)) return;
       const now = Date.now(), from = Date.parse(data.publishedAt), until = Date.parse(data.expiresAt);
