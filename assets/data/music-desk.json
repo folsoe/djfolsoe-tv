@@ -1,7 +1,54 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "stories": [
+    {
+      "id": "solomun-the-killers-somebody-told-me-2026",
+      "date": "2026-12-22",
+      "kind": "release",
+      "title": [
+        "Solomun udgiver sit afslutningsnummer med The Killers",
+        "Solomun releases the Killers remix he saved for the end of his sets",
+        "Solomun veröffentlicht seinen Killers-Remix fürs Setfinale"
+      ],
+      "intro": [
+        "Remixet af Somebody Told Me blev spillet på festivaler i flere måneder, før det udkom på Island Records.",
+        "The Somebody Told Me remix spent months in festival sets before its release on Island Records.",
+        "Der Remix von Somebody Told Me lief monatelang in Festivalsets, bevor er bei Island Records erschien."
+      ],
+      "story": [
+        "Solomun brugte sit remix af The Killers’ Somebody Told Me til at runde DJ-sæt af, længe inden publikum kunne finde det som single. Ifølge EDM Life dukkede versionen op på EDC Las Vegas i maj og blev siden spillet på blandt andet Kappa FuturFestival i Torino. Den 18. december udkom remixet officielt på Island Records.\n\nSomebody Told Me stammer fra The Killers’ debutalbum Hot Fuss fra 2004. Singlen nåede tredjepladsen i Storbritannien i januar 2005. I Solomuns version får Brandon Flowers’ vokal stadig lov at føre an. Under den lægger produceren en fremaddrivende bas og forskudt percussion, som giver omkvædet et tydeligere klubpræg. Det forklarer også, hvorfor sangen fungerer som sidste nummer i et DJ-sæt. Publikum får et omkvæd, de kan synge med på, mens rytmen holder dansegulvet i gang helt til slut.",
+        "Solomun was using his remix of the Killers’ Somebody Told Me to close DJ sets long before listeners could get it as a single. EDM Life traces it back to EDC Las Vegas in May and reports that it later featured at events including Kappa FuturFestival in Turin. Island Records released the remix on 18 December.\n\nSomebody Told Me appeared on the Killers’ 2004 debut album Hot Fuss and reached No. 3 on the UK singles chart in January 2005. Solomun keeps Brandon Flowers’ vocal out front, with a driving bassline and shuffling percussion giving the chorus a different footing. That helps explain its place at the end of a set. The crowd gets a chorus it can sing back while the rhythm keeps the floor moving right to the finish.",
+        "Solomun beschloss seine DJ-Sets mit seinem Remix von Somebody Told Me, lange bevor die Version als Single erhältlich war. Laut EDM Life war sie im Mai beim EDC Las Vegas zu hören und lief später unter anderem beim Kappa FuturFestival in Turin. Am 18. Dezember veröffentlichte Island Records den Remix.\n\nSomebody Told Me stammt vom Killers-Debütalbum Hot Fuss aus dem Jahr 2004. Im Januar 2005 erreichte die Single Platz drei der britischen Charts. Solomun lässt Brandon Flowers’ Gesang im Vordergrund und setzt darunter einen treibenden Bass und eine tänzelnde Percussion. So erklärt sich auch der Platz am Ende des Sets. Das Publikum kann den Refrain mitsingen, während der Rhythmus die Tanzfläche bis zum Schluss in Bewegung hält."
+      ],
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/album/somebody-told-me-solomun-remix-single/6842645529",
+          "label": "Apple Music · Island Records release"
+        },
+        {
+          "url": "https://edmlife.com/solomun-turns-the-killers-somebody-told-me-into-a-closing-set-anthem-with-his-official-remix/",
+          "label": "EDM Life · Festival sets"
+        },
+        {
+          "url": "https://electronicgroove.com/solomun-reimagines-the-killers-somebody-told-me/",
+          "label": "Electronic Groove · Remix"
+        },
+        {
+          "url": "https://www.officialcharts.com/songs/killers-somebody-told-me/",
+          "label": "Official Charts · UK singles chart"
+        },
+        {
+          "url": "https://www.officialcharts.com/albums/killers-hot-fuss/",
+          "label": "Official Charts · Hot Fuss"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/cb/35/87cb35d9-a04f-f3fb-844d-281dfb26ff9b/ticket.nvrrljwr.jpg/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/somebody-told-me-solomun-remix-single/6842645529",
+        "caption": "The Killers · Somebody Told Me (Solomun Remix) · Island Records"
+      }
+    },
     {
       "id": "miss-monique-delilah-montagu-the-unknown-2026",
       "date": "2026-12-21",
@@ -195,53 +242,6 @@
         "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255c9ccb2ab17efd3a08d68d4",
         "credit": "https://open.spotify.com/album/67MnUc1f1CyQgxUB8gzTJw",
         "caption": "Paul C & FIFI FORTE · One Beat EP · Kaluki Musik"
-      }
-    },
-    {
-      "id": "aqua-roses-are-red-dansk-klubradio-1996",
-      "kind": "archive",
-      "date": "2026-12-16",
-      "title": [
-        "Før radioen sagde ja, spillede klubberne Aquas Roses Are Red",
-        "Danish clubs backed Aqua’s Roses Are Red before radio did",
-        "Dänische Clubs spielten Aquas Roses Are Red vor dem Radio"
-      ],
-      "intro": [
-        "For 30 år siden nåede Aqua toppen af den danske salgsliste. DJ’s, en remixkonkurrence og lyttere, der bad om originalen, var med til at bane vejen.",
-        "Thirty years ago, Aqua reached the top of Denmark’s sales chart. DJs, a remix competition and listeners asking for the original helped pave the way.",
-        "Vor 30 Jahren erreichte Aqua die Spitze der dänischen Verkaufscharts. DJs, ein Remix-Wettbewerb und Hörerwünsche nach dem Original ebneten den Weg."
-      ],
-      "story": [
-        "Danske klubber spillede Roses Are Red, mens de fleste radiostationer i første omgang afviste Aquas debutsingle. Sådan beskrev Universal Music Danmarks daværende direktør Jens-Otto Paludan forløbet i Billboard i 1997. Da lytterne bad om nummeret, lavede Universal et radioremix. Stationerne satte det på, men lytterne efterspurgte den udgave, de kendte fra klubberne. Til sidst spillede stationerne originalen.\n\nLex beskriver også, hvordan Aqua inviterede danske DJ’s til en remixkonkurrence og dermed gjorde nummeret kendt i DJ-miljøet. Branchebladet Music & Media daterede singlens danske førsteplads til december 1996. Førstepladsen var på salgslisten, mens P3’s Tjeklisten byggede på lytterstemmer. Historien viser, hvordan klubberne kunne skabe efterspørgsel efter en plade, som radioen i første omgang havde svært ved at placere.\n\nDiscotek IN fortæller, at Aqua gav sin første liveoptræden hos dem. Stedets DJ-historie lever videre i en lille klub med egen DJ-pult og dansegulv, som holdet har bygget til Twitch. I Roskilde kan man stadig opleve Rockmuseets AQUARIUM, der tager afsæt i debutalbummets musikvideoer og popunivers.",
-        "Danish clubs played Roses Are Red while most radio stations initially passed on Aqua’s debut single. That is how Jens-Otto Paludan, then managing director of Universal Music Denmark, described it to Billboard in 1997. When listeners asked for the track, Universal made a radio remix. Stations played it, but requests kept coming in for the version people knew from clubs. The stations switched to the original.\n\nLex also documents how Aqua invited Danish DJs to enter a remix competition, helping the track circulate among DJs. Trade magazine Music & Media dates the single’s Danish number one to December 1996. That was the sales chart, while P3’s Tjeklisten was decided by listener votes. The story shows how clubs could build demand for a record that radio programmers initially struggled to place.\n\nDiscotek IN says Aqua made its live debut there. The team has since built a small club with its own DJ booth and dance floor for Twitch. In Roskilde, Rockmuseet’s AQUARIUM exhibition is still open, revisiting the music videos and pop world of Aqua’s debut album.",
-        "Dänische Clubs spielten Roses Are Red, während die meisten Radiosender Aquas Debütsingle zunächst ablehnten. So schilderte Jens-Otto Paludan, damals Geschäftsführer von Universal Music Denmark, den Ablauf 1997 gegenüber Billboard. Als sich Hörer das Stück wünschten, ließ Universal einen Radio-Remix anfertigen. Die Sender spielten ihn, doch das Publikum wollte die aus den Clubs bekannte Fassung hören. Schließlich wechselten die Sender zum Original.\n\nLex beschreibt außerdem, wie Aqua dänische DJs zu einem Remix-Wettbewerb einlud und den Titel damit in der DJ-Szene bekannt machte. Das Branchenblatt Music & Media datierte den dänischen Spitzenplatz der Single auf Dezember 1996. Gemeint waren die Verkaufscharts. Bei P3s Tjeklisten entschied das Publikum per Abstimmung. Die Geschichte zeigt, wie Clubs die Nachfrage nach einer Platte wecken konnten, für die das Radio zunächst keinen Platz fand.\n\nDiscotek IN gibt an, dass Aqua dort zum ersten Mal live auftrat. Das Team baute später für Twitch einen kleinen Club mit DJ-Pult und Tanzfläche. Im Rockmuseet in Roskilde ist die Ausstellung AQUARIUM weiterhin zu sehen. Sie greift die Musikvideos und die Popwelt von Aquas Debütalbum auf."
-      ],
-      "sources": [
-        {
-          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1997/Billboard-1997-09-06-A.pdf#page=121",
-          "label": "Billboard · Jens-Otto Paludan"
-        },
-        {
-          "url": "https://www.worldradiohistory.com/UK/Music-and-Media/90s/1998/MM-1998-02-21.pdf#page=2",
-          "label": "Music & Media · Danish number one"
-        },
-        {
-          "url": "https://lex.dk/Aqua#Aquas_publikum_og_image",
-          "label": "Lex · Remix competition"
-        },
-        {
-          "url": "https://discotekin.dk/information",
-          "label": "Discotek IN · Club history"
-        },
-        {
-          "url": "https://rockmuseet.dk/udstillinger/aquarium/",
-          "label": "Rockmuseet · AQUARIUM"
-        }
-      ],
-      "image": {
-        "url": "https://via.ritzau.dk/files/13560400/15011289/437874/da",
-        "credit": "https://via.ritzau.dk/pressemeddelelse/15011289/aqua-kommer-pa-kulturarvs-museum?lang=da",
-        "caption": "AQUARIUM · Udstillingen / exhibition / Ausstellung · Foto: Rockmuseet"
       }
     }
   ]
