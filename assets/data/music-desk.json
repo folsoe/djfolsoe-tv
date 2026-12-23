@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "stories": [
+    {
+      "id": "silva-bumpa-kepler-test-us-2026",
+      "date": "2026-12-23",
+      "kind": "release",
+      "title": [
+        "Silva Bumpa og Kepler tog Test Us fra DJ-sættene til Sterling",
+        "Silva Bumpa and Kepler take Test Us from their DJ sets to Sterling",
+        "Silva Bumpa und Kepler bringen Test Us aus ihren DJ-Sets zu Sterling"
+      ],
+      "intro": [
+        "Producerne spillede deres første fælles single før udgivelsen, som faldt samme dag som Sterlings klubaften i Manchester.",
+        "The producers played their first joint single ahead of its release, which coincided with Sterling’s club night in Manchester.",
+        "Die Produzenten spielten ihre erste gemeinsame Single schon vor der Veröffentlichung, die mit Sterlings Clubnacht in Manchester zusammenfiel."
+      ],
+      "story": [
+        "Silva Bumpa og Leeds-produceren Kepler lod deres første fælles single, Test Us, cirkulere i DJ-sæt, inden den udkom på Silva Bumpas label Sterling den 18. december. Ifølge pladeselskabet spillede begge producere nummeret før udgivelsen. Sterling nævner også Chris Stussy blandt de DJs, der tog det op. Udgivelsen faldt samme dag som Sterlings aften hos The Warehouse Project i Manchester, hvor programmet blandt andre talte Silva Bumpa, Dr Banana og Reeshy.\n\nPå Test Us er vokalen klippet i korte bidder, der lander mellem slagene. Keplers rullende groove holder nummeret i bevægelse, mens den bøjede subbas giver det tyngden fra speed garage. Der er plads mellem de enkelte lyde, så de små forskydninger i trommerne kan høres. Det er her, samarbejdet bliver konkret. Vokalstumperne og bassen skubber til samme rytme fra hver sin side, og det giver nummeret fremdrift uden at fylde alle takter ud.",
+        "Silva Bumpa and Leeds producer Kepler put their first joint single, Test Us, into circulation in DJ sets before releasing it on Bumpa’s Sterling label on 18 December. The label says both producers played it ahead of release and names Chris Stussy among the DJs who picked it up. The single landed on the same day as Sterling’s night at The Warehouse Project in Manchester, where the bill included Silva Bumpa, Dr Banana and Reeshy.\n\nOn Test Us, scraps of chopped vocals land between the beats. Kepler’s rolling groove keeps the track moving, while the bending sub-bass gives it the weight of speed garage. The production leaves enough space to hear the small shifts in the drums. That is where the two approaches click. The vocal fragments and the bass push against the same rhythm from different sides, giving the track momentum without filling every bar.",
+        "Silva Bumpa und der Produzent Kepler aus Leeds spielten ihre erste gemeinsame Single Test Us bereits in DJ-Sets, bevor sie am 18. Dezember auf Bumpas Label Sterling erschien. Laut Label legten beide Produzenten das Stück schon vor der Veröffentlichung auf. Auch Chris Stussy gehörte zu den DJs, die es spielten. Die Single erschien am Tag von Sterlings Clubnacht beim Warehouse Project in Manchester, bei der neben Silva Bumpa auch Dr Banana und Reeshy auf dem Programm standen.\n\nIn Test Us sitzen kurze Gesangsfetzen zwischen den Schlägen. Keplers rollender Groove hält das Stück in Bewegung, während der sich biegende Subbass ihm das Gewicht von Speed Garage gibt. Zwischen den einzelnen Klängen bleibt Platz für die kleinen Verschiebungen im Schlagzeug. Darin greifen die beiden Ansätze ineinander. Die Gesangsfetzen und der Bass setzen ihre Akzente an verschiedenen Stellen desselben Rhythmus und treiben den Track voran."
+      ],
+      "sources": [
+        {
+          "url": "https://sterlingrecords.bandcamp.com/album/test-us",
+          "label": "Sterling · Test Us"
+        },
+        {
+          "url": "https://www.youredm.com/2026/12/22/silva-bumpa-and-kepler-team-up-on-new-single-test-us/",
+          "label": "Your EDM · First collaboration"
+        },
+        {
+          "url": "https://wespeakmedia2.com/silva-bumpa-and-kepler-link-up-for-peak-time-ukg-single-test-us/",
+          "label": "We Speak Media · Early DJ support"
+        }
+      ],
+      "image": {
+        "url": "https://f4.bcbits.com/img/a1565132863_5.jpg",
+        "credit": "https://sterlingrecords.bandcamp.com/album/test-us",
+        "caption": "Silva Bumpa & Kepler · Test Us · Sterling"
+      }
+    },
     {
       "id": "solomun-the-killers-somebody-told-me-2026",
       "date": "2026-12-22",
@@ -203,45 +242,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/96/c3/a596c36a-fbcf-d7a9-542d-8d21035f6986/8718522638770.png/1200x630wp-60.jpg",
         "credit": "https://music.apple.com/us/album/play-with-the-voice-single/6842484592",
         "caption": "Play with the Voice · Armin van Buuren, AVIRA & Joe T. Vannelli"
-      }
-    },
-    {
-      "id": "fifi-forte-paul-c-one-beat-2026",
-      "date": "2026-12-17",
-      "kind": "ep",
-      "title": [
-        "Et møde i Padova førte FIFI FORTE og Paul C til One Beat",
-        "A meeting in Padova led FIFI FORTE and Paul C to One Beat",
-        "Aus einer Begegnung in Padua wurde One Beat von FIFI FORTE und Paul C"
-      ],
-      "intro": [
-        "De to producere sendte skitser frem og tilbage efter en kluboptræden i Italien. Resultatet er FIFI FORTEs debut på Manchester-labelen Kaluki Musik.",
-        "The two producers traded sketches after a club appearance in Italy. The result is FIFI FORTE’s debut on Manchester label Kaluki Musik.",
-        "Nach einem Clubauftritt in Italien tauschten die beiden Entwürfe aus. Daraus entstand FIFI FORTEs Debüt beim Manchester-Label Kaluki Musik."
-      ],
-      "story": [
-        "FIFI FORTE mødte Paul C efter et spillejob i Padova i 2025. De begyndte at sende musik til hinanden, og udvekslingen blev til deres første fælles EP, One Beat. Den udkom 11. december på Kaluki Musik. For den London-baserede DJ og producer er det første udgivelse på Manchester-labelen, som hun fortæller til Dancing Astronaut, at hun længe har fulgt.\n\nSamarbejdet begyndte med tidlige skitser. Begge arbejdede videre med arrangementerne og trommerne, indtil de havde to færdige numre. FIFI FORTE fortæller, at hun spillede dem på klubber og festivaler inden udgivelsen. På titelnummeret bærer de rullende trommer og bassen fremdriften. På You And Me har de skåret arrangementet ned, så rytmen får mere plads. EP’en samler dermed to måder at bruge klubbens energi på, udviklet i det samme samarbejde.",
-        "FIFI FORTE met Paul C after a set in Padova in 2025. They began sending music back and forth, and the exchange became their first joint EP, One Beat. It came out on 11 December on Kaluki Musik. For the London-based DJ and producer, it is her first release on the Manchester label she told Dancing Astronaut she had long admired.\n\nThe collaboration began with early sketches. Both producers worked on the arrangements and drums until they had two finished tracks. FIFI FORTE says she played them in clubs and at festivals before release. On the title track, rolling drums and bass provide the momentum. On You And Me, the arrangement is pared back to give the rhythm more space. The EP captures two ways of working with the energy of a club, developed in the same collaboration.",
-        "FIFI FORTE lernte Paul C nach einem Auftritt in Padua im Jahr 2025 kennen. Die beiden schickten sich Musik, und aus dem Austausch entstand ihre erste gemeinsame EP One Beat. Sie erschien am 11. Dezember bei Kaluki Musik. Für die in London ansässige DJ und Produzentin ist es die erste Veröffentlichung bei dem Label aus Manchester, dessen Arbeit sie laut Dancing Astronaut schon lange verfolgt.\n\nAm Anfang standen frühe Skizzen. Beide arbeiteten an Arrangements und Schlagzeug, bis zwei fertige Stücke vorlagen. FIFI FORTE erzählt, dass sie beide schon vor der Veröffentlichung in Clubs und auf Festivals spielte. Im Titelstück sorgen rollende Drums und der Bass für den Vorwärtsdrang. Bei You And Me ist das Arrangement schlanker, sodass der Rhythmus mehr Raum bekommt. Die EP versammelt zwei Ansätze für die Tanzfläche, die aus derselben Zusammenarbeit entstanden."
-      ],
-      "sources": [
-        {
-          "url": "https://open.spotify.com/album/67MnUc1f1CyQgxUB8gzTJw",
-          "label": "Spotify · One Beat EP"
-        },
-        {
-          "url": "https://dancingastronaut.com/2026/12/fifi-forte-and-paul-c-link-up-for-one-beat-her-kaluki-debut/",
-          "label": "Dancing Astronaut · FIFI FORTE interview"
-        },
-        {
-          "url": "https://electric-mode.co.uk/2026/12/11/fifi-forte-makes-kaluki-debut-alongside-paul-c-with-one-beat/",
-          "label": "Electric Mode · Release"
-        }
-      ],
-      "image": {
-        "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255c9ccb2ab17efd3a08d68d4",
-        "credit": "https://open.spotify.com/album/67MnUc1f1CyQgxUB8gzTJw",
-        "caption": "Paul C & FIFI FORTE · One Beat EP · Kaluki Musik"
       }
     }
   ]
