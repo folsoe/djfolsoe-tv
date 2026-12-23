@@ -169,47 +169,47 @@
       "until": "2026-12-17T21:00:00+01:00"
     },
     {
-      "id": "daily-2026-12-22-taz",
+      "id": "daily-2026-12-23-bornholm",
       "kind": "community",
-      "href": "https://www.twitch.tv/djtazdk",
-      "until": "2026-12-23T12:00:00+01:00",
+      "href": "https://www.twitch.tv/bornholm",
+      "until": "2026-12-24T12:00:00+01:00",
       "text": [
-        "Kanalportræt · DJ TaZ DK blander house, techno og trance på Twitch",
-        "Channel spotlight · DJ TaZ DK mixes house, techno and trance on Twitch",
-        "Kanalporträt · DJ TaZ DK mixt House, Techno und Trance auf Twitch"
+        "Kanalportræt · Bornholm spiller trance og pop og finder både 7- og 12-tommere frem",
+        "Channel spotlight · Bornholm plays trance and pop and spins both 7- and 12-inch records",
+        "Kanalporträt · Bornholm spielt Trance und Pop und legt 7- und 12-Zoll-Platten auf"
       ]
     },
     {
-      "id": "daily-2026-12-22-duunse",
+      "id": "daily-2026-12-23-bauzz",
       "kind": "community",
-      "href": "https://www.twitch.tv/duunse",
-      "until": "2026-12-23T12:00:00+01:00",
+      "href": "https://www.twitch.tv/djbauzz",
+      "until": "2026-12-24T12:00:00+01:00",
       "text": [
-        "Kanalportræt · Duunse spiller musik fra slutningen af 80’erne til nyere EDM",
-        "Channel spotlight · Duunse plays music from the late ’80s through to newer EDM",
-        "Kanalporträt · Duunse spielt Musik von den späten 80ern bis zu neuerem EDM"
+        "Kanaltip · DJBauzz har sendt DJ-sæt fra baren på Twitch",
+        "Channel tip · DJBauzz has streamed DJ sets from the bar on Twitch",
+        "Kanaltipp · DJBauzz hat auf Twitch DJ-Sets aus der Bar gestreamt"
       ]
     },
     {
-      "id": "daily-2026-12-22-izzoc",
+      "id": "daily-2026-12-23-thom",
       "kind": "community",
-      "href": "https://www.twitch.tv/djizzoc",
-      "until": "2026-12-23T12:00:00+01:00",
+      "href": "https://www.twitch.tv/thom_and_bass",
+      "until": "2026-12-24T12:00:00+01:00",
       "text": [
-        "Twitch-tip · DJIzzoc spillede i DJ-kategorien 21. dec. under titlen »Juleferie aktiveret«",
-        "Twitch tip · On 21 Dec, DJIzzoc streamed a DJ set titled ‘Christmas holidays activated’",
-        "Twitch-Tipp · Am 21. Dez. streamte DJIzzoc ein DJ-Set unter dem Titel „Weihnachtsferien aktiviert“"
+        "Kanaltip · Find Thom_And_Bass i Twitchs dansksprogede DJ-miljø",
+        "Channel tip · Discover Thom_And_Bass from Twitch’s Danish-language DJ scene",
+        "Kanaltipp · Entdecke Thom_And_Bass aus der dänischsprachigen Twitch-DJ-Szene"
       ]
     },
     {
-      "id": "daily-2026-12-22-kim",
+      "id": "daily-2026-12-23-homecoming",
       "kind": "community",
-      "href": "https://www.twitch.tv/djkim41",
-      "until": "2026-12-23T12:00:00+01:00",
+      "href": "https://www.facebook.com/events/1425477752831179/",
+      "until": "2026-12-24T09:00:00+01:00",
       "text": [
-        "Kanaltip · Find DJ Kim 41 i Twitchs dansksprogede DJ-miljø",
-        "Channel tip · Discover DJ Kim 41 from Twitch’s Danish-language DJ scene",
-        "Kanaltipp · Entdecke DJ Kim 41 aus der dänischsprachigen Twitch-DJ-Szene"
+        "26. dec. kl. 22 · Volume Village, Aarhus · Homecoming-klub med Jolie, Namdori b2b TCG og Kuldip b2b Anetoo",
+        "26 Dec, 22:00 · Volume Village, Aarhus · Homecoming club night with Jolie, Namdori b2b TCG and Kuldip b2b Anetoo",
+        "26. Dez., 22 Uhr · Volume Village, Aarhus · Homecoming-Clubnacht mit Jolie, Namdori b2b TCG und Kuldip b2b Anetoo"
       ]
     }
   ],
