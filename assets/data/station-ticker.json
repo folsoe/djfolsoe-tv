@@ -169,47 +169,47 @@
       "until": "2026-12-17T21:00:00+01:00"
     },
     {
-      "id": "daily-2026-12-23-bornholm",
+      "id": "daily-2026-12-24-juleretro",
       "kind": "community",
-      "href": "https://www.twitch.tv/bornholm",
-      "until": "2026-12-24T12:00:00+01:00",
+      "href": "https://folsoetv.dk/",
+      "until": "2026-12-25T08:00:00+01:00",
       "text": [
-        "Kanalportræt · Bornholm spiller trance og pop og finder både 7- og 12-tommere frem",
-        "Channel spotlight · Bornholm plays trance and pop and spins both 7- and 12-inch records",
-        "Kanalporträt · Bornholm spielt Trance und Pop und legt 7- und 12-Zoll-Platten auf"
+        "Jule Retro Hits · Fredag 25. dec. kl. 08–11 dansk tid hos DJ FOLSOE",
+        "Christmas Retro Hits · Fri 25 Dec, 08:00–11:00 Danish time with DJ FOLSOE",
+        "Weihnachts-Retro-Hits · Fr., 25. Dez., 08–11 Uhr dänischer Zeit bei DJ FOLSOE"
       ]
     },
     {
-      "id": "daily-2026-12-23-bauzz",
+      "id": "daily-2026-12-24-drummy",
       "kind": "community",
-      "href": "https://www.twitch.tv/djbauzz",
-      "until": "2026-12-24T12:00:00+01:00",
+      "href": "https://www.twitch.tv/drummy66",
+      "until": "2026-12-25T12:00:00+01:00",
       "text": [
-        "Kanaltip · DJBauzz har sendt DJ-sæt fra baren på Twitch",
-        "Channel tip · DJBauzz has streamed DJ sets from the bar on Twitch",
-        "Kanaltipp · DJBauzz hat auf Twitch DJ-Sets aus der Bar gestreamt"
+        "Kanaltip · Find drummy66 i Twitchs dansksprogede DJ-miljø",
+        "Channel tip · Discover drummy66 from Twitch’s Danish-language DJ scene",
+        "Kanaltipp · Entdecke drummy66 aus der dänischsprachigen Twitch-DJ-Szene"
       ]
     },
     {
-      "id": "daily-2026-12-23-thom",
+      "id": "daily-2026-12-24-majstro",
       "kind": "community",
-      "href": "https://www.twitch.tv/thom_and_bass",
-      "until": "2026-12-24T12:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_majstro_king",
+      "until": "2026-12-25T12:00:00+01:00",
       "text": [
-        "Kanaltip · Find Thom_And_Bass i Twitchs dansksprogede DJ-miljø",
-        "Channel tip · Discover Thom_And_Bass from Twitch’s Danish-language DJ scene",
-        "Kanaltipp · Entdecke Thom_And_Bass aus der dänischsprachigen Twitch-DJ-Szene"
+        "På DJ-radaren · DJ Majstro King har sendt på dansk i Twitchs DJ-kategori",
+        "On the DJ radar · DJ Majstro King has streamed in Danish in Twitch’s DJ category",
+        "Auf dem DJ-Radar · DJ Majstro King hat in der Twitch-DJ-Kategorie auf Dänisch gestreamt"
       ]
     },
     {
-      "id": "daily-2026-12-23-homecoming",
+      "id": "daily-2026-12-24-damperen",
       "kind": "community",
-      "href": "https://www.facebook.com/events/1425477752831179/",
-      "until": "2026-12-24T09:00:00+01:00",
+      "href": "https://www.twitch.tv/dj_damperen",
+      "until": "2026-12-25T12:00:00+01:00",
       "text": [
-        "26. dec. kl. 22 · Volume Village, Aarhus · Homecoming-klub med Jolie, Namdori b2b TCG og Kuldip b2b Anetoo",
-        "26 Dec, 22:00 · Volume Village, Aarhus · Homecoming club night with Jolie, Namdori b2b TCG and Kuldip b2b Anetoo",
-        "26. Dez., 22 Uhr · Volume Village, Aarhus · Homecoming-Clubnacht mit Jolie, Namdori b2b TCG und Kuldip b2b Anetoo"
+        "Kanaltip · Gå på opdagelse hos DJ Damperen i det danske Twitch-DJ-miljø",
+        "Channel tip · Check out DJ Damperen from the Danish-language Twitch DJ scene",
+        "Kanaltipp · Schau bei DJ Damperen aus der dänischsprachigen Twitch-DJ-Szene vorbei"
       ]
     }
   ],
