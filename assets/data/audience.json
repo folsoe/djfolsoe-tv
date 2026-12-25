@@ -1,6 +1,6 @@
 {
   "from": "2026-12-20T00:00:00+01:00",
-  "until": "2026-12-27T19:00:00+01:00",
+  "until": "2026-12-31T00:00:00+01:00",
   "chat": [
     "Hvilken sang kan få dig op af sofaen? Svar med en emote og et musikønske!",
     "Which song gets you off the sofa? Drop an emote and a request!",
@@ -13,19 +13,14 @@
   ],
   "shows": [
     {
-      "title": "Retro Hits",
-      "start": "2026-12-20T12:00:00+01:00",
-      "end": "2026-12-20T16:00:00+01:00"
+      "title": "Pop Up · Morning Hits",
+      "start": "2026-12-28T08:00:00+01:00",
+      "end": "2026-12-28T12:00:00+01:00"
     },
     {
-      "title": "Jule Retro Hits",
-      "start": "2026-12-25T08:00:00+01:00",
-      "end": "2026-12-25T11:00:00+01:00"
-    },
-    {
-      "title": "Retro Hits",
-      "start": "2026-12-27T08:00:00+01:00",
-      "end": "2026-12-27T12:00:00+01:00"
+      "title": "Trance Tuesday",
+      "start": "2026-12-29T18:00:00+01:00",
+      "end": "2026-12-29T21:00:00+01:00"
     }
   ],
   "personal": true

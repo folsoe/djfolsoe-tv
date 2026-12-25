@@ -52,7 +52,7 @@
       "id": "road27-0",
       "kind": "community",
       "href": "/#playlist-popup",
-      "from": "2026-12-27T12:00:00+01:00",
+      "from": "2026-12-25T00:00:00+01:00",
       "until": "2026-12-28T12:00:00+01:00",
       "text": [
         "På vej mod 2027 · Pop Up · Morning Hits 28/12 kl. 08–12 · Trance Tuesday 29/12 kl. 18–21 · Ingen stream 30/12",
@@ -85,17 +85,6 @@
       ]
     },
     {
-      "id": "jul-2026-pause",
-      "kind": "community",
-      "href": "https://www.twitch.tv/djfolsoe",
-      "until": "2026-12-20T16:00:00+01:00",
-      "text": [
-        "Weekend 19/12 udgår. Retro Hits søndag 20/12 er flyttet til kl. 12–16!",
-        "No Weekend on 19 Dec. Retro Hits on 20 Dec moves to 12–16 CET.",
-        "Weekend am 19.12. entfällt. Retro Hits am 20.12. findet von 12 bis 16 Uhr statt."
-      ]
-    },
-    {
       "id": "djfolsoe-discord-community",
       "kind": "community",
       "href": "https://folsoetv.dk/discord/",
@@ -103,17 +92,6 @@
         "Discord · Del dit musikbillede og snak med · folsoetv.dk/discord",
         "Discord · Share your music photos and join the chat · folsoetv.dk/discord",
         "Discord · Teile deine Musikfotos und chatte mit · folsoetv.dk/discord"
-      ]
-    },
-    {
-      "id": "cosmo-jul-2026",
-      "kind": "community",
-      "href": "https://djcosmo.dk/juleshow-2026/",
-      "until": "2026-12-24T18:00:00+01:00",
-      "text": [
-        "DJ Cosmo · Lav et julekort, eller skriv !deltag i hans Twitch-chat, når runden er åben",
-        "DJ Cosmo · Make a Christmas card or type !deltag in his Twitch chat during an open round",
-        "DJ Cosmo · Gestalte eine Weihnachtskarte oder schreib bei offener Runde !deltag in seinen Twitch-Chat"
       ]
     },
     {
@@ -156,17 +134,6 @@
       "kind": "community",
       "id": "w51-chat-0",
       "until": "2026-12-15T21:00:00+01:00"
-    },
-    {
-      "text": [
-        "Classic Dance · Hvilket klubhit fortjener et julemix?",
-        "Classic Dance · Which club hit deserves a Christmas remix?",
-        "Classic Dance · Welcher Clubhit braucht einen Weihnachtsmix?"
-      ],
-      "href": "https://www.twitch.tv/djfolsoe",
-      "kind": "community",
-      "id": "w51-chat-1",
-      "until": "2026-12-17T21:00:00+01:00"
     },
     {
       "id": "daily-2026-12-25-plutte71",
@@ -215,18 +182,6 @@
   ],
   "breaking": [],
   "schedule": [
-    {
-      "title": "Retro Hits",
-      "at": "2026-12-20T12:00:00+01:00"
-    },
-    {
-      "title": "Jule Retro Hits",
-      "at": "2026-12-25T08:00:00+01:00"
-    },
-    {
-      "title": "Retro Hits",
-      "at": "2026-12-27T08:00:00+01:00"
-    },
     {
       "title": "Pop Up · Morning Hits",
       "at": "2026-12-28T08:00:00+01:00",

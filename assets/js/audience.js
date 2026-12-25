@@ -1,6 +1,6 @@
 (()=>{
 function audience(){
- const base='https://folsoetv.dk', end=Date.parse('2026-12-31T00:00:00+01:00'), begin=Date.parse('2026-11-29T00:00:00+01:00');
+ const base='https://folsoetv.dk', end=Date.parse('2026-12-25T00:00:00+01:00'), begin=Date.parse('2026-11-29T00:00:00+01:00');
  const fmt=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Copenhagen',dateStyle:'short',timeStyle:'short',hourCycle:'h23'});
  const local=t=>Date.parse(fmt.format(t).replace(' ','T')+':00Z');
  let data=null,sheet='',rev=0;
@@ -38,12 +38,7 @@ function audience(){
    if(x?.cancelled||x?.canceled){events.delete(t);continue}
    if(t>now&&t<Date.parse(d.until)&&!skip.has(t)&&!events.has(t)&&typeof x.title==='string'&&x.title.trim())events.set(t,{t,end:Date.parse(x.end),name:x.title.trim()});
   }
-const holiday2026=[{"title":"Retro Hits","at":"2026-12-20T12:00:00+01:00","end":"2026-12-20T16:00:00+01:00"},{"title":"Jule Retro Hits","at":"2026-12-25T08:00:00+01:00","end":"2026-12-25T11:00:00+01:00"},{"title":"Retro Hits","at":"2026-12-27T08:00:00+01:00","end":"2026-12-27T12:00:00+01:00"}];
- if(now>=Date.parse('2026-12-18T00:00:00+01:00') && now<Date.parse(holiday2026[holiday2026.length-1].at)){
- const s=holiday2026.find(x=>Date.parse(x.at)>now);
- events.clear();events.set(0,{name:s.title,t:Date.parse(s.at),end:Date.parse(s.end)});
- }
-  if(now>=Date.parse("2026-12-27T12:00:00+01:00")&&now<Date.parse("2027-01-01T00:00:00+01:00")){const list=[{"title":"God Morgen","at":"2026-12-28T08:00:00+01:00","end":"2026-12-28T12:00:00+01:00"},{"title":"Trance Tuesday","at":"2026-12-29T18:00:00+01:00","end":"2026-12-29T21:00:00+01:00"}];const n=list.find(x=>Date.parse(x.at)>now);events.clear();if(n)events.set(0,{name:n.title,t:Date.parse(n.at),end:Date.parse(n.end)});}
+ if(window.DJF_BRIDGE && now>=Date.parse('2026-12-25T00:00:00+01:00')){const n=window.DJF_BRIDGE.nextShow(null,now);events.clear();if(n.state==='ready')events.set(0,{name:n.title,t:n.at,end:n.end});}
  const evt=[...events.values()].sort((a,b)=>a.t-b.t)[0];
   if(!evt)return ['DJ FOLSOE',['Se min sendeplan på Twitch','Check my schedule','Mein Twitch-Sendeplan'][l]];
   const locale=['da-DK','en-GB','de-DE'][l],zone={timeZone:'Europe/Copenhagen'};
