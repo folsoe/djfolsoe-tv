@@ -4,9 +4,11 @@
   "shows": {
     "retro": {
       "name": "Retro Hits",
-      "id": "3gp19CqbTMevU7Gt897ZVi",
-      "path": "/shows/retro-hits/",
-      "archive": true
+      "id": "6TLkczsc3Zdu14GA7Vgwom",
+      "date": "2026-12-27",
+      "start": "08:00",
+      "end": "12:00",
+      "path": "/shows/retro-hits/"
     },
     "eurodance": {
       "name": "Classic Dance #90 #00",
@@ -86,6 +88,220 @@
     ]
   },
   "orders": [
+    {
+      "id": "6TLkczsc3Zdu14GA7Vgwom",
+      "name": "Retro Hits · 27/12",
+      "tracks": [
+        {
+          "name": "Earth, Wind & Fire · September",
+          "seconds": 215
+        },
+        {
+          "name": "CHIC · I Want Your Love",
+          "seconds": 415
+        },
+        {
+          "name": "Danseorkestret · Regndans",
+          "seconds": 232
+        },
+        {
+          "name": "Kool & The Gang · Fresh - Original 12\" Remix",
+          "seconds": 343
+        },
+        {
+          "name": "George Benson · Give Me the Night",
+          "seconds": 301
+        },
+        {
+          "name": "Shalamar · A Night to Remember (Single Version)",
+          "seconds": 212
+        },
+        {
+          "name": "Tøsedrengene · Indianer",
+          "seconds": 251
+        },
+        {
+          "name": "The Whispers · And the Beat Goes On",
+          "seconds": 296
+        },
+        {
+          "name": "Donna Summer · I Feel Love - 12\" Version",
+          "seconds": 495
+        },
+        {
+          "name": "Boney M., R3HAB · Sunny",
+          "seconds": 142
+        },
+        {
+          "name": "Rick James · Super Freak - 12\" Version",
+          "seconds": 426
+        },
+        {
+          "name": "Gasolin' · Rabalderstræde",
+          "seconds": 297
+        },
+        {
+          "name": "Electric Light Orchestra · Shine a Little Love",
+          "seconds": 283
+        },
+        {
+          "name": "The Pointer Sisters · Automatic - 12\" Special Remix",
+          "seconds": 366
+        },
+        {
+          "name": "Blondie · Heart Of Glass - Disco Version",
+          "seconds": 349
+        },
+        {
+          "name": "Bananarama · Venus - Extended Version",
+          "seconds": 443
+        },
+        {
+          "name": "Sneakers · Sui-Sui",
+          "seconds": 227
+        },
+        {
+          "name": "Rocazino · Elsk Mig I Nat",
+          "seconds": 206
+        },
+        {
+          "name": "Queen · Another One Bites The Dust",
+          "seconds": 215
+        },
+        {
+          "name": "The Police · Every Little Thing She Does Is Magic",
+          "seconds": 261
+        },
+        {
+          "name": "Kim Larsen · Midt om natten",
+          "seconds": 263
+        },
+        {
+          "name": "Daryl Hall & John Oates · I Can't Go for That (No Can Do)",
+          "seconds": 307
+        },
+        {
+          "name": "Phil Collins · Sussudio - Extended Remix",
+          "seconds": 395
+        },
+        {
+          "name": "Duran Duran · The Reflex - Dance Mix; 2010 Remaster",
+          "seconds": 397
+        },
+        {
+          "name": "Rick Astley · Together Forever",
+          "seconds": 206
+        },
+        {
+          "name": "Lis Sørensen · Mine Øjne De Skal Se",
+          "seconds": 250
+        },
+        {
+          "name": "Eurythmics, Annie Lennox, Dave Stewart · Here Comes the Rain Again - Remastered Version",
+          "seconds": 295
+        },
+        {
+          "name": "Talk Talk, Tim Friese-Greene · It's My Life - Extended Mix; 2003 Remaster",
+          "seconds": 379
+        },
+        {
+          "name": "Pet Shop Boys · Suburbia (The Full Horror) - 2018 Remaster",
+          "seconds": 538
+        },
+        {
+          "name": "New Order · Bizarre Love Triangle - Extended Dance Mix",
+          "seconds": 405
+        },
+        {
+          "name": "Erasure, Vince Clarke, Andy Bell · Sometimes (12\" Mix) - 12'' Mix - 2011 Remaster",
+          "seconds": 325
+        },
+        {
+          "name": "Alphaville · Big in Japan - Extended Remix; 2019 Remaster",
+          "seconds": 445
+        },
+        {
+          "name": "Bronski Beat · Smalltown Boy - 12\" Version",
+          "seconds": 542
+        },
+        {
+          "name": "a-ha · The Sun Always Shines on T.V. - Extended Version",
+          "seconds": 505
+        },
+        {
+          "name": "Sanne Salomonsen · Hvis Du Forstod",
+          "seconds": 251
+        },
+        {
+          "name": "Whitney Houston, John \"Jellybean\" Benitez · How Will I Know - Dance Remix",
+          "seconds": 394
+        },
+        {
+          "name": "Madonna, Michael Barbiero, Steve Thompson · Open Your Heart - Extended Version",
+          "seconds": 635
+        },
+        {
+          "name": "Sade · Smooth Operator",
+          "seconds": 299
+        },
+        {
+          "name": "Thomas Helmig · Det Er Mig Der Står Herude Og Banker På",
+          "seconds": 210
+        },
+        {
+          "name": "The Communards, Sarah Jane Morris · Don't Leave Me This Way - 35 Year Remaster",
+          "seconds": 387
+        },
+        {
+          "name": "Swing Out Sister · Breakout",
+          "seconds": 226
+        },
+        {
+          "name": "Cutting Crew · (I Just) Died In Your Arms",
+          "seconds": 280
+        },
+        {
+          "name": "Nik Kershaw · The Riddle",
+          "seconds": 235
+        },
+        {
+          "name": "TV-2 · Be Bab A Lu La",
+          "seconds": 281
+        },
+        {
+          "name": "Roxette · Joyride",
+          "seconds": 263
+        },
+        {
+          "name": "Lisa Stansfield · All Around the World",
+          "seconds": 268
+        },
+        {
+          "name": "Londonbeat · I've Been Thinking About You",
+          "seconds": 230
+        },
+        {
+          "name": "CeCe Peniston · Finally - 12\" Choice Mix",
+          "seconds": 427
+        },
+        {
+          "name": "GNAGS · Mr. Swing King",
+          "seconds": 291
+        },
+        {
+          "name": "George Michael · Too Funky - Single Edit",
+          "seconds": 225
+        },
+        {
+          "name": "INXS · Need You Tonight",
+          "seconds": 181
+        },
+        {
+          "name": "TOTO · Africa",
+          "seconds": 295
+        }
+      ]
+    },
     {
       "id": "4utJcHeXFEB4BqVVPgc4B6",
       "name": "Pop Up · Morning Hits · 28/12",

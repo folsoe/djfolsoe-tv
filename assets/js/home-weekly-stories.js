@@ -108,7 +108,7 @@
   Promise.allSettled([json('/assets/data/weekly-show-notes.json'), json('/assets/data/show-playlists.json')])
     .then(([stories, lists]) => {
       const data = stories.value;
-      if(data?.week==='2026-W52')shows=[['popup','Pop Up · Morning Hits','/shows/pop-up/'],['tranceYearEnd','Trance Tuesday','/shows/trance-tuesday/']];
+      if(data?.week==='2026-W52')shows=[['retro','Retro Hits','/shows/retro-hits/'],['popup','Pop Up · Morning Hits','/shows/pop-up/'],['tranceYearEnd','Trance Tuesday','/shows/trance-tuesday/']];
       if (data?.playlistIds && (lists.value?.week !== data.week || shows.some(([show]) => lists.value.shows?.[show]?.id !== data.playlistIds[show]))) return;
       if (data?.schema !== 1 || data.status !== 'published' || !/^\d{4}-W\d{2}$/.test(data.week)) return;
       const now = Date.now(), from = Date.parse(data.publishedAt), until = Date.parse(data.expiresAt);

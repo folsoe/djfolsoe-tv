@@ -109,7 +109,77 @@
         }
       }
     ],
-    "eurodance": []
+    "eurodance": [],
+    "retro": [
+      {
+        "id": "2026-W52-retro-19",
+        "artist": "Queen",
+        "title": "Another One Bites The Dust",
+        "headline": [
+          "John Deacons bas overtager dansegulvet",
+          "John Deacon’s bass takes over",
+          "John Deacons Bass erobert die Tanzfläche"
+        ],
+        "text": [
+          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
+          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
+          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+        ],
+        "longText": [
+          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
+          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
+          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=OdurVND-DSs"
+        ],
+        "trackId": "retro-19",
+        "show": "retro",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-19",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
+          "credit": "https://open.spotify.com/track/1KPuohcXPmJYQfdyg9zKmR?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
+          "caption": "The Game · Spotify"
+        }
+      },
+      {
+        "id": "2026-W52-retro-9",
+        "artist": "Donna Summer",
+        "title": "I Feel Love - 12\" Version",
+        "headline": [
+          "Fremtiden lød som en Moog",
+          "The future sounded like a Moog",
+          "Die Zukunft klang nach Moog"
+        ],
+        "text": [
+          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
+          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
+          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+        ],
+        "longText": [
+          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
+          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
+          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+        ],
+        "sources": [
+          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/MoroderInterview.pdf"
+        ],
+        "trackId": "retro-9",
+        "show": "retro",
+        "week": "2026-W52",
+        "validFrom": "2026-12-20T00:00:00+01:00",
+        "validUntil": "2026-12-27T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-9",
+        "image": {
+          "url": "https://i.scdn.co/image/ab67616d00001e024863c8620f7c3fa135068768",
+          "credit": "https://open.spotify.com/track/7B7lf3sIze5VR2WuYttn18?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
+          "caption": "Bad Girls (Deluxe Edition) · Spotify"
+        }
+      }
+    ]
   },
   "ticker": {
     "trance": [
@@ -1882,12 +1952,293 @@
         "artist": "Above & Beyond, OceanLab, Armin van Buuren",
         "title": "Sky Falls Down - Armin van Buuren Remix"
       }
+    ],
+    "retro": [
+      {
+        "id": "retro-1",
+        "artist": "Earth, Wind & Fire",
+        "title": "September"
+      },
+      {
+        "id": "retro-2",
+        "artist": "CHIC",
+        "title": "I Want Your Love"
+      },
+      {
+        "id": "retro-3",
+        "artist": "Danseorkestret",
+        "title": "Regndans"
+      },
+      {
+        "id": "retro-4",
+        "artist": "Kool & The Gang",
+        "title": "Fresh - Original 12\" Remix"
+      },
+      {
+        "id": "retro-5",
+        "artist": "George Benson",
+        "title": "Give Me the Night"
+      },
+      {
+        "id": "retro-6",
+        "artist": "Shalamar",
+        "title": "A Night to Remember (Single Version)"
+      },
+      {
+        "id": "retro-7",
+        "artist": "Tøsedrengene",
+        "title": "Indianer"
+      },
+      {
+        "id": "retro-8",
+        "artist": "The Whispers",
+        "title": "And the Beat Goes On"
+      },
+      {
+        "id": "retro-9",
+        "artist": "Donna Summer",
+        "title": "I Feel Love - 12\" Version",
+        "year": 1977,
+        "story": [
+          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
+          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
+          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+        ],
+        "sources": [
+          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/MoroderInterview.pdf"
+        ]
+      },
+      {
+        "id": "retro-10",
+        "artist": "Boney M., R3HAB",
+        "title": "Sunny"
+      },
+      {
+        "id": "retro-11",
+        "artist": "Rick James",
+        "title": "Super Freak - 12\" Version"
+      },
+      {
+        "id": "retro-12",
+        "artist": "Gasolin'",
+        "title": "Rabalderstræde"
+      },
+      {
+        "id": "retro-13",
+        "artist": "Electric Light Orchestra",
+        "title": "Shine a Little Love"
+      },
+      {
+        "id": "retro-14",
+        "artist": "The Pointer Sisters",
+        "title": "Automatic - 12\" Special Remix"
+      },
+      {
+        "id": "retro-15",
+        "artist": "Blondie",
+        "title": "Heart Of Glass - Disco Version"
+      },
+      {
+        "id": "retro-16",
+        "artist": "Bananarama",
+        "title": "Venus - Extended Version"
+      },
+      {
+        "id": "retro-17",
+        "artist": "Sneakers",
+        "title": "Sui-Sui"
+      },
+      {
+        "id": "retro-18",
+        "artist": "Rocazino",
+        "title": "Elsk Mig I Nat"
+      },
+      {
+        "id": "retro-19",
+        "artist": "Queen",
+        "title": "Another One Bites The Dust",
+        "year": 1980,
+        "story": [
+          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
+          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
+          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=OdurVND-DSs"
+        ]
+      },
+      {
+        "id": "retro-20",
+        "artist": "The Police",
+        "title": "Every Little Thing She Does Is Magic"
+      },
+      {
+        "id": "retro-21",
+        "artist": "Kim Larsen",
+        "title": "Midt om natten"
+      },
+      {
+        "id": "retro-22",
+        "artist": "Daryl Hall & John Oates",
+        "title": "I Can't Go for That (No Can Do)"
+      },
+      {
+        "id": "retro-23",
+        "artist": "Phil Collins",
+        "title": "Sussudio - Extended Remix"
+      },
+      {
+        "id": "retro-24",
+        "artist": "Duran Duran",
+        "title": "The Reflex - Dance Mix; 2010 Remaster"
+      },
+      {
+        "id": "retro-25",
+        "artist": "Rick Astley",
+        "title": "Together Forever"
+      },
+      {
+        "id": "retro-26",
+        "artist": "Lis Sørensen",
+        "title": "Mine Øjne De Skal Se"
+      },
+      {
+        "id": "retro-27",
+        "artist": "Eurythmics, Annie Lennox, Dave Stewart",
+        "title": "Here Comes the Rain Again - Remastered Version"
+      },
+      {
+        "id": "retro-28",
+        "artist": "Talk Talk, Tim Friese-Greene",
+        "title": "It's My Life - Extended Mix; 2003 Remaster"
+      },
+      {
+        "id": "retro-29",
+        "artist": "Pet Shop Boys",
+        "title": "Suburbia (The Full Horror) - 2018 Remaster"
+      },
+      {
+        "id": "retro-30",
+        "artist": "New Order",
+        "title": "Bizarre Love Triangle - Extended Dance Mix"
+      },
+      {
+        "id": "retro-31",
+        "artist": "Erasure, Vince Clarke, Andy Bell",
+        "title": "Sometimes (12\" Mix) - 12'' Mix - 2011 Remaster"
+      },
+      {
+        "id": "retro-32",
+        "artist": "Alphaville",
+        "title": "Big in Japan - Extended Remix; 2019 Remaster"
+      },
+      {
+        "id": "retro-33",
+        "artist": "Bronski Beat",
+        "title": "Smalltown Boy - 12\" Version"
+      },
+      {
+        "id": "retro-34",
+        "artist": "a-ha",
+        "title": "The Sun Always Shines on T.V. - Extended Version"
+      },
+      {
+        "id": "retro-35",
+        "artist": "Sanne Salomonsen",
+        "title": "Hvis Du Forstod"
+      },
+      {
+        "id": "retro-36",
+        "artist": "Whitney Houston, John \"Jellybean\" Benitez",
+        "title": "How Will I Know - Dance Remix"
+      },
+      {
+        "id": "retro-37",
+        "artist": "Madonna, Michael Barbiero, Steve Thompson",
+        "title": "Open Your Heart - Extended Version"
+      },
+      {
+        "id": "retro-38",
+        "artist": "Sade",
+        "title": "Smooth Operator"
+      },
+      {
+        "id": "retro-39",
+        "artist": "Thomas Helmig",
+        "title": "Det Er Mig Der Står Herude Og Banker På"
+      },
+      {
+        "id": "retro-40",
+        "artist": "The Communards, Sarah Jane Morris",
+        "title": "Don't Leave Me This Way - 35 Year Remaster"
+      },
+      {
+        "id": "retro-41",
+        "artist": "Swing Out Sister",
+        "title": "Breakout"
+      },
+      {
+        "id": "retro-42",
+        "artist": "Cutting Crew",
+        "title": "(I Just) Died In Your Arms"
+      },
+      {
+        "id": "retro-43",
+        "artist": "Nik Kershaw",
+        "title": "The Riddle"
+      },
+      {
+        "id": "retro-44",
+        "artist": "TV-2",
+        "title": "Be Bab A Lu La"
+      },
+      {
+        "id": "retro-45",
+        "artist": "Roxette",
+        "title": "Joyride"
+      },
+      {
+        "id": "retro-46",
+        "artist": "Lisa Stansfield",
+        "title": "All Around the World"
+      },
+      {
+        "id": "retro-47",
+        "artist": "Londonbeat",
+        "title": "I've Been Thinking About You"
+      },
+      {
+        "id": "retro-48",
+        "artist": "CeCe Peniston",
+        "title": "Finally - 12\" Choice Mix"
+      },
+      {
+        "id": "retro-49",
+        "artist": "GNAGS",
+        "title": "Mr. Swing King"
+      },
+      {
+        "id": "retro-50",
+        "artist": "George Michael",
+        "title": "Too Funky - Single Edit"
+      },
+      {
+        "id": "retro-51",
+        "artist": "INXS",
+        "title": "Need You Tonight"
+      },
+      {
+        "id": "retro-52",
+        "artist": "TOTO",
+        "title": "Africa"
+      }
     ]
   },
   "playlistIds": {
     "trance": "4jkc3mJxZYuC2UvI3kXMTs",
     "eurodance": "0gU5vIHvGvWlpcCh0vZJMj",
     "popup": "4utJcHeXFEB4BqVVPgc4B6",
-    "tranceYearEnd": "06ysaeialO17YsnCgzS1gf"
+    "tranceYearEnd": "06ysaeialO17YsnCgzS1gf",
+    "retro": "6TLkczsc3Zdu14GA7Vgwom"
   }
 }

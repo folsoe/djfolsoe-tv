@@ -49,10 +49,22 @@
   },
   "editorial": [
     {
+      "id": "retro-27-dec",
+      "kind": "community",
+      "href": "/#playlist-retro",
+      "from": "2026-12-25T00:00:00+01:00",
+      "until": "2026-12-27T12:00:00+01:00",
+      "text": [
+        "Retro Hits · Søndag 27/12 kl. 08–12 · Fire timer med danske og internationale klassikere!",
+        "Retro Hits · Sunday 27 Dec, 08–12 CET · Four hours of Danish and international classics!",
+        "Retro Hits · Sonntag, 27.12., 8–12 Uhr MEZ · Vier Stunden dänische und internationale Klassiker!"
+      ]
+    },
+    {
       "id": "road27-0",
       "kind": "community",
       "href": "/#playlist-popup",
-      "from": "2026-12-25T00:00:00+01:00",
+      "from": "2026-12-27T12:00:00+01:00",
       "until": "2026-12-28T12:00:00+01:00",
       "text": [
         "På vej mod 2027 · Pop Up · Morning Hits 28/12 kl. 08–12 · Trance Tuesday 29/12 kl. 18–21 · Ingen stream 30/12",
@@ -182,6 +194,12 @@
   ],
   "breaking": [],
   "schedule": [
+    {
+      "title": "Retro Hits",
+      "at": "2026-12-27T08:00:00+01:00",
+      "end": "2026-12-27T12:00:00+01:00",
+      "href": "/#playlist-retro"
+    },
     {
       "title": "Pop Up · Morning Hits",
       "at": "2026-12-28T08:00:00+01:00",
