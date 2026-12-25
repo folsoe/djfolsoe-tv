@@ -105,3 +105,46 @@ html[data-djf-home] #main#main #road27[data-phase="reveal"] .road27-reveal h3{fo
 #road27[data-phase="reveal"] .road27-reveal .road27-actions{margin-top:16px}
 @media(max-width:850px){#road27[data-phase="reveal"] .road27-reveal:not([hidden]){grid-column:1;grid-row:1}#road27[data-phase="reveal"] .road27-art{grid-column:1;grid-row:2}#road27[data-phase="reveal"] .road27-countdown{grid-column:1;grid-row:3}#road27[data-phase="reveal"] .road27-copy{grid-column:1;grid-row:4}}
 @media(prefers-reduced-motion:reduce){#road27[data-phase="reveal"] .road27-reveal::before{animation:none!important}}
+
+
+/* Broadcast-grade New Year motion: the artwork is still the star. */
+html[data-djf-home] #main#main #road27{
+  background:radial-gradient(ellipse at 2% 5%,#58265e 0%,transparent 55%),radial-gradient(ellipse at 94% 95%,#2b4180 0%,transparent 55%),linear-gradient(130deg,#17132e,#080d21)!important;
+  box-shadow:0 12px 50px #110c2caa,0 0 25px #a663fc22,inset 0 1px 0 #fff2;
+}
+#road27::before{height:4px;background:linear-gradient(90deg,#ffdb8d 0%,#ff7cc3 18%,#62eaff 35%,#fff5b6 49%,#ff7cc3 65%,#8d70ff 83%,#ffdb8d 100%);background-size:230% 100%;animation-duration:3.8s;z-index:3;box-shadow:0 0 12px #ffd58466}
+#road27::after{content:"";position:absolute;inset:-40%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 73% 25%,#d8389755 0%,transparent 28%),radial-gradient(ellipse at 57% 72%,#576cff45 0%,transparent 32%),conic-gradient(from 25deg at 80% 60%,transparent 0deg,#ffce5025 17deg,transparent 28deg,transparent 125deg,#6defff2e 145deg,transparent 170deg,transparent 260deg,#f65be433 275deg,transparent 295deg);animation:road27-atmosphere 15s ease-in-out infinite alternate}
+@keyframes road27-atmosphere{from{transform:translate(-3%,-2%) rotate(-12deg)}to{transform:translate(4%,2%) rotate(9deg)}}
+#road27 .road27-signal{animation:road27-signal 2.8s ease-in-out infinite}
+@keyframes road27-signal{0%,100%{box-shadow:0 0 6px #80f3e8}50%{box-shadow:0 0 17px 3px #80f3e8}}
+#road27 h2 span{background:linear-gradient(110deg,#ffda83 9%,#fff5c3 23%,#ffd06d 38%,#ffda83 70%,#ffeaae 87%,#ffda83 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px #ffbd5866);text-shadow:none;animation:road27-metal 5s linear infinite}
+@keyframes road27-metal{to{background-position:250% 0}}
+#road27 .road27-row[data-tone="secret"]{position:relative;overflow:hidden;background:linear-gradient(105deg,#63384b,#3e294c);box-shadow:0 0 18px #ffbf5030;animation:road27-secret 3.6s ease-in-out infinite;isolation:isolate}
+#road27 .road27-row[data-tone="secret"]::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(112deg,transparent 30%,#ffd68b35 49%,transparent 66%);transform:translateX(-110%);animation:road27-sweep 4.7s ease-in-out infinite}
+@keyframes road27-secret{0%,100%{border-color:#e3b15b;box-shadow:0 0 8px #ffbf5020}50%{border-color:#ffe8a6;box-shadow:0 0 18px #ffd67a65}}
+#road27 .road27-art{border:2px solid #e6b961;box-shadow:0 0 23px #dca4ff4a,0 0 40px #d68e3e22;animation:road27-art-aura 5s ease-in-out infinite}
+@keyframes road27-art-aura{0%,100%{box-shadow:0 0 20px #dca4ff45,0 0 30px #dca44b24}50%{box-shadow:0 0 28px #ffca6975,0 0 45px #2ee8ff35}}
+#road27 .road27-art img{animation:road27-art-drift2 11s ease-in-out infinite alternate;transform-origin:54% 46%}
+@keyframes road27-art-drift2{from{transform:scale(1.015) translate(-.5%,.5%)}to{transform:scale(1.085) translate(.8%,-.7%)}}
+#road27 .road27-lights{z-index:1;background:linear-gradient(120deg,transparent 29%,#b4f7ff35 43%,#fff2a87a 50%,#ff85cb3d 58%,transparent 71%);animation-duration:4.8s}
+#road27 .road27-fireworks{z-index:3;mix-blend-mode:screen;pointer-events:none}
+#road27 .road27-pyro,#road27 .road27-reveal-pyro{display:block;width:100%;height:100%;pointer-events:none}
+#road27 .road27-spotlights{z-index:2;inset:-15%;background:conic-gradient(from 309deg at 50% 94%,transparent 0deg,#7ce7ff10 10deg,#85fbfc8c 15deg,transparent 21deg,transparent 35deg,#fff1ad55 41deg,transparent 47deg,transparent 70deg,#ff49cf80 77deg,transparent 86deg,transparent 101deg,#b79dff5e 106deg,transparent 117deg);transform-origin:50% 94%;animation:road27-lasers 5.3s ease-in-out infinite alternate;mix-blend-mode:screen}
+@keyframes road27-lasers{0%{transform:rotate(-12deg);opacity:.47}100%{transform:rotate(12deg);opacity:.88}}
+#road27 .road27-stage-tag{z-index:4;border-color:#ffd891bb;box-shadow:0 0 16px #fbc75844;backdrop-filter:blur(4px)}
+#road27 .road27-stage-tag>span:first-child{color:#ffdc91;animation:road27-star 3.5s ease-in-out infinite}
+@keyframes road27-star{0%,100%{transform:rotate(0) scale(.9);filter:drop-shadow(0 0 1px #ffcf6e)}50%{transform:rotate(45deg) scale(1.2);filter:drop-shadow(0 0 5px #ffe2a0)}}
+html[data-djf-home] #main#main #road27 .road27-motion{position:absolute;z-index:5;right:9px;top:9px;border:1px solid #fff3bd9e;border-radius:20px;background:#100e26e8;color:#fff4d6!important;font:750 .71rem/1.1 var(--station-text,Arial,sans-serif);padding:7px 10px;min-height:32px;cursor:pointer;display:flex;align-items:center;gap:4px;box-shadow:0 2px 9px #0006}
+#road27 .road27-motion:hover,#road27 .road27-motion:focus-visible{background:#31234b;outline:2px solid #ffdc91;outline-offset:2px}
+#road27 .road27-countdown{position:relative;isolation:isolate;overflow:hidden;border-color:#e1b86d90;background:linear-gradient(130deg,#352044,#111932 70%);box-shadow:0 7px 24px #0004}
+#road27 .road27-countdown::after{content:"";height:2px;position:absolute;top:0;left:0;right:0;background:linear-gradient(90deg,transparent,#ffd570,#ff93c5,#8aeeff,transparent);background-size:200% 100%;animation:road27-line 3.6s linear infinite}
+#road27 .road27-digits>div{background:linear-gradient(180deg,#211c36 0%,#141527 48%,#100e24 49%,#211b31 100%);border-color:#a88b533f;border-bottom:2px solid #493c55;box-shadow:inset 0 1px 0 #ffffff13;overflow:hidden}
+#road27 .road27-digits>div:last-child{border-color:#e8bc5c8c;box-shadow:inset 0 0 16px #e6a8421c,0 0 10px #eeb46b1a}
+#road27 .road27-digits b{color:#ffe3a1;text-shadow:0 0 13px #ffc96191,0 2px 0 #96744466}
+#road27[data-phase="reveal"] .road27-reveal-pyro{position:absolute;inset:0;z-index:-1;opacity:.72;mix-blend-mode:screen;mask-image:linear-gradient(90deg,#000 0%,#000 16%,transparent 30%,transparent 70%,#000 84%,#000 100%)}
+#road27[data-phase="reveal"] .road27-art{animation-duration:3s;border-color:#ffe9b0}
+#road27[data-phase="reveal"] .road27-spotlights{animation-duration:3.8s}
+#road27[data-motion="paused"] *,#road27[data-motion="paused"] *::before,#road27[data-motion="paused"] *::after,#road27[data-motion="paused"]::before,#road27[data-motion="paused"]::after{animation-play-state:paused!important}
+#road27[data-motion="paused"] :is(.road27-fireworks,.road27-spotlights,.road27-lights,.road27-reveal-pyro){visibility:hidden}
+@media(max-width:440px){html[data-djf-home] #main#main #road27 .road27-motion{padding:5px 8px;min-height:30px;font-size:.65rem;top:6px;right:6px}#road27 .road27-stage-tag{font-size:.64rem;max-width:90%}}
+@media(prefers-reduced-motion:reduce){#road27::after,#road27 *::before,#road27 *::after{animation:none!important}#road27 .road27-reveal-pyro{display:none!important}}
