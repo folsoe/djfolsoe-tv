@@ -23,6 +23,7 @@ function image(key){const i=el('img');i.src='/assets/folsoe/'+key+'.webp';i.alt=
 function dateText(date){return new Intl.DateTimeFormat(locale[language()],{dateStyle:'long',timeZone:'Europe/Copenhagen'}).format(new Date(date+'T12:00:00+01:00'))}
 function card(cls,title){const a=el('article','ce-card '+cls);a.append(el('h3','ce-label',title));return a;}
 function render(force=false){
+ document.querySelectorAll('[data-editorial-jump]').forEach(a=>a.textContent=['Dagens historie & quiz','Daily story & quiz','Tagesgeschichte & Quiz'][language()]);
  const l=language(),d=E.today(),feed=E.get(),id=[feed?.edition,d?.date,l,selected,answers.get(d?.date)].join(':');if(!force&&id===painted)return;painted=id;
  const header=el('header','ce-head');header.append(el('p','ce-eyebrow',tr('desk')),el('h2','',tr('heading')),el('p','ce-intro',tr('intro')));header.querySelector('h2').id='redaktionen-title';
  if(!feed||!d){const p=el('p','ce-loading',tr('loading'));root.replaceChildren(header,p);return}
