@@ -147,6 +147,8 @@
   }
   const trackable = () => (config.partners || []).filter(row =>
     /^[a-z0-9_]{3,25}$/.test(row.login) && typeof row.name === 'string').slice(0, 12);
+  // Reuse the same verified live checks on the editorial radar. No extra requests.
+  window.DJF_STATION_RADAR={rows:()=>{const now=Date.now();return trackable().map(channel=>{const state=partnerData.get(channel.login),fresh=state&&now-state.checked<time.stale;return {login:channel.login,name:channel.name,status:fresh?(state.live?'live':'offline'):'unknown'};});}};
   function communityFeed() {
     const now = Date.now();
     const candidates = trackable();
@@ -289,3 +291,4 @@
     refreshCommunity();
   }, time.live);
 })();
+

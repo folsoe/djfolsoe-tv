@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "edition": "2026-W52-pilot",
+  "publishedAt": "2026-12-25T00:00:00+01:00",
+  "expiresAt": "2027-01-01T00:00:00+01:00",
+  "days": [
+    {
+      "date": "2026-12-25",
+      "show": "weekend",
+      "headline": [
+        "Når bas og stortromme giver hinanden plads",
+        "Making room for the kick and bass",
+        "Wenn Bass und Kick sich Platz machen"
+      ],
+      "lead": [
+        "Den karakteristiske pumpende lyd i dansemusik kan komme fra sidechain-kompression.",
+        "That familiar pumping sound in dance music can be created with sidechain compression.",
+        "Das typische Pumpen in Dance-Musik kann durch Sidechain-Kompression entstehen."
+      ],
+      "body": [
+        "Når stortrommen slår, kan den styre kompressoren på bas eller synth, så niveauet kort falder. Når slaget er forbi, stiger niveauet igen. Lyt efter, hvordan den bevægelse kan være lige så vigtig for groovet som selve tonerne.",
+        "A kick drum can trigger compression on a bass or synth, briefly reducing its level. As the beat passes, the level rises again. Listen to how that movement can be as important to the groove as the notes themselves.",
+        "Eine Kick kann den Kompressor für Bass oder Synthesizer auslösen und damit deren Lautstärke kurz absenken. Danach steigt sie wieder an. Achtet darauf, wie wichtig diese Bewegung für den Groove sein kann."
+      ],
+      "source": {
+        "name": "Ableton",
+        "url": "https://www.ableton.com/en/blog/elphnt-introduction-sidechaining-live/"
+      },
+      "quiz": {
+        "question": [
+          "Hvilket instrument styrer ofte den pumpende sidechain-effekt?",
+          "Which instrument often triggers that pumping effect?",
+          "Welches Instrument löst häufig den pumpenden Effekt aus?"
+        ],
+        "options": [
+          [
+            "Stortrommen",
+            "Kick drum",
+            "Kickdrum"
+          ],
+          [
+            "Tamburinen",
+            "Tambourine",
+            "Tamburin"
+          ],
+          [
+            "Saxofonen",
+            "Saxophone",
+            "Saxofon"
+          ]
+        ],
+        "answer": 0
+      },
+      "topic": [
+        "Hvilken bassline kan få dig op af stolen?",
+        "Which bassline gets you out of your chair?",
+        "Welche Bassline holt dich vom Stuhl?"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "show": "retro",
+      "headline": [
+        "Pladespilleren, der blev et instrument",
+        "The turntable that became an instrument",
+        "Der Plattenspieler, der zum Instrument wurde"
+      ],
+      "lead": [
+        "Technics SL-1200 kom på markedet i 1972. Den stabile direkte fremdrift gjorde den attraktiv for DJ'er.",
+        "Technics launched the SL-1200 in 1972. Its steady direct-drive system made it appealing to DJs.",
+        "Der Technics SL-1200 kam 1972 auf den Markt. Sein stabiler Direktantrieb machte ihn für DJs attraktiv."
+      ],
+      "body": [
+        "I stedet for en rem er motoren forbundet direkte med pladetallerkenen. Til DJ-brug gjorde den hurtige opstart og hastighedskontrol det lettere at arbejde med to plader. En maskine til afspilning blev i hænderne på DJ'en også et kreativt værktøj.",
+        "The motor is connected directly to the platter rather than using a belt. Fast start-up and speed control helped DJs work with two records. In a DJ's hands, a playback machine became a creative tool.",
+        "Statt über einen Riemen treibt der Motor den Plattenteller direkt an. Schneller Anlauf und Geschwindigkeitsregelung halfen DJs beim Arbeiten mit zwei Platten. Aus einem Abspielgerät wurde in ihren Händen ein kreatives Werkzeug."
+      ],
+      "source": {
+        "name": "Technics",
+        "url": "https://www.technics.com/global/home/sl1200/heritage.html"
+      },
+      "quiz": {
+        "question": [
+          "I hvilket år kom den første SL-1200?",
+          "In which year did the first SL-1200 arrive?",
+          "In welchem Jahr erschien der erste SL-1200?"
+        ],
+        "options": [
+          [
+            "1962",
+            "1962",
+            "1962"
+          ],
+          [
+            "1972",
+            "1972",
+            "1972"
+          ],
+          [
+            "1982",
+            "1982",
+            "1982"
+          ]
+        ],
+        "answer": 1
+      },
+      "topic": [
+        "Hvad var din første plade eller kassette?",
+        "What was your first record or cassette?",
+        "Was war deine erste Schallplatte oder Kassette?"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "show": "eurodance",
+      "headline": [
+        "Da weekenden røg ind på hitlisten",
+        "When The Weekend hit the chart",
+        "Als The Weekend die Charts eroberte"
+      ],
+      "lead": [
+        "Michael Gray nåede nummer 6 på den britiske downloadhitliste med The Weekend i november 2004.",
+        "Michael Gray reached number six on the UK singles download chart with The Weekend in November 2004.",
+        "Michael Gray erreichte mit The Weekend im November 2004 Platz sechs der britischen Downloadcharts."
+      ],
+      "body": [
+        "Et klubnummer kan leve både på dansegulvet og på radioen. Den længere 12-inch-version giver DJ'en ekstra plads til at bygge overgangen op. Sæt øret på introen, og mærk forskellen mellem et nummer i et mix og et nummer for sig selv.",
+        "A club record can work equally well on the dancefloor and on the radio. An extended 12-inch mix gives a DJ more room to build a transition. Listen to the introduction and notice the difference between a record in a mix and a record heard on its own.",
+        "Ein Clubtrack kann sowohl auf der Tanzfläche als auch im Radio funktionieren. Der längere 12-Inch-Mix gibt DJs mehr Raum für den Übergang. Hört auf das Intro und achtet auf den Unterschied zwischen einem Track im Mix und für sich allein."
+      ],
+      "source": {
+        "name": "Official Charts",
+        "url": "https://www.officialcharts.com/songs/michael-gray-the-weekend/"
+      },
+      "quiz": {
+        "question": [
+          "Hvor højt nåede The Weekend på den britiske downloadhitliste?",
+          "How high did The Weekend reach on the UK download chart?",
+          "Welchen Platz erreichte The Weekend in den britischen Downloadcharts?"
+        ],
+        "options": [
+          [
+            "Nr. 1",
+            "No. 1",
+            "Platz 1"
+          ],
+          [
+            "Nr. 6",
+            "No. 6",
+            "Platz 6"
+          ],
+          [
+            "Nr. 20",
+            "No. 20",
+            "Platz 20"
+          ]
+        ],
+        "answer": 1
+      },
+      "topic": [
+        "Hvilket klubhit er din officielle weekendstart?",
+        "Which club anthem officially starts your weekend?",
+        "Mit welchem Clubhit beginnt für dich das Wochenende?"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "show": "trance",
+      "headline": [
+        "OceanLab: trance med en stemme",
+        "OceanLab: trance with a voice",
+        "OceanLab: Trance mit einer Stimme"
+      ],
+      "lead": [
+        "OceanLab samlede Above & Beyond og sangerinden Justine Suissa. Albummet Sirens of the Sea kom i 2008.",
+        "OceanLab brought Above & Beyond together with singer Justine Suissa. Sirens of the Sea arrived in 2008.",
+        "OceanLab vereinte Above & Beyond mit Sängerin Justine Suissa. Sirens of the Sea erschien 2008."
+      ],
+      "body": [
+        "Anjunabeats udgav i 2024 en omfattende samling med projektets numre, nye remixes og akustiske fortolkninger. Det giver en oplagt lytteleg: Hvilken del af en tranceklassiker bærer stadig følelsen, hvis du fjerner beatet?",
+        "In 2024, Anjunabeats released a collection bringing together the project's tracks, new remixes and acoustic versions. Here is a listening challenge: what part of a trance classic carries the emotion when you take the beat away?",
+        "2024 veröffentlichte Anjunabeats eine Sammlung mit den Titeln des Projekts, neuen Remixen und Akustikversionen. Eine Hörfrage dazu: Was trägt bei einem Tranceklassiker die Emotion, wenn der Beat wegfällt?"
+      ],
+      "source": {
+        "name": "Anjunabeats",
+        "url": "https://anjunabeats.com/products/442765-oceanlab-the-anthology"
+      },
+      "quiz": {
+        "question": [
+          "Hvem er OceanLabs sangerinde?",
+          "Who sings with OceanLab?",
+          "Wer ist die Sängerin bei OceanLab?"
+        ],
+        "options": [
+          [
+            "JES",
+            "JES",
+            "JES"
+          ],
+          [
+            "Emma Hewitt",
+            "Emma Hewitt",
+            "Emma Hewitt"
+          ],
+          [
+            "Justine Suissa",
+            "Justine Suissa",
+            "Justine Suissa"
+          ]
+        ],
+        "answer": 2
+      },
+      "topic": [
+        "Er det stemmen eller melodien, der giver dig gåsehud?",
+        "Is it the voice or the melody that gives you goosebumps?",
+        "Ist es die Stimme oder die Melodie, die dir Gänsehaut macht?"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "show": "retro",
+      "headline": [
+        "Shattered Dreams tog den lange vej til toppen",
+        "Shattered Dreams took the scenic route",
+        "Shattered Dreams nahm den langen Weg nach oben"
+      ],
+      "lead": [
+        "Johnny Hates Jazz begyndte på nummer 92 på den britiske singlehitliste i marts 1987 og nåede nummer 5 i maj.",
+        "Johnny Hates Jazz entered the UK singles chart at number 92 in March 1987 and climbed to number five in May.",
+        "Johnny Hates Jazz stiegen im März 1987 auf Platz 92 der britischen Singlecharts ein und erreichten im Mai Platz fünf."
+      ],
+      "body": [
+        "Et hit behøver ikke slå igennem på første uge. Shattered Dreams var i alt på den britiske top 100 i 16 uger. Hvilket nummer husker du som en sang, der langsomt voksede på dig, indtil radioen næsten ikke kunne spille andet?",
+        "A hit does not have to explode in its first week. Shattered Dreams spent 16 weeks in the UK Top 100. Which record slowly grew on you until it felt as if it was everywhere on the radio?",
+        "Ein Hit muss nicht in der ersten Woche durchstarten. Shattered Dreams blieb insgesamt 16 Wochen in den britischen Top 100. Welcher Song wuchs dir langsam ans Herz, bis du ihn gefühlt überall im Radio gehört hast?"
+      ],
+      "source": {
+        "name": "Official Charts",
+        "url": "https://www.officialcharts.com/songs/johnny-hates-jazz-shattered-dreams/"
+      },
+      "quiz": {
+        "question": [
+          "Hvilken gruppe stod bag Shattered Dreams?",
+          "Which group recorded Shattered Dreams?",
+          "Welche Gruppe nahm Shattered Dreams auf?"
+        ],
+        "options": [
+          [
+            "ABC",
+            "ABC",
+            "ABC"
+          ],
+          [
+            "Johnny Hates Jazz",
+            "Johnny Hates Jazz",
+            "Johnny Hates Jazz"
+          ],
+          [
+            "Go West",
+            "Go West",
+            "Go West"
+          ]
+        ],
+        "answer": 1
+      },
+      "topic": [
+        "Hvilket radiohit tog tid at blive din favorit?",
+        "Which radio hit took a while to become your favourite?",
+        "Welcher Radiohit wurde erst mit der Zeit dein Favorit?"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "show": "eurodance",
+      "headline": [
+        "Detroit på toppen af klubhitlisten",
+        "Detroit at the top of the dance chart",
+        "Detroit an der Spitze der Dancecharts"
+      ],
+      "lead": [
+        "Fedde Le Grands Put Your Hands Up For Detroit lå nummer 1 på den britiske dance-singlehitliste i ugen fra 31. december 2006.",
+        "Fedde Le Grand's Put Your Hands Up For Detroit topped the UK Dance Singles Chart in the week beginning 31 December 2006.",
+        "Fedde Le Grands Put Your Hands Up For Detroit stand in der Woche ab dem 31. Dezember 2006 an der Spitze der britischen Dance-Singlecharts."
+      ],
+      "body": [
+        "Det havde på det tidspunkt samlet 20 uger på listen. Et enkelt genkendeligt hook kan samle en hel klub. Lyt efter kontrasten mellem den markante rytme og pauserne i et godt DJ-mix – det er ofte der, forventningen bliver bygget op.",
+        "By then it had spent 20 weeks on the chart. One distinctive hook can unite a whole club. Listen for the contrast between a strong rhythm and the spaces in a good DJ mix – that is often where anticipation builds.",
+        "Zu diesem Zeitpunkt war der Titel seit 20 Wochen in den Charts. Ein unverwechselbarer Hook kann einen ganzen Club verbinden. Hört im DJ-Mix auf den Kontrast zwischen Rhythmus und Pausen – dort entsteht oft die Spannung."
+      ],
+      "source": {
+        "name": "Official Charts",
+        "url": "https://www.officialcharts.com/charts/dance-singles-chart/20061231/104/"
+      },
+      "quiz": {
+        "question": [
+          "Hvilken by er nævnt i Fedde Le Grands hit?",
+          "Which city features in Fedde Le Grand's hit title?",
+          "Welche Stadt steht im Titel von Fedde Le Grands Hit?"
+        ],
+        "options": [
+          [
+            "Chicago",
+            "Chicago",
+            "Chicago"
+          ],
+          [
+            "Detroit",
+            "Detroit",
+            "Detroit"
+          ],
+          [
+            "Berlin",
+            "Berlin",
+            "Berlin"
+          ]
+        ],
+        "answer": 1
+      },
+      "topic": [
+        "Hvilket nummer får hænderne op hver eneste gang?",
+        "Which tune gets your hands in the air every time?",
+        "Bei welchem Track gehen deine Hände jedes Mal hoch?"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "show": "retro",
+      "headline": [
+        "Da Player bad om en chance til",
+        "When Player asked for another chance",
+        "Als Player um eine zweite Chance bat"
+      ],
+      "lead": [
+        "Player kom ind på den britiske singlehitliste med Baby Come Back i februar 1978 og nåede nummer 32.",
+        "Player entered the UK singles chart with Baby Come Back in February 1978 and reached number 32.",
+        "Player stiegen im Februar 1978 mit Baby Come Back in die britischen Singlecharts ein und erreichten Platz 32."
+      ],
+      "body": [
+        "En hitlisteplacering fortæller kun en del af historien. Et omkvæd kan leve videre i radioen, pladesamlinger og menneskers minder længe efter, at nummeret forlader hitlisten. Det er netop dét, vi leder efter i Retro Hits.",
+        "A chart position tells only part of the story. A chorus can live on in radio shows, record collections and people's memories long after the single leaves the chart. That is exactly what we look for in Retro Hits.",
+        "Eine Chartplatzierung erzählt nur einen Teil der Geschichte. Ein Refrain kann im Radio, in Plattensammlungen und in Erinnerungen noch lange weiterleben. Genau danach suchen wir bei Retro Hits."
+      ],
+      "source": {
+        "name": "Official Charts",
+        "url": "https://www.officialcharts.com/songs/player-baby-come-back/"
+      },
+      "quiz": {
+        "question": [
+          "Hvilket år kom Player på den britiske hitliste med Baby Come Back?",
+          "In which year did Player enter the UK chart with Baby Come Back?",
+          "In welchem Jahr kam Player mit Baby Come Back in die britischen Charts?"
+        ],
+        "options": [
+          [
+            "1978",
+            "1978",
+            "1978"
+          ],
+          [
+            "1988",
+            "1988",
+            "1988"
+          ],
+          [
+            "1998",
+            "1998",
+            "1998"
+          ]
+        ],
+        "answer": 0
+      },
+      "topic": [
+        "Hvilken sang vil du tage med ind i det nye år?",
+        "Which song would you take into the new year?",
+        "Welchen Song nimmst du mit ins neue Jahr?"
+      ]
+    }
+  ],
+  "shows": {
+    "trance": {
+      "name": "Trance Tuesday",
+      "feature": [
+        "Melodien, der løfter os",
+        "Melodies that lift us",
+        "Melodien, die uns tragen"
+      ],
+      "short": [
+        "Lyt efter rejsen fra det rolige breakdown til det store klimaks.",
+        "Listen to the journey from the quiet breakdown to the big climax.",
+        "Achtet auf den Weg vom ruhigen Breakdown zum großen Höhepunkt."
+      ],
+      "topic": [
+        "Hvad skal en perfekt trance-aften indeholde: vokal, progressiv eller uplifting?",
+        "What makes your perfect trance night: vocal, progressive or uplifting?",
+        "Was gehört zu deinem perfekten Tranceabend: Vocal, Progressive oder Uplifting?"
+      ],
+      "recommendations": [
+        "Nalin & Kane – Beachball",
+        "Robert Nickson – Spiral",
+        "Daniel Kandi – Nova"
+      ],
+      "poll": {
+        "question": [
+          "Hvilken tranceperle får din stemme?",
+          "Which trance gem gets your vote?",
+          "Welcher Tranceklassiker bekommt deine Stimme?"
+        ],
+        "options": [
+          "Nalin & Kane – Beachball",
+          "Robert Nickson – Spiral",
+          "Daniel Kandi – Nova"
+        ]
+      }
+    },
+    "eurodance": {
+      "name": "Classic Dance #90 #00",
+      "feature": [
+        "Tilbage i klubben",
+        "Back in the club",
+        "Zurück in den Club"
+      ],
+      "short": [
+        "Lange klubmix, gamle dansegulve og de numre, du aldrig helt glemte.",
+        "Extended club mixes, old dancefloors and the records you never quite forgot.",
+        "Lange Clubmixe, alte Tanzflächen und Tracks, die du nie ganz vergessen hast."
+      ],
+      "topic": [
+        "90'erne eller 00'erne? Hvilket årti vandt dit dansegulv?",
+        "The '90s or the '00s—which decade won your dancefloor?",
+        "90er oder 2000er – welches Jahrzehnt gewann deine Tanzfläche?"
+      ],
+      "recommendations": [
+        "Michael Gray – The Weekend",
+        "Livin’ Joy – Dreamer",
+        "Da Hool – Meet Her at the Loveparade"
+      ],
+      "poll": {
+        "question": [
+          "Hvilket klubhit skal øverst på seernes liste?",
+          "Which club anthem belongs at the top of your list?",
+          "Welcher Clubhit gehört ganz oben auf eure Liste?"
+        ],
+        "options": [
+          "Michael Gray – The Weekend",
+          "Livin’ Joy – Dreamer",
+          "Da Hool – Meet Her at the Loveparade"
+        ]
+      }
+    },
+    "weekend": {
+      "name": "Weekend",
+      "feature": [
+        "Din weekend, dit dansegulv",
+        "Your weekend, your dancefloor",
+        "Dein Wochenende, deine Tanzfläche"
+      ],
+      "short": [
+        "Fra den første varme groove til en hel aften med energi og fællesskab.",
+        "From the first warm groove to a night full of energy and good company.",
+        "Vom ersten warmen Groove bis zum Abend voller Energie und guter Gesellschaft."
+      ],
+      "topic": [
+        "Starter din weekend med house, EDM eller et klassisk klubhit?",
+        "Does your weekend begin with house, EDM or a classic club anthem?",
+        "Beginnt dein Wochenende mit House, EDM oder einem Clubklassiker?"
+      ],
+      "recommendations": [
+        "Kölsch, Alex Kennon – Superburro",
+        "Lost Frequencies – Don’t Forget (About Me)",
+        "Chris Lorenzo, Chromeo – Fancy Footwork"
+      ],
+      "poll": {
+        "question": [
+          "Hvilket nummer sætter gang i weekenden?",
+          "Which track gets your weekend going?",
+          "Welcher Track bringt dein Wochenende in Schwung?"
+        ],
+        "options": [
+          "Kölsch, Alex Kennon – Superburro",
+          "Lost Frequencies – Don’t Forget (About Me)",
+          "Chris Lorenzo, Chromeo – Fancy Footwork"
+        ]
+      }
+    },
+    "retro": {
+      "name": "Retro Hits",
+      "feature": [
+        "En sang, et minde",
+        "One song, one memory",
+        "Ein Song, eine Erinnerung"
+      ],
+      "short": [
+        "Danske og internationale radiofavoritter fra dengang pladesamlingen fortalte din historie.",
+        "Danish and international radio favourites from when your record collection told your story.",
+        "Dänische und internationale Radiofavoriten aus der Zeit, als deine Plattensammlung deine Geschichte erzählte."
+      ],
+      "topic": [
+        "Hvilken sang minder dig om din første bil, fest eller forelskelse?",
+        "Which song reminds you of your first car, party or romance?",
+        "Welcher Song erinnert dich an dein erstes Auto, die erste Party oder die erste Liebe?"
+      ],
+      "recommendations": [
+        "Player – Baby Come Back",
+        "Søs Fenger – Inderst inde",
+        "Johnny Hates Jazz – Shattered Dreams"
+      ],
+      "poll": {
+        "question": [
+          "Hvilken retrofavorit har den største plads i hjertet?",
+          "Which retro favourite has the biggest place in your heart?",
+          "Welcher Retro-Favorit hat den größten Platz in deinem Herzen?"
+        ],
+        "options": [
+          "Player – Baby Come Back",
+          "Søs Fenger – Inderst inde",
+          "Johnny Hates Jazz – Shattered Dreams"
+        ]
+      }
+    }
+  },
+  "viewerResults": []
+}
