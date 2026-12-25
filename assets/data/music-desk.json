@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stories": [
+    {
+      "id": "enoo-napa-sommers-t-man-washa-2026",
+      "date": "2026-12-25",
+      "kind": "release",
+      "title": [
+        "Et strandet gqom-remix blev til Washa med Enoo Napa",
+        "A stalled gqom remix led to Enoo Napa’s Washa",
+        "Aus einem gescheiterten Gqom-Remix wurde Enoo Napas Washa"
+      ],
+      "intro": [
+        "I et nyt interview fortæller Enoo Napa, hvordan problemer med rettighederne til iParty fik ham og SOMMERS til at skrive et nyt nummer med T-Man.",
+        "In a new interview, Enoo Napa explains how trouble clearing iParty led him and SOMMERS to make an original track with T-Man.",
+        "In einem neuen Interview erzählt Enoo Napa, wie Probleme mit den Rechten an iParty ihn und SOMMERS zu einem neuen Stück mit T-Man führten."
+      ],
+      "story": [
+        "Enoo Napa og de London-baserede brødre i SOMMERS havde allerede spillet deres remix af det sydafrikanske gqom-nummer iParty for et klubpublikum. Da det blev svært at få rettighederne på plads, inviterede de sangens vokalist T-Man med ind i et nyt projekt. Det fortæller Enoo Napa i et interview hos Beatportal den 23. december. Resultatet, Washa, udkom den 27. november på SOMMERS’ NOLAND RECORDS.\n\nDe lagde arrangementet om, og T-Man skrev en ny tekst på isiZulu. Enoo Napa beskriver de korte råb og drilske vendinger i vokalen som noget, han genkender fra sydafrikanske fester, hvor folk bruger dem til at få hinanden med. Den måde at henvende sig til et dansegulv på blev en del af det nye nummer sammen med træk fra gqom, kwaito og Afro Tech.\n\nDet, de ville bevare fra remixet, var den reaktion, de havde oplevet i klubberne. Med T-Man i studiet kunne de bygge en ny sang omkring den erfaring. Samarbejdet gav samtidig Enoo Napa en vokaltradition at arbejde med, som han fortæller, at han ikke tidligere havde brugt på den måde.",
+        "Enoo Napa and the London-based brothers behind SOMMERS had already played their remix of the South African gqom track iParty to club crowds. When it proved difficult to clear the rights, they invited the song’s vocalist, T-Man, into a new project. Enoo Napa recounted the process in a Beatportal interview on 23 December. The resulting track, Washa, came out on 27 November on SOMMERS’ NOLAND RECORDS.\n\nThe producers rearranged the music and T-Man wrote new words in isiZulu. Enoo Napa describes the short chants and teasing phrases in the vocal as something he recognises from South African parties, where people use them to draw each other in. That way of addressing a dancefloor became part of the new track alongside elements of gqom, kwaito and Afro Tech.\n\nWhat the producers wanted to carry over from the remix was the response they had seen in clubs. Having T-Man in the studio let them build a new song around that experience. It also gave Enoo Napa a chance to work with a vocal tradition that he says he had never used in quite this way.",
+        "Enoo Napa und die in London lebenden Brüder von SOMMERS hatten ihren Remix des südafrikanischen Gqom-Tracks iParty bereits vor Clubpublikum gespielt. Als sich die Rechte nur schwer klären ließen, luden sie den Sänger des Originals, T-Man, zu einem neuen Projekt ein. Das erzählt Enoo Napa im Beatportal-Interview vom 23. Dezember. Das Ergebnis, Washa, erschien am 27. November auf SOMMERS’ Label NOLAND RECORDS.\n\nDie Produzenten bauten das Arrangement um, und T-Man schrieb einen neuen Text auf isiZulu. Die kurzen Rufe und neckischen Wendungen im Gesang kennt Enoo Napa von südafrikanischen Partys, wo die Leute einander damit zum Mitmachen animieren. Diese Art, das Publikum auf der Tanzfläche anzusprechen, ging neben Elementen aus Gqom, Kwaito und Afro Tech in das neue Stück ein.\n\nVom Remix wollten die Produzenten vor allem die Reaktion bewahren, die sie in den Clubs erlebt hatten. Mit T-Man im Studio konnten sie aus dieser Erfahrung einen eigenen Song entwickeln. Für Enoo Napa war es zugleich eine Gelegenheit, mit einer Gesangstradition zu arbeiten, die er nach eigener Aussage zuvor so noch nie eingesetzt hatte."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beatportal.com/articles/1772347-enoo-napa-on-preserving-the-essence-of-afro-house-while-pushing-its-boundaries",
+          "label": "Beatportal · Enoo Napa interview, 23 December"
+        },
+        {
+          "url": "https://sommersuk.com/music/washa/",
+          "label": "SOMMERS · Washa"
+        },
+        {
+          "url": "https://music.apple.com/us/album/washa-single/6824756136",
+          "label": "Apple Music · Release date and credits"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/58/d9/9e58d988-c5f6-264c-b4cc-469b195da984/cover.jpg/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/washa-single/6824756136",
+        "caption": "Enoo Napa, SOMMERS (UK) & T-Man · Washa"
+      }
+    },
     {
       "id": "tommy-farrow-lilac-purified-2026",
       "date": "2026-12-24",
@@ -207,45 +246,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/80/50/1c80502d-6eef-a1f6-54e9-a9cb77f6ce33/8721741101635.png/1200x630wp-60.jpg",
         "credit": "https://music.apple.com/us/album/move-for-me-whethan-remix-single/6847714372",
         "caption": "Kaskade & deadmau5 · Move for Me (Whethan Remix)"
-      }
-    },
-    {
-      "id": "chainsmokers-crankdat-the-middle-2026",
-      "date": "2026-12-19",
-      "kind": "release",
-      "title": [
-        "Fra en Ultra-åbner til The Middle med The Chainsmokers og Crankdat",
-        "From an Ultra opener to The Middle with The Chainsmokers and Crankdat",
-        "Vom Ultra-Auftakt zu The Middle mit The Chainsmokers und Crankdat"
-      ],
-      "intro": [
-        "The Chainsmokers åbnede deres Ultra-sæt i 2016 med Crankdats Game Over. Ti år senere udgiver de deres første originale samarbejde.",
-        "The Chainsmokers opened their 2016 Ultra set with Crankdat’s Game Over. A decade later, they have released their first original collaboration.",
-        "The Chainsmokers eröffneten ihr Ultra-Set 2016 mit Crankdats Game Over. Zehn Jahre später erscheint ihre erste gemeinsame Eigenproduktion."
-      ],
-      "story": [
-        "Da The Chainsmokers åbnede deres Ultra Music Festival-sæt i 2016, valgte de Game Over, en tidlig udgivelse fra den unge producer Crankdat. Nummeret blev ifølge The Garnette Report en del af duoens sæt det år. Crankdat remixede siden deres Closer, og 18. december 2026 udgav de The Middle, deres første originale nummer sammen. Forbindelsen begyndte altså med et nummer, duoen valgte til sit eget sæt, længe før de skrev musik sammen.\n\nThe Middle er med på Light Year, en EP på The Chainsmokers’ eget selskab Secondhand Happiness. Apple Music beskriver udgivelsen som første del af en EP-serie efter duoens skifte til at udgive uafhængigt. Hvor Take What You Need og Baby trækker mod synthpræget indiepop, bygger samarbejdet med Crankdat op til et markant drop. På en EP, hvor duoen flere steder holder igen, giver historien fra Ultra genlyd i netop det nummer, der er mest direkte rettet mod festivalscenen.",
-        "When The Chainsmokers opened their Ultra Music Festival set in 2016, they chose Game Over, an early release by the young producer Crankdat. The Garnette Report says it became a fixture in their sets that year. Crankdat later remixed their hit Closer, and on 18 December 2026 they released The Middle, their first original track together. The relationship began with a record the duo chose for their own set, years before they made one together.\n\nThe Middle appears on Light Year, an EP on The Chainsmokers’ own Secondhand Happiness imprint. Apple Music describes it as the first in a series of EPs following their move to independent releases. Take What You Need and Baby lean towards synth-led indie pop, while the Crankdat collaboration builds towards a pronounced drop. On a record where the duo often hold back, the history with Ultra echoes most clearly in the track that reaches most directly for the festival stage.",
-        "Als The Chainsmokers 2016 ihr Set beim Ultra Music Festival eröffneten, wählten sie Game Over, eine frühe Veröffentlichung des jungen Produzenten Crankdat. Laut The Garnette Report wurde der Track in jenem Jahr fester Bestandteil ihrer Sets. Später remixte Crankdat ihren Hit Closer. Am 18. Dezember 2026 erschien mit The Middle ihr erstes gemeinsames Original. Die Verbindung begann mit einem Track, den das Duo für sein eigenes Set auswählte, Jahre bevor sie zusammen Musik machten.\n\nThe Middle steht auf Light Year, einer EP auf dem eigenen Label Secondhand Happiness. Apple Music beschreibt sie als Auftakt einer EP-Reihe nach dem Wechsel zu unabhängigen Veröffentlichungen. Take What You Need und Baby tendieren zu synthgeprägtem Indiepop, während die Zusammenarbeit mit Crankdat auf einen markanten Drop zusteuert. Auf einer EP, auf der sich das Duo oft zurücknimmt, klingt die Geschichte von Ultra gerade in dem Stück nach, das am deutlichsten auf die Festivalbühne zielt."
-      ],
-      "sources": [
-        {
-          "url": "https://thechainsmokers.bandcamp.com/track/the-middle",
-          "label": "The Chainsmokers · Bandcamp"
-        },
-        {
-          "url": "https://music.apple.com/us/album/light-year-ep/6845313372",
-          "label": "Apple Music · Light Year"
-        },
-        {
-          "url": "https://thegarnettereport.com/art/music/the-chainsmokers-crankdat-meet-iin-the-middle/",
-          "label": "The Garnette Report · Collaboration history"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a4019851379_5.jpg",
-        "credit": "https://thechainsmokers.bandcamp.com/track/the-middle",
-        "caption": "The Middle · The Chainsmokers & Crankdat"
       }
     }
   ]
