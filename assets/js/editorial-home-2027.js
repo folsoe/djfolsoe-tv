@@ -12,9 +12,9 @@ correct:['Rigtigt!','Correct!','Richtig!'],wrong:['Ikke helt. Det rigtige svar e
 again:['Prøv igen','Try again','Erneut versuchen'],topic:['Dagens samtaleemne','Today’s conversation','Gesprächsthema des Tages'],chat:['Åbn Twitch-chatten','Open Twitch chat','Twitch-Chat öffnen'],
 shows:['Fire shows. Fire musikuniverser.','Four shows. Four musical worlds.','Vier Shows. Vier Musikwelten.'],showTopic:['I chatten','In chat','Im Chat'],recommend:['Redaktionens anbefalinger','Editor’s picks','Tipps der Redaktion'],showLink:['Udforsk showet','Explore the show','Entdecke die Show'],
 chart:['Seernes hitliste','Listeners’ chart','Eure Hitliste'],chartEmpty:['Vi afventer de første verificerede musikstemmer fra Twitch-chatten.','We’re waiting for the first verified music votes from Twitch chat.','Wir warten auf die ersten bestätigten Musikstimmen aus dem Twitch-Chat.'],chartNote:['Når en musikafstemning vises på studie-TV, kan du stemme i chatten. Offentliggjorte resultater vises her.','When a music vote appears on the studio TV, you can vote in chat. Published results appear here.','Wenn eine Musikabstimmung im Studio-TV erscheint, kannst du im Chat abstimmen. Veröffentlichte Ergebnisse erscheinen hier.'],votes:['stemmer','votes','Stimmen'],published:['Offentliggjort af redaktionen','Published by the music desk','Von der Redaktion veröffentlicht'],
-radar:['Danske DJs på Twitch','Danish DJs on Twitch','Dänische DJs auf Twitch'],radarText:['Live-status for kanaludvalget i vores DJ-radar.','Live status for the channels in our DJ radar.','Live-Status der Kanäle in unserem DJ-Radar.'],live:['Live nu','Live now','Jetzt live'],offline:['Offline','Offline','Offline'],unknown:['Ikke bekræftet','Not confirmed','Nicht bestätigt'],radarEmpty:['Status er ikke tilgængelig lige nu.','Live status is unavailable right now.','Der Live-Status ist derzeit nicht verfügbar.'],directory:['Find flere DJs på Twitch','Discover more DJs on Twitch','Weitere DJs auf Twitch entdecken'],loading:['Redaktionen gør næste udgave klar.','The music desk is preparing the next edition.','Die Redaktion bereitet die nächste Ausgabe vor.']
+radar:['Danske DJs på Twitch','Danish DJs on Twitch','Dänische DJs auf Twitch'],radarText:['Kun danske DJ-profiler. Live-status vises kun for Twitch-kategorien DJs.','Danish DJ profiles only. Live status is shown only for the Twitch DJs category.','Nur dänische DJ-Profile. Live-Status wird nur für die Twitch-Kategorie DJs angezeigt.'],live:['Live · DJ-set','Live · DJ set','Live · DJ-Set'],offline:['Offline','Offline','Offline'],unknown:['Status ikke bekræftet','Status not confirmed','Status nicht bestätigt'],radarEmpty:['Ingen DJ-profiler med tilgængelig status lige nu.','No DJ profiles with available status right now.','Derzeit keine DJ-Profile mit verfügbarem Status.'],directory:['Find flere DJs på Twitch','Discover more DJs on Twitch','Weitere DJs auf Twitch entdecken'],radarSource:['Kanalresearch: TwitchTracker','Channel research: TwitchTracker','Kanalrecherche: TwitchTracker'],liveCount:['DJ-sets live','DJ sets live','DJ-Sets live'],checked:['kontrollerede kanaler','channels checked','Kanäle geprüft'],showAll:['Vis alle DJ-profiler','Show all DJ profiles','Alle DJ-Profile anzeigen'],showLess:['Vis færre','Show fewer','Weniger anzeigen'],watching:['ser med','watching','schauen zu'],radarUnavailable:['Live-status afventer kontrol','Live status awaiting verification','Live-Status wird geprüft'],loading:['Redaktionen gør næste udgave klar.','The music desk is preparing the next edition.','Die Redaktion bereitet die nächste Ausgabe vor.']
 };
-let selected='retro',answers=new Map(),painted='',radarPaint='';
+let selected='retro',answers=new Map(),painted='',radarPaint='',radarExpanded=false;
 const language=()=>Math.max(0,langs.indexOf(document.documentElement.lang.slice(0,2)));
 const tr=k=>W[k][language()];const local=v=>v[language()]||v[0];
 function el(tag,cls='',text=''){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;}
@@ -42,16 +42,31 @@ function render(force=false){
  const lower=el('div','ce-lower'),chart=card('ce-chart',tr('chart'));chart.append(el('p','ce-muted',s.name));const results=feed.viewerResults.filter(r=>r.show===selected).sort((a,b)=>Date.parse(b.verifiedAt)-Date.parse(a.verifiedAt));const r=results[0];
  if(r){const list=el('ol','ce-chart-list');const items=r.options.map((title,i)=>({title,n:r.counts[i]})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);for(let i=0;i<items.length;i++){const x=items[i],rank=items.findIndex(v=>v.n===x.n)+1;const li=el('li');li.append(el('strong','',String(rank)),el('span','',x.title),el('span','ce-n',x.n+' '+tr('votes')));list.append(li)}chart.append(list,el('p','ce-muted',tr('published')+' · '+dateText(r.date)))}else chart.append(el('p','ce-empty',tr('chartEmpty')));
  chart.append(el('p','ce-muted',tr('chartNote')),link(tr('chat'),'https://www.twitch.tv/djfolsoe/chat'));
- const radar=card('ce-radar',tr('radar'));radar.append(el('p','ce-muted',tr('radarText')),el('div','ce-radar-list'),link(tr('directory'),'https://www.twitch.tv/directory/category/djs'));
+ const radar=card('ce-radar',tr('radar')),radarActions=el('div','ce-radar-links');radarActions.append(link(tr('directory'),'https://www.twitch.tv/directory/category/djs'),link(tr('radarSource'),'https://twitchtracker.com/channels/ranking/danish','ce-source-link'));radar.append(el('p','ce-muted',tr('radarText')),el('div','ce-radar-summary'),el('div','ce-radar-list'),el('div','ce-radar-more'),radarActions);
  lower.append(chart,radar);root.replaceChildren(header,dayGrid,showArea,lower);radarPaint='';renderRadar();
 }
 function renderRadar(){
- const dest=root.querySelector('.ce-radar-list');if(!dest)return;
- const rows=window.DJF_STATION_RADAR?.rows?.()||[],sig=language()+JSON.stringify(rows);if(sig===radarPaint)return;radarPaint=sig;
- if(!rows.length){dest.replaceChildren(el('p','ce-muted',tr('radarEmpty')));return}
- const list=rows.slice().sort((a,b)=>(b.status==='live')-(a.status==='live'));dest.replaceChildren(...list.map(row=>{const a=link(row.name,'https://www.twitch.tv/'+row.login,'ce-radar-row');a.dataset.state=row.status;const status=el('span','ce-status',tr(row.status));a.append(status);return a;}));
+ const dest=root.querySelector('.ce-radar-list'),summary=root.querySelector('.ce-radar-summary'),more=root.querySelector('.ce-radar-more');if(!dest||!summary||!more)return;
+ const radar=window.DJF_STATION_RADAR,rows=radar?.rows?.()||[],stats=radar?.summary?.()||{total:rows.length,checked:rows.filter(r=>r.status!=='unknown').length,live:rows.filter(r=>r.status==='live').length};
+ const sig=language()+JSON.stringify([rows,stats,radarExpanded]);if(sig===radarPaint)return;radarPaint=sig;
+ const number=new Intl.NumberFormat(locale[language()]),live=el('strong','ce-live-count',stats.checked?number.format(stats.live)+' '+tr('liveCount'):tr('radarUnavailable'));
+ if(stats.live>0)live.dataset.active='true';
+ summary.replaceChildren(live,el('span','ce-radar-count',stats.total?number.format(stats.checked)+' / '+number.format(stats.total)+' '+tr('checked'):''));
+ if(!rows.length){dest.replaceChildren(el('p','ce-muted',tr('radarEmpty')));more.replaceChildren();return;}
+ const rank=r=>r.status==='live'?0:r.status==='offline'?1:2;
+ const list=rows.slice().sort((a,b)=>rank(a)-rank(b)||a.name.localeCompare(b.name,locale[language()]));
+ const visible=radarExpanded?list:list.slice(0,Math.max(10,stats.live));
+ // Unconfirmed profiles remain clearly marked; only confirmed DJ sets are labelled live.
+ dest.replaceChildren(...visible.map(row=>{const a=link(row.name,'https://www.twitch.tv/'+row.login,'ce-radar-row');a.dataset.state=row.status;
+  const count=row.status==='live'&&Number.isSafeInteger(row.viewers)&&row.viewers>=0?' · '+number.format(row.viewers)+' '+tr('watching'):'';
+  const status=el('span','ce-status',tr(row.status)+count);a.append(status);return a;
+ }));
+ more.replaceChildren();
+ if(list.length>Math.max(10,stats.live)){const toggle=el('button','ce-radar-toggle',radarExpanded?tr('showLess'):tr('showAll')+' ('+list.length+')');toggle.type='button';toggle.setAttribute('aria-expanded',String(radarExpanded));toggle.onclick=()=>{radarExpanded=!radarExpanded;renderRadar();root.querySelector('.ce-radar-toggle')?.focus();};more.append(toggle);}
 }
+window.addEventListener('djf:radar-updated',renderRadar);
 window.addEventListener('djf:editorial2027',()=>render());
 new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();
 setInterval(()=>{if(!document.hidden){render();renderRadar()}},15000);
 })();
+

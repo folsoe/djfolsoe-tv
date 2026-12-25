@@ -85,3 +85,15 @@ html[data-djf-home] #main#main #redaktionen .ce-show-tab[aria-pressed=true]{bord
 html[data-djf-home] #main#main #redaktionen .ce-reset{background:#332542!important;color:white!important;border:1px solid #c9a8e9!important;border-radius:8px!important;padding:9px 14px!important}
 html[data-djf-home] #main#main #redaktionen .ce-answer:not(:disabled):hover,
 html[data-djf-home] #main#main #redaktionen .ce-show-tab:hover{border-color:#d6ff82!important}
+
+
+/* Danish DJ radar: live DJ sets only, compact offline directory. */
+#redaktionen .ce-radar-summary{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;padding:10px 0 2px}
+html[data-djf-home] #main#main #redaktionen .ce-live-count{color:#d8cce8!important;font-size:.95rem;font-weight:850}
+html[data-djf-home] #main#main #redaktionen .ce-live-count[data-active=true]{color:#ccff92!important}
+html[data-djf-home] #main#main #redaktionen .ce-radar-count{color:#d9ccea!important;font-size:.75rem}
+html[data-djf-home] #main#main #redaktionen .ce-radar-row[data-state=live]{background:linear-gradient(115deg,#263a29,#1d202d)!important;border-color:#c3fd84!important}
+#redaktionen .ce-radar-row[data-state=live] .ce-status::before{content:'';display:inline-block;width:7px;height:7px;border-radius:999px;background:#c3fd84;margin-right:5px;box-shadow:0 0 7px #c3fd84}
+#redaktionen .ce-radar-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:8px}
+html[data-djf-home] #main#main #redaktionen a.ce-source-link{font-size:.76rem;color:#c7badb!important;text-decoration:underline;text-underline-offset:3px}
+html[data-djf-home] #main#main #redaktionen button.ce-radar-toggle{background:#332542!important;color:#fff!important;border:1px solid #6d5a80!important;border-radius:8px!important;padding:9px 13px!important;font-size:.83rem!important}

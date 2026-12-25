@@ -52,12 +52,12 @@
     return response[type]();
   };
 
-  let config = {}, news = null, own = {};
+  let config = {}, news = null, own = {}, radarRoster = null;
   let activeId = '', breaking = null, breakTimer = 0, rotationTimer = 0;
   let partnerBusy = false, lastPoll = 0;
   const seen = new Set();
   const partnerData = new Map();
-  const time = { live: 120000, stale: 300000, editorial: 300000, rotation: 7600, breaking: 18000 };
+  const time = { live: 180000, stale: 360000, editorial: 300000, rotation: 7600, breaking: 18000 };
   const timeZone = 'Europe/Copenhagen';
   const copenhagenDay = new Intl.DateTimeFormat('sv-SE', {timeZone,year:'numeric',month:'2-digit',day:'2-digit'});
   function feed() {
@@ -145,10 +145,34 @@
       if (!root.contains(document.activeElement)) render(true);
     }, time.rotation);
   }
-  const trackable = () => (config.partners || []).filter(row =>
-    /^[a-z0-9_]{3,25}$/.test(row.login) && typeof row.name === 'string').slice(0, 12);
-  // Reuse the same verified live checks on the editorial radar. No extra requests.
-  window.DJF_STATION_RADAR={rows:()=>{const now=Date.now();return trackable().map(channel=>{const state=partnerData.get(channel.login),fresh=state&&now-state.checked<time.stale;return {login:channel.login,name:channel.name,status:fresh?(state.live?'live':'offline'):'unknown'};});}};
+  // A curated directory, not the unfiltered Danish Twitch ranking.
+  // Existing DJ FOLSOE partners are a fallback if the shared directory is unavailable.
+  const baseline = new Set(['djcosmodk','djkessedk','djzagi','dj_elle','d1rtygrooves','djmortenharald','dj_onkelmike99','djsaschadk','dj_pede','djnikolaijensen']);
+  const validChannel = row => row && /^[a-z0-9_]{3,25}$/.test(row.login) && typeof row.name === 'string' && row.name.trim() && row.name.length <= 60;
+  const trackable = () => [...new Map((radarRoster || (config.partners || []).filter(r=>baseline.has(r.login))).filter(validChannel).map(r=>[r.login,r])).values()].slice(0,30);
+  function loadRoster(data) {
+    if(data?.schema!==1 || !Array.isArray(data.channels) || !data.channels.length || data.channels.length>30) return false;
+    const valid=data.channels.every(r=>validChannel(r)&&(baseline.has(r.login) && r.source==='existing-djfolsoe-radar' ||
+      r.source==='https://twitchtracker.com/'+r.login && /^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt||'') && typeof r.evidence==='string' && r.evidence.trim().length>0));
+    if(!valid || new Set(data.channels.map(r=>r.login)).size!==data.channels.length)return false;
+    radarRoster=data.channels;return true;
+  }
+  // An actual on-air DJ broadcast requires both confirmed uptime AND the dedicated DJs category.
+  // Music, Just Chatting, IRL, gaming and unavailable live category are never promoted.
+  const isDjCategory = value => String(value||'').trim().toLowerCase()==='djs';
+  const blocked = state => state?.status==='other' || state?.status==='unverifiedLive';
+  const freshStatus = (state,now) => state && now-state.checked<time.stale ? state.status : 'unknown';
+  window.DJF_STATION_RADAR={
+    rows:()=>{const now=Date.now();return trackable().flatMap(channel=>{
+      const state=partnerData.get(channel.login);
+      if(blocked(state))return [];
+      const status=freshStatus(state,now);
+      return [{login:channel.login,name:channel.name,status,viewers:status==='live'&&Number.isSafeInteger(state.viewers)?state.viewers:null,title:status==='live'?state.title||'':''}];
+    });},
+    summary:()=>{const now=Date.now(),channels=trackable();let checked=0,live=0;
+      for(const row of channels){const status=freshStatus(partnerData.get(row.login),now);if(['offline','live','other'].includes(status))checked++;if(status==='live')live++;}
+      return {total:channels.length,checked,live};}
+  };
   function communityFeed() {
     const now = Date.now();
     const candidates = trackable();
@@ -159,8 +183,8 @@
       const state = partnerData.get(channel.login);
       const href = twitchUrl(channel.login);
       if (state && now - state.checked < time.stale) {
-        checked++;
-        if (state.live) {
+        if (['live','offline','other'].includes(state.status)) checked++;
+        if (state.status==='live') {
           const viewers = Number.isSafeInteger(state.viewers) && state.viewers > 0 ?
             ' · ' + new Intl.NumberFormat(local(['da-DK','en-GB','de-DE'])).format(state.viewers) +
             local([' seere',' watching',' schauen zu']) : '';
@@ -169,8 +193,8 @@
           continue;
         }
       }
-      channels.push({id:'channel-'+channel.login,kind:'community',href:href+'/schedule',
-        text:channel.name + ' · ' + local(['se kanalens sendeplan','see channel schedule','zum Sendeplan des Kanals'])});
+      if(!blocked(state) && freshStatus(state,now)==='offline') channels.push({id:'channel-'+channel.login,kind:'community',href,
+        text:channel.name + ' · ' + local(['besøg DJ-kanalen','visit the DJ channel','zum DJ-Kanal'])});
     }
     if (!candidates.length) return {live,channels};
     const totals = checked ? local([
@@ -199,33 +223,39 @@
       render();
     };
     try {
-      await Promise.allSettled(channels.map(async channel => {
-        const login = channel.login;
-        const uptime = (await read(base+'uptime/'+login+'?offline_msg=offline', 'text')).trim();
-        if (uptime === 'offline') {
-          partnerData.set(login,{live:false,checked:Date.now()});
-          return;
+      // A small bounded pool limits simultaneous requests even as the directory grows.
+      let cursor=0;
+      async function checkChannel(channel){
+        const login=channel.login,previous=partnerData.get(login);
+        try{
+          const uptime=(await read(base+'uptime/'+login+'?offline_msg=offline','text')).trim();
+          if(uptime==='offline'){partnerData.set(login,{status:'offline',checked:Date.now()});return;}
+          if(!/^(?:\d+\s+(?:days?|hours?|minutes?|seconds?)(?:[, ]+| and |$))+$/i.test(uptime)){if(previous?.status==='live')partnerData.set(login,{status:'unverifiedLive',checked:Date.now()});return;}
+          // Fail closed until the category is confirmed, even if the channel was DJ-live earlier.
+          partnerData.set(login,{status:'unverifiedLive',checked:Date.now()});
+          const category=(await read(base+'game/'+login,'text')).trim();
+          if(!category || /^(?:\[?error|offline|no (?:user|channel)|invalid|unknown)|not found|unavailable/i.test(category))return;
+          if(!isDjCategory(category)){partnerData.set(login,{status:'other',checked:Date.now()});return;}
+          const state={status:'live',checked:Date.now()};
+          partnerData.set(login,state);
+          const [title,viewers]=await Promise.allSettled([read(base+'title/'+login,'text'),read(base+'viewercount/'+login,'text')]);
+          if(title.status==='fulfilled'){
+            const value=title.value.trim();if(value&&!/^(?:error|offline|no (?:user|channel)|invalid)/i.test(value))state.title=value;
+          }
+          if(viewers.status==='fulfilled'&&/^\d+$/.test(viewers.value.trim()))state.viewers=Number(viewers.value.trim());
+          if(previous&&['offline','other'].includes(previous.status)&&now-previous.checked<time.stale){
+            announce({id:'dj-live-'+login+'-'+Math.round(now/3600000),href:twitchUrl(login),
+              text:channel.name+' · '+(state.title||local(['spiller live DJ-set','is playing a live DJ set','spielt ein Live-DJ-Set']))});
+          }
+        }catch{
+          // Do not continue advertising an earlier live DJ set when uptime verification fails.
+          if(previous?.status==='live')partnerData.set(login,{status:'unverifiedLive',checked:Date.now()});
         }
-        if (!/^(?:\d+\s+(?:days?|hours?|minutes?|seconds?)(?:[, ]+| and |$))+$/i.test(uptime)) return;
-        const previous = partnerData.get(login);
-        const state = {live:true,checked:Date.now()};
-        partnerData.set(login,state);
-        const [title,viewers] = await Promise.allSettled([
-          read(base+'title/'+login,'text'),
-          read(base+'viewercount/'+login,'text')
-        ]);
-        if (title.status === 'fulfilled') {
-          const value = title.value.trim();
-          if (value && !/^(?:error|offline|no (?:user|channel)|invalid)/i.test(value)) state.title = value;
-        }
-        if (viewers.status === 'fulfilled' && /^\d+$/.test(viewers.value.trim())) state.viewers = Number(viewers.value.trim());
-        if (previous?.live === false && now - previous.checked < time.stale) {
-          announce({id:'dj-live-'+login+'-'+Math.round(now / 3600000),href:twitchUrl(login),
-            text:channel.name + ' · ' + (state.title || local(['gik lige live','just went live','ist gerade live gegangen']))});
-        }
-      }));
+      }
+      await Promise.allSettled(Array.from({length:Math.min(5,channels.length)},async()=>{while(cursor<channels.length)await checkChannel(channels[cursor++]);}));
     } finally {
       partnerBusy = false;
+      window.dispatchEvent(new CustomEvent('djf:radar-updated'));
       renderIfIdle();
     }
   }
@@ -272,12 +302,12 @@
   render();
   restart();
   function refreshEditorial() {
-    read('/assets/data/station-ticker.json').then(data => {
-      if (data.schema !== 1) return;
-      config = data;
-      if (!root.contains(document.activeElement)) render();
+    Promise.allSettled([read('/assets/data/station-ticker.json'),read('/assets/data/dj-radar.json')]).then(([ticker,roster])=>{
+      if(ticker.status==='fulfilled'&&ticker.value.schema===1)config=ticker.value;
+      if(roster.status==='fulfilled')loadRoster(roster.value);
+      if(!root.contains(document.activeElement))render();
       refreshCommunity();
-    }).catch(() => {});
+    });
     read('/assets/data/music-desk.json').then(data => {
       news = data.stories?.find(story => copy(story.title));
       if (!root.contains(document.activeElement)) render();
@@ -291,4 +321,5 @@
     refreshCommunity();
   }, time.live);
 })();
+
 

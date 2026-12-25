@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-25",
+  "directorySource": "https://twitchtracker.com/channels/ranking/danish",
+  "channels": [
+    {
+      "login": "djcosmodk",
+      "name": "DJ Cosmo",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "djkessedk",
+      "name": "DJ Kesse DK",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "djzagi",
+      "name": "DJ Zagi",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "dj_elle",
+      "name": "DJ Elle",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "d1rtygrooves",
+      "name": "d1rtyGrooves",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "djmortenharald",
+      "name": "DJ Morten Harald",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "dj_onkelmike99",
+      "name": "DJ Onkel Mike",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "djsaschadk",
+      "name": "DJ Sascha DK",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "dj_pede",
+      "name": "DJ Pede",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "djnikolaijensen",
+      "name": "DJ Nikolai Jensen",
+      "source": "existing-djfolsoe-radar"
+    },
+    {
+      "login": "djskoge",
+      "name": "DJ Skoge",
+      "source": "https://twitchtracker.com/djskoge",
+      "reviewedAt": "2026-12-25",
+      "evidence": "DJ mixes 1990s and early 2000s; Danish channel"
+    },
+    {
+      "login": "duunse",
+      "name": "Duunse",
+      "source": "https://twitchtracker.com/duunse",
+      "reviewedAt": "2026-12-25",
+      "evidence": "Danish DJ; late 1980s to current music and EDM"
+    },
+    {
+      "login": "egoe_music",
+      "name": "egoe_music",
+      "source": "https://twitchtracker.com/egoe_music",
+      "reviewedAt": "2026-12-25",
+      "evidence": "DJ sets from Denmark: club, Eurodance and retro"
+    },
+    {
+      "login": "dj_martinhansjensen",
+      "name": "DJ Martin Hans Jensen",
+      "source": "https://twitchtracker.com/dj_martinhansjensen",
+      "reviewedAt": "2026-12-25",
+      "evidence": "Danish-language DJ and musician; house, pop, rock and disco"
+    },
+    {
+      "login": "dj__karma",
+      "name": "DJ Karma",
+      "source": "https://twitchtracker.com/dj__karma",
+      "reviewedAt": "2026-12-25",
+      "evidence": "Danish-language hobby DJ"
+    },
+    {
+      "login": "djdanielolsen",
+      "name": "DJ Daniel Olsen",
+      "source": "https://twitchtracker.com/djdanielolsen",
+      "reviewedAt": "2026-12-25",
+      "evidence": "Danish-language remix music DJ profile"
+    },
+    {
+      "login": "djthomazdk",
+      "name": "DJ Thomaz DK",
+      "source": "https://twitchtracker.com/djthomazdk",
+      "reviewedAt": "2026-12-25",
+      "evidence": "Danish-language dance, hard dance, trance, Eurodance and hands-up DJ profile"
+    },
+    {
+      "login": "dj_larsdalle",
+      "name": "DJ Lars Dalle",
+      "source": "https://twitchtracker.com/dj_larsdalle",
+      "reviewedAt": "2026-12-25",
+      "evidence": "Danish-language DJ profile centred on playing music"
+    }
+  ]
+}
