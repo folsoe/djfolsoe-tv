@@ -150,10 +150,16 @@
   const baseline = new Set(['djcosmodk','djkessedk','djzagi','dj_elle','d1rtygrooves','djmortenharald','dj_onkelmike99','djsaschadk','dj_pede','djnikolaijensen']);
   const validChannel = row => row && /^[a-z0-9_]{3,25}$/.test(row.login) && typeof row.name === 'string' && row.name.trim() && row.name.length <= 60;
   const trackable = () => [...new Map((radarRoster || (config.partners || []).filter(r=>baseline.has(r.login))).filter(validChannel).map(r=>[r.login,r])).values()].slice(0,30);
+  // Research sources are channel-specific evidence only; never rendered in the public radar.
+  const verifiedSource = r => r.source==='https://twitchtracker.com/'+r.login ||
+    (typeof r.source==='string' && (
+      /^https:\/\/www\.twitchmetrics\.net\/c\/\d+-([a-z0-9_]{3,25})$/.exec(r.source)?.[1]===r.login ||
+      r.source==='https://streamdjs.com/djs/'+r.login.replace(/_/g,'-')
+    ));
   function loadRoster(data) {
     if(data?.schema!==1 || !Array.isArray(data.channels) || !data.channels.length || data.channels.length>30) return false;
     const valid=data.channels.every(r=>validChannel(r)&&(baseline.has(r.login) && r.source==='existing-djfolsoe-radar' ||
-      r.source==='https://twitchtracker.com/'+r.login && /^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt||'') && typeof r.evidence==='string' && r.evidence.trim().length>0));
+      verifiedSource(r) && /^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt||'') && typeof r.evidence==='string' && r.evidence.trim().length>0));
     if(!valid || new Set(data.channels.map(r=>r.login)).size!==data.channels.length)return false;
     radarRoster=data.channels;return true;
   }

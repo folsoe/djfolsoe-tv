@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "directorySource": "https://twitchtracker.com/channels/ranking/danish",
   "channels": [
     {
@@ -108,6 +108,69 @@
       "source": "https://twitchtracker.com/dj_larsdalle",
       "reviewedAt": "2026-12-25",
       "evidence": "Danish-language DJ profile centred on playing music"
+    },
+    {
+      "login": "disko_kaj",
+      "name": "disko_kaj",
+      "source": "https://www.twitchmetrics.net/c/471513070-disko_kaj",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish-language channel with recent DJ broadcasts"
+    },
+    {
+      "login": "thom_and_bass",
+      "name": "Thom_And_Bass",
+      "source": "https://www.twitchmetrics.net/c/1394960777-thom_and_bass",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish-language channel with recent DJ broadcasts"
+    },
+    {
+      "login": "majaerika",
+      "name": "MajaErika",
+      "source": "https://www.twitchmetrics.net/c/505068287-majaerika",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish-language DJ broadcasts with a radio-style music profile"
+    },
+    {
+      "login": "dj_majstro_king",
+      "name": "Dj_Majstro_King",
+      "source": "https://www.twitchmetrics.net/c/1403770286-dj_majstro_king",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish-language DJ broadcasts"
+    },
+    {
+      "login": "djvejnaa",
+      "name": "DJ Vejnaa",
+      "source": "https://www.twitchmetrics.net/c/505049085-djvejnaa",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish-language DJ with 1980s and 1990s music"
+    },
+    {
+      "login": "heart_of_music",
+      "name": "Heart_Of_Music",
+      "source": "https://www.twitchmetrics.net/c/465399923-heart_of_music",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish-language EDM DJ"
+    },
+    {
+      "login": "drummy66",
+      "name": "drummy66",
+      "source": "https://www.twitchmetrics.net/c/225508086-drummy66",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish-language channel with recent DJ broadcasts"
+    },
+    {
+      "login": "djgulvbass",
+      "name": "DjGulvBasS",
+      "source": "https://twitchtracker.com/djgulvbass",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish DJ profile with 1990s, EDM and club music"
+    },
+    {
+      "login": "dj_flint",
+      "name": "DJ_Flint",
+      "source": "https://streamdjs.com/djs/dj-flint",
+      "reviewedAt": "2026-12-26",
+      "evidence": "Danish DJ; Eurodance, hands-up and trance DJ sets"
     }
   ]
 }
