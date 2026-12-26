@@ -31,13 +31,21 @@
     if(dead||busy)return;busy=true;const c=new AbortController();controller=c;const timeout=setTimeout(()=>c.abort(),6500);
     try{const read=w.DJF_OVERLAY_BRIDGE?.publicFeed;const r=await (read?read(endpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}):fetch(endpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}));if(!r.ok)throw Error('Editorial feed unavailable');const next=validate(await r.json());if(next&&!dead){data=next;dispatch();}}catch{}finally{clearTimeout(timeout);if(controller===c)controller=null;busy=false;}
   }
+  // Six editorial formats plus three distinct recommendations per show.
+  // Never publish tomorrow's material early; a missing archive entry uses today's topic.
+  const formats=6;
   function card(key,cycle=0,now=Date.now()){
     const s=show(key,now),d=today(now);if(!s||!d)return null;
-    const n=((cycle%4)+4)%4;
-    if(n===0)return {tag:['DAGENS MUSIKHISTORIE','TODAY’S MUSIC STORY','MUSIKGESCHICHTE DES TAGES'],title:d.headline,body:d.lead};
-    if(n===1)return {tag:['SHOWREDAKTION','SHOW DESK','SHOWREDAKTION'],title:s.feature,body:s.short};
-    if(n===2)return {tag:['CHATTEN HAR ORDET','HAVE YOUR SAY','DER CHAT HAT DAS WORT'],title:s.topic,body:['Del dit svar i Twitch-chatten.','Share your answer in Twitch chat.','Teile deine Antwort im Twitch-Chat.']};
-    return {tag:['REDAKTIONENS ANBEFALING','EDITOR’S PICK','TIPP DER REDAKTION'],title:[s.recommendations[Math.floor(cycle/4)%3],s.recommendations[Math.floor(cycle/4)%3],s.recommendations[Math.floor(cycle/4)%3]],body:['Find mere musik på folsoetv.dk.','Discover more music at folsoetv.dk.','Entdecke mehr Musik auf folsoetv.dk.']};
+    cycle=Number.isSafeInteger(cycle)?Math.max(0,cycle):0;
+    const n=cycle%formats, pick=s.recommendations[Math.floor(cycle/formats)%3];
+    if(n===0)return {kind:'story',art:d.show,tag:['DAGENS MUSIKHISTORIE','TODAY’S MUSIC STORY','MUSIKGESCHICHTE DES TAGES'],title:d.headline,body:d.lead,date:d.date,source:d.source};
+    if(n===1)return {kind:'show',art:key,tag:['SHOWREDAKTION','SHOW DESK','SHOWREDAKTION'],title:s.feature,body:s.short};
+    if(n===2)return {kind:'chat',art:key,tag:['CHATTEN HAR ORDET','HAVE YOUR SAY','DER CHAT HAT DAS WORT'],title:s.topic,body:['Del dit svar i Twitch-chatten.','Share your answer in Twitch chat.','Teile deine Antwort im Twitch-Chat.']};
+    if(n===3)return {kind:'pick',art:key,tag:['REDAKTIONENS ANBEFALING','EDITOR’S PICK','TIPP DER REDAKTION'],title:[pick,pick,pick],body:['Find hele showets musikprofil på folsoetv.dk.','Explore the show’s music at folsoetv.dk.','Entdecke das Musikprofil der Show auf folsoetv.dk.']};
+    if(n===4)return {kind:'quiz',art:d.show,tag:['DAGENS MUSIKQUIZ','TODAY’S MUSIC QUIZ','MUSIKQUIZ DES TAGES'],title:d.quiz.question,body:['Kender du svaret? Tag quizzen på folsoetv.dk.','Know the answer? Take the quiz at folsoetv.dk.','Kennst du die Antwort? Mach das Quiz auf folsoetv.dk.'],options:d.quiz.options};
+    const past=get(now).days.filter(x=>x.date<d.date).slice(-1)[0];
+    if(past)return {kind:'archive',art:past.show,tag:['FRA MUSIKARKIVET','FROM THE MUSIC ARCHIVE','AUS DEM MUSIKARCHIV'],title:past.headline,body:past.lead,date:past.date,source:past.source};
+    return {kind:'chat',art:d.show,tag:['DAGENS SAMTALEEMNE','TODAY’S CONVERSATION','GESPRÄCHSTHEMA DES TAGES'],title:d.topic,body:['Hvad tænker du? Fortæl det i chatten.','What do you think? Tell us in chat.','Was denkst du? Erzähl es uns im Chat.']};
   }
   // Accept live state only from the TV's existing broadcast refresh. No synthetic results.
   function setLive(raw,now=Date.now()){const t=raw?.twitch||raw?.core?.twitch||raw?.data?.twitch;const stamp=Date.parse(t?.checkedAt);if(t?.ok===true&&t.source==='twitch-api'&&t.live===true&&nonempty(t.startedAt,60)&&Number.isFinite(stamp)&&stamp<=now+10000&&now-stamp<180000){liveStamp=stamp;liveStarted=t.startedAt;}else{liveStamp=0;liveStarted='';}}
@@ -55,6 +63,6 @@
     return true;
   }
   function stop(){dead=true;clearInterval(timer);controller?.abort();w.removeEventListener('pagehide',stop);}
-  w.DJF_EDITORIAL={keys,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
+  w.DJF_EDITORIAL={keys,formats,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
   w.addEventListener('pagehide',stop);refresh();timer=setInterval(()=>{if(!document.hidden){refresh();dispatch()}},300000);
 })();

@@ -97,3 +97,47 @@ html[data-djf-home] #main#main #redaktionen .ce-radar-row[data-state=live]{backg
 #redaktionen .ce-radar-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:8px}
 html[data-djf-home] #main#main #redaktionen a.ce-source-link{font-size:.76rem;color:#c7badb!important;text-decoration:underline;text-underline-offset:3px}
 html[data-djf-home] #main#main #redaktionen button.ce-radar-toggle{background:#332542!important;color:#fff!important;border:1px solid #6d5a80!important;border-radius:8px!important;padding:9px 13px!important;font-size:.83rem!important}
+
+/* Living Station: an editorial broadcast carousel, not a purported live stream. */
+html[data-djf-home] #main#main #redaktionen .ce-studio{margin:0 0 20px!important;padding:0!important;min-height:0!important}
+#redaktionen .ce-studio-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#redaktionen .ce-studio-header .ce-subtitle{margin-bottom:3px!important}
+#redaktionen .ce-studio-header p{margin:0 0 10px}
+#redaktionen .ce-studio-shell{overflow:hidden;background:#100d1b;border:1px solid #76618c;border-radius:20px;box-shadow:0 18px 38px #09061288}
+#redaktionen .ce-studio-stage{isolation:isolate;position:relative;display:grid;grid-template-columns: minmax(0,1.3fr) minmax(0,.8fr);min-height:310px;overflow:hidden;background:radial-gradient(ellipse at 93% 36%,color-mix(in srgb,var(--tone) 28%,#2c174d),transparent 58%),linear-gradient(124deg,#241337,#111326 70%);border-top:4px solid var(--tone);padding:24px;gap:16px;align-items:center}
+#redaktionen .ce-studio-copy{grid-column:1;grid-row:1;min-width:0;position:relative;z-index:2;animation:ce-studio-in .55s cubic-bezier(.16,.85,.25,1) both}
+#redaktionen .ce-studio-copy .ce-eyebrow{color:var(--tone)!important;letter-spacing:.13em}
+html[data-djf-home] #main#main #redaktionen .ce-studio-copy h4{font:900 clamp(1.65rem,3.8vw,3rem)/1.07 var(--station-display,system-ui,sans-serif);letter-spacing:-.045em;max-width:760px;margin:12px 0;color:#fffbf3!important;overflow-wrap:anywhere}
+#redaktionen .ce-studio-desc{color:#e5dfef!important;font-size:clamp(.94rem,1.3vw,1.08rem);max-width:62ch}
+#redaktionen .ce-studio-copy a.ce-btn{margin-top:12px;background:var(--tone)!important;border-color:var(--tone)!important;color:#17131e!important}
+#redaktionen .ce-studio-art{grid-column:2;grid-row:1;align-self:stretch;display:grid;place-items:center;min-height:240px;position:relative;isolation:isolate}
+#redaktionen .ce-studio-art::before{content:'';position:absolute;inset:3% 3%;z-index:-1;background:repeating-radial-gradient(circle at center,transparent 0 15px,color-mix(in srgb,var(--tone) 34%,transparent) 16px 17px,transparent 18px 32px);border-radius:50%;opacity:.8;mask-image:radial-gradient(ellipse,black 35%,transparent 73%)}
+#redaktionen .ce-studio-art img{width:100%;height:auto;max-height:250px;object-fit:contain;filter:drop-shadow(0 10px 24px #000b);animation:ce-art-in .75s cubic-bezier(.2,.8,.2,1) both}
+#redaktionen .ce-studio-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid #614d75}
+html[data-djf-home] #main#main #redaktionen .ce-studio-tab{border:0!important;border-bottom:3px solid transparent!important;min-height:44px;background:#1a1428!important;border-radius:0!important;padding:8px 5px!important;white-space:normal!important;font-size:.82rem!important}
+html[data-djf-home] #main#main #redaktionen .ce-studio-tab[aria-pressed=true]{background:#34244a!important;color:#dcff94!important;border-bottom-color:#d6ff82!important}
+#redaktionen .ce-studio-controls{display:flex;justify-content:center;align-items:center;gap:10px;padding:8px;border-top:1px solid #392e4a;background:#171121}
+html[data-djf-home] #main#main #redaktionen :is(.ce-studio-arrow,.ce-studio-pause){background:#302343!important;color:#fff!important;border:1px solid #6f5c85!important;border-radius:8px!important;min-height:40px;padding:8px 12px!important;font-size:.84rem!important}
+html[data-djf-home] #main#main #redaktionen .ce-studio-arrow{font-size:1.55rem!important;line-height:1!important;min-width:42px}
+#redaktionen .ce-studio-options{display:grid;gap:3px;margin:10px 0}
+#redaktionen .ce-studio-options span{background:#ffffff0b;border-left:3px solid var(--tone);font-size:.89rem;font-weight:650;padding:4px 8px;overflow-wrap:anywhere}
+@keyframes ce-studio-in{from{opacity:0;transform:translateX(-22px)}to{opacity:1;transform:none}}
+@keyframes ce-art-in{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+#redaktionen .ce-pass{margin-top:16px;padding:14px;background:#161222;border:1px solid #66517e;border-radius:12px}
+#redaktionen .ce-pass h4{color:#d6ff82!important;margin:0 0 8px;font-size:.92rem}
+#redaktionen .ce-pass-score{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+#redaktionen .ce-pass-score strong{font-size:1.5rem;color:#d6ff82!important;letter-spacing:-.045em}
+#redaktionen .ce-pass-score span{font-size:.83rem;color:#d9cbe8!important}
+#redaktionen .ce-pass-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:13px 0 6px}
+#redaktionen .ce-pass-day{display:grid;place-items:center;min-height:29px;font-size:.73rem;font-weight:780;background:#2c233c;border:1px solid #514363;border-radius:6px;color:#c4b8d5!important}
+#redaktionen .ce-pass-day[data-state=correct]{background:#32482d;border-color:#caff90;color:#e8ffca!important}
+#redaktionen .ce-pass-day[data-state=wrong]{background:#49293e;border-color:#e88eae;color:#ffdce6!important}
+#redaktionen .ce-pass p{font-size:.78rem;margin-bottom:0}
+html[data-djf-home] #main#main #redaktionen .ce-archive{margin:24px 0 0!important;padding:0!important;min-height:0!important}
+#redaktionen .ce-archive-item{margin:7px 0;background:#20182e;border:1px solid #66527d;border-radius:10px;overflow:hidden}
+#redaktionen .ce-archive-item summary{padding:14px;cursor:pointer;line-height:1.25;color:#faf3ff!important}
+#redaktionen .ce-archive-item summary strong{font-size:1rem}
+#redaktionen .ce-archive-date{display:inline-block;margin:0 15px 3px 4px;color:#d6ff82!important;font-size:.78rem}
+#redaktionen .ce-archive-body{padding:2px 18px 18px}
+@media(max-width:800px){#redaktionen .ce-studio-stage{grid-template-columns:minmax(0,1fr);padding:17px;gap:8px;min-height:0}#redaktionen .ce-studio-art{grid-column:1;grid-row:1;min-height:100px;max-height:145px}#redaktionen .ce-studio-art img{max-height:140px}#redaktionen .ce-studio-copy{grid-column:1;grid-row:2;min-height:260px}#redaktionen .ce-studio-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){#redaktionen .ce-studio-copy,#redaktionen .ce-studio-art img{animation:none!important}}
