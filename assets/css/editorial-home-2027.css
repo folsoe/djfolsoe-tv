@@ -229,7 +229,7 @@ html[data-djf-home] #main#main #redaktionen :is(.ce-backstage,.ce-musicbox) :is(
 #redaktionen .ce-share-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
 #redaktionen .ce-share-count{font-size:.8rem;color:var(--tone,#d6ff82)!important}
 #redaktionen .ce-share-actions,#redaktionen .ce-share-dest{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:9px 0}
-html[data-djf-home] #main#main #redaktionen :is(button.ce-box-share-pick,button.ce-share-button){padding:8px 12px!important;background:#30243f!important;border:1px solid #806c98!important;border-radius:7px!important;color:#fff!important;min-height:40px;font-size:.82rem!important;white-space:normal!important}
+html[data-djf-home] #main#main #redaktionen :is(button.ce-box-share-pick,button.ce-box-nominate,button.ce-share-button){padding:8px 12px!important;background:#30243f!important;border:1px solid #806c98!important;border-radius:7px!important;color:#fff!important;min-height:40px;font-size:.82rem!important;white-space:normal!important}
 html[data-djf-home] #main#main #redaktionen button.ce-box-share-pick[aria-pressed=true]{background:var(--tone)!important;border-color:var(--tone)!important;color:#16121c!important;font-weight:840!important}
 html[data-djf-home] #main#main #redaktionen button.ce-share-button:not(:disabled){background:var(--tone,#d6ff82)!important;color:#15111d!important;border-color:var(--tone,#d6ff82)!important;font-weight:840!important}
 html[data-djf-home] #main#main #redaktionen button.ce-share-button:disabled{opacity:.55;cursor:not-allowed}
@@ -241,3 +241,34 @@ html[data-djf-home] #main#main #redaktionen .ce-shared-musicbox{--tone:#d6ff82;m
 #redaktionen .ce-shared-musicbox h3{margin:0 0 8px!important;color:#e5ffbd!important}
 #redaktionen .ce-shared-musicbox .ce-box-row{margin:0}
 @media(max-width:680px){#redaktionen .ce-box-actions{justify-content:flex-start}.ce-box-actions a.ce-box-spotify{margin-right:auto}.ce-share-actions button{flex:1 1 140px}}
+
+/* Community music wall · anonymous approved picks, never an unmoderated chat feed. */
+#redaktionen .ce-studio-tabs{grid-template-columns:repeat(10,minmax(0,1fr))}
+html[data-djf-home] #main#main #redaktionen .ce-wall{margin:22px 0 0!important;padding:clamp(16px,2.4vw,27px)!important;min-height:0!important;min-width:0;position:relative;overflow:hidden;border:1px solid #99b565;border-radius:17px;background:radial-gradient(ellipse at 2% 2%,#35432c 0%,transparent 55%),linear-gradient(120deg,#241a36,#131221 85%);box-shadow:0 12px 30px #08061155}
+#redaktionen .ce-wall::before{content:'';position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#d6ff82,#c9a0ff,#72effa,transparent)}
+#redaktionen .ce-wall-heading h3{margin:0 0 6px!important;color:#fff!important}
+#redaktionen .ce-wall-heading p{margin:0 0 14px!important}
+#redaktionen .ce-wall-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+#redaktionen .ce-wall-count{font-size:.92rem;color:#d6ff82!important}
+#redaktionen .ce-wall-filters{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}
+html[data-djf-home] #main#main #redaktionen button.ce-wall-filter{padding:9px 13px!important;border:1px solid #7d6696!important;background:#30243f!important;color:#fff!important;border-radius:8px!important;min-height:42px;font-size:.83rem!important;white-space:normal!important}
+html[data-djf-home] #main#main #redaktionen button.ce-wall-filter[aria-pressed=true]{background:#d6ff82!important;color:#16121c!important;border-color:#d6ff82!important;font-weight:840!important}
+#redaktionen .ce-wall-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#redaktionen .ce-wall-card{min-width:0;display:grid;grid-template-columns:minmax(62px,105px) minmax(0,1fr);align-items:stretch;gap:12px;padding:12px;background:#1a1428;border:1px solid #5d486f;border-left:4px solid var(--tone);border-radius:11px}
+#redaktionen .ce-wall-card-brand{display:grid;place-items:center;gap:5px;min-width:0;padding:5px;border-radius:7px;background:radial-gradient(ellipse,color-mix(in srgb,var(--tone) 23%,#241832),#151021 80%)}
+#redaktionen .ce-wall-card-brand img{width:100%;height:auto;max-height:70px;object-fit:contain}
+#redaktionen .ce-wall-show{font-size:.66rem;font-weight:800;line-height:1.15;text-align:center;color:var(--tone)!important;overflow-wrap:anywhere}
+#redaktionen .ce-wall-card-copy{min-width:0;align-self:center}
+html[data-djf-home] #main#main #redaktionen .ce-wall-card-copy h4{font:850 clamp(1.02rem,1.8vw,1.32rem)/1.2 var(--station-display,system-ui,sans-serif);color:#fff!important;margin:0 0 5px;overflow-wrap:anywhere}
+#redaktionen .ce-wall-card-copy p{font-size:.76rem!important;margin:0 0 6px}
+#redaktionen .ce-wall-empty{grid-column:1/-1;padding:16px;background:#191325a6;border:1px dashed #7e688e;border-radius:10px;color:#e8dff2!important;margin:0}
+#redaktionen .ce-wall-more{margin-top:8px}
+#redaktionen .ce-wall-submit{margin-top:16px;border:1px solid #6d5885;border-radius:12px;background:#1a1428;padding:clamp(14px,1.8vw,20px)}
+html[data-djf-home] #main#main #redaktionen .ce-wall-submit h4{font:850 clamp(1.14rem,2vw,1.45rem)/1.18 var(--station-display,system-ui,sans-serif);color:#d6ff82!important;margin:0 0 8px}
+#redaktionen .ce-wall-fields{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr) auto;gap:9px;align-items:end;margin:12px 0 6px}
+#redaktionen .ce-wall-field-label{display:grid;gap:5px;min-width:0;color:#e6dcef!important;font-size:.82rem;font-weight:740}
+html[data-djf-home] #main#main #redaktionen :is(.ce-wall-select,.ce-wall-input){display:block;width:100%;min-width:0;min-height:44px;background:#30243f!important;border:1px solid #806c98!important;border-radius:8px!important;color:#fff!important;padding:8px 10px;font:inherit;box-sizing:border-box}
+html[data-djf-home] #main#main #redaktionen button.ce-wall-submit-btn{background:#d6ff82!important;color:#15111d!important;border:1px solid #d6ff82!important;border-radius:8px!important;font-weight:850!important;min-height:44px;padding:9px 15px!important;white-space:normal!important}
+html[data-djf-home] #main#main #redaktionen .ce-wall :is(button,input,select,a):focus-visible{outline:2px solid #dcff9a!important;outline-offset:3px}
+@media(max-width:1100px){#redaktionen .ce-studio-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:720px){#redaktionen .ce-wall-grid{grid-template-columns:1fr}#redaktionen .ce-wall-fields{grid-template-columns:1fr}#redaktionen .ce-studio-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}

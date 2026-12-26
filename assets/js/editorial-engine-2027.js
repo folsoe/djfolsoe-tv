@@ -100,9 +100,38 @@
     return {show:key,date:d.date,title:m.title.slice(),body:m.body.slice(),cue:m.cue.slice()};
   }
 
-  // Nine editorial formats plus three distinct recommendations per show.
+  // Moderated community picks are not votes. Only published editorial entries enter this feed.
+  const wallEndpoint='https://folsoetv.dk/assets/data/music-wall-2027.json';
+  let wallData=null,wallChecked=0,wallBusy=false,wallController=null;
+  const wallTrack=x=>typeof x==='string'&&x.trim()===x&&x.length>=3&&x.length<=100&&!/[\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069\ud800-\udfff]/u.test(x)&&!/(?:https?:\/\/|www\.|<|>)/i.test(x);
+  const wallKey=(show,track)=>show+'|'+track.normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
+  function validateWall(raw,now=Date.now()){
+    const published=Date.parse(raw?.publishedAt);
+    if(raw?.schema!==1||!Number.isFinite(published)||published>now+10000||!Array.isArray(raw.entries)||raw.entries.length>48)return null;
+    const seen=new Set(),entries=[];
+    for(const x of raw.entries){
+      const approved=Date.parse(x?.approvedAt);
+      if(!x||!keys.includes(x.show)||!wallTrack(x.track)||!['twitch-chat','shared-link'].includes(x.source)||!Number.isFinite(approved)||approved>now+10000||approved>published+10000||seen.has(wallKey(x.show,x.track)))return null;
+      seen.add(wallKey(x.show,x.track));entries.push({show:x.show,track:x.track,approvedAt:new Date(approved).toISOString(),source:x.source});
+    }
+    return {schema:1,publishedAt:new Date(published).toISOString(),entries:entries.sort((a,b)=>Date.parse(b.approvedAt)-Date.parse(a.approvedAt))};
+  }
+  const getWall=(now=Date.now())=>wallData&&now-wallChecked<=900000&&now>=wallChecked-10000?wallData:null;
+  function wallRows(key,now=Date.now()){const d=getWall(now);return d?d.entries.filter(x=>key==='all'||x.show===key).map(x=>({...x})):[];}
+  async function refreshWall(){
+    if(dead||wallBusy)return;wallBusy=true;const c=new AbortController();wallController=c;const timeout=setTimeout(()=>c.abort(),6500);
+    try{const read=w.DJF_OVERLAY_BRIDGE?.publicFeed;const r=await (read?read(wallEndpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}):fetch(wallEndpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}));if(!r.ok)throw Error('Wall unavailable');const next=validateWall(await r.json());if(next&&!dead){wallData=next;wallChecked=Date.now();dispatch();}}catch{}finally{clearTimeout(timeout);if(wallController===c)wallController=null;wallBusy=false;}
+  }
+  function wallCard(key,cycle=0,now=Date.now()){
+    const rows=wallRows(key,now),row=rows.length?rows[Math.floor(cycle/formats)%rows.length]:null;
+    const tag=['FÆLLESSKABETS MUSIKVÆG','COMMUNITY MUSIC WALL','MUSIKWAND DER COMMUNITY'];
+    if(row)return {kind:'wall',art:key,tag,title:[row.track,row.track,row.track],body:['Et musikvalg fra fællesskabet, godkendt af redaktionen.','A community music pick, approved by the music desk.','Eine Musikauswahl aus der Community, von der Redaktion freigegeben.']};
+    return {kind:'wall',art:key,tag,title:['Del et nummer, der betyder noget','Share a track that means something','Teile einen Track, der dir etwas bedeutet'],body:['Find musikvæggen på folsoetv.dk. Foreslå dit musikvalg i Twitch eller Discord.','Find the music wall at folsoetv.dk. Suggest a track in Twitch or Discord.','Entdecke die Musikwand auf folsoetv.dk. Schlage einen Track in Twitch oder Discord vor.']};
+  }
+
+  // Ten editorial formats plus three distinct recommendations per show.
   // Never publish tomorrow's material early; a missing archive entry uses today's topic.
-  const formats=9;
+  const formats=10;
   function card(key,cycle=0,now=Date.now()){
     const s=show(key,now),d=today(now);if(!s||!d)return null;
     cycle=Number.isSafeInteger(cycle)?Math.max(0,cycle):0;
@@ -115,6 +144,7 @@
     if(n===6){const m=mission(key,now);return {kind:'mission',art:key,tag:['DAGENS CHATMISSION','TODAY’S CHAT MISSION','CHAT-MISSION DES TAGES'],title:m.title,body:m.body,command:m.command};}
     if(n===7){const v=votePreview(key,now);return {kind:'vote',art:key,tag:['NÆSTE MUSIKVALG','NEXT MUSIC VOTE','NÄCHSTE MUSIKWAHL'],title:v.question,body:['Stem i chatten, når afstemningen åbner på Twitch.','Vote in chat when the poll opens on Twitch.','Stimme im Chat ab, wenn die Abstimmung auf Twitch startet.'],options:v.options.map(x=>[x,x,x]),commands:v.commands};}
     if(n===8){const x=backstage(key,now);return {kind:'backstage',art:key,tag:['BACKSTAGE · LYT SOM EN DJ','BACKSTAGE · LISTEN LIKE A DJ','BACKSTAGE · HÖRE WIE EIN DJ'],title:x.title,body:x.body,cue:x.cue};}
+    if(n===9)return wallCard(key,cycle,now);
     const past=get(now).days.filter(x=>x.date<d.date).slice(-1)[0];
     if(past)return {kind:'archive',art:past.show,tag:['FRA MUSIKARKIVET','FROM THE MUSIC ARCHIVE','AUS DEM MUSIKARCHIV'],title:past.headline,body:past.lead,date:past.date,source:past.source};
     return {kind:'chat',art:d.show,tag:['DAGENS SAMTALEEMNE','TODAY’S CONVERSATION','GESPRÄCHSTHEMA DES TAGES'],title:d.topic,body:['Hvad tænker du? Fortæl det i chatten.','What do you think? Tell us in chat.','Was denkst du? Erzähl es uns im Chat.']};
@@ -134,7 +164,7 @@
     try{const api=typeof SE_API!=='undefined'?SE_API:w.SE_API;Promise.resolve(api?.store?.set('djfEditorialResults2027', {schema:1,results})).catch(()=>{});}catch{}
     return true;
   }
-  function stop(){dead=true;clearInterval(timer);controller?.abort();w.removeEventListener('pagehide',stop);}
-  w.DJF_EDITORIAL={keys,formats,mission,votePreview,backstage,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
-  w.addEventListener('pagehide',stop);refresh();timer=setInterval(()=>{if(!document.hidden){refresh();dispatch()}},300000);
+  function stop(){dead=true;clearInterval(timer);controller?.abort();wallController?.abort();w.removeEventListener('pagehide',stop);}
+  w.DJF_EDITORIAL={keys,formats,mission,votePreview,backstage,validateWall,getWall,wallRows,wallKey,wallTrack,refreshWall,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
+  w.addEventListener('pagehide',stop);refresh();refreshWall();timer=setInterval(()=>{if(!document.hidden){refresh();refreshWall();dispatch()}},300000);
 })();
