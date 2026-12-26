@@ -272,3 +272,57 @@ html[data-djf-home] #main#main #redaktionen button.ce-wall-submit-btn{background
 html[data-djf-home] #main#main #redaktionen .ce-wall :is(button,input,select,a):focus-visible{outline:2px solid #dcff9a!important;outline-offset:3px}
 @media(max-width:1100px){#redaktionen .ce-studio-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:720px){#redaktionen .ce-wall-grid{grid-template-columns:1fr}#redaktionen .ce-wall-fields{grid-template-columns:1fr}#redaktionen .ce-studio-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* One station: lounge check-in, music magazine and studio rotation. */
+#redaktionen .ce-studio-tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
+html[data-djf-home] #main#main #redaktionen :is(.ce-lounge,.ce-magazine){min-width:0;min-height:0!important;margin:0 0 24px!important;padding:clamp(16px,2.7vw,32px)!important;border:1px solid #66517f;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 98% 0%,#3b2464 0%,transparent 55%),#1c172b;box-shadow:0 12px 30px #08061155}
+html[data-djf-home] #main#main #redaktionen .ce-lounge{border-color:color-mix(in srgb,var(--tone) 65%,#4a3761);background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--tone) 20%,#2b174a) 0%,transparent 60%),linear-gradient(115deg,#231637,#141222);position:relative}
+#redaktionen :is(.ce-lounge,.ce-magazine){scroll-margin-top:100px}
+#redaktionen .ce-lounge::before{content:'';position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--tone),#c19aff,#6fe9ec,transparent)}
+html[data-djf-home] #main#main #redaktionen :is(.ce-lounge-title,.ce-magazine-title){font:900 clamp(1.9rem,4vw,3rem)/1.08 var(--station-display,system-ui,sans-serif);letter-spacing:-.04em;color:#fff!important;margin:0 0 10px!important}
+#redaktionen :is(.ce-lounge-head,.ce-magazine-head){max-width:900px;margin-bottom:18px}
+#redaktionen :is(.ce-lounge-tabs,.ce-magazine-filters){display:flex;flex-wrap:wrap;gap:7px;min-width:0}
+html[data-djf-home] #main#main #redaktionen :is(button.ce-lounge-tab,button.ce-magazine-filter){background:#30243f!important;border:1px solid #806c98!important;color:#fff!important;min-height:44px;border-radius:9px!important;padding:9px 14px!important;font-weight:780!important;white-space:normal!important}
+html[data-djf-home] #main#main #redaktionen button.ce-lounge-tab[aria-pressed=true]{background:var(--tab-tone)!important;color:#16121c!important;border-color:var(--tab-tone)!important}
+html[data-djf-home] #main#main #redaktionen button.ce-magazine-filter[aria-pressed=true]{background:#dfc6ff!important;color:#1b1127!important;border-color:#dfc6ff!important}
+#redaktionen .ce-lounge-stage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:18px;margin:17px 0 13px}
+#redaktionen .ce-lounge-main{padding:clamp(12px,2vw,22px);background:#100d1caa;border:1px solid #ffffff25;border-radius:14px;min-width:0}
+#redaktionen .ce-lounge-main .ce-eyebrow{color:var(--tone)!important}
+html[data-djf-home] #main#main #redaktionen .ce-lounge-question{font:900 clamp(1.35rem,3vw,2.2rem)/1.1 var(--station-display,system-ui,sans-serif);color:#fff!important;margin:8px 0 10px!important;overflow-wrap:anywhere}
+#redaktionen .ce-lounge-choices{display:grid;gap:7px;margin:12px 0}
+html[data-djf-home] #main#main #redaktionen button.ce-lounge-choice{display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;text-align:left;gap:9px;background:#28213a!important;border:1px solid #726084!important;border-radius:9px!important;color:#fff!important;min-height:59px;padding:8px 10px!important;white-space:normal!important}
+html[data-djf-home] #main#main #redaktionen button.ce-lounge-choice:hover {border-color:var(--tone)!important;background:#3d2c4c!important}
+#redaktionen .ce-lounge-letter{background:var(--tone);color:#15111d!important;border-radius:7px;display:grid;place-items:center;min-height:34px;font-weight:900}
+#redaktionen .ce-lounge-choice code{color:var(--tone);font-size:clamp(.65rem,1.05vw,.8rem);overflow-wrap:anywhere}
+#redaktionen .ce-lounge-note{font-size:.87rem!important;color:#e5dfee!important;margin:10px 0 6px!important}
+#redaktionen .ce-lounge-side{display:grid;grid-template-rows:minmax(120px,1fr) auto;gap:12px;min-width:0}
+#redaktionen .ce-lounge-art{display:grid;place-items:center;padding:12px;min-height:140px;border-radius:15px;background:repeating-radial-gradient(ellipse at 50% 50%,transparent 0 20px,#ffffff0d 21px 22px,transparent 23px 36px),radial-gradient(ellipse,color-mix(in srgb,var(--tone) 28%,#2c2145),#141120 72%);border:1px solid #ffffff26}
+#redaktionen .ce-lounge-art img{width:100%;height:auto;max-height:210px;object-fit:contain;filter:drop-shadow(0 10px 18px #0007)}
+#redaktionen .ce-lounge-joke{padding:14px;border:1px solid #ffffff30;border-left:4px solid var(--tone);border-radius:11px;background:#21172f}
+#redaktionen .ce-lounge-joke p:last-child{font-weight:750;font-size:1.04rem!important;margin:8px 0 0!important}
+#redaktionen .ce-lounge-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+#redaktionen .ce-lounge-links .ce-btn{background:var(--tone)!important;color:#17111f!important;border-color:var(--tone)!important}
+#redaktionen .ce-magazine-feature{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(160px,.6fr);align-items:center;gap:17px;padding:clamp(15px,2.6vw,27px);margin-bottom:17px;border-radius:14px;border:1px solid color-mix(in srgb,var(--mag-tone) 55%,#6a507e);background:radial-gradient(ellipse at 92% 10%,color-mix(in srgb,var(--mag-tone) 18%,#462657),transparent 65%),#14111f}
+#redaktionen .ce-magazine-feature-main{min-width:0}
+#redaktionen .ce-magazine-feature .ce-eyebrow{color:var(--mag-tone)!important}
+html[data-djf-home] #main#main #redaktionen .ce-magazine-feature h4{font:900 clamp(1.45rem,3.2vw,2.4rem)/1.12 var(--station-display,system-ui,sans-serif);color:#fff!important;margin:8px 0 10px!important;overflow-wrap:anywhere}
+#redaktionen .ce-magazine-feature-art img{width:100%;height:auto;max-height:150px;object-fit:contain}
+#redaktionen .ce-magazine-feature .ce-btn{background:var(--mag-tone)!important;color:#18111d!important;border-color:var(--mag-tone)!important}
+#redaktionen .ce-magazine-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:9px;margin:16px 0 13px}
+#redaktionen .ce-magazine-count{color:#dfc6ff!important;font-size:.95rem}
+#redaktionen .ce-magazine-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-items:start}
+#redaktionen .ce-magazine-card{scroll-margin-top:100px;min-width:0;padding:16px;border:1px solid #625174;border-top:3px solid var(--mag-tone);border-radius:12px;background:#191323}
+#redaktionen .ce-magazine-kicker{font-size:.74rem!important;color:var(--mag-tone)!important;font-weight:800;letter-spacing:.015em;margin:0 0 8px!important}
+html[data-djf-home] #main#main #redaktionen .ce-magazine-card h4{font:850 clamp(1.05rem,2.05vw,1.5rem)/1.18 var(--station-display,system-ui,sans-serif);color:#fffcf4!important;margin:0 0 9px!important;overflow-wrap:anywhere}
+#redaktionen .ce-magazine-lead{color:#e2d9ec!important;line-height:1.5;font-size:.96rem!important;margin:0 0 11px!important}
+#redaktionen .ce-magazine-details{border-top:1px solid #51425e;padding-top:10px}
+#redaktionen .ce-magazine-details summary{cursor:pointer;color:var(--mag-tone)!important;font-size:.9rem;font-weight:800;padding:4px 0;min-height:34px;list-style-position:inside}
+#redaktionen .ce-magazine-body>p{font-size:.95rem!important;line-height:1.67;margin:9px 0 14px!important}
+#redaktionen .ce-magazine-joke{padding:12px;border-left:4px solid var(--mag-tone);background:#2b203b;border-radius:8px;margin:12px 0}
+#redaktionen .ce-magazine-joke strong{color:var(--mag-tone)!important;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+#redaktionen .ce-magazine-joke p{margin:5px 0 0!important}
+#redaktionen .ce-magazine-actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px;overflow-wrap:anywhere}
+html[data-djf-home] #main#main #redaktionen button.ce-magazine-share{background:#332443!important;border:1px solid #806c98!important;color:#fff!important;border-radius:7px!important;padding:8px 12px!important;font-weight:760!important;white-space:normal!important;min-height:40px}
+#redaktionen :is(.ce-lounge,.ce-magazine) :is(button,a,summary):focus-visible{outline:2px solid #e8d4ff!important;outline-offset:3px}
+@media(max-width:850px){#redaktionen .ce-lounge-stage{grid-template-columns:1fr}#redaktionen .ce-lounge-side{grid-template-columns:minmax(0,.4fr) minmax(0,.6fr);grid-template-rows:1fr}#redaktionen .ce-lounge-art{min-height:100px}#redaktionen .ce-studio-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:620px){#redaktionen .ce-lounge-side,#redaktionen .ce-magazine-grid,#redaktionen .ce-magazine-feature{grid-template-columns:1fr}#redaktionen .ce-magazine-feature-art{display:none}#redaktionen .ce-lounge-art{max-height:130px}#redaktionen .ce-lounge-art img{max-height:100px}html[data-djf-home] #main#main #redaktionen button.ce-lounge-choice{grid-template-columns:34px minmax(0,1fr)}#redaktionen .ce-lounge-choice code{grid-column:2}#redaktionen .ce-studio-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}

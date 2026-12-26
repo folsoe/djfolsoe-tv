@@ -28,7 +28,7 @@ const studioCopy={
   prev:['Forrige indslag','Previous item','Vorheriger Beitrag'],
   next:['Næste indslag','Next item','Nächster Beitrag'],
   pause:['Sæt rotation på pause','Pause rotation','Wechsel pausieren'],play:['Fortsæt rotation','Resume rotation','Wechsel fortsetzen'],
-  tabs:[['Historie','Story','Geschichte'],['Show','Show','Show'],['Samtale','Conversation','Gespräch'],['Musikvalg','Music pick','Musiktipp'],['Quiz','Quiz','Quiz'],['Arkiv','Archive','Archiv'],['Chatmission','Chat mission','Chat-Mission'],['Afstemning','Music vote','Musikwahl'],['Backstage','Backstage','Backstage'],['Musikvæg','Music wall','Musikwand']],
+  tabs:[['Historie','Story','Geschichte'],['Show','Show','Show'],['Samtale','Conversation','Gespräch'],['Musikvalg','Music pick','Musiktipp'],['Quiz','Quiz','Quiz'],['Arkiv','Archive','Archiv'],['Chatmission','Chat mission','Chat-Mission'],['Afstemning','Music vote','Musikwahl'],['Backstage','Backstage','Backstage'],['Musikvæg','Music wall','Musikwand'],['Live Lounge','Live Lounge','Live Lounge'],['Bag om musikken','Behind the music','Hinter der Musik']],
   archive:['Fra musikarkivet','From the music archive','Aus dem Musikarchiv'],
   read:['Læs historien','Read the story','Geschichte lesen'],
   quiz:['Tag dagens quiz','Take today’s quiz','Mach das Tagesquiz'],
@@ -84,10 +84,11 @@ function paintStudio(force=false){
  stage.dataset.kind=c.kind;stage.style.setProperty('--tone',meta[c.art][0]);
  const art=el('div','ce-studio-art');art.append(image(c.art));
  const copy=el('div','ce-studio-copy');copy.append(el('p','ce-eyebrow',local(c.tag)),el('h4','',local(c.title)),el('p','ce-studio-desc',local(c.body)));
- if((c.kind==='quiz'||c.kind==='vote')&&c.options){const options=el('div','ce-studio-options');c.options.forEach((v,i)=>options.append(el('span','', 'ABC'[i]+' · '+local(v))));copy.append(options)}
+ if((c.kind==='quiz'||c.kind==='vote'||c.kind==='lounge')&&c.options){const options=el('div','ce-studio-options');c.options.forEach((v,i)=>options.append(el('span','', 'ABC'[i]+' · '+local(v))));copy.append(options)}
  if(c.kind==='mission'&&c.command)copy.append(el('code','ce-studio-command',c.command));
- const href=c.kind==='wall'?'#djf-musicwall':c.kind==='backstage'?'#djf-backstage':(c.kind==='mission'||c.kind==='vote')?'#djf-chatstudio':c.kind==='quiz'?'#djf-daily-quiz':c.kind==='archive'?'#djf-music-archive':c.kind==='story'?'#djf-daily-story':c.kind==='chat'?'https://www.twitch.tv/djfolsoe/chat':meta[selected][1]+'?lang='+langs[language()];
- const action=c.kind==='wall'?M('action'):c.kind==='backstage'?B('action'):(c.kind==='mission'||c.kind==='vote')?C('action'):c.kind==='quiz'?L('quiz'):c.kind==='archive'?L('archiveAction'):c.kind==='story'?L('read'):c.kind==='chat'?tr('chat'):tr('showLink');
+ const href=c.kind==='lounge'?'#djf-live-lounge':c.kind==='magazine'?(c.storyId?'#magazine-'+c.storyId:'#djf-musikmagasin'):c.kind==='wall'?'#djf-musicwall':c.kind==='backstage'?'#djf-backstage':(c.kind==='mission'||c.kind==='vote')?'#djf-chatstudio':c.kind==='quiz'?'#djf-daily-quiz':c.kind==='archive'?'#djf-music-archive':c.kind==='story'?'#djf-daily-story':c.kind==='chat'?'https://www.twitch.tv/djfolsoe/chat':meta[selected][1]+'?lang='+langs[language()];
+ const action=c.kind==='lounge'?Q('check'):c.kind==='magazine'?G('read'):c.kind==='wall'?M('action'):c.kind==='backstage'?B('action'):(c.kind==='mission'||c.kind==='vote')?C('action'):c.kind==='quiz'?L('quiz'):c.kind==='archive'?L('archiveAction'):c.kind==='story'?L('read'):c.kind==='chat'?tr('chat'):tr('showLink');
+ if(c.kind==='magazine'&&c.source)copy.append(el('p','ce-muted',G('source')+' · '+c.source.name));
  copy.append(link(action,href,'ce-btn'));stage.replaceChildren(art,copy);
  panel.querySelectorAll('.ce-studio-tab').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===studioIndex%E.formats)));
  const pause=panel.querySelector('.ce-studio-pause');pause.textContent=L(studioPaused?'play':'pause');pause.setAttribute('aria-pressed',String(studioPaused));
@@ -339,11 +340,94 @@ function musicBoxPanel(s,d){
  saved.append(savedHead,filters,list);panel.append(head,title,suggestions,saved,sharing.panel,status,wallField,el('p','ce-muted ce-box-local',B('local')));paint();return panel;
 }
 
+const loungeCopy={
+ title:['DJ FOLSOE Live Lounge','DJ FOLSOE Live Lounge','DJ FOLSOE Live Lounge'],
+ intro:['Her starter stemningen, også før vi går live. Vælg dit show, tjek ind i Twitch-chatten under udsendelsen, og tag musikoplevelsen med videre.','The atmosphere starts here, even before we go live. Choose your show, check in via Twitch chat during the broadcast and keep the music going.','Hier beginnt die Stimmung, noch bevor wir live gehen. Wähle deine Show, checke während der Sendung im Twitch-Chat ein und nimm die Musik mit.'],
+ check:['Tjek ind under showet','Check in during the show','Während der Show einchecken'],
+ choose:['Vælg en stemning','Choose your mood','Wähle deine Stimmung'],
+ info:['Kopiér din kommando og send den selv i Twitch-chatten, når dit show er live. Ét aktivt check-in pr. seer. Studie-TV viser kun de faktiske check-ins fra den aktuelle udsendelse.','Copy your command and send it yourself in Twitch chat when your show is live. One active check-in per viewer. Studio TV shows only actual check-ins from the current broadcast.','Kopiere deinen Befehl und sende ihn selbst im Twitch-Chat, wenn deine Show live ist. Ein aktiver Check-in pro Person. Im Studio-TV erscheinen nur tatsächliche Check-ins der laufenden Sendung.'],
+ noVote:['Dette er en stemningshilsen, ikke en stemme til hitlisten.','This is a mood check-in, not a chart vote.','Das ist eine Stimmungsbegrüßung, keine Hitlistenstimme.'],
+ copied:['Kommandoen er kopieret – indsæt den i chatten.','Command copied – paste it into chat.','Befehl kopiert – füge ihn im Chat ein.'],
+ withdraw:['Fjern dit check-in:','Remove your check-in:','Entferne deinen Check-in:'],
+ joke:['Folsøe-humor · redaktionens glimt','Folsoe humour · a little editorial wink','Folsoe-Humor · ein Augenzwinkern der Redaktion'],
+ magazine:['Læs musikmagasinet','Read the music magazine','Zum Musikmagazin'],
+ chat:['Åbn Twitch-chatten','Open Twitch chat','Twitch-Chat öffnen'],
+ community:['Videre til Discord','Carry on in Discord','Weiter in Discord'],
+ wall:['Fællesskabets musikvæg','Community music wall','Musikwand der Community']
+};
+const Q=k=>local(loungeCopy[k]);
+function loungePanel(){
+ const x=E.lounge(selected);if(!x)return null;
+ const panel=el('section','ce-lounge');panel.id='djf-live-lounge';panel.style.setProperty('--tone',meta[selected][0]);panel.setAttribute('aria-label',Q('title'));
+ const head=el('div','ce-lounge-head');head.append(el('h3','ce-lounge-title',Q('title')),el('p','',Q('intro')));
+ const tabs=el('div','ce-lounge-tabs');
+ keys.forEach(key=>{const b=el('button','ce-lounge-tab',names[key]);b.type='button';b.style.setProperty('--tab-tone',meta[key][0]);b.setAttribute('aria-pressed',String(selected===key));b.onclick=()=>{selected=key;rememberShow(key);render(true);root.querySelector('.ce-lounge-tab[aria-pressed="true"]')?.focus()};tabs.append(b)});
+ const stage=el('div','ce-lounge-stage'),main=el('div','ce-lounge-main'),side=el('aside','ce-lounge-side');
+ main.append(el('p','ce-eyebrow',names[selected]+' · '+Q('check')),el('h4','ce-lounge-question',local(x.title)),el('p','ce-muted',Q('choose')));
+ const choices=el('div','ce-lounge-choices'),status=el('p','ce-share-status'),field=el('textarea','ce-share-field');status.setAttribute('role','status');field.readOnly=true;field.hidden=true;field.rows=2;
+ x.options.forEach((v,i)=>{const b=el('button','ce-lounge-choice');b.type='button';b.append(el('span','ce-lounge-letter','ABC'[i]),el('strong','',local(v)),el('code','',x.commands[i]));b.onclick=()=>shareCopyValue(x.commands[i],status,field);choices.append(b)});
+ main.append(choices,el('p','ce-lounge-note',Q('info')),el('p','ce-muted',Q('noVote')),el('p','ce-muted',Q('withdraw')+' !loungeremove'),status,field);
+ const art=el('div','ce-lounge-art');art.append(image(selected));
+ const humour=el('div','ce-lounge-joke');humour.append(el('p','ce-eyebrow',Q('joke')),el('p','',local(x.joke)));side.append(art,humour);
+ stage.append(main,side);
+ const actions=el('div','ce-lounge-links');actions.append(link(Q('chat'),'https://www.twitch.tv/djfolsoe/chat','ce-btn'),link(Q('magazine'),'#djf-musikmagasin','ce-link'),link(Q('wall'),'#djf-musicwall','ce-link'),link(Q('community'),'https://folsoetv.dk/discord/','ce-link'));
+ panel.append(head,tabs,stage,actions);return panel;
+}
+const magazineCopy={
+ title:['Bag om musikken','Behind the music','Hinter der Musik'],
+ intro:['Ægte historier fra pladestudiet, dansegulvet og musik-TV. Vi går efter de overraskende detaljer, der får dig til at høre et nummer med nye ører. Alle historier har en kilde.','Real stories from recording studios, dance floors and music television. Discover the surprising details that make you hear a record differently. Every story links to a source.','Wahre Geschichten aus Tonstudios, von Tanzflächen und aus dem Musikfernsehen. Entdecke überraschende Details, durch die du Musik mit anderen Ohren hörst. Jede Geschichte hat eine Quelle.'],
+ all:['Alle shows','All shows','Alle Shows'],
+ today:['Dagens udvalgte historie','Today’s featured story','Die heutige Lesempfehlung'],
+ stories:['historier','stories','Geschichten'],
+ read:['Læs hele historien','Read the full story','Ganze Geschichte lesen'],
+ source:['Kilde','Source','Quelle'],
+ share:['Del historien','Share the story','Geschichte teilen'],
+ listen:['Find nummeret på Spotify','Find the music on Spotify','Musik auf Spotify finden'],
+ joke:['Folsøe-humor · ikke musikhistorie','Folsoe humour · not music history','Folsoe-Humor · keine Musikgeschichte'],
+ updated:['Redaktionen opdateret','Music desk updated','Redaktion aktualisiert'],
+ wait:['Musikmagasinet er på vej. Prøv igen om lidt.','The music magazine is on its way. Please try again shortly.','Das Musikmagazin wird geladen. Versuche es gleich noch einmal.'],
+ none:['Der er ingen historier i dette udvalg endnu.','There are no stories in this selection yet.','In dieser Auswahl gibt es noch keine Geschichten.'],
+ back:['Til Live Lounge','Back to Live Lounge','Zur Live Lounge']
+};
+const G=k=>local(magazineCopy[k]);let magFilter='all',magOpen=new Set(),magScrolled=false;
+function magazineTarget(){const m=/^#magazine-([-a-z0-9]{2,64})$/.exec(location.hash);return m?.[1]||'';}
+function magazinePanel(){
+ const panel=el('section','ce-magazine');panel.id='djf-musikmagasin';
+ const head=el('div','ce-magazine-head');head.append(el('h3','ce-magazine-title',G('title')),el('p','',G('intro')));
+ const data=E.getMagazine();if(!data){panel.append(head,el('p','ce-muted',G('wait')));return panel;}
+ if(!magScrolled&&magazineTarget())magOpen.add(magazineTarget());const featured=E.magazineStory(selected),featuredBox=el('div','ce-magazine-feature');
+ if(featured){featuredBox.style.setProperty('--mag-tone',meta[featured.show][0]);const a=el('div','ce-magazine-feature-main'),art=el('div','ce-magazine-feature-art');art.append(image(featured.show));a.append(el('p','ce-eyebrow',G('today')+' · '+names[featured.show]),el('h4','',local(featured.title)),el('p','',local(featured.lead)),link(G('read'),'#magazine-'+featured.id,'ce-btn'));featuredBox.append(a,art);}
+ const bar=el('div','ce-magazine-bar'),filters=el('div','ce-magazine-filters'),count=el('strong','ce-magazine-count');
+ const grid=el('div','ce-magazine-grid');
+ function paint(){
+  const rows=E.magazineRows(magFilter);count.textContent=rows.length+' '+G('stories');filters.replaceChildren();
+  for(const key of ['all',...keys]){const b=el('button','ce-magazine-filter',key==='all'?G('all'):names[key]);b.type='button';b.setAttribute('aria-pressed',String(magFilter===key));b.onclick=()=>{magFilter=key;paint();filters.querySelector('[aria-pressed="true"]')?.focus()};filters.append(b);}
+  grid.replaceChildren();
+  for(const x of rows){
+   const item=el('article','ce-magazine-card');item.id='magazine-'+x.id;item.style.setProperty('--mag-tone',meta[x.show][0]);
+   const top=el('p','ce-magazine-kicker',names[x.show]+' · '+x.year),title=el('h4','',local(x.title)),lead=el('p','ce-magazine-lead',local(x.lead));
+   const details=el('details','ce-magazine-details'),summary=el('summary','',G('read'));details.open=magOpen.has(x.id);details.ontoggle=()=>{if(details.open)magOpen.add(x.id);else magOpen.delete(x.id)};
+   const full=el('div','ce-magazine-body');full.append(el('p','',local(x.body)));
+   const joke=el('aside','ce-magazine-joke');joke.append(el('strong','',G('joke')),el('p','',local(x.joke)));full.append(joke);
+   const actions=el('div','ce-magazine-actions'),share=el('button','ce-magazine-share',G('share')),status=el('p','ce-share-status'),field=el('textarea','ce-share-field');share.type='button';field.readOnly=true;field.hidden=true;field.rows=2;status.setAttribute('role','status');
+   share.onclick=()=>shareCopyValue('https://folsoetv.dk/?lang='+langs[language()]+'#magazine-'+x.id,status,field);
+   actions.append(link(G('source')+' · '+x.source.name,x.source.url,'ce-link'),share);
+   full.append(actions,status,field);details.append(summary,full);
+   item.append(top,title,lead,details);grid.append(item);
+  }
+  if(!rows.length)grid.append(el('p','ce-muted',G('none')));
+ }
+ bar.append(filters,count);panel.append(head,featuredBox,bar,grid,el('p','ce-muted',G('updated')+' · '+dateText(E.day(Date.parse(data.updatedAt)))));paint();return panel;
+}
+function scrollMagazine(){
+ const id=magazineTarget();if(!id||magScrolled)return;const node=document.getElementById('magazine-'+id);if(!node)return;const details=node.querySelector('details');if(details)details.open=true;magOpen.add(id);magScrolled=true;requestAnimationFrame(()=>node.scrollIntoView({block:'start',behavior:'auto'}));
+}
+
 function render(force=false){
  document.querySelectorAll('[data-editorial-jump]').forEach(a=>a.textContent=['Dagens historie & quiz','Daily story & quiz','Tagesgeschichte & Quiz'][language()]);
- const l=language(),d=E.today(),feed=E.get(),id=[feed?.edition,d?.date,l,selected,answers.get(d?.date),E.getWall()?.publishedAt].join(':');if(!force&&id===painted)return;painted=id;musicNotice='';listenNotice='';
+ const l=language(),d=E.today(),feed=E.get(),id=[feed?.edition,d?.date,l,selected,answers.get(d?.date),E.getWall()?.publishedAt,E.getMagazine()?.updatedAt,E.day()].join(':');if(!force&&id===painted)return;painted=id;musicNotice='';listenNotice='';
  const header=el('header','ce-head');header.append(el('p','ce-eyebrow',tr('desk')),el('h2','',tr('heading')),el('p','ce-intro',tr('intro')));header.querySelector('h2').id='redaktionen-title';
- const shared=incomingShare();if(!feed||!d){const p=el('p','ce-loading',tr('loading'));root.replaceChildren(header,...(shared?[shared]:[]),musicWall(),p);scrollShare();return}
+ const shared=incomingShare();if(!feed||!d){const p=el('p','ce-loading',tr('loading'));root.replaceChildren(header,...(shared?[shared]:[]),loungePanel(),magazinePanel(),musicWall(),p);scrollShare();scrollMagazine();return}
  const studioPanel=studio(d),dayGrid=el('div','ce-day-grid'),story=card('ce-story',tr('story')),storyArt=el('div','ce-story-art');story.id='djf-daily-story';
  storyArt.style.setProperty('--tone',meta[d.show][0]);storyArt.append(image(d.show),el('span','ce-date',dateText(d.date)));
  story.append(storyArt,el('h4','ce-article-title',local(d.headline)),el('p','ce-lead',local(d.lead)),el('p','ce-body',local(d.body)),link(tr('source')+' · '+d.source.name,d.source.url));
@@ -360,7 +444,7 @@ function render(force=false){
  if(r){const list=el('ol','ce-chart-list');const items=r.options.map((title,i)=>({title,n:r.counts[i]})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);for(let i=0;i<items.length;i++){const x=items[i],rank=items.findIndex(v=>v.n===x.n)+1;const li=el('li');li.append(el('strong','',String(rank)),el('span','',x.title),el('span','ce-n',x.n+' '+tr('votes')));list.append(li)}chart.append(list,el('p','ce-muted',tr('published')+' · '+dateText(r.date)))}else chart.append(el('p','ce-empty',tr('chartEmpty')));
  chart.append(el('p','ce-muted',tr('chartNote')),link(tr('chat'),'https://www.twitch.tv/djfolsoe/chat'));
  const radar=card('ce-radar',tr('radar')),radarActions=el('div','ce-radar-links');radarActions.append(link(tr('directory'),'https://www.twitch.tv/directory/category/djs'),link(tr('radarSource'),'https://twitchtracker.com/channels/ranking/danish','ce-source-link'));radar.append(el('p','ce-muted',tr('radarText')),el('div','ce-radar-summary'),el('div','ce-radar-list'),el('div','ce-radar-more'),radarActions);
- lower.append(chart,radar);const past=archive(feed,d);root.replaceChildren(header,...(shared?[shared]:[]),studioPanel,dayGrid,showArea,musicWall(),...(past?[past]:[]),lower);radarPaint='';renderRadar();paintStudio(true);scrollShare();
+ lower.append(chart,radar);const past=archive(feed,d);root.replaceChildren(header,...(shared?[shared]:[]),loungePanel(),magazinePanel(),studioPanel,dayGrid,showArea,musicWall(),...(past?[past]:[]),lower);radarPaint='';renderRadar();paintStudio(true);scrollShare();scrollMagazine();
 }
 function renderRadar(){
  const dest=root.querySelector('.ce-radar-list'),summary=root.querySelector('.ce-radar-summary'),more=root.querySelector('.ce-radar-more');if(!dest||!summary||!more)return;
@@ -384,7 +468,7 @@ function renderRadar(){
 window.addEventListener('djf:radar-updated',renderRadar);
 selected=storedShow()||selected;
 window.addEventListener('djf:editorial2027',()=>render());
-window.addEventListener('hashchange',e=>{if(location.hash.startsWith(sharePrefix)||new URL(e.oldURL).hash.startsWith(sharePrefix)){shareScrolled=false;render(true)}});
+window.addEventListener('hashchange',e=>{if(location.hash.startsWith(sharePrefix)||new URL(e.oldURL).hash.startsWith(sharePrefix)){shareScrolled=false;render(true)}else if(magazineTarget()){magScrolled=false;magFilter='all';render(true);scrollMagazine()}});
 new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();
 setInterval(()=>{if(!document.hidden){render();renderRadar()}},15000);
 })();

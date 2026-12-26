@@ -1,0 +1,486 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-26T07:18:00Z",
+  "stories": [
+    {
+      "id": "armin-radio",
+      "show": "trance",
+      "artist": "Armin van Buuren",
+      "year": 2001,
+      "source": {
+        "name": "Armin van Buuren · Biography",
+        "url": "https://www.arminvanbuuren.com/biography/"
+      },
+      "title": [
+        "Fra radiostudiet til trancefamilien",
+        "From radio studio to trance family",
+        "Vom Radiostudio zur Trance-Familie"
+      ],
+      "lead": [
+        "A State of Trance begyndte i juni 2001 som et radioshow.",
+        "A State of Trance began as a radio show in June 2001.",
+        "A State of Trance startete im Juni 2001 als Radiosendung."
+      ],
+      "body": [
+        "Armin van Buuren sendte det første A State of Trance i juni 2001. I hans officielle biografi beskrives radio som en besættelse, der voksede til et fast samlingspunkt for trancefans. Programmet gav lytterne en rolle i musikudvælgelsen gennem blandt andet Future Favorite, hvor en onlineafstemning bestemte valget. Det er en fin påmindelse om, at et musikprogram ikke kun handler om en DJ, der spiller plader. Det handler lige så meget om folkene på den anden side af højttalerne.",
+        "A State of Trance made its radio debut in June 2001. Armin van Buuren’s official biography describes a fascination with radio that grew into a regular meeting place for trance fans. The programme brought listeners into the selection process with features such as Future Favorite, decided by an online vote. It is a useful reminder that a music show is about more than a DJ playing records: it is also about the people on the other side of the speakers.",
+        "Im Juni 2001 ging Armin van Buuren mit A State of Trance erstmals auf Sendung. Seine offizielle Biografie schildert eine Leidenschaft fürs Radio, aus der ein regelmäßiger Treffpunkt für Trance-Fans wurde. Mit Rubriken wie Future Favorite, bei der online abgestimmt wurde, bezog die Sendung auch das Publikum in die Musikauswahl ein. Ein schönes Beispiel dafür, dass es bei einer Musiksendung um mehr geht als einen DJ hinter dem Pult: Es geht auch um die Menschen auf der anderen Seite der Lautsprecher."
+      ],
+      "joke": [
+        "To timer trance? Det hedder en opvarmning hos os.",
+        "Two hours of trance? Around here, we call that a warm-up.",
+        "Zwei Stunden Trance? Bei uns heißt das Aufwärmen."
+      ]
+    },
+    {
+      "id": "oceanlab-band",
+      "show": "trance",
+      "artist": "OceanLab / Above & Beyond",
+      "year": 2014,
+      "source": {
+        "name": "Anjunabeats · OceanLab: The Anthology",
+        "url": "https://anjunabeats.com/products/442765-oceanlab-the-anthology"
+      },
+      "title": [
+        "Da trance fik et helt orkester",
+        "When trance went acoustic",
+        "Als Trance akustisch wurde"
+      ],
+      "lead": [
+        "Above & Beyond gav i 2014 deres dansemusik nyt liv med et 15-personers band og livevokaler.",
+        "In 2014, Above & Beyond reworked their dance records with a 15-piece band and live vocals.",
+        "2014 interpretierten Above & Beyond ihre Dance-Stücke mit einer 15-köpfigen Band und Livegesang neu."
+      ],
+      "body": [
+        "OceanLab er samarbejdet mellem Above & Beyond og sangerinden Justine Suissa. Anjunabeats fortæller, hvordan gruppen på Acoustic-albummet og den efterfølgende turné i 2014 omarbejdede elektroniske numre til en koncert med 15 musikere og sangere live. Det gjorde plads til at høre melodierne og harmonierne uden klubproduktionens sædvanlige tryk. Antologien fra 2024 rummer igen akustiske udgaver af blandt andet Satellite og Sirens of the Sea. Prøv at lytte til to versioner af samme nummer og mærk, hvad der ændrer sig.",
+        "OceanLab pairs Above & Beyond with vocalist Justine Suissa. Anjunabeats recalls how the 2014 Acoustic album and tour translated electronic dance records into performances with a 15-piece band and live singers. The arrangements let the melodies and harmonies stand apart from the usual club production. The 2024 anthology also includes acoustic versions of tracks including Satellite and Sirens of the Sea. Try comparing two versions of the same track and notice what changes.",
+        "OceanLab vereint Above & Beyond mit der Sängerin Justine Suissa. Anjunabeats berichtet, wie die Gruppe 2014 für das Album Acoustic und die anschließende Tour elektronische Dance-Produktionen mit einer 15-köpfigen Band und Livegesang neu arrangierte. So treten Melodien und Harmonien auch ohne den gewohnten Clubdruck hervor. Die Anthologie von 2024 enthält ebenfalls akustische Versionen, unter anderem von Satellite und Sirens of the Sea. Vergleiche einmal zwei Fassungen desselben Stücks."
+      ],
+      "joke": [
+        "Når bassen holder pause, kan selv DJ'en høre, hvad chatten siger.",
+        "When the bass takes a break, even the DJ can hear what chat is saying.",
+        "Wenn der Bass Pause macht, versteht sogar der DJ, was der Chat sagt."
+      ]
+    },
+    {
+      "id": "darude-preset",
+      "show": "trance",
+      "artist": "Darude",
+      "year": 1999,
+      "source": {
+        "name": "MusicRadar · Darude on the making of Sandstorm",
+        "url": "https://www.musicradar.com/artists/when-you-turn-on-the-roland-jp-8080-the-first-sound-that-comes-up-is-called-sandstorm-how-darude-created-the-era-defining-trance-anthem-thats-named-after-a-synth-preset"
+      },
+      "title": [
+        "En synthesizer gav stormen sit navn",
+        "A synth gave the storm its name",
+        "Ein Synthesizer gab dem Sturm seinen Namen"
+      ],
+      "lead": [
+        "Darudes Sandstorm fra 1999 fik navn efter en lydindstilling på en synthesizer.",
+        "Darude’s 1999 Sandstorm took its name from a synthesiser preset.",
+        "Darudes Sandstorm von 1999 verdankt seinen Namen einem Synthesizer-Preset."
+      ],
+      "body": [
+        "Den finske producer Darude har fortalt, at arbejdet med Sandstorm begyndte omtrent halvandet år før udgivelsen. Han studerede dengang, hvordan andre danceproduktioner var bygget op, og lavede egne øvelser. Navnet kom fra en lyd på hans Roland JP-8080. Sådan kan et eksperiment, der startede som en måde at lære produktion på, ende som et af de mest genkendelige klubnumre fra årtusindskiftet. Historien er ikke en påstand om, at en knap alene skabte hittet: der lå også et langt stykke arbejde bag.",
+        "Finnish producer Darude has recalled starting work on Sandstorm around eighteen months before its release. At the time he studied how other dance records were arranged and made exercises of his own. The title came from a sound on his Roland JP-8080. What began as an exercise in learning production became one of the most recognisable club records of the millennium turn. The point is not that one button made a hit: considerable work was involved.",
+        "Der finnische Produzent Darude erinnerte sich daran, etwa anderthalb Jahre vor Veröffentlichung mit Sandstorm begonnen zu haben. Damals untersuchte er die Struktur anderer Dance-Produktionen und machte eigene Übungen. Der Titel stammt von einem Klang seines Roland JP-8080. Aus einem Produktionsexperiment entstand einer der bekanntesten Clubtracks der Jahrtausendwende. Das heißt nicht, dass ein einzelner Knopf einen Hit geschaffen hat: Dahinter steckte auch viel Arbeit."
+      ],
+      "joke": [
+        "Min vejrudsigt: her er risiko for kraftig bas og lokale danseudbrud.",
+        "Forecast: heavy bass with scattered outbreaks of dancing.",
+        "Wetterbericht: heftiger Bass mit örtlichen Tanzausbrüchen."
+      ]
+    },
+    {
+      "id": "gouryella",
+      "show": "trance",
+      "artist": "Ferry Corsten / Tiësto",
+      "year": 1999,
+      "source": {
+        "name": "Red Light Management · Gouryella Live announcement",
+        "url": "https://redlightmanagement.com/ferry-corsten-announces-gouryella-live/"
+      },
+      "title": [
+        "Da to hollændere blev til Gouryella",
+        "When two Dutch DJs became Gouryella",
+        "Als zwei Niederländer zu Gouryella wurden"
+      ],
+      "lead": [
+        "Ferry Corsten og Tiësto dannede Gouryella i 1999; Armin van Buuren remixede debuten.",
+        "Ferry Corsten and Tiësto formed Gouryella in 1999; Armin van Buuren remixed the debut.",
+        "Ferry Corsten und Tiësto gründeten Gouryella 1999; Armin van Buuren remixte das Debüt."
+      ],
+      "body": [
+        "Gouryella var i starten et fælles projekt for Ferry Corsten og Tiësto. Debutsinglen med samme navn fik et remix fra Armin van Buuren, og også efterfølgeren Walhalla fik forskellige remixfortolkninger. Tiësto forlod projektet i 2001; Corsten fortsatte arbejdet. I december 2015 annoncerede hans management, at Gouryella i 2016 skulle ud på scenen som livekoncept. Historien binder flere generationer af trance sammen: fra studie og vinyl til en ny fortolkning for et koncertpublikum.",
+        "Gouryella began as a joint project between Ferry Corsten and Tiësto. Their self-titled debut received an Armin van Buuren remix, and its follow-up Walhalla was also reworked by other producers. Tiësto left the project in 2001; Corsten continued it. In December 2015 his management announced that Gouryella would become a live show in 2016. The story links several generations of trance, from studio and vinyl to a new interpretation for concert audiences.",
+        "Gouryella begann als gemeinsames Projekt von Ferry Corsten und Tiësto. Die gleichnamige Debütsingle erhielt einen Remix von Armin van Buuren, auch der Nachfolger Walhalla wurde von anderen Produzenten neu interpretiert. Tiësto verließ das Projekt 2001; Corsten führte es weiter. Im Dezember 2015 kündigte sein Management an, Gouryella 2016 als Live-Konzept auf die Bühne zu bringen. So verbindet die Geschichte mehrere Trance-Generationen vom Studio und Vinyl bis zum Konzert."
+      ],
+      "joke": [
+        "Nogle kalder det lang intro. Jeg kalder det at lade kaffen blive færdig.",
+        "Some call it a long intro. I call it time for the kettle to boil.",
+        "Manche nennen es ein langes Intro. Ich nenne es Zeit zum Kaffeekochen."
+      ]
+    },
+    {
+      "id": "safri-tivoli",
+      "show": "eurodance",
+      "artist": "Safri Duo",
+      "year": 2000,
+      "source": {
+        "name": "Lex · Safri Duo",
+        "url": "https://lex.dk/Safri_Duo"
+      },
+      "title": [
+        "Fra Tivoligarden til klubgulvet",
+        "From Tivoli’s youth band to the club floor",
+        "Von der Tivoli-Garde auf die Tanzfläche"
+      ],
+      "lead": [
+        "Uffe Savery og Morten Friis var klassisk uddannede, før Played-A-Live blev deres dancegennembrud.",
+        "Uffe Savery and Morten Friis trained as classical percussionists before Played-A-Live became their dance breakthrough.",
+        "Uffe Savery und Morten Friis waren klassisch ausgebildete Schlagzeuger, bevor Played-A-Live ihren Dance-Durchbruch brachte."
+      ],
+      "body": [
+        "De to danske percussionister kom begge ind i Tivoligarden i 1977 og afsluttede deres uddannelse på Det Kongelige Danske Musikkonservatorium i 1992. Safri Duo optrådte i 1990'erne internationalt med klassisk og ny musik og var dansk statsensemble i en årrække. I 2000 tog de slagtøjet med ind i dance- og technouniverset med Played-A-Live (The Bongo Song). Albumdebuten i dance-regi fulgte i 2001. Det er et stykke dansk musikhistorie, som minder os om, hvor naturligt musik kan krydse genregrænser.",
+        "Both Danish percussionists joined the Tivoli Guard in 1977 and completed their studies at the Royal Danish Academy of Music in 1992. During the 1990s Safri Duo performed classical and contemporary music internationally and served as a Danish state ensemble. In 2000 they brought percussion into dance and techno with Played-A-Live (The Bongo Song), followed by their first dance album in 2001. A Danish music story that shows how naturally genres can cross.",
+        "Beide dänischen Schlagzeuger kamen 1977 zur Tivoli-Garde und schlossen 1992 ihr Studium an der Königlichen Dänischen Musikakademie ab. In den Neunzigern spielte Safri Duo international klassische und zeitgenössische Musik und war mehrere Jahre dänisches Staatsensemble. 2000 brachten sie ihre Percussion mit Played-A-Live (The Bongo Song) in die Dance- und Technowelt, 2001 folgte das erste Dance-Album. Ein Stück dänischer Musikgeschichte, das zeigt, wie mühelos sich Genres verbinden können."
+      ],
+      "joke": [
+        "Dagens trommesolo: køkkenbordet er stadig ikke godkendt som instrument af naboen.",
+        "Today’s drum solo: the neighbour still hasn’t approved the kitchen table as an instrument.",
+        "Heutiges Schlagzeugsolo: Der Nachbar hat den Küchentisch noch nicht als Instrument genehmigt."
+      ]
+    },
+    {
+      "id": "robin-remix",
+      "show": "eurodance",
+      "artist": "Robin S / StoneBridge",
+      "year": 1993,
+      "source": {
+        "name": "Classic Pop · Robin S interview",
+        "url": "https://www.classicpopmag.com/interviews/the-godmothers-of-pop-robin-s-interview/"
+      },
+      "title": [
+        "Det hit, der fik en ny chance",
+        "The hit that got a second chance",
+        "Der Hit, der eine zweite Chance bekam"
+      ],
+      "lead": [
+        "Robin S fortæller, at den første udgave af Show Me Love floppede, før StoneBridge remixede den.",
+        "Robin S recalled that the original Show Me Love flopped before StoneBridge remixed it.",
+        "Robin S erzählte, dass die erste Fassung von Show Me Love floppte, bevor StoneBridge sie remixte."
+      ],
+      "body": [
+        "Robin S blev bedt af sangens producenter Allan George og Fred McFarlane om at indspille en demo. Den første udgivelse på Champion Records i Storbritannien blev ikke en succes, fortæller hun i Classic Pop. Et par år senere fik hun høre en ny version fra den svenske producer StoneBridge, som hun straks var begejstret for. I 1993 blev nummeret et internationalt hit. Nogle gange er sangen, stemmen og det gode omkvæd allerede på plads, men først det rigtige remix finder vej til publikum.",
+        "Song producers Allan George and Fred McFarlane asked Robin S to record a demo. As she told Classic Pop, the first UK release on Champion Records was unsuccessful. A couple of years later she heard a new version by Swedish producer StoneBridge and immediately loved it. In 1993 the record became an international hit. Sometimes the song, voice and chorus are already there, but it takes the right remix to find the audience.",
+        "Die Produzenten Allan George und Fred McFarlane baten Robin S, eine Demoaufnahme zu machen. Wie sie Classic Pop erzählte, blieb die erste britische Veröffentlichung bei Champion Records erfolglos. Einige Jahre später hörte sie eine neue Fassung des schwedischen Produzenten StoneBridge und war sofort begeistert. 1993 wurde der Titel ein internationaler Hit. Manchmal sind Song, Stimme und Refrain längst da, doch erst der passende Remix erreicht das Publikum."
+      ],
+      "joke": [
+        "Moralen: smid aldrig et godt nummer ud. Medmindre det er en alarm klokken seks.",
+        "Moral: never throw away a good track. Unless it’s your six o’clock alarm.",
+        "Die Moral: Einen guten Track nie wegwerfen. Außer es ist der Weckton um sechs."
+      ]
+    },
+    {
+      "id": "eiffel-65",
+      "show": "eurodance",
+      "artist": "Eiffel 65",
+      "year": 1998,
+      "source": {
+        "name": "Billboard · Chuck Taylor, 22 January 2000",
+        "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2000/BB-2000-01-22.pdf#page=114"
+      },
+      "title": [
+        "Tallet, der sneg sig ind i Eiffel 65",
+        "The number that slipped into Eiffel 65",
+        "Die Zahl, die sich in Eiffel 65 einschlich"
+      ],
+      "lead": [
+        "I et Billboard-interview forklarede Jeffrey Jey, hvordan tallet 65 ved et uheld dukkede op i papirarbejdet.",
+        "In a Billboard interview Jeffrey Jey explained how the number 65 accidentally appeared on the paperwork.",
+        "Im Billboard-Interview erklärte Jeffrey Jey, wie die Zahl 65 versehentlich in den Unterlagen auftauchte."
+      ],
+      "body": [
+        "Da den italienske trio Eiffel 65 udgav Blue (Da Ba Dee) i oktober 1998, var den første reaktion på hjemmemarkedet beskeden. I Billboard i januar 2000 fortalte Jeffrey Jey, hvordan radiostationerne senere begyndte at spille nummeret, og efterspørgslen tog fart. Han forklarede også den sære detalje ved gruppens navn: et stykke af et telefonnummer, 65, var ved et uheld havnet på kontraktpapirerne. Ifølge hans beretning beholdt de tallet. Der skal åbenbart ikke altid en komité til at finde et kunstnernavn.",
+        "When the Italian trio Eiffel 65 released Blue (Da Ba Dee) in October 1998, the initial response at home was muted. In Billboard in January 2000, Jeffrey Jey recalled how radio later picked it up and demand took off. He also explained the odd detail of the group's name: part of a phone number, 65, had accidentally appeared on the contract paperwork. According to his account, they kept it. Apparently a band name does not always need a committee.",
+        "Als das italienische Trio Eiffel 65 im Oktober 1998 Blue (Da Ba Dee) veröffentlichte, war die Resonanz im Heimatland zunächst gering. Im Billboard-Interview vom Januar 2000 erinnerte sich Jeffrey Jey, wie das Radio den Song später aufgriff und die Nachfrage explodierte. Er erklärte auch das kuriose Detail des Namens: Ein Teil einer Telefonnummer, die 65, war versehentlich auf Vertragsunterlagen geraten. Seiner Schilderung zufolge behielten sie die Zahl. Offenbar braucht nicht jeder Bandname ein Komitee."
+      ],
+      "joke": [
+        "Hvis min trackliste får et telefonnummer i titlen, så ved I hvorfor.",
+        "If a phone number turns up in my tracklist, now you know why.",
+        "Wenn in meiner Trackliste eine Telefonnummer auftaucht, wisst ihr jetzt, warum."
+      ]
+    },
+    {
+      "id": "alice-miami",
+      "show": "eurodance",
+      "artist": "Alice Deejay",
+      "year": 1999,
+      "source": {
+        "name": "Alice Deejay · Official video notes",
+        "url": "https://www.youtube.com/watch?v=Lgs9QUtWc3M"
+      },
+      "title": [
+        "Et hollandsk klubhit med Miami i baggrunden",
+        "A Dutch club hit with Miami in the background",
+        "Ein niederländischer Clubhit vor der Kulisse Miamis"
+      ],
+      "lead": [
+        "Den officielle Better Off Alone-video blev optaget i Miami og bruger også scener fra den britiske udgave.",
+        "The official Better Off Alone video was shot in Miami and also uses scenes from the UK edit.",
+        "Das offizielle Better Off Alone-Video wurde in Miami gedreht und nutzt auch Szenen der britischen Fassung."
+      ],
+      "body": [
+        "Alice Deejay blev til sidst i 1990'erne gennem et samarbejde mellem hollandske DJs, producere og frontfiguren Judith Pronk. Gruppen beskriver selv, hvordan Better Off Alone og de efterfølgende singler fik international gennemslagskraft. På den officielle videoside fortæller de, at den farverige Miami-video også indeholder ørkenscener fra en anden, britisk videoudgave. Det er et lille stykke videohistorie fra den periode, hvor klubmusikkens vej til mainstream både gik gennem radioen og musik-TV.",
+        "Alice Deejay emerged in the late 1990s from a collaboration between Dutch DJs, producers and frontwoman Judith Pronk. The group describes how Better Off Alone and subsequent singles won international attention. Their official video notes explain that the colourful Miami version also contains desert scenes from a separate UK video edit. It is a small piece of video history from the era when club music reached the mainstream through radio and music television alike.",
+        "Alice Deejay entstand Ende der Neunziger aus einer Zusammenarbeit niederländischer DJs, Produzenten und Frontfrau Judith Pronk. Die Gruppe beschreibt, wie Better Off Alone und die folgenden Singles international Erfolg hatten. Auf der offiziellen Videoseite erklärt sie, dass die farbenfrohe Miami-Version auch Wüstenszenen einer eigenen britischen Videofassung enthält. Ein kleines Stück Videogeschichte aus der Zeit, in der Clubmusik über Radio und Musikfernsehen den Mainstream erreichte."
+      ],
+      "joke": [
+        "Miami, ørken eller Nordjylland – gulvet kan stadig bruges til at danse på.",
+        "Miami, the desert or North Jutland: a floor is still a dance floor.",
+        "Miami, Wüste oder Nordjütland: Tanzen kann man auf jedem Boden."
+      ]
+    },
+    {
+      "id": "daft-memory",
+      "show": "weekend",
+      "artist": "Daft Punk",
+      "year": 2013,
+      "source": {
+        "name": "Daft Punk · Random Access Memories",
+        "url": "https://www.daftpunk.com/randomaccessmemories/"
+      },
+      "title": [
+        "Da robotterne inviterede hele studiet",
+        "When the robots invited the whole studio",
+        "Als die Roboter das ganze Studio einluden"
+      ],
+      "lead": [
+        "Random Access Memories samlede blandt andre Nile Rodgers, Pharrell Williams og Giorgio Moroder.",
+        "Random Access Memories brought together Nile Rodgers, Pharrell Williams, Giorgio Moroder and others.",
+        "Random Access Memories vereinte unter anderem Nile Rodgers, Pharrell Williams und Giorgio Moroder."
+      ],
+      "body": [
+        "Daft Punk brugte årene 2008 til 2012 på indspilninger i Los Angeles, New York og Paris til Random Access Memories. På albummet fra 2013 medvirkede blandt andre Nile Rodgers, Pharrell Williams og Giorgio Moroder. I 2014 vandt projektet flere Grammy-priser, og Get Lucky vandt blandt andet årets indspilning. Kombinationen af elektronisk dansemusik og musikere med rødder i andre musiktraditioner er en del af forklaringen på albummets særlige spændvidde. Det er weekendmusik med plads til både groove og nørderi.",
+        "Daft Punk spent the years 2008 to 2012 recording Random Access Memories in Los Angeles, New York and Paris. The 2013 album featured Nile Rodgers, Pharrell Williams and Giorgio Moroder among its guests. In 2014 the project won several Grammys, with Get Lucky taking Record of the Year among its awards. The collaboration between electronic dance music and musicians from other traditions helps explain the album’s scope. Weekend music with room for groove and geekery alike.",
+        "Daft Punk nahm Random Access Memories zwischen 2008 und 2012 in Los Angeles, New York und Paris auf. Auf dem Album von 2013 wirkten unter anderem Nile Rodgers, Pharrell Williams und Giorgio Moroder mit. 2014 erhielt das Projekt mehrere Grammys, Get Lucky gewann unter anderem die Auszeichnung Record of the Year. Die Verbindung elektronischer Tanzmusik mit Musikern unterschiedlicher Traditionen erklärt einen Teil der Bandbreite des Albums. Wochenendmusik mit Groove und Raum zum Fachsimpeln."
+      ],
+      "joke": [
+        "Selv robotter ved, at en god weekend kræver en funky guitar.",
+        "Even robots know a good weekend needs a funky guitar.",
+        "Sogar Roboter wissen: Ein gutes Wochenende braucht eine funkige Gitarre."
+      ]
+    },
+    {
+      "id": "stardust-one",
+      "show": "weekend",
+      "artist": "Stardust",
+      "year": 1998,
+      "source": {
+        "name": "MusicRadar · Alan Braxe interview",
+        "url": "https://www.musicradar.com/news/tech/alan-braxe-interview-and-video-studio-tour-566211"
+      },
+      "title": [
+        "Ét hit var nok for Stardust",
+        "One hit was enough for Stardust",
+        "Für Stardust reichte ein Hit"
+      ],
+      "lead": [
+        "Alan Braxe fortalte, at Stardust lavede flere demoer efter Music Sounds Better With You, men valgte at lade det blive ved den ene single.",
+        "Alan Braxe said Stardust made further demos after Music Sounds Better With You but chose to leave it at one single.",
+        "Alan Braxe erzählte, Stardust habe nach Music Sounds Better With You weitere Demos gemacht, sich aber für nur eine Single entschieden."
+      ],
+      "body": [
+        "Music Sounds Better With You blev indspillet i Thomas Bangalters studie med et sample fra Chaka Khans Fate fra 1981. Alan Braxe har beskrevet arbejdsprocessen i MusicRadar. Efter hittet lavede Stardust ifølge Braxe fem eller seks demoer, men medlemmerne besluttede at lade projektet stå som den ene single frem for at presse en efterfølger frem. Det er et usædvanligt valg i en branche, hvor næste hit ofte står øverst på ønskelisten. Nogle gange er det stærkeste punktum simpelthen at stoppe, mens dansegulvet stadig er fyldt.",
+        "Music Sounds Better With You was recorded in Thomas Bangalter’s studio using a sample from Chaka Khan’s 1981 Fate. Alan Braxe described the process to MusicRadar. He said Stardust made five or six demos after the hit but decided to keep the project as a single record rather than force a follow-up. It is an unusual decision in a business where the next hit is often the top priority. Sometimes the strongest ending is to stop while the dance floor is still full.",
+        "Music Sounds Better With You entstand in Thomas Bangalters Studio mit einem Sample aus Chaka Khans Fate von 1981. Alan Braxe schilderte MusicRadar den Entstehungsprozess. Nach dem Hit habe Stardust laut Braxe fünf oder sechs Demos gemacht, sich aber entschieden, das Projekt bei einer einzigen Single zu belassen, statt einen Nachfolger zu erzwingen. Ungewöhnlich in einer Branche, in der der nächste Hit oft höchste Priorität hat. Manchmal ist der beste Schlusspunkt der, an dem die Tanzfläche noch voll ist."
+      ],
+      "joke": [
+        "Ét hit, ingen stress. Det er den slags arbejdsplan, en DJ godt kan lære af.",
+        "One hit, no pressure. That’s a work schedule a DJ could learn from.",
+        "Ein Hit, kein Stress. Von diesem Arbeitsplan könnte ein DJ etwas lernen."
+      ]
+    },
+    {
+      "id": "fatboy-video",
+      "show": "weekend",
+      "artist": "Fatboy Slim",
+      "year": 1999,
+      "source": {
+        "name": "Creative Review · Oral history of Praise You",
+        "url": "https://www.creativereview.co.uk/oral-history-praise-you-fatboy-slim/"
+      },
+      "title": [
+        "Da biografkøen blev et dansegulv",
+        "When the cinema queue became a dance floor",
+        "Als die Kinoschlange zur Tanzfläche wurde"
+      ],
+      "lead": [
+        "Spike Jonze lod en fiktiv amatørdansegruppe optræde foran en biograf i Praise You-videoen.",
+        "Spike Jonze staged a fictional amateur dance group outside a cinema for the Praise You video.",
+        "Spike Jonze ließ für das Praise You-Video eine fiktive Amateur-Tanzgruppe vor einem Kino auftreten."
+      ],
+      "body": [
+        "I 1999 fik Fatboy Slims Praise You en musikvideo, der ikke lignede en dyr popproduktion. Instruktøren Spike Jonze spillede selv rollen som en entusiastisk danseinstruktør for en opdigtet dansegruppe foran en biograf i Los Angeles. De virkelige biografgæster og deres reaktioner blev en del af filmen. Creative Review interviewede senere både Norman Cook, manden bag Fatboy Slim, og videokommissæren John Hassay om projektet. Videoens charme lå netop i, at den ikke prøvede at få dansen til at se perfekt ud.",
+        "In 1999 Fatboy Slim’s Praise You received a video that looked nothing like an expensive pop production. Director Spike Jonze played an enthusiastic dance instructor leading a fictional troupe outside a Los Angeles cinema. Real cinema-goers and their reactions became part of the film. Creative Review later interviewed both Norman Cook, the man behind Fatboy Slim, and video commissioner John Hassay about the project. Its charm lay in not trying to make the dancing look perfect.",
+        "1999 bekam Fatboy Slims Praise You ein Video, das kaum wie eine teure Popproduktion aussah. Regisseur Spike Jonze spielte selbst einen begeisterten Tanzlehrer, der eine fiktive Gruppe vor einem Kino in Los Angeles anleitete. Echte Kinobesucher und ihre Reaktionen wurden Teil des Films. Creative Review interviewte später Norman Cook, den Mann hinter Fatboy Slim, sowie Video-Auftraggeber John Hassay. Der Charme lag gerade darin, dass der Tanz nicht perfekt aussehen sollte."
+      ],
+      "joke": [
+        "Ingen koreografi? Fantastisk. Så er der endelig plads til mine dansetrin.",
+        "No choreography? Brilliant. At last there’s room for my dance moves.",
+        "Keine Choreografie? Großartig. Endlich Platz für meine Tanzschritte."
+      ]
+    },
+    {
+      "id": "avicii-acoustic",
+      "show": "weekend",
+      "artist": "Avicii / Aloe Blacc",
+      "year": 2013,
+      "source": {
+        "name": "What’s On · Aloe Blacc interview",
+        "url": "https://whatson.ae/2014/05/aloe-blacc-interview-blended-festival/"
+      },
+      "title": [
+        "Før festivalbassen kom guitaren",
+        "The guitar came before the festival bass",
+        "Vor dem Festivalbass kam die Gitarre"
+      ],
+      "lead": [
+        "Aloe Blacc fortalte, at Wake Me Up startede med en akustisk demo sammen med Avicii og Mike Einziger.",
+        "Aloe Blacc recalled recording an acoustic demo of Wake Me Up with Avicii and Mike Einziger first.",
+        "Aloe Blacc erinnerte sich, dass Wake Me Up zunächst als akustische Demo mit Avicii und Mike Einziger entstand."
+      ],
+      "body": [
+        "I et interview fra 2014 fortalte Aloe Blacc, at han blev inviteret til en session med Avicii og Mike Einziger fra Incubus. Blacc havde teksten med, Einziger spillede guitar, og de indspillede en akustisk demo den aften. Avicii arbejdede derefter videre med sin danceversion. Resultatet blev et møde mellem flere musikalske verdener, som Blacc selv så som en naturlig forlængelse af sit arbejde på tværs af genrer. Når du næste gang hører Wake Me Up, så prøv at lægge mærke til, hvordan guitaren og klubproduktionen lever side om side.",
+        "In a 2014 interview Aloe Blacc recalled being invited to a session with Avicii and Incubus guitarist Mike Einziger. Blacc brought the lyrics, Einziger played guitar and they recorded an acoustic demo that evening. Avicii then developed his dance version. The outcome brought several musical worlds together, something Blacc saw as a natural extension of his own work across genres. Next time you hear Wake Me Up, notice how the guitar and club production sit alongside one another.",
+        "In einem Interview von 2014 erinnerte sich Aloe Blacc an eine Session mit Avicii und Mike Einziger von Incubus. Blacc brachte den Text mit, Einziger spielte Gitarre, und an diesem Abend entstand eine akustische Demo. Anschließend entwickelte Avicii seine Dance-Version. So trafen mehrere musikalische Welten aufeinander, was Blacc als natürliche Fortsetzung seiner genreübergreifenden Arbeit ansah. Achte beim nächsten Hören von Wake Me Up darauf, wie Gitarre und Clubproduktion nebeneinander bestehen."
+      ],
+      "joke": [
+        "Hvis guitaren kan danse, har vi officielt åbnet weekenden.",
+        "If a guitar can dance, the weekend has officially started.",
+        "Wenn die Gitarre tanzen kann, ist das Wochenende offiziell eröffnet."
+      ]
+    },
+    {
+      "id": "abba-boogaloo",
+      "show": "retro",
+      "artist": "ABBA",
+      "year": 1976,
+      "source": {
+        "name": "ABBA · In Focus: Dancing Queen",
+        "url": "https://abbasite.com/articles/dancing-queen/"
+      },
+      "title": [
+        "Dancing Queen hed først Boogaloo",
+        "Dancing Queen was first called Boogaloo",
+        "Dancing Queen hieß zunächst Boogaloo"
+      ],
+      "lead": [
+        "Frida blev rørt til tårer, da Benny spillede den tidlige backingtrack for hende.",
+        "Frida was moved to tears when Benny played her the early backing track.",
+        "Frida war zu Tränen gerührt, als Benny ihr die frühe Instrumentalaufnahme vorspielte."
+      ],
+      "body": [
+        "Under arbejdet med ABBA’s fjerde album fik en ny komposition arbejdstitlen Boogaloo. Björn og Benny ville finde den rette dansefornemmelse og hentede blandt andet inspiration fra George McCraes Rock Your Baby. På ABBA’s officielle hjemmeside fortælles det, at Benny tog en optagelse af den tidlige backingtrack med hjem, og Frida reagerede følelsesfuldt på den, allerede inden alle vokaler var lagt på. Nummeret udkom som Dancing Queen i august 1976. En historie om, hvordan en melodi og et groove kan ramme, længe inden et nummer er helt færdigt.",
+        "While ABBA were working on their fourth album, a new composition acquired the working title Boogaloo. Björn and Benny looked for a dance feel, taking inspiration in part from George McCrae’s Rock Your Baby. ABBA’s official website recalls Benny bringing home an early backing-track recording and Frida being deeply moved before all the vocals were added. It appeared as Dancing Queen in August 1976. A story of how melody and groove can connect long before a record is finished.",
+        "Bei der Arbeit an ABBAs viertem Album trug eine neue Komposition den Arbeitstitel Boogaloo. Björn und Benny suchten nach dem richtigen Tanzgefühl, inspiriert unter anderem von George McCraes Rock Your Baby. Auf ABBAs offizieller Website wird erzählt, wie Benny eine frühe Instrumentalaufnahme mit nach Hause brachte und Frida schon vor Fertigstellung des Gesangs tief bewegt war. Im August 1976 erschien der Titel als Dancing Queen. Eine Geschichte darüber, wie Melodie und Groove lange vor dem fertigen Song berühren können."
+      ],
+      "joke": [
+        "Når ABBA kommer på, er søndagskaffen pludselig en diskokugle.",
+        "When ABBA comes on, Sunday coffee suddenly turns into a disco ball.",
+        "Sobald ABBA läuft, wird der Sonntagskaffee zur Discokugel."
+      ]
+    },
+    {
+      "id": "aha-three",
+      "show": "retro",
+      "artist": "a-ha",
+      "year": 1985,
+      "source": {
+        "name": "Sound On Sound · Classic Tracks: Take On Me",
+        "url": "https://www.soundonsound.com/techniques/classic-tracks-ha-take-me?lang=en"
+      },
+      "title": [
+        "Den norske klassiker, der skulle have tre forsøg",
+        "The Norwegian classic that took three attempts",
+        "Der norwegische Klassiker, der drei Anläufe brauchte"
+      ],
+      "lead": [
+        "Take On Me blev indspillet i tre forskellige versioner, før a-ha fik det store gennembrud.",
+        "Take On Me was recorded in three different versions before a-ha’s breakthrough.",
+        "Take On Me wurde in drei verschiedenen Versionen aufgenommen, ehe a-ha den Durchbruch schaffte."
+      ],
+      "body": [
+        "Sound On Sound har gennemgået den lange vej til gennembruddet med Take On Me. Det norske trekløver a-ha arbejdede med flere indspilninger, og to forskellige musikvideoer blev lavet undervejs. Det var først i efteråret 1985, at den endelige succes kom: nummeret toppede den amerikanske Billboard Hot 100 og nåede andenpladsen i Storbritannien. Historien er værd at huske, hvis man tror, at alle de store 80’er-hits var selvskrevne succeser fra første demo. Også klassikere har haft brug for en omgang mere i studiet.",
+        "Sound On Sound traced the long road to the breakthrough of Take On Me. Norwegian trio a-ha worked through several recordings and made two different music videos along the way. Only in autumn 1985 did the big success arrive: it topped the US Billboard Hot 100 and reached number two in the UK. Worth remembering if you imagine every major eighties hit was a guaranteed success from the first demo. Even classics needed another trip to the studio.",
+        "Sound On Sound hat den langen Weg zum Durchbruch von Take On Me nachgezeichnet. Das norwegische Trio a-ha arbeitete an mehreren Aufnahmen und drehte unterwegs zwei unterschiedliche Musikvideos. Erst im Herbst 1985 kam der große Erfolg: Der Titel führte die US-amerikanischen Billboard Hot 100 an und erreichte Platz zwei in Großbritannien. Gut zu wissen, wenn man glaubt, alle großen Achtzigerhits seien schon mit der ersten Demo sichere Erfolge gewesen. Auch Klassiker brauchten eine weitere Studiorunde."
+      ],
+      "joke": [
+        "Tre forsøg? Det lyder som mig, når jeg prøver at få kameraet til at virke.",
+        "Three attempts? Sounds like me trying to get the camera working.",
+        "Drei Anläufe? Klingt nach mir, wenn ich die Kamera zum Laufen bringen will."
+      ]
+    },
+    {
+      "id": "kim-film",
+      "show": "retro",
+      "artist": "Kim Larsen",
+      "year": 1983,
+      "source": {
+        "name": "MCH · Midt om Natten, musical announcement",
+        "url": "https://www.mch.dk/nyheder/mch-loefter-sloeret-for-ny-musical-%E2%80%99midt-om-natten%E2%80%99-opfoeres-i-herning/"
+      },
+      "title": [
+        "Da Kim Larsen både spillede Benny og skrev musikken",
+        "When Kim Larsen played Benny and wrote the music",
+        "Als Kim Larsen Benny spielte und die Musik schrieb"
+      ],
+      "lead": [
+        "Albummet Midt om Natten fra 1983 var også soundtrack til filmen, hvor Larsen spillede hovedrollen.",
+        "The 1983 album Midt om Natten was also the soundtrack to the film in which Larsen starred.",
+        "Das Album Midt om Natten von 1983 war zugleich der Soundtrack des Films, in dem Larsen die Hauptrolle spielte."
+      ],
+      "body": [
+        "Kim Larsen stod ikke bare foran mikrofonen, da Midt om Natten blev til. Han spillede hovedrollen som Benny og modtog ifølge MCH en Robert for sin præstation. Albummet fra 1983 fungerede også som filmens soundtrack og rummer blandt andet Papirsklip, Haveje og titelnummeret. Senere blev filmen fortolket til musicalscenen med endnu flere sange fra Larsens repertoire. Derfor er Midt om Natten noget særligt i dansk populærkultur: man kan møde den samme fortælling gennem pladen, filmen og teaterscenen.",
+        "Kim Larsen did more than stand at the microphone when Midt om Natten was made. He played the lead character Benny and, according to MCH, received a Robert award for his performance. The 1983 album doubled as the film soundtrack and includes Papirsklip, Haveje and the title track. Later stage-musical adaptations incorporated further songs from Larsen’s repertoire. That makes Midt om Natten a distinctive piece of Danish popular culture, encountered through record, cinema and theatre.",
+        "Bei Midt om Natten stand Kim Larsen nicht nur am Mikrofon. Er spielte die Hauptfigur Benny und erhielt laut MCH für seine Darstellung einen Robert-Filmpreis. Das Album von 1983 diente zugleich als Filmsoundtrack und enthält unter anderem Papirsklip, Haveje und das Titelstück. Spätere Musicalfassungen ergänzten weitere Lieder aus Larsens Repertoire. So ist Midt om Natten ein besonderes Stück dänischer Popkultur, das auf Platte, im Kino und auf der Theaterbühne begegnet."
+      ],
+      "joke": [
+        "Nogle sange skal man ikke forklare før afspilning. Man skal bare fylde koppen og lytte.",
+        "Some songs need no introduction. Just fill the cup and listen.",
+        "Manche Lieder brauchen keine Ansage. Tasse auffüllen und zuhören."
+      ]
+    },
+    {
+      "id": "chic-hiphop",
+      "show": "retro",
+      "artist": "Chic / The Sugarhill Gang",
+      "year": 1979,
+      "source": {
+        "name": "Recording Academy · Sample histories",
+        "url": "https://www.grammy.com/news/10-most-controversial-hip-hop-samples-history-lawsuits-videos/"
+      },
+      "title": [
+        "Da en disco-bas blev til hiphophistorie",
+        "When a disco bassline became hip-hop history",
+        "Als eine Disco-Basslinie Hip-Hop-Geschichte schrieb"
+      ],
+      "lead": [
+        "Rapper’s Delight byggede på en nyindspilning af Chic-nummeret Good Times, ikke et direkte lydsample.",
+        "Rapper’s Delight was built on a re-recording of Chic’s Good Times rather than a direct audio sample.",
+        "Rapper’s Delight basierte auf einer Neueinspielung von Chics Good Times, nicht auf einem direkten Audio-Sample."
+      ],
+      "body": [
+        "Sylvia Robinson samlede The Sugarhill Gang og lod studiemusikere genskabe instrumentalgrundlaget fra Chic’s Good Times. Det skete altså ikke som et direkte digitalt sample. Recording Academy fortæller også, at Nile Rodgers hørte en tidlig udgave af Rapper’s Delight på en klub i New York, inden nummeret blev et hit. Kort forinden havde nogle af rapperne ifølge artiklen faktisk været på scenen med Chic. Det er en historie om mødet mellem disco, funk og den tidlige hiphop – og om hvorfor et stærkt groove kan få et helt nyt liv.",
+        "Sylvia Robinson assembled The Sugarhill Gang and brought studio musicians in to recreate the instrumental foundation of Chic’s Good Times. It was not a direct digital sample. The Recording Academy also recounts Nile Rodgers hearing an early version of Rapper’s Delight in a New York club before the record became a hit. Just weeks earlier, the article reports, some of the rappers had even joined Chic on stage. It is a story about disco, funk and early hip-hop meeting – and how a strong groove can take on a whole new life.",
+        "Sylvia Robinson stellte The Sugarhill Gang zusammen und ließ Studiomusiker die instrumentale Grundlage von Chics Good Times neu einspielen. Es war also kein direktes digitales Sample. Die Recording Academy berichtet außerdem, Nile Rodgers habe eine frühe Fassung von Rapper’s Delight in einem New Yorker Club gehört, bevor der Titel zum Hit wurde. Kurz zuvor hatten laut dem Artikel einige der Rapper sogar gemeinsam mit Chic auf der Bühne gestanden. Eine Geschichte vom Zusammentreffen von Disco, Funk und frühem Hip-Hop – und vom neuen Leben eines starken Grooves."
+      ],
+      "joke": [
+        "En god basgang har flere liv end en DJ har USB-sticks.",
+        "A good bassline has more lives than a DJ has USB sticks.",
+        "Eine gute Basslinie hat mehr Leben, als ein DJ USB-Sticks hat."
+      ]
+    }
+  ]
+}

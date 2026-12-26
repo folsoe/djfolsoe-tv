@@ -129,13 +129,57 @@
     return {kind:'wall',art:key,tag,title:['Del et nummer, der betyder noget','Share a track that means something','Teile einen Track, der dir etwas bedeutet'],body:['Find musikvæggen på folsoetv.dk. Foreslå dit musikvalg i Twitch eller Discord.','Find the music wall at folsoetv.dk. Suggest a track in Twitch or Discord.','Entdecke die Musikwand auf folsoetv.dk. Schlage einen Track in Twitch oder Discord vor.']};
   }
 
-  // Ten editorial formats plus three distinct recommendations per show.
+  // Live Lounge: stable check-in choices per show, original presenter banter by Copenhagen date.
+  const loungeBank={
+    trance:{title:['Hvor er din tranceenergi?','Where’s your trance energy?','Wo steckt deine Trance-Energie?'],options:[['Gåsehud','Goosebumps','Gänsehaut'],['Klar til droppet','Ready for the drop','Bereit für den Drop'],['Jeg flyder med','Going with the flow','Einfach treiben lassen']],jokes:[['Højre hånd op – venstre holder kaffen.','Right hand up, left hand on the coffee.','Rechte Hand hoch, links den Kaffee festhalten.'],['Et breakdown er ikke en pause. Det er en personlighedsændring.','A breakdown isn’t a break. It’s a personality change.','Ein Break ist keine Pause. Es ist eine Persönlichkeitsveränderung.'],['Her tæller vi ikke kalorier. Vi tæller beats.','We don’t count calories here. We count beats.','Hier zählen wir keine Kalorien. Wir zählen Beats.']]},
+    eurodance:{title:['Hvordan står det til med dansebenene?','How are those dancing feet?','Wie geht es den Tanzbeinen?'],options:[['Tilbage på klubben','Back at the club','Zurück im Club'],['Synger med','Singing along','Ich singe mit'],['Sofadans','Sofa dancing','Sofatanz']],jokes:[['90’erne ringede. De vil have deres dansegulv tilbage.','The nineties called. They want their dance floor back.','Die Neunziger haben angerufen. Sie wollen ihre Tanzfläche zurück.'],['Ingen stempelur, kun stortromme.','No clocking in, just kick drums.','Keine Stechuhr, nur Bassdrum.'],['Svedbånd er valgfrit. God stemning er standard.','Sweatbands optional. Good vibes standard.','Schweißband freiwillig. Gute Laune serienmäßig.']]},
+    weekend:{title:['Hvad er din weekendstemning?','What’s your weekend mood?','Was ist deine Wochenendstimmung?'],options:[['Chiller','Chilling','Entspannen'],['Festklar','Party-ready','Bereit zur Party'],['Godt selskab','Good company','Gute Gesellschaft']],jokes:[['Weekenden er åben. Manualen er bortkommet.','The weekend is open. The manual has gone missing.','Das Wochenende ist eröffnet. Die Anleitung ist verschwunden.'],['Dagens husregel: musik må gerne slå opvasken.','House rule: music is allowed to beat the washing-up.','Hausregel: Musik darf den Abwasch besiegen.'],['Hvis stolen vipper i takt, er den officielt et dansegulv.','If the chair rocks in time, it’s officially a dance floor.','Wippt der Stuhl im Takt, ist er offiziell eine Tanzfläche.']]},
+    retro:{title:['Hvad har du med til Retro Hits?','What are you bringing to Retro Hits?','Was bringst du zu Retro Hits mit?'],options:[['Kaffe & hygge','Coffee & comfort','Kaffee & Gemütlichkeit'],['Gamle minder','Old memories','Alte Erinnerungen'],['Klar til at synge','Ready to sing','Bereit zum Mitsingen']],jokes:[['Hvis du kan huske at spole et kassettebånd med en blyant, er du blandt venner.','If you remember rewinding a cassette with a pencil, you’re among friends.','Wer noch weiß, wie man eine Kassette mit einem Bleistift spult, ist hier unter Freunden.'],['Morgenkaffen er varm. Pladerne er stadig varmere.','The morning coffee is hot. The records are hotter.','Der Morgenkaffee ist heiß. Die Platten sind noch heißer.'],['Retro er ikke gammelt. Det er musik med erfaring.','Retro isn’t old. It’s music with experience.','Retro ist nicht alt. Das ist Musik mit Erfahrung.']]}
+  };
+  const loungeDayIndex=(now=Date.now())=>Math.floor(Date.parse(day(now)+'T12:00:00Z')/86400000);
+  function lounge(key,now=Date.now()){
+    const x=loungeBank[key];if(!x)return null;
+    return {show:key,date:day(now),title:x.title,options:x.options,joke:x.jokes[loungeDayIndex(now)%x.jokes.length],commands:x.options.map((_,n)=>'!lounge '+key+' '+'ABC'[n])};
+  }
+  function loungeCard(key,now=Date.now()){
+    const x=lounge(key,now);
+    return x?{kind:'lounge',art:key,tag:['DJ FOLSOE · LIVE LOUNGE','DJ FOLSOE · LIVE LOUNGE','DJ FOLSOE · LIVE LOUNGE'],title:x.title,body:['Tjek ind i Twitch-chatten under showet.','Check in via Twitch chat during the show.','Checke während der Show im Twitch-Chat ein.'],options:x.options,commands:x.commands,joke:x.joke}:null;
+  }
+  const magazineEndpoint='https://folsoetv.dk/assets/data/music-magazine-2027.json';
+  let magazineData=null,magazineBusy=false,magazineController=null;
+  function validateMagazine(raw,now=Date.now()){
+    const stamp=Date.parse(raw?.updatedAt);if(raw?.schema!==1||!Number.isFinite(stamp)||stamp>now+10000||!Array.isArray(raw.stories)||raw.stories.length>200)return null;
+    const seen=new Set(),stories=[];
+    for(const s of raw.stories){
+      if(!s||typeof s.id!=='string'||!/^[-a-z0-9]{2,64}$/.test(s.id)||seen.has(s.id)||!keys.includes(s.show)||!nonempty(s.artist,100)||!Number.isInteger(s.year)||s.year<1900||s.year>new Date(now).getUTCFullYear()||!tri(s.title,120)||!tri(s.lead,240)||!tri(s.body,1400)||!tri(s.joke,180)||!nonempty(s.source?.name,120)||!https(s.source?.url))return null;
+      seen.add(s.id);stories.push({id:s.id,show:s.show,year:s.year,artist:s.artist,title:s.title.slice(),lead:s.lead.slice(),body:s.body.slice(),joke:s.joke.slice(),source:{name:s.source.name,url:s.source.url}});
+    }
+    return {schema:1,updatedAt:new Date(stamp).toISOString(),stories};
+  }
+  const getMagazine=()=>magazineData;
+  function magazineRows(key='all'){return magazineData?.stories.filter(s=>key==='all'||s.show===key)||[];}
+  function magazineStory(key,cycle=0,now=Date.now()){
+    const pool=magazineRows(key);return pool.length?pool[(loungeDayIndex(now)+Math.max(0,Math.floor(cycle/formats)))%pool.length]:null;
+  }
+  function magazineCard(key,cycle,now){
+    const s=magazineStory(key,cycle,now);
+    if(!s)return {kind:'magazine',art:key,tag:['BAG OM MUSIKKEN','BEHIND THE MUSIC','HINTER DER MUSIK'],title:['Gå på jagt efter musikhistorier','Discover the stories behind the music','Entdecke die Geschichten hinter der Musik'],body:['Musikmagasinet samler kildebelagte historier på folsoetv.dk.','Explore sourced stories in the music magazine at folsoetv.dk.','Entdecke belegte Musikgeschichten im Magazin auf folsoetv.dk.']};
+    return {kind:'magazine',art:key,tag:['BAG OM MUSIKKEN','BEHIND THE MUSIC','HINTER DER MUSIK'],title:s.title,body:s.lead,source:s.source,storyId:s.id,joke:s.joke};
+  }
+  async function refreshMagazine(){
+    if(dead||magazineBusy)return;magazineBusy=true;const c=new AbortController();magazineController=c;const timeout=setTimeout(()=>c.abort(),6500);
+    try{const read=w.DJF_OVERLAY_BRIDGE?.publicFeed;const r=await (read?read(magazineEndpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}):fetch(magazineEndpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}));if(!r.ok)throw Error('Magazine unavailable');const next=validateMagazine(await r.json());if(next&&!dead){magazineData=next;dispatch();}}catch{}finally{clearTimeout(timeout);if(magazineController===c)magazineController=null;magazineBusy=false;}
+  }
+
+  // Twelve editorial formats plus three distinct recommendations per show.
   // Never publish tomorrow's material early; a missing archive entry uses today's topic.
-  const formats=10;
+  const formats=12;
   function card(key,cycle=0,now=Date.now()){
+    if(!keys.includes(key))return null;cycle=Number.isSafeInteger(cycle)?Math.max(0,cycle):0;
+    const n=cycle%formats;
+    if(n===10)return loungeCard(key,now);if(n===11)return magazineCard(key,cycle,now);
     const s=show(key,now),d=today(now);if(!s||!d)return null;
-    cycle=Number.isSafeInteger(cycle)?Math.max(0,cycle):0;
-    const n=cycle%formats, pick=s.recommendations[Math.floor(cycle/formats)%3];
+    const pick=s.recommendations[Math.floor(cycle/formats)%3];
     if(n===0)return {kind:'story',art:d.show,tag:['DAGENS MUSIKHISTORIE','TODAY’S MUSIC STORY','MUSIKGESCHICHTE DES TAGES'],title:d.headline,body:d.lead,date:d.date,source:d.source};
     if(n===1)return {kind:'show',art:key,tag:['SHOWREDAKTION','SHOW DESK','SHOWREDAKTION'],title:s.feature,body:s.short};
     if(n===2)return {kind:'chat',art:key,tag:['CHATTEN HAR ORDET','HAVE YOUR SAY','DER CHAT HAT DAS WORT'],title:s.topic,body:['Del dit svar i Twitch-chatten.','Share your answer in Twitch chat.','Teile deine Antwort im Twitch-Chat.']};
@@ -152,6 +196,7 @@
   // Accept live state only from the TV's existing broadcast refresh. No synthetic results.
   function setLive(raw,now=Date.now()){const t=raw?.twitch||raw?.core?.twitch||raw?.data?.twitch;const stamp=Date.parse(t?.checkedAt);if(t?.ok===true&&t.source==='twitch-api'&&t.live===true&&nonempty(t.startedAt,60)&&Number.isFinite(stamp)&&stamp<=now+10000&&now-stamp<180000){liveStamp=stamp;liveStarted=t.startedAt;}else{liveStamp=0;liveStarted='';}}
   const isLive=(now=Date.now())=>!!liveStarted&&now-liveStamp<180000;
+  const liveSession=(now=Date.now())=>isLive(now)?liveStarted:'';
   const memory=new Set();let results=[];
   try{const v=JSON.parse(localStorage.getItem('djf-editorial-results-2027')||'[]');if(Array.isArray(v))results=v.filter(validResult).slice(-40);for(const r of JSON.parse(localStorage.getItem('djf-editorial-opened-2027')||'[]'))if(typeof r==='string')memory.add(r);}catch{}
   function poll(key,now=Date.now()){const d=get(now),s=show(key,now);if(!d||!s||!today(now)||!isLive(now)||w.DJF_PREVIEW)return null;const roundId=d.edition+'-'+day(now)+'-'+key;if(memory.has(roundId))return null;return {roundId,show:key,date:day(now),question:s.poll.question,options:s.poll.options.slice()};}
@@ -164,7 +209,7 @@
     try{const api=typeof SE_API!=='undefined'?SE_API:w.SE_API;Promise.resolve(api?.store?.set('djfEditorialResults2027', {schema:1,results})).catch(()=>{});}catch{}
     return true;
   }
-  function stop(){dead=true;clearInterval(timer);controller?.abort();wallController?.abort();w.removeEventListener('pagehide',stop);}
-  w.DJF_EDITORIAL={keys,formats,mission,votePreview,backstage,validateWall,getWall,wallRows,wallKey,wallTrack,refreshWall,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
-  w.addEventListener('pagehide',stop);refresh();refreshWall();timer=setInterval(()=>{if(!document.hidden){refresh();refreshWall();dispatch()}},300000);
+  function stop(){dead=true;clearInterval(timer);controller?.abort();wallController?.abort();magazineController?.abort();w.removeEventListener('pagehide',stop);}
+  w.DJF_EDITORIAL={keys,formats,mission,votePreview,backstage,lounge,validateMagazine,getMagazine,magazineRows,magazineStory,refreshMagazine,liveSession,validateWall,getWall,wallRows,wallKey,wallTrack,refreshWall,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
+  w.addEventListener('pagehide',stop);refresh();refreshWall();refreshMagazine();timer=setInterval(()=>{if(!document.hidden){refresh();refreshWall();refreshMagazine();dispatch()}},300000);
 })();
