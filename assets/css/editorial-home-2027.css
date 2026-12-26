@@ -223,3 +223,21 @@ html[data-djf-home] #main#main #redaktionen :is(.ce-backstage,.ce-musicbox) :is(
 @media(max-width:680px){#redaktionen .ce-backstage-inner{grid-template-columns:minmax(0,1fr)}#redaktionen .ce-backstage-art{min-height:115px;max-height:145px}#redaktionen .ce-backstage-art img{max-height:137px}#redaktionen .ce-box-row{align-items:flex-start;flex-direction:column;gap:7px}#redaktionen .ce-box-actions{max-width:100%;width:100%;justify-content:space-between;flex-wrap:wrap}}
 @media(max-width:430px){#redaktionen .ce-backstage-head{grid-template-columns:1fr}#redaktionen .ce-backstage-show{grid-row:2;grid-column:1;justify-self:start}}
 @media(prefers-reduced-motion:reduce){#redaktionen .ce-backstage-art img{animation:none!important}}
+
+/* Explicit, local selection and portable share links. No automatic posting. */
+#redaktionen .ce-share-controls{margin-top:16px;padding:14px;border:1px solid #6e5986;border-radius:12px;background:#1a1428}
+#redaktionen .ce-share-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#redaktionen .ce-share-count{font-size:.8rem;color:var(--tone,#d6ff82)!important}
+#redaktionen .ce-share-actions,#redaktionen .ce-share-dest{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:9px 0}
+html[data-djf-home] #main#main #redaktionen :is(button.ce-box-share-pick,button.ce-share-button){padding:8px 12px!important;background:#30243f!important;border:1px solid #806c98!important;border-radius:7px!important;color:#fff!important;min-height:40px;font-size:.82rem!important;white-space:normal!important}
+html[data-djf-home] #main#main #redaktionen button.ce-box-share-pick[aria-pressed=true]{background:var(--tone)!important;border-color:var(--tone)!important;color:#16121c!important;font-weight:840!important}
+html[data-djf-home] #main#main #redaktionen button.ce-share-button:not(:disabled){background:var(--tone,#d6ff82)!important;color:#15111d!important;border-color:var(--tone,#d6ff82)!important;font-weight:840!important}
+html[data-djf-home] #main#main #redaktionen button.ce-share-button:disabled{opacity:.55;cursor:not-allowed}
+#redaktionen .ce-share-status{min-height:1.35em;font-size:.83rem;color:#f6eafd!important;overflow-wrap:anywhere;margin:4px 0 0}
+#redaktionen .ce-share-private{font-size:.78rem!important;margin:6px 0 0!important}
+#redaktionen textarea.ce-share-field{width:100%;max-width:100%;padding:10px;border:1px solid #8a71a0;background:#14101f;color:#fff;border-radius:8px;font:inherit;resize:vertical;overflow-wrap:anywhere}
+#redaktionen .ce-share-field[hidden]{display:none!important}
+html[data-djf-home] #main#main #redaktionen .ce-shared-musicbox{--tone:#d6ff82;min-height:0!important;margin:0 0 20px!important;padding:clamp(16px,2.2vw,24px)!important;border:1px solid #a7c665;border-radius:14px;background:linear-gradient(125deg,#2c3c2a,#1e152c 72%);box-shadow:0 12px 30px #08061155;scroll-margin-top:20px}
+#redaktionen .ce-shared-musicbox h3{margin:0 0 8px!important;color:#e5ffbd!important}
+#redaktionen .ce-shared-musicbox .ce-box-row{margin:0}
+@media(max-width:680px){#redaktionen .ce-box-actions{justify-content:flex-start}.ce-box-actions a.ce-box-spotify{margin-right:auto}.ce-share-actions button{flex:1 1 140px}}
