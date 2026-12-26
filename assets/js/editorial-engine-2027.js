@@ -31,9 +31,44 @@
     if(dead||busy)return;busy=true;const c=new AbortController();controller=c;const timeout=setTimeout(()=>c.abort(),6500);
     try{const read=w.DJF_OVERLAY_BRIDGE?.publicFeed;const r=await (read?read(endpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}):fetch(endpoint,{cache:'no-cache',credentials:'omit',signal:c.signal}));if(!r.ok)throw Error('Editorial feed unavailable');const next=validate(await r.json());if(next&&!dead){data=next;dispatch();}}catch{}finally{clearTimeout(timeout);if(controller===c)controller=null;busy=false;}
   }
-  // Six editorial formats plus three distinct recommendations per show.
+  // Only commands already supported by the native TV community queue.
+  // Date-based selection is identical on the site and in both overlays.
+  const missionBank={
+    trance:[
+      {command:'!handsup',title:['Hænderne op i breaket','Hands up for the breakdown','Hände hoch im Break'],body:['Når melodien rammer, så giv chatten et løft.','When the melody hits, lift the energy in chat.','Wenn die Melodie einsetzt, bring Stimmung in den Chat.']},
+      {command:'!bass',title:['Mærk bassen','Feel the bass','Spür den Bass'],body:['Markér det øjeblik, hvor bassen virkelig tager fat.','Mark the moment when that bassline really kicks in.','Markiere den Moment, in dem die Bassline richtig einsetzt.']},
+      {command:'!hype',title:['Klar til næste drop?','Ready for the next drop?','Bereit für den nächsten Drop?'],body:['Send energien videre, når opbygningen topper.','Pass the energy on when the build-up peaks.','Gib die Energie weiter, wenn der Aufbau seinen Höhepunkt erreicht.']}
+    ],
+    eurodance:[
+      {command:'!dance',title:['Tilbage på klubgulvet','Back on the club floor','Zurück auf der Tanzfläche'],body:['Vis at du er med, når det gamle klubhit rammer.','Join in when that old club favourite comes on.','Mach mit, wenn der alte Clubhit läuft.']},
+      {command:'!fire',title:['Det her nummer holder stadig','This one still hits','Dieser Track zieht immer noch'],body:['Giv et nik til den klassiker, der stadig får pulsen op.','Give a shout to the classic that still gets your pulse racing.','Feiere den Klassiker, der deinen Puls immer noch hochtreibt.']},
+      {command:'!rewind',title:['Skru tiden tilbage','Turn back the clock','Dreh die Zeit zurück'],body:['Hvilket dansehit har du næsten glemt? Vis nostalgien i chatten.','Which dance hit had you almost forgotten? Share the nostalgia in chat.','Welchen Dance-Hit hattest du fast vergessen? Teile die Nostalgie im Chat.']}
+    ],
+    weekend:[
+      {command:'!party',title:['Weekenden er din','The weekend is yours','Das Wochenende gehört dir'],body:['Tag feststemningen med ind i Twitch-chatten.','Bring your party spirit into Twitch chat.','Bring deine Partystimmung in den Twitch-Chat.']},
+      {command:'!goodvibes',title:['Send god energi videre','Spread the good vibes','Verbreite gute Stimmung'],body:['Hjælp med at gøre chatten til et rart sted at være.','Help make the chat a welcoming place to hang out.','Hilf mit, den Chat zu einem einladenden Treffpunkt zu machen.']},
+      {command:'!wave',title:['Sig hej til fællesskabet','Wave to the community','Wink der Community zu'],body:['Fra sofaen eller dansegulvet: giv de andre et vink.','From the sofa or the dance floor: give everyone a wave.','Vom Sofa oder von der Tanzfläche: Wink den anderen zu.']}
+    ],
+    retro:[
+      {command:'!rewind',title:['Den havde du næsten glemt','You’d almost forgotten this one','Den hattest du fast vergessen'],body:['Send et nostalgisk tilbageblik, når en gammel favorit dukker op.','Share a nostalgic reaction when an old favourite comes on.','Teile deine Nostalgie, wenn ein alter Lieblingssong läuft.']},
+      {command:'!coffee',title:['Kaffe og god musik','Coffee and good music','Kaffee und gute Musik'],body:['Giv lyd fra morgenbordet, hvis kaffen og musikken spiller.','Say hello from the breakfast table if the coffee and music are flowing.','Melde dich vom Frühstückstisch, wenn Kaffee und Musik laufen.']},
+      {command:'!respect',title:['Giv en legende respekt','Show a legend some respect','Zeig Respekt für eine Legende'],body:['Hyld en kunstner eller et nummer, der har betydet noget for dig.','Celebrate an artist or a track that means something to you.','Feiere einen Künstler oder einen Song, der dir etwas bedeutet.']}
+    ]
+  };
+  function mission(key,now=Date.now()){
+    const d=today(now),bank=missionBank[key];if(!d||!bank||!show(key,now))return null;
+    const slot=Math.floor(Date.parse(d.date+'T00:00:00Z')/86400000);
+    const m=bank[((slot%bank.length)+bank.length)%bank.length];
+    return {command:m.command,title:m.title.slice(),body:m.body.slice(),show:key,date:d.date};
+  }
+  function votePreview(key,now=Date.now()){
+    const s=show(key,now);if(!s||!today(now))return null;
+    return {question:s.poll.question.slice(),options:s.poll.options.slice(),commands:['A','B','C'].map(letter=>['!valg '+letter,'!pick '+letter,'!wahl '+letter])};
+  }
+
+  // Eight editorial formats plus three distinct recommendations per show.
   // Never publish tomorrow's material early; a missing archive entry uses today's topic.
-  const formats=6;
+  const formats=8;
   function card(key,cycle=0,now=Date.now()){
     const s=show(key,now),d=today(now);if(!s||!d)return null;
     cycle=Number.isSafeInteger(cycle)?Math.max(0,cycle):0;
@@ -43,6 +78,8 @@
     if(n===2)return {kind:'chat',art:key,tag:['CHATTEN HAR ORDET','HAVE YOUR SAY','DER CHAT HAT DAS WORT'],title:s.topic,body:['Del dit svar i Twitch-chatten.','Share your answer in Twitch chat.','Teile deine Antwort im Twitch-Chat.']};
     if(n===3)return {kind:'pick',art:key,tag:['REDAKTIONENS ANBEFALING','EDITOR’S PICK','TIPP DER REDAKTION'],title:[pick,pick,pick],body:['Find hele showets musikprofil på folsoetv.dk.','Explore the show’s music at folsoetv.dk.','Entdecke das Musikprofil der Show auf folsoetv.dk.']};
     if(n===4)return {kind:'quiz',art:d.show,tag:['DAGENS MUSIKQUIZ','TODAY’S MUSIC QUIZ','MUSIKQUIZ DES TAGES'],title:d.quiz.question,body:['Kender du svaret? Tag quizzen på folsoetv.dk.','Know the answer? Take the quiz at folsoetv.dk.','Kennst du die Antwort? Mach das Quiz auf folsoetv.dk.'],options:d.quiz.options};
+    if(n===6){const m=mission(key,now);return {kind:'mission',art:key,tag:['DAGENS CHATMISSION','TODAY’S CHAT MISSION','CHAT-MISSION DES TAGES'],title:m.title,body:m.body,command:m.command};}
+    if(n===7){const v=votePreview(key,now);return {kind:'vote',art:key,tag:['NÆSTE MUSIKVALG','NEXT MUSIC VOTE','NÄCHSTE MUSIKWAHL'],title:v.question,body:['Stem i chatten, når afstemningen åbner på Twitch.','Vote in chat when the poll opens on Twitch.','Stimme im Chat ab, wenn die Abstimmung auf Twitch startet.'],options:v.options.map(x=>[x,x,x]),commands:v.commands};}
     const past=get(now).days.filter(x=>x.date<d.date).slice(-1)[0];
     if(past)return {kind:'archive',art:past.show,tag:['FRA MUSIKARKIVET','FROM THE MUSIC ARCHIVE','AUS DEM MUSIKARCHIV'],title:past.headline,body:past.lead,date:past.date,source:past.source};
     return {kind:'chat',art:d.show,tag:['DAGENS SAMTALEEMNE','TODAY’S CONVERSATION','GESPRÄCHSTHEMA DES TAGES'],title:d.topic,body:['Hvad tænker du? Fortæl det i chatten.','What do you think? Tell us in chat.','Was denkst du? Erzähl es uns im Chat.']};
@@ -63,6 +100,6 @@
     return true;
   }
   function stop(){dead=true;clearInterval(timer);controller?.abort();w.removeEventListener('pagehide',stop);}
-  w.DJF_EDITORIAL={keys,formats,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
+  w.DJF_EDITORIAL={keys,formats,mission,votePreview,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
   w.addEventListener('pagehide',stop);refresh();timer=setInterval(()=>{if(!document.hidden){refresh();dispatch()}},300000);
 })();

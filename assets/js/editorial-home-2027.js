@@ -28,7 +28,7 @@ const studioCopy={
   prev:['Forrige indslag','Previous item','Vorheriger Beitrag'],
   next:['Næste indslag','Next item','Nächster Beitrag'],
   pause:['Sæt rotation på pause','Pause rotation','Wechsel pausieren'],play:['Fortsæt rotation','Resume rotation','Wechsel fortsetzen'],
-  tabs:[['Historie','Story','Geschichte'],['Show','Show','Show'],['Samtale','Conversation','Gespräch'],['Musikvalg','Music pick','Musiktipp'],['Quiz','Quiz','Quiz'],['Arkiv','Archive','Archiv']],
+  tabs:[['Historie','Story','Geschichte'],['Show','Show','Show'],['Samtale','Conversation','Gespräch'],['Musikvalg','Music pick','Musiktipp'],['Quiz','Quiz','Quiz'],['Arkiv','Archive','Archiv'],['Chatmission','Chat mission','Chat-Mission'],['Afstemning','Music vote','Musikwahl']],
   archive:['Fra musikarkivet','From the music archive','Aus dem Musikarchiv'],
   read:['Læs historien','Read the story','Geschichte lesen'],
   quiz:['Tag dagens quiz','Take today’s quiz','Mach das Tagesquiz'],
@@ -75,7 +75,7 @@ function studio(d){
  const next=el('button','ce-studio-arrow','›');next.type='button';next.setAttribute('aria-label',L('next'));next.onclick=()=>stepStudio(1);
  controls.append(prev,pause,next);shell.append(stage,tabs,controls);panel.append(header,shell);studioSig='';return panel;
 }
-function stepStudio(delta){studioIndex=(studioIndex+delta+18)%18;studioLast=Date.now();paintStudio(true)}
+function stepStudio(delta){studioIndex=(studioIndex+delta+E.formats*3)%(E.formats*3);studioLast=Date.now();paintStudio(true)}
 function paintStudio(force=false){
  const panel=root.querySelector('.ce-studio'),stage=panel?.querySelector('.ce-studio-stage');if(!stage)return;
  const c=E.card(selected,studioIndex);if(!c)return;
@@ -84,9 +84,10 @@ function paintStudio(force=false){
  stage.dataset.kind=c.kind;stage.style.setProperty('--tone',meta[c.art][0]);
  const art=el('div','ce-studio-art');art.append(image(c.art));
  const copy=el('div','ce-studio-copy');copy.append(el('p','ce-eyebrow',local(c.tag)),el('h4','',local(c.title)),el('p','ce-studio-desc',local(c.body)));
- if(c.kind==='quiz'&&c.options){const options=el('div','ce-studio-options');c.options.forEach((v,i)=>options.append(el('span','', 'ABC'[i]+' · '+local(v))));copy.append(options)}
- const href=c.kind==='quiz'?'#djf-daily-quiz':c.kind==='archive'?'#djf-music-archive':c.kind==='story'?'#djf-daily-story':c.kind==='chat'?'https://www.twitch.tv/djfolsoe/chat':meta[selected][1]+'?lang='+langs[language()];
- const action=c.kind==='quiz'?L('quiz'):c.kind==='archive'?L('archiveAction'):c.kind==='story'?L('read'):c.kind==='chat'?tr('chat'):tr('showLink');
+ if((c.kind==='quiz'||c.kind==='vote')&&c.options){const options=el('div','ce-studio-options');c.options.forEach((v,i)=>options.append(el('span','', 'ABC'[i]+' · '+local(v))));copy.append(options)}
+ if(c.kind==='mission'&&c.command)copy.append(el('code','ce-studio-command',c.command));
+ const href=(c.kind==='mission'||c.kind==='vote')?'#djf-chatstudio':c.kind==='quiz'?'#djf-daily-quiz':c.kind==='archive'?'#djf-music-archive':c.kind==='story'?'#djf-daily-story':c.kind==='chat'?'https://www.twitch.tv/djfolsoe/chat':meta[selected][1]+'?lang='+langs[language()];
+ const action=(c.kind==='mission'||c.kind==='vote')?C('action'):c.kind==='quiz'?L('quiz'):c.kind==='archive'?L('archiveAction'):c.kind==='story'?L('read'):c.kind==='chat'?tr('chat'):tr('showLink');
  copy.append(link(action,href,'ce-btn'));stage.replaceChildren(art,copy);
  panel.querySelectorAll('.ce-studio-tab').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===studioIndex%E.formats)));
  const pause=panel.querySelector('.ce-studio-pause');pause.textContent=L(studioPaused?'play':'pause');pause.setAttribute('aria-pressed',String(studioPaused));
@@ -107,6 +108,52 @@ motion.addEventListener?.('change',()=>{if(motion.matches){studioPaused=true;pai
 window.addEventListener('pagehide',()=>clearInterval(studioTimer),{once:true});
 const studioTimer=setInterval(tickStudio,1000);
 
+const chatCopy={
+ title:['Chatstudiet','Chat studio','Chat-Studio'],
+ mission:['Dagens chatmission','Today’s chat mission','Chat-Mission des Tages'],
+ vote:['Næste musikafstemning','Next music vote','Nächste Musikabstimmung'],
+ select:['Skift show ovenfor for at se dets egen mission og musikvalg.','Change show above to explore its own mission and music vote.','Wechsle oben die Show, um ihre eigene Mission und Musikwahl zu sehen.'],
+ copy:['Kopiér kommando','Copy command','Befehl kopieren'],
+ copyHint:['Vælg en kommando, kopiér den og indsæt den i Twitch-chatten.','Choose a command, copy it and paste it into Twitch chat.','Wähle einen Befehl, kopiere ihn und füge ihn im Twitch-Chat ein.'],
+ copied:['Kopieret:','Copied:','Kopiert:'],
+ copyFail:['Kopiér den viste kommando manuelt:','Copy the displayed command manually:','Kopiere den angezeigten Befehl manuell:'],
+ voteNote:['Stem kun, når afstemningen for dette show er åben på studie-TV. Kommandoen alene afgiver ikke en stemme.','Vote only when this show’s poll is open on the studio TV. Copying a command does not cast a vote.','Stimme nur ab, wenn die Abstimmung dieser Show im Studio-TV geöffnet ist. Das Kopieren eines Befehls zählt nicht als Stimme.'],
+ missionNote:['Brug kommandoen under showet. Din reaktion kan komme med på studie-TV, når der er plads.','Use the command during the show. Your reaction may appear on the studio TV when there’s room.','Nutze den Befehl während der Show. Deine Reaktion kann im Studio-TV erscheinen, wenn Platz ist.'],
+ choose:['Vælg musiknummer','Choose a track','Wähle einen Track'],
+ open:['Gå til Twitch-chatten','Open Twitch chat','Twitch-Chat öffnen'],
+ saved:['Dine valg gælder kun i chatten, når afstemningen er åben.','Your choices count only in chat while the poll is open.','Deine Auswahl zählt nur im Chat, solange die Abstimmung geöffnet ist.'],
+ cardMission:['Chatmission','Chat mission','Chat-Mission'],
+ cardVote:['Afstemning','Music vote','Musikwahl'],
+ action:['Åbn chatstudiet','Open chat studio','Zum Chat-Studio']
+};
+const C=k=>local(chatCopy[k]);
+function storedShow(){try{const key=localStorage.getItem('djf-editorial-show-2027');return keys.includes(key)?key:null}catch{return null}}
+function rememberShow(key){try{localStorage.setItem('djf-editorial-show-2027',key)}catch{}}
+function copyWord(command,button,status){
+ // No message is sent to Twitch by this action. The viewer controls submission.
+ const success=()=>{status.textContent=C('copied')+' '+command;button.dataset.copied='true'};
+ const fail=()=>{status.textContent=C('copyFail')+' '+command;delete button.dataset.copied};
+ if(navigator.clipboard?.writeText){try{Promise.resolve(navigator.clipboard.writeText(command)).then(success,fail)}catch{fail()}}else fail();
+}
+function chatStudio(s){
+ const m=E.mission(selected),v=E.votePreview(selected);if(!m||!v)return null;
+ const box=el('section','ce-chatstudio');box.id='djf-chatstudio';box.style.setProperty('--tone',meta[selected][0]);box.setAttribute('aria-label',C('title')+' · '+s.name);
+ const headline=el('header','ce-chatstudio-head');headline.append(el('div','ce-chatstation',s.name),el('h3','ce-subtitle',C('title')),el('p','ce-muted',C('select')));
+ const grid=el('div','ce-chatgrid');
+ const mission=el('article','ce-chatmission');
+ mission.append(el('p','ce-eyebrow',C('mission')),el('h4','',local(m.title)),el('p','',local(m.body)));
+ const code=el('code','ce-chatcommand',m.command),copy=el('button','ce-chatcopy',C('copy'));copy.type='button';
+ const commandRow=el('div','ce-chatcommand-row');commandRow.append(code,copy);mission.append(commandRow,el('p','ce-chatnote',C('missionNote')));
+ const vote=el('article','ce-chatvote');vote.append(el('p','ce-eyebrow',C('vote')),el('h4','',local(v.question)));
+ const list=el('div','ce-chatchoices'),status=el('p','ce-chatfeedback',C('copyHint'));status.setAttribute('role','status');
+ copy.onclick=()=>copyWord(m.command,copy,status);
+ v.options.forEach((track,i)=>{const cmd=local(v.commands[i]),b=el('button','ce-chatvote-choice');b.type='button';b.setAttribute('aria-label',C('copy')+' '+cmd+' · '+track);
+  const title=el('span','ce-choicetitle',track);b.append(el('span','ce-chatletter','ABC'[i]),title,el('code','ce-votecommand',cmd),el('span','ce-copy-icon','⧉'));b.onclick=()=>copyWord(cmd,b,status);list.append(b)});
+ vote.append(list,el('p','ce-chatnote',C('voteNote')));
+ grid.append(mission,vote);
+ const footer=el('div','ce-chatstudio-footer');footer.append(status,link(C('open'),'https://www.twitch.tv/djfolsoe/chat','ce-btn'));box.append(headline,grid,footer);return box;
+}
+
 function render(force=false){
  document.querySelectorAll('[data-editorial-jump]').forEach(a=>a.textContent=['Dagens historie & quiz','Daily story & quiz','Tagesgeschichte & Quiz'][language()]);
  const l=language(),d=E.today(),feed=E.get(),id=[feed?.edition,d?.date,l,selected,answers.get(d?.date)].join(':');if(!force&&id===painted)return;painted=id;
@@ -120,10 +167,10 @@ function render(force=false){
  if(answer!==undefined){const result=el('div','ce-feedback',answer===d.quiz.answer?tr('correct'):tr('wrong')+' '+local(d.quiz.options[d.quiz.answer]));result.setAttribute('role','status');result.tabIndex=-1;const reset=el('button','ce-reset',tr('again'));reset.type='button';reset.onclick=()=>{answers.delete(d.date);practiceDays.add(d.date);render(true);root.querySelector('.ce-answer')?.focus()};quiz.append(result,reset)}quiz.append(musicPass(d));
  const discuss=el('aside','ce-discuss');discuss.append(el('p','ce-eyebrow',tr('topic')),el('h3','',local(d.topic)),link(tr('chat'),'https://www.twitch.tv/djfolsoe/chat','ce-btn'));dayGrid.append(story,quiz,discuss);
  const showArea=el('section','ce-show-area');showArea.append(el('h3','ce-subtitle',tr('shows')));const tabs=el('div','ce-tabs');
- keys.forEach(key=>{const b=el('button','ce-show-tab');b.type='button';b.setAttribute('aria-pressed',String(selected===key));b.style.setProperty('--tone',meta[key][0]);b.append(image(key),el('span','',names[key]));b.onclick=()=>{selected=key;render(true);root.querySelector('.ce-show-tab[aria-pressed="true"]')?.focus()};tabs.append(b);});
+ keys.forEach(key=>{const b=el('button','ce-show-tab');b.type='button';b.setAttribute('aria-pressed',String(selected===key));b.style.setProperty('--tone',meta[key][0]);b.append(image(key),el('span','',names[key]));b.onclick=()=>{selected=key;rememberShow(key);render(true);root.querySelector('.ce-show-tab[aria-pressed="true"]')?.focus()};tabs.append(b);});
  const s=E.show(selected),panel=el('div','ce-show-detail');panel.style.setProperty('--tone',meta[selected][0]);const a=el('div','ce-show-copy');a.append(el('p','ce-eyebrow',s.name),el('h4','',local(s.feature)),el('p','',local(s.short)),el('strong','ce-prompt',tr('showTopic')+' · '+local(s.topic)),link(tr('showLink'),meta[selected][1]+'?lang='+langs[l],'ce-btn'));
  const recommendations=el('div','ce-picks');recommendations.append(el('h4','',tr('recommend')));const ul=el('ul');s.recommendations.forEach(n=>ul.append(el('li','',n)));recommendations.append(ul);
- panel.append(a,recommendations);showArea.append(tabs,panel);
+ panel.append(a,recommendations);showArea.append(tabs,panel);const chat=chatStudio(s);if(chat)showArea.append(chat);
  const lower=el('div','ce-lower'),chart=card('ce-chart',tr('chart'));chart.append(el('p','ce-muted',s.name));const results=feed.viewerResults.filter(r=>r.show===selected).sort((a,b)=>Date.parse(b.verifiedAt)-Date.parse(a.verifiedAt));const r=results[0];
  if(r){const list=el('ol','ce-chart-list');const items=r.options.map((title,i)=>({title,n:r.counts[i]})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);for(let i=0;i<items.length;i++){const x=items[i],rank=items.findIndex(v=>v.n===x.n)+1;const li=el('li');li.append(el('strong','',String(rank)),el('span','',x.title),el('span','ce-n',x.n+' '+tr('votes')));list.append(li)}chart.append(list,el('p','ce-muted',tr('published')+' · '+dateText(r.date)))}else chart.append(el('p','ce-empty',tr('chartEmpty')));
  chart.append(el('p','ce-muted',tr('chartNote')),link(tr('chat'),'https://www.twitch.tv/djfolsoe/chat'));
@@ -150,6 +197,7 @@ function renderRadar(){
  if(list.length>Math.max(10,stats.live)){const toggle=el('button','ce-radar-toggle',radarExpanded?tr('showLess'):tr('showAll')+' ('+list.length+')');toggle.type='button';toggle.setAttribute('aria-expanded',String(radarExpanded));toggle.onclick=()=>{radarExpanded=!radarExpanded;renderRadar();root.querySelector('.ce-radar-toggle')?.focus();};more.append(toggle);}
 }
 window.addEventListener('djf:radar-updated',renderRadar);
+selected=storedShow()||selected;
 window.addEventListener('djf:editorial2027',()=>render());
 new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();
 setInterval(()=>{if(!document.hidden){render();renderRadar()}},15000);
