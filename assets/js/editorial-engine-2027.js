@@ -66,9 +66,43 @@
     return {question:s.poll.question.slice(),options:s.poll.options.slice(),commands:['A','B','C'].map(letter=>['!valg '+letter,'!pick '+letter,'!wahl '+letter])};
   }
 
-  // Eight editorial formats plus three distinct recommendations per show.
+  // Listening prompts are original editorial exercises, not claims about particular recordings.
+  const backstageBank={
+    trance:[
+      {title:['Rejsen gennem breaket','The journey through the break','Die Reise durch den Break'],body:['Lyt efter, hvad der forsvinder, når rytmen holder pause, og hvad der vender tilbage.','Listen for what drops away when the rhythm pauses, and what returns.','Achte darauf, was verschwindet, wenn der Rhythmus pausiert, und was zurückkehrt.'],cue:['Hvornår får melodien mest plads?','When does the melody have the most room?','Wann bekommt die Melodie am meisten Raum?']},
+      {title:['Find den gentagne melodi','Find the recurring melody','Finde die wiederkehrende Melodie'],body:['Følg et lille melodisk motiv gennem nummeret. Hør, hvordan nye lag ændrer dets stemning.','Follow a small melodic motif through the track. Notice how added layers change its mood.','Verfolge ein kleines melodisches Motiv. Achte darauf, wie neue Schichten seine Stimmung verändern.'],cue:['Hvilken udgave af motivet rammer dig bedst?','Which version of the motif moves you most?','Welche Variante des Motivs berührt dich am meisten?']},
+      {title:['Energi uden at skrue op','Energy without turning it up','Energie ohne mehr Lautstärke'],body:['Hold lydstyrken fast. Lyt til, hvordan rytme, tæthed og kontraster kan få et nummer til at vokse.','Keep the volume steady. Hear how rhythm, density and contrast can make a track build.','Lass die Lautstärke gleich. Höre, wie Rhythmus, Dichte und Kontraste einen Track wachsen lassen.'],cue:['Hvor mærker du det største energiskift?','Where do you feel the biggest shift in energy?','Wo spürst du den größten Energiesprung?']},
+      {title:['Når vokalen møder synth','When vocals meet synths','Wenn Gesang auf Synths trifft'],body:['Vælg et nummer med vokal. Følg stemmen først, og lyt derefter til melodien under den.','Choose a vocal track. Follow the voice first, then listen to the melody beneath it.','Wähle einen Track mit Gesang. Folge zuerst der Stimme, dann der Melodie darunter.'],cue:['Svarer de hinanden, eller smelter de sammen?','Do they answer one another, or blend together?','Antworten sie einander oder verschmelzen sie?']}
+    ],
+    eurodance:[
+      {title:['Omkvædet der sætter sig','The chorus that sticks','Der Refrain, der hängen bleibt'],body:['Lyt til overgangen ind i omkvædet. Bemærk rytmen, melodien og det øjeblik, sangen åbner sig.','Listen to the transition into the chorus. Notice the rhythm, melody and moment the song opens up.','Höre auf den Übergang in den Refrain. Achte auf Rhythmus, Melodie und den Moment, in dem der Song aufblüht.'],cue:['Hvad får dig til at synge med?','What gets you singing along?','Was bringt dich zum Mitsingen?']},
+      {title:['Introen til dansegulvet','The dance-floor intro','Das Intro für die Tanzfläche'],body:['Vælg en længere klubversion. Lyt til introen, og læg mærke til, hvornår nye elementer kommer ind.','Choose a longer club version. Listen to the intro and notice when new elements arrive.','Wähle eine längere Clubversion. Höre auf das Intro und achte darauf, wann neue Elemente dazukommen.'],cue:['Hvor ville du begynde at mixe?','Where would you start mixing?','Wo würdest du mit dem Mix beginnen?']},
+      {title:['Giv bassen sit eget øjeblik','Give the bass its moment','Gib dem Bass seinen Moment'],body:['Lyt en gang til med fokus på baslinjen. Følg dens bevægelse i stedet for vokalen.','Listen again with your focus on the bassline. Follow its movement instead of the vocals.','Höre noch einmal mit Fokus auf die Bassline. Folge ihrer Bewegung statt dem Gesang.'],cue:['Er bassen drivkraften, eller er det melodien?','Is the bass driving the track, or is it the melody?','Treibt der Bass den Track an oder die Melodie?']},
+      {title:['To versioner, to stemninger','Two versions, two moods','Zwei Versionen, zwei Stimmungen'],body:['Find to udgaver af samme nummer, hvis de findes. Sammenlign opbygning og rytme, ikke bare længden.','Find two versions of the same track if available. Compare the build and rhythm, not just the length.','Suche zwei Versionen desselben Tracks, sofern verfügbar. Vergleiche Aufbau und Rhythmus, nicht nur die Länge.'],cue:['Hvilken ville du vælge til en klubnat?','Which would you choose for a club night?','Welche würdest du für eine Clubnacht wählen?']}
+    ],
+    weekend:[
+      {title:['Find dit weekendgear','Find your weekend gear','Finde deinen Wochenendrhythmus'],body:['Vælg to numre med forskellig energi. Lyt til, hvad der gør det ene roligt og det andet festligt.','Choose two tracks with different energy. Listen for what makes one relaxed and the other festive.','Wähle zwei Tracks mit unterschiedlicher Energie. Höre, was den einen entspannt und den anderen ausgelassen macht.'],cue:['Hvilket nummer passer til din weekend lige nu?','Which track suits your weekend right now?','Welcher Track passt gerade zu deinem Wochenende?']},
+      {title:['Groovet i de små detaljer','Groove in the little details','Groove in den kleinen Details'],body:['Følg klap, percussion eller hi-hat. Hør, hvordan små rytmiske detaljer ændrer fornemmelsen af tempo.','Follow claps, percussion or hi-hats. Notice how small rhythmic details change the feel of the tempo.','Folge Claps, Percussion oder Hi-Hats. Achte darauf, wie kleine rhythmische Details das Tempoempfinden verändern.'],cue:['Hvilken detalje får dig til at bevæge dig?','Which detail gets you moving?','Welches Detail bringt dich in Bewegung?']},
+      {title:['Sæt den næste stemning','Set the next mood','Setze die nächste Stimmung'],body:['Når et nummer slutter, forestil dig næste sang. Skal den fortsætte følelsen eller overraske helt?','As a track ends, imagine the next one. Should it carry on the feeling or take you by surprise?','Wenn ein Track endet, stell dir den nächsten vor. Soll er die Stimmung fortsetzen oder überraschen?'],cue:['Hvilket musikvalg ville du selv lave?','What would you pick next?','Was würdest du als Nächstes spielen?']},
+      {title:['En sang til hele rummet','One song for the whole room','Ein Song für den ganzen Raum'],body:['Lyt efter en rytme, melodi eller vokal, som andre hurtigt kan fange. Forestil dig sangen til en fest.','Listen for a rhythm, melody or vocal others can pick up quickly. Imagine the track at a party.','Höre auf einen Rhythmus, eine Melodie oder Stimme, die andere schnell mitreißt. Stell dir den Track auf einer Party vor.'],cue:['Hvad skal der til, før alle er med?','What would get everyone involved?','Was bringt alle zum Mitmachen?']}
+    ],
+    retro:[
+      {title:['Følg bassens historie','Follow the bassline’s story','Folge der Geschichte der Bassline'],body:['Lyt til det, der sker under vokalen: følger bassen trommerne, eller tager den sin egen vej?','Listen beneath the vocals: does the bass follow the drums or take its own path?','Höre unter den Gesang: Folgt der Bass dem Schlagzeug oder geht er eigene Wege?'],cue:['Hvilket gammelt nummer har en fantastisk baslinje?','Which old favourite has a brilliant bassline?','Welcher alte Lieblingssong hat eine fantastische Bassline?']},
+      {title:['Skru op for minderne','Turn up the memories','Dreh die Erinnerungen auf'],body:['Lyt til en gammel favorit uden at kigge på årstal. Bemærk lyde og instrumenter, du forbinder med en tid.','Listen to an old favourite without looking at the year. Notice sounds and instruments you associate with an era.','Höre einen alten Lieblingssong, ohne aufs Jahr zu schauen. Achte auf Klänge und Instrumente, die du mit einer Ära verbindest.'],cue:['Hvilket minde dukker op først?','Which memory comes back first?','Welche Erinnerung kommt zuerst zurück?']},
+      {title:['Den lille detalje i optagelsen','The little detail in the recording','Das kleine Detail in der Aufnahme'],body:['Lyt efter et instrument eller en stemme, du ikke plejer at lægge mærke til. Giv det hele din opmærksomhed.','Listen for an instrument or voice you rarely notice. Give it your full attention.','Höre auf ein Instrument oder eine Stimme, die dir sonst kaum auffällt. Schenk ihr deine volle Aufmerksamkeit.'],cue:['Hvad opdagede du for første gang?','What did you notice for the first time?','Was hast du zum ersten Mal entdeckt?']},
+      {title:['Fra single til lang version','From single to extended cut','Von der Single zur Langversion'],body:['Hvis et nummer har flere udgaver, vælg en lang og en kort. Lyt efter, hvilke afsnit der får mere plads.','If a track has several versions, choose a long and a short one. Listen for which sections have more room.','Wenn es mehrere Versionen gibt, wähle eine lange und eine kurze. Höre, welche Abschnitte mehr Raum bekommen.'],cue:['Hvilken udgave har den bedste rejse?','Which version takes you on the better journey?','Welche Version nimmt dich besser mit auf die Reise?']}
+    ]
+  };
+  function backstage(key,now=Date.now()){
+    const d=today(now),bank=backstageBank[key];if(!d||!bank||!show(key,now))return null;
+    const slot=Math.floor(Date.parse(d.date+'T00:00:00Z')/86400000);
+    const m=bank[((slot%bank.length)+bank.length)%bank.length];
+    return {show:key,date:d.date,title:m.title.slice(),body:m.body.slice(),cue:m.cue.slice()};
+  }
+
+  // Nine editorial formats plus three distinct recommendations per show.
   // Never publish tomorrow's material early; a missing archive entry uses today's topic.
-  const formats=8;
+  const formats=9;
   function card(key,cycle=0,now=Date.now()){
     const s=show(key,now),d=today(now);if(!s||!d)return null;
     cycle=Number.isSafeInteger(cycle)?Math.max(0,cycle):0;
@@ -80,6 +114,7 @@
     if(n===4)return {kind:'quiz',art:d.show,tag:['DAGENS MUSIKQUIZ','TODAY’S MUSIC QUIZ','MUSIKQUIZ DES TAGES'],title:d.quiz.question,body:['Kender du svaret? Tag quizzen på folsoetv.dk.','Know the answer? Take the quiz at folsoetv.dk.','Kennst du die Antwort? Mach das Quiz auf folsoetv.dk.'],options:d.quiz.options};
     if(n===6){const m=mission(key,now);return {kind:'mission',art:key,tag:['DAGENS CHATMISSION','TODAY’S CHAT MISSION','CHAT-MISSION DES TAGES'],title:m.title,body:m.body,command:m.command};}
     if(n===7){const v=votePreview(key,now);return {kind:'vote',art:key,tag:['NÆSTE MUSIKVALG','NEXT MUSIC VOTE','NÄCHSTE MUSIKWAHL'],title:v.question,body:['Stem i chatten, når afstemningen åbner på Twitch.','Vote in chat when the poll opens on Twitch.','Stimme im Chat ab, wenn die Abstimmung auf Twitch startet.'],options:v.options.map(x=>[x,x,x]),commands:v.commands};}
+    if(n===8){const x=backstage(key,now);return {kind:'backstage',art:key,tag:['BACKSTAGE · LYT SOM EN DJ','BACKSTAGE · LISTEN LIKE A DJ','BACKSTAGE · HÖRE WIE EIN DJ'],title:x.title,body:x.body,cue:x.cue};}
     const past=get(now).days.filter(x=>x.date<d.date).slice(-1)[0];
     if(past)return {kind:'archive',art:past.show,tag:['FRA MUSIKARKIVET','FROM THE MUSIC ARCHIVE','AUS DEM MUSIKARCHIV'],title:past.headline,body:past.lead,date:past.date,source:past.source};
     return {kind:'chat',art:d.show,tag:['DAGENS SAMTALEEMNE','TODAY’S CONVERSATION','GESPRÄCHSTHEMA DES TAGES'],title:d.topic,body:['Hvad tænker du? Fortæl det i chatten.','What do you think? Tell us in chat.','Was denkst du? Erzähl es uns im Chat.']};
@@ -100,6 +135,6 @@
     return true;
   }
   function stop(){dead=true;clearInterval(timer);controller?.abort();w.removeEventListener('pagehide',stop);}
-  w.DJF_EDITORIAL={keys,formats,mission,votePreview,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
+  w.DJF_EDITORIAL={keys,formats,mission,votePreview,backstage,day,validate,get,today,show,local,card,poll,opened,saveResult,setLive,isLive,results:()=>JSON.parse(JSON.stringify(results)),refresh,destroy:stop};
   w.addEventListener('pagehide',stop);refresh();timer=setInterval(()=>{if(!document.hidden){refresh();dispatch()}},300000);
 })();

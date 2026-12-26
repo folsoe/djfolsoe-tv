@@ -28,7 +28,7 @@ const studioCopy={
   prev:['Forrige indslag','Previous item','Vorheriger Beitrag'],
   next:['Næste indslag','Next item','Nächster Beitrag'],
   pause:['Sæt rotation på pause','Pause rotation','Wechsel pausieren'],play:['Fortsæt rotation','Resume rotation','Wechsel fortsetzen'],
-  tabs:[['Historie','Story','Geschichte'],['Show','Show','Show'],['Samtale','Conversation','Gespräch'],['Musikvalg','Music pick','Musiktipp'],['Quiz','Quiz','Quiz'],['Arkiv','Archive','Archiv'],['Chatmission','Chat mission','Chat-Mission'],['Afstemning','Music vote','Musikwahl']],
+  tabs:[['Historie','Story','Geschichte'],['Show','Show','Show'],['Samtale','Conversation','Gespräch'],['Musikvalg','Music pick','Musiktipp'],['Quiz','Quiz','Quiz'],['Arkiv','Archive','Archiv'],['Chatmission','Chat mission','Chat-Mission'],['Afstemning','Music vote','Musikwahl'],['Backstage','Backstage','Backstage']],
   archive:['Fra musikarkivet','From the music archive','Aus dem Musikarchiv'],
   read:['Læs historien','Read the story','Geschichte lesen'],
   quiz:['Tag dagens quiz','Take today’s quiz','Mach das Tagesquiz'],
@@ -86,8 +86,8 @@ function paintStudio(force=false){
  const copy=el('div','ce-studio-copy');copy.append(el('p','ce-eyebrow',local(c.tag)),el('h4','',local(c.title)),el('p','ce-studio-desc',local(c.body)));
  if((c.kind==='quiz'||c.kind==='vote')&&c.options){const options=el('div','ce-studio-options');c.options.forEach((v,i)=>options.append(el('span','', 'ABC'[i]+' · '+local(v))));copy.append(options)}
  if(c.kind==='mission'&&c.command)copy.append(el('code','ce-studio-command',c.command));
- const href=(c.kind==='mission'||c.kind==='vote')?'#djf-chatstudio':c.kind==='quiz'?'#djf-daily-quiz':c.kind==='archive'?'#djf-music-archive':c.kind==='story'?'#djf-daily-story':c.kind==='chat'?'https://www.twitch.tv/djfolsoe/chat':meta[selected][1]+'?lang='+langs[language()];
- const action=(c.kind==='mission'||c.kind==='vote')?C('action'):c.kind==='quiz'?L('quiz'):c.kind==='archive'?L('archiveAction'):c.kind==='story'?L('read'):c.kind==='chat'?tr('chat'):tr('showLink');
+ const href=c.kind==='backstage'?'#djf-backstage':(c.kind==='mission'||c.kind==='vote')?'#djf-chatstudio':c.kind==='quiz'?'#djf-daily-quiz':c.kind==='archive'?'#djf-music-archive':c.kind==='story'?'#djf-daily-story':c.kind==='chat'?'https://www.twitch.tv/djfolsoe/chat':meta[selected][1]+'?lang='+langs[language()];
+ const action=c.kind==='backstage'?B('action'):(c.kind==='mission'||c.kind==='vote')?C('action'):c.kind==='quiz'?L('quiz'):c.kind==='archive'?L('archiveAction'):c.kind==='story'?L('read'):c.kind==='chat'?tr('chat'):tr('showLink');
  copy.append(link(action,href,'ce-btn'));stage.replaceChildren(art,copy);
  panel.querySelectorAll('.ce-studio-tab').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===studioIndex%E.formats)));
  const pause=panel.querySelector('.ce-studio-pause');pause.textContent=L(studioPaused?'play':'pause');pause.setAttribute('aria-pressed',String(studioPaused));
@@ -154,9 +154,91 @@ function chatStudio(s){
  const footer=el('div','ce-chatstudio-footer');footer.append(status,link(C('open'),'https://www.twitch.tv/djfolsoe/chat','ce-btn'));box.append(headline,grid,footer);return box;
 }
 
+const backstageCopy={
+ title:['Backstage · Lyt som en DJ','Backstage · Listen like a DJ','Backstage · Höre wie ein DJ'],
+ intro:['Gå bag om lyden. Hver dag får dit valgte show en ny lytteopdagelse.','Go behind the sound. Every day your selected show brings a new listening discovery.','Blicke hinter den Sound. Jeden Tag bietet deine gewählte Show eine neue Hörentdeckung.'],
+ question:['Lyt efter dette','Listen for this','Achte darauf'],
+ selection:['Vælg et nummer fra showet eller din egen samling.','Choose a track from the show or your own collection.','Wähle einen Track aus der Show oder deiner eigenen Sammlung.'],
+ done:['Jeg har lyttet','I’ve listened','Ich habe zugehört'],
+ undo:['Fortryd markering','Undo mark','Markierung zurücknehmen'],
+ completed:['Dagens lytteopdagelse gennemført','Today’s listening discovery completed','Heutige Hörentdeckung abgeschlossen'],
+ progress:['Lytteopdagelser de seneste 7 dage','Listening discoveries over the past 7 days','Hörentdeckungen der letzten 7 Tage'],
+ box:['Min musikboks','My music box','Meine Musikbox'],
+ boxIntro:['Gem de numre, der rammer dig. Byg din egen samling på tværs af de fire shows.','Save the tracks that move you. Build your own collection across all four shows.','Speichere die Tracks, die dich berühren. Sammle deine Favoriten aus allen vier Shows.'],
+ fromShow:['Fra redaktionens udvalg','From the music desk’s selection','Aus der Auswahl der Redaktion'],
+ save:['Gem','Save','Speichern'],
+ saved:['Gemt','Saved','Gespeichert'],
+ remove:['Fjern','Remove','Entfernen'],
+ search:['Find på Spotify','Find on Spotify','Auf Spotify suchen'],
+ collection:['Din samling','Your collection','Deine Sammlung'],
+ empty:['Din musikboks er tom. Gem et af de tre numre ovenfor.','Your music box is empty. Save one of the three tracks above.','Deine Musikbox ist leer. Speichere einen der drei Tracks oben.'],
+ count:['gemte musikvalg','saved tracks','gespeicherte Tracks'],
+ all:['Alle shows','All shows','Alle Shows'],
+ noMatch:['Ingen gemte numre fra dette show endnu.','No saved tracks from this show yet.','Noch keine gespeicherten Tracks aus dieser Show.'],
+ local:['Musikboksen og dine lytteopdagelser gemmes kun på denne enhed. De tæller ikke som Twitch-stemmer.','Your music box and listening discoveries are saved only on this device. They do not count as Twitch votes.','Deine Musikbox und Hörentdeckungen werden nur auf diesem Gerät gespeichert. Sie zählen nicht als Twitch-Stimmen.'],
+ full:['Musikboksen er fuld (60 numre). Fjern et nummer for at gemme et nyt.','Your music box is full (60 tracks). Remove a track to save another.','Deine Musikbox ist voll (60 Tracks). Entferne einen Track, um einen neuen zu speichern.'],
+ blocked:['Din browser tillader ikke lokal lagring lige nu. Dit valg gælder kun, så længe siden er åben.','Your browser does not allow local storage right now. Your choice lasts only while this page is open.','Dein Browser erlaubt derzeit keine lokale Speicherung. Deine Auswahl bleibt nur erhalten, solange diese Seite geöffnet ist.'],
+ added:['Gemt i musikboksen:','Saved in your music box:','In der Musikbox gespeichert:'],
+ removed:['Fjernet fra musikboksen:','Removed from your music box:','Aus der Musikbox entfernt:'],
+ action:['Gå backstage','Go backstage','Zum Backstage-Bereich'],
+ listenTab:['Backstage','Backstage','Backstage']
+};
+const B=k=>local(backstageCopy[k]);
+const musicKey='djf-music-box-2027-v1',listenKey='djf-backstage-listened-2027-v1';
+const readLocal=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key)||'null')??fallback}catch{return fallback}};
+const saveLocal=(key,val)=>{try{localStorage.setItem(key,JSON.stringify(val));return true}catch{return false}};
+const itemId=(show,track)=>show+'|'+track.trim().toLocaleLowerCase('en');
+const validTrack=x=>x&&keys.includes(x.show)&&typeof x.track==='string'&&x.track.trim().length>0&&x.track.length<=100&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&Number.isFinite(Date.parse(x.date+'T12:00:00Z'));
+let musicBox=[],seenTracks=new Set();const rawBox=readLocal(musicKey,[]);
+if(Array.isArray(rawBox))for(const x of rawBox.slice(0,200)){if(!validTrack(x)||musicBox.length>=60)continue;const id=itemId(x.show,x.track);if(!seenTracks.has(id)){seenTracks.add(id);musicBox.push({show:x.show,track:x.track,date:x.date})}}
+const rawListening=readLocal(listenKey,[]);let listened=new Set(Array.isArray(rawListening)?rawListening.filter(v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}\|(trance|eurodance|weekend|retro)$/.test(v)).slice(-240):[]);
+let boxFilter='all',musicNotice='',listenNotice='';
+function listenProgress(now){const dates=new Set(Array.from({length:7},(_,i)=>isoPast(now,i)));return [...listened].filter(x=>dates.has(x.slice(0,10))).length;}
+function backstagePanel(s,d){
+ const entry=E.backstage(selected);if(!entry)return null;
+ const panel=el('section','ce-backstage');panel.id='djf-backstage';panel.style.setProperty('--tone',meta[selected][0]);panel.setAttribute('aria-label',B('title')+' · '+s.name);
+ const headline=el('header','ce-backstage-head');headline.append(el('div','ce-backstage-show',s.name),el('h3','ce-subtitle',B('title')),el('p','ce-muted',B('intro')));
+ const content=el('div','ce-backstage-inner'),art=el('div','ce-backstage-art');art.append(image(selected));
+ const body=el('div','ce-backstage-copy');body.append(el('h4','',local(entry.title)),el('p','',local(entry.body)),el('p','ce-muted',B('selection')),el('div','ce-listen-cue',B('question')+' · '+local(entry.cue)));
+ const status=el('p','ce-backstage-status');status.setAttribute('role','status');
+ const btn=el('button','ce-listen-toggle');btn.type='button';
+ const counter=el('div','ce-listen-progress'),value=el('strong'),caption=el('span','',B('progress'));counter.append(value,caption);
+ const key=entry.date+'|'+entry.show;
+ function paint(){const done=listened.has(key);btn.textContent=B(done?'undo':'done');btn.setAttribute('aria-pressed',String(done));value.textContent=String(listenProgress(d.date));status.textContent=listenNotice||(done?B('completed'):'');}
+ btn.onclick=()=>{if(listened.has(key))listened.delete(key);else listened.add(key);listened=new Set([...listened].sort().slice(-240));listenNotice=saveLocal(listenKey,[...listened])?'':B('blocked');paint();};
+ const controls=el('div','ce-listen-controls');controls.append(btn,counter);body.append(controls,status);
+ content.append(art,body);panel.append(headline,content);paint();return panel;
+}
+function musicBoxPanel(s,d){
+ const panel=el('section','ce-musicbox');panel.id='djf-musicbox';panel.style.setProperty('--tone',meta[selected][0]);
+ const head=el('div','ce-musicbox-heading');head.append(el('h3','ce-subtitle',B('box')),el('p','ce-muted',B('boxIntro')));
+ const title=el('h4','ce-box-label',B('fromShow')+' · '+s.name),suggestions=el('div','ce-box-suggestions');
+ const status=el('p','ce-box-status');status.setAttribute('role','status');status.textContent=musicNotice;
+ const saved=el('div','ce-box-saved'),filters=el('div','ce-box-filters'),count=el('strong','ce-box-count'),savedHead=el('div','ce-box-savedhead');savedHead.append(el('h4','ce-box-label',B('collection')),count);
+ const list=el('div','ce-box-list');
+ function updateStatus(text,ok){musicNotice=text+(ok?'':' · '+B('blocked'));status.textContent=musicNotice;}
+ function paint(){
+  suggestions.replaceChildren();
+  for(const name of s.recommendations){const id=itemId(selected,name),row=el('div','ce-box-row'),track=el('strong','ce-box-track',name),actions=el('div','ce-box-actions'),exists=musicBox.some(t=>itemId(t.show,t.track)===id),button=el('button','ce-box-save',B(exists?'saved':'save'));button.type='button';button.setAttribute('aria-pressed',String(exists));button.setAttribute('aria-label',B(exists?'remove':'save')+' · '+name);
+   button.onclick=()=>{const at=musicBox.findIndex(t=>itemId(t.show,t.track)===id);if(at>=0){musicBox.splice(at,1);updateStatus(B('removed')+' '+name,saveLocal(musicKey,musicBox));}
+   else{if(musicBox.length>=60){updateStatus(B('full'),true);return;}musicBox.unshift({show:selected,track:name,date:d.date});updateStatus(B('added')+' '+name,saveLocal(musicKey,musicBox));}paint();suggestions.querySelectorAll('button')[s.recommendations.indexOf(name)]?.focus();};
+   actions.append(link(B('search'),'https://open.spotify.com/search/'+encodeURIComponent(name),'ce-box-spotify'),button);row.append(track,actions);suggestions.append(row);
+  }
+  count.textContent=musicBox.length+' '+B('count');filters.replaceChildren();
+  for(const key of ['all',...keys]){const b=el('button','ce-box-filter',key==='all'?B('all'):names[key]);b.type='button';b.setAttribute('aria-pressed',String(boxFilter===key));b.onclick=()=>{boxFilter=key;paint();filters.querySelector('button[aria-pressed="true"]')?.focus();};filters.append(b);}
+  list.replaceChildren();const tracks=musicBox.filter(x=>boxFilter==='all'||x.show===boxFilter);
+  if(!tracks.length){list.append(el('p','ce-box-empty',B(musicBox.length?'noMatch':'empty')));return}
+  for(const x of tracks){const row=el('div','ce-box-row ce-box-favourite');row.style.setProperty('--tracktone',meta[x.show][0]);const data=el('div','ce-box-trackdata');data.append(el('strong','ce-box-track',x.track),el('span','ce-box-show',names[x.show]+' · '+dateText(x.date)));
+   const actions=el('div','ce-box-actions'),remove=el('button','ce-box-remove',B('remove'));remove.type='button';remove.setAttribute('aria-label',B('remove')+' · '+x.track);
+   remove.onclick=()=>{musicBox=musicBox.filter(t=>itemId(t.show,t.track)!==itemId(x.show,x.track));updateStatus(B('removed')+' '+x.track,saveLocal(musicKey,musicBox));paint();filters.querySelector('button[aria-pressed="true"]')?.focus();};
+   actions.append(link(B('search'),'https://open.spotify.com/search/'+encodeURIComponent(x.track),'ce-box-spotify'),remove);row.append(data,actions);list.append(row);}
+ }
+ saved.append(savedHead,filters,list);panel.append(head,title,suggestions,saved,status,el('p','ce-muted ce-box-local',B('local')));paint();return panel;
+}
+
 function render(force=false){
  document.querySelectorAll('[data-editorial-jump]').forEach(a=>a.textContent=['Dagens historie & quiz','Daily story & quiz','Tagesgeschichte & Quiz'][language()]);
- const l=language(),d=E.today(),feed=E.get(),id=[feed?.edition,d?.date,l,selected,answers.get(d?.date)].join(':');if(!force&&id===painted)return;painted=id;
+ const l=language(),d=E.today(),feed=E.get(),id=[feed?.edition,d?.date,l,selected,answers.get(d?.date)].join(':');if(!force&&id===painted)return;painted=id;musicNotice='';listenNotice='';
  const header=el('header','ce-head');header.append(el('p','ce-eyebrow',tr('desk')),el('h2','',tr('heading')),el('p','ce-intro',tr('intro')));header.querySelector('h2').id='redaktionen-title';
  if(!feed||!d){const p=el('p','ce-loading',tr('loading'));root.replaceChildren(header,p);return}
  const studioPanel=studio(d),dayGrid=el('div','ce-day-grid'),story=card('ce-story',tr('story')),storyArt=el('div','ce-story-art');story.id='djf-daily-story';
@@ -170,7 +252,7 @@ function render(force=false){
  keys.forEach(key=>{const b=el('button','ce-show-tab');b.type='button';b.setAttribute('aria-pressed',String(selected===key));b.style.setProperty('--tone',meta[key][0]);b.append(image(key),el('span','',names[key]));b.onclick=()=>{selected=key;rememberShow(key);render(true);root.querySelector('.ce-show-tab[aria-pressed="true"]')?.focus()};tabs.append(b);});
  const s=E.show(selected),panel=el('div','ce-show-detail');panel.style.setProperty('--tone',meta[selected][0]);const a=el('div','ce-show-copy');a.append(el('p','ce-eyebrow',s.name),el('h4','',local(s.feature)),el('p','',local(s.short)),el('strong','ce-prompt',tr('showTopic')+' · '+local(s.topic)),link(tr('showLink'),meta[selected][1]+'?lang='+langs[l],'ce-btn'));
  const recommendations=el('div','ce-picks');recommendations.append(el('h4','',tr('recommend')));const ul=el('ul');s.recommendations.forEach(n=>ul.append(el('li','',n)));recommendations.append(ul);
- panel.append(a,recommendations);showArea.append(tabs,panel);const chat=chatStudio(s);if(chat)showArea.append(chat);
+ panel.append(a,recommendations);showArea.append(tabs,panel);const chat=chatStudio(s);if(chat)showArea.append(chat);const backstage=backstagePanel(s,d);if(backstage)showArea.append(backstage);showArea.append(musicBoxPanel(s,d));
  const lower=el('div','ce-lower'),chart=card('ce-chart',tr('chart'));chart.append(el('p','ce-muted',s.name));const results=feed.viewerResults.filter(r=>r.show===selected).sort((a,b)=>Date.parse(b.verifiedAt)-Date.parse(a.verifiedAt));const r=results[0];
  if(r){const list=el('ol','ce-chart-list');const items=r.options.map((title,i)=>({title,n:r.counts[i]})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);for(let i=0;i<items.length;i++){const x=items[i],rank=items.findIndex(v=>v.n===x.n)+1;const li=el('li');li.append(el('strong','',String(rank)),el('span','',x.title),el('span','ce-n',x.n+' '+tr('votes')));list.append(li)}chart.append(list,el('p','ce-muted',tr('published')+' · '+dateText(r.date)))}else chart.append(el('p','ce-empty',tr('chartEmpty')));
  chart.append(el('p','ce-muted',tr('chartNote')),link(tr('chat'),'https://www.twitch.tv/djfolsoe/chat'));

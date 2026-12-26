@@ -173,3 +173,53 @@ html[data-djf-home] #main#main #redaktionen :is(.ce-chatcopy,.ce-chatvote-choice
 #redaktionen .ce-chatstudio-footer .ce-btn{background:var(--tone)!important;border-color:var(--tone)!important;color:#15111d!important}
 @media(max-width:800px){#redaktionen .ce-studio-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}#redaktionen .ce-chatgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:430px){#redaktionen .ce-chatstudio-head{grid-template-columns:1fr}#redaktionen .ce-chatstation{grid-row:2;grid-column:1;justify-self:start}#redaktionen .ce-chatstudio-head p{grid-row:3}html[data-djf-home] #main#main #redaktionen button.ce-chatvote-choice{grid-template-columns:25px minmax(0,1fr) 18px;gap:6px}#redaktionen .ce-votecommand{grid-row:2;grid-column:2}#redaktionen .ce-copy-icon{grid-row:1/span 2;grid-column:3}#redaktionen .ce-chatletter{width:24px;height:24px}}
+
+/* Backstage and the personal music box: shared show palette, local state. */
+#redaktionen .ce-studio-tabs{grid-template-columns:repeat(9,minmax(0,1fr))}
+html[data-djf-home] #main#main #redaktionen :is(.ce-backstage,.ce-musicbox){margin:18px 0 0!important;padding:clamp(16px,2.2vw,26px)!important;min-height:0!important;min-width:0;position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--tone) 55%,#342646);border-radius:17px;background:linear-gradient(125deg,#21172e,#11111f 82%);box-shadow:0 12px 30px #08061155}
+#redaktionen .ce-backstage::before,#redaktionen .ce-musicbox::before{content:'';position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--tone),#c091ff,transparent)}
+#redaktionen .ce-backstage-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;margin-bottom:16px}
+#redaktionen .ce-backstage-head h3{grid-row:1;grid-column:1;margin:0!important;color:#fff!important}
+#redaktionen .ce-backstage-show{grid-row:1;grid-column:2;padding:5px 10px;background:#1a1428;border:1px solid var(--tone);border-radius:8px;font-size:.81rem;font-weight:840;color:var(--tone)!important;overflow-wrap:anywhere}
+#redaktionen .ce-backstage-head p{grid-column:1/-1;margin:0!important}
+#redaktionen .ce-backstage-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:clamp(14px,2.2vw,26px);align-items:stretch}
+#redaktionen .ce-backstage-art{isolation:isolate;position:relative;display:grid;place-items:center;min-height:225px;overflow:hidden;border:1px solid #6d527f;border-radius:12px;background:radial-gradient(ellipse at 50% 50%,color-mix(in srgb,var(--tone) 31%,#2d1847),#141120 72%)}
+#redaktionen .ce-backstage-art::before{z-index:-1;content:'';position:absolute;inset:0;background:repeating-radial-gradient(circle at center,transparent 0 17px,color-mix(in srgb,var(--tone) 35%,transparent) 18px 19px,transparent 20px 34px);mask-image:radial-gradient(ellipse,black 30%,transparent 80%)}
+#redaktionen .ce-backstage-art img{width:93%;max-height:210px;height:auto;object-fit:contain;filter:drop-shadow(0 10px 24px #000b);animation:ce-backstage-in .8s cubic-bezier(.16,.85,.25,1) both}
+@keyframes ce-backstage-in{from{transform:translateY(12px) scale(.96);opacity:.2}to{transform:none;opacity:1}}
+#redaktionen .ce-backstage-copy{min-width:0}
+html[data-djf-home] #main#main #redaktionen .ce-backstage-copy h4{font:900 clamp(1.35rem,3vw,2.3rem)/1.13 var(--station-display,system-ui,sans-serif);letter-spacing:-.04em;color:#fffbf6!important;margin:0 0 10px;overflow-wrap:anywhere}
+#redaktionen .ce-backstage-copy p{color:#e8dff2!important;margin:0 0 9px}
+#redaktionen .ce-listen-cue{border-left:4px solid var(--tone);border-radius:0 8px 8px 0;background:#ffffff0b;padding:12px;color:#fff!important;font-size:1.04rem;font-weight:740;line-height:1.4;overflow-wrap:anywhere}
+#redaktionen .ce-listen-controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:14px 0 3px}
+html[data-djf-home] #main#main #redaktionen button.ce-listen-toggle{background:var(--tone)!important;color:#15111d!important;border:1px solid var(--tone)!important;border-radius:8px!important;padding:10px 16px!important;font-weight:850!important;min-height:44px}
+html[data-djf-home] #main#main #redaktionen button.ce-listen-toggle[aria-pressed=true]{background:#392b49!important;color:#fff!important}
+#redaktionen .ce-listen-progress{display:flex;align-items:center;gap:8px;max-width:100%;font-size:.83rem;color:#d9cbe8!important}
+#redaktionen .ce-listen-progress strong{font-size:1.6rem;letter-spacing:-.045em;color:var(--tone)!important;line-height:1.15}
+#redaktionen .ce-backstage-status,#redaktionen .ce-box-status{min-height:1.35em;font-size:.85rem;color:#f6eafd!important;overflow-wrap:anywhere;margin:7px 0 0}
+#redaktionen .ce-musicbox-heading h3{margin:0 0 4px!important;color:#fff!important}
+#redaktionen .ce-musicbox-heading p{margin:0 0 15px!important}
+#redaktionen h4.ce-box-label{color:var(--tone)!important;font-size:.92rem!important;margin:0 0 8px!important}
+#redaktionen .ce-box-suggestions,#redaktionen .ce-box-list{display:grid;gap:6px;min-width:0}
+#redaktionen .ce-box-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;background:#20192c;border:1px solid #564669;border-radius:9px;min-width:0}
+#redaktionen .ce-box-track,#redaktionen .ce-box-trackdata{min-width:0;font-size:.93rem;color:#fff!important;overflow-wrap:anywhere}
+#redaktionen .ce-box-trackdata{display:grid;gap:4px}
+#redaktionen .ce-box-show{font-size:.73rem;color:#d9cae9!important}
+#redaktionen .ce-box-actions{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-shrink:0}
+html[data-djf-home] #main#main #redaktionen a.ce-box-spotify{color:#dcd4ed!important;text-decoration:underline;text-underline-offset:3px;font-size:.81rem;white-space:normal}
+html[data-djf-home] #main#main #redaktionen :is(button.ce-box-save,button.ce-box-remove,button.ce-box-filter){padding:8px 12px!important;border:1px solid #7d6696!important;background:#30243f!important;color:#fff!important;border-radius:7px!important;font-size:.82rem!important;min-height:40px;white-space:normal!important}
+html[data-djf-home] #main#main #redaktionen button.ce-box-save{background:var(--tone)!important;border-color:var(--tone)!important;color:#15111d!important;font-weight:850!important;min-width:74px}
+html[data-djf-home] #main#main #redaktionen button.ce-box-save[aria-pressed=true]{background:#2b3f2a!important;border-color:#caff90!important;color:#e8ffca!important}
+#redaktionen .ce-box-saved{margin-top:18px;border-top:1px solid #66517b;padding-top:14px}
+#redaktionen .ce-box-savedhead{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px}
+#redaktionen .ce-box-count{font-size:.83rem;color:#ded2ed!important}
+#redaktionen .ce-box-filters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+html[data-djf-home] #main#main #redaktionen button.ce-box-filter[aria-pressed=true]{background:#4b355e!important;border-color:var(--tone)!important;color:var(--tone)!important}
+#redaktionen .ce-box-favourite{border-left:4px solid var(--tracktone)}
+#redaktionen .ce-box-empty{color:#ded0ec!important;padding:12px;background:#ffffff06;border:1px dashed #66517b;border-radius:8px;margin:0}
+#redaktionen .ce-box-local{font-size:.78rem!important;margin:7px 0 0!important}
+html[data-djf-home] #main#main #redaktionen :is(.ce-backstage,.ce-musicbox) :is(button,a):focus-visible{outline:2px solid #dcff9a!important;outline-offset:3px}
+@media(max-width:950px){#redaktionen .ce-studio-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){#redaktionen .ce-backstage-inner{grid-template-columns:minmax(0,1fr)}#redaktionen .ce-backstage-art{min-height:115px;max-height:145px}#redaktionen .ce-backstage-art img{max-height:137px}#redaktionen .ce-box-row{align-items:flex-start;flex-direction:column;gap:7px}#redaktionen .ce-box-actions{max-width:100%;width:100%;justify-content:space-between;flex-wrap:wrap}}
+@media(max-width:430px){#redaktionen .ce-backstage-head{grid-template-columns:1fr}#redaktionen .ce-backstage-show{grid-row:2;grid-column:1;justify-self:start}}
+@media(prefers-reduced-motion:reduce){#redaktionen .ce-backstage-art img{animation:none!important}}
