@@ -190,6 +190,54 @@
         "Channel spotlight · Otto Skov serves up pop and dry humour on his Danish-language Twitch channel",
         "Kanalporträt · Otto Skov verbindet Pop mit trockenem Humor auf seinem dänischsprachigen Twitch-Kanal"
       ]
+    },
+    {
+      "id": "launch-2027-weekend",
+      "kind": "community",
+      "href": "/#playlist-weekend",
+      "from": "2026-12-29T00:00:00+01:00",
+      "until": "2027-01-08T00:00:00+01:00",
+      "text": [
+        "Weekend · 02/01 kl. 16:00–19:00 · 2027-spillelisten er klar!",
+        "Weekend · 02/01 16:00–19:00 CET · The 2027 playlist is ready!",
+        "Weekend · 02.01. 16:00–19:00 Uhr MEZ · Die Playlist für 2027 ist bereit!"
+      ]
+    },
+    {
+      "id": "launch-2027-retro",
+      "kind": "community",
+      "href": "/#playlist-retro",
+      "from": "2026-12-29T00:00:00+01:00",
+      "until": "2027-01-08T00:00:00+01:00",
+      "text": [
+        "Retro Hits · 03/01 kl. 08:00–12:00 · 2027-spillelisten er klar!",
+        "Retro Hits · 03/01 08:00–12:00 CET · The 2027 playlist is ready!",
+        "Retro Hits · 03.01. 08:00–12:00 Uhr MEZ · Die Playlist für 2027 ist bereit!"
+      ]
+    },
+    {
+      "id": "launch-2027-trance",
+      "kind": "community",
+      "href": "/#playlist-trance",
+      "from": "2026-12-29T00:00:00+01:00",
+      "until": "2027-01-08T00:00:00+01:00",
+      "text": [
+        "Trance Tuesday · 05/01 kl. 18:30–21:30 · 2027-spillelisten er klar!",
+        "Trance Tuesday · 05/01 18:30–21:30 CET · The 2027 playlist is ready!",
+        "Trance Tuesday · 05.01. 18:30–21:30 Uhr MEZ · Die Playlist für 2027 ist bereit!"
+      ]
+    },
+    {
+      "id": "launch-2027-eurodance",
+      "kind": "community",
+      "href": "/#playlist-eurodance",
+      "from": "2026-12-29T00:00:00+01:00",
+      "until": "2027-01-08T00:00:00+01:00",
+      "text": [
+        "Classic Dance #90 #00 · 07/01 kl. 18:30–21:30 · 2027-spillelisten er klar!",
+        "Classic Dance #90 #00 · 07/01 18:30–21:30 CET · The 2027 playlist is ready!",
+        "Classic Dance #90 #00 · 07.01. 18:30–21:30 Uhr MEZ · Die Playlist für 2027 ist bereit!"
+      ]
     }
   ],
   "breaking": [],

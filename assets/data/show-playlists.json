@@ -629,6 +629,10 @@
         {
           "name": "The Weeknd · Blinding Lights",
           "seconds": 200
+        },
+        {
+          "name": "Alphajack, GRATIFY · Get Outta My Dreams",
+          "seconds": 118
         }
       ]
     },
@@ -779,6 +783,18 @@
         {
           "name": "Above & Beyond, OceanLab, Armin van Buuren · Sky Falls Down - Armin van Buuren Remix",
           "seconds": 454
+        },
+        {
+          "name": "Modeā, Bryan Kearney · Ready to Fly",
+          "seconds": 189
+        },
+        {
+          "name": "Rene Ablaze, Marco Morero · Midnight Radiance",
+          "seconds": 176
+        },
+        {
+          "name": "SUPERSTRINGS · NEON DUSK PROTOCOL",
+          "seconds": 202
         }
       ]
     }

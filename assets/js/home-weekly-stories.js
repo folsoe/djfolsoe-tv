@@ -18,7 +18,7 @@
     life: ['Musikminder', 'Music memories', 'Musikerinnerungen'],
     humor: ['Fra studiet · fiktiv', 'From the studio · fiction', 'Aus dem Studio · fiktiv'],
   };
-  let bulletin;
+  let bulletin, currentLists, launchLists; const previewAt=Date.parse('2026-12-29T00:00:00+01:00'), launchAt=Date.parse('2026-12-29T21:00:00+01:00');
   const languageIndex = () => Math.max(0, languages.indexOf(document.documentElement.lang.split('-')[0]));
   const copy = (values, lang) => Array.isArray(values) && typeof values[lang] === 'string' ? values[lang] : '';
 
@@ -54,7 +54,13 @@
     const grid = node('div', '', 'djf-home-week-grid');
     featured.append(node('p', words.week[lang] + ' ' + bulletin.week.slice(-2), 'djf-home-week-label'), heading, grid);
     const open = new Set([...root.querySelectorAll('details[open]')].map(item => item.dataset.story));
-    for (const [key, show, path] of shows) {
+    let available=shows;
+    if(bulletin.week==='2026-W53'){
+      const december=[['popup','Pop Up · Morning Hits','/shows/pop-up/'],['tranceYearEnd','Trance Tuesday · 29/12','/shows/trance-tuesday/']];
+      const january=[['weekend','Weekend · 02/01','/shows/weekend/'],['retro','Retro Hits · 03/01','/shows/retro-hits/'],['tranceLaunch','Trance Tuesday · 05/01','/shows/trance-tuesday/'],['eurodance','Classic Dance #90 #00 · 07/01','/shows/eurodance/']];
+      available=(Date.now()<previewAt?december:Date.now()<launchAt?[...december,...january]:january).filter(([k])=>bulletin.playlistIds[k]===(k==='tranceLaunch'?launchLists?.shows?.trance?.id:january.some(([j])=>j===k)?launchLists?.shows?.[k]?.id:currentLists?.shows?.[k]?.id));
+    }
+    for (const [key, show, path] of available) {
       for (const story of (bulletin.shows?.[key] || []).slice(0,2)) {
         const card = node('article', '', 'news-live-week-card');
         const title = copy(story.headline, lang) || story.title;
@@ -86,8 +92,8 @@
         const actions = node('div', '', 'djf-home-week-actions');
         const sources = [...new Set((story.sources || []).filter(https))];
         sources.forEach((url,i) => actions.append(link(words.source[lang].replace(' ↗','') + (sources.length > 1 ? ' '+(i+1) : '') + ' ↗', url)));
-        if (typeof story.trackId === 'string' && /^[a-z]+-\d+$/.test(story.trackId)) {
-          actions.append(link(['Se nummeret i spillelisten →','Find it in the running order →','Zum Titel in der Trackliste →'][lang], key==='christmas'||key==='christmasRetro'?story.moreUrl:path + '#nummer-' + story.trackId));
+        if (typeof story.trackId === 'string' && /^[a-zA-Z]+-\d+$/.test(story.trackId)) {
+          actions.append(link(['Se nummeret i spillelisten →','Find it in the running order →','Zum Titel in der Trackliste →'][lang], bulletin.week==='2026-W53'?path+'#show-playlists':key==='christmas'||key==='christmasRetro'?story.moreUrl:path + '#nummer-' + story.trackId));
         }
         detail.append(actions);
         body.append(detail);
@@ -105,16 +111,18 @@
     if (!response.ok) throw new Error('Data unavailable');
     return response.json();
   };
-  Promise.allSettled([json('/assets/data/weekly-show-notes.json'), json('/assets/data/show-playlists.json')])
-    .then(([stories, lists]) => {
+  Promise.allSettled([json('/assets/data/weekly-show-notes.json'), json('/assets/data/show-playlists.json'), json('/assets/data/launch-playlists-2027.json')])
+    .then(([stories, lists, launch]) => {
+      currentLists=lists.value; launchLists=launch.value;
       const data = stories.value;
       if(data?.week==='2026-W52')shows=[['retro','Retro Hits','/shows/retro-hits/'],['popup','Pop Up · Morning Hits','/shows/pop-up/'],['tranceYearEnd','Trance Tuesday','/shows/trance-tuesday/']];
-      if (data?.playlistIds && (lists.value?.week !== data.week || shows.some(([show]) => lists.value.shows?.[show]?.id !== data.playlistIds[show]))) return;
+      if (data?.week!=='2026-W53' && data?.playlistIds && (lists.value?.week !== data.week || shows.some(([show]) => lists.value.shows?.[show]?.id !== data.playlistIds[show]))) return;
       if (data?.schema !== 1 || data.status !== 'published' || !/^\d{4}-W\d{2}$/.test(data.week)) return;
       const now = Date.now(), from = Date.parse(data.publishedAt), until = Date.parse(data.expiresAt);
       if (!(from <= now && now < until && until - from <= 15 * 86400000)) return;
       bulletin = data;
       render();
       setTimeout(render, until - now + 100);
+      for(const at of [previewAt,launchAt])if(at>now&&at<until)setTimeout(render,at-now+100);
     });
 })();

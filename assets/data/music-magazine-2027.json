@@ -1,7 +1,127 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T07:18:00Z",
+  "updatedAt": "2026-12-27T09:59:08.957Z",
   "stories": [
+    {
+      "id": "player-garage",
+      "show": "retro",
+      "artist": "Player",
+      "year": 1977,
+      "source": {
+        "name": "Peter Beckett's Player · artist archive",
+        "url": "https://player-theband.net/media"
+      },
+      "title": [
+        "To knuste hjerter i en varm garage",
+        "Two broken hearts in a sweltering garage",
+        "Zwei gebrochene Herzen in einer heißen Garage"
+      ],
+      "lead": [
+        "Peter Beckett og J.C. Crowley skrev Baby Come Back efter hver deres brud. Beckett husker øvningen i Crowleys garage med akustiske guitarer.",
+        "Peter Beckett and J.C. Crowley wrote Baby Come Back after break-ups. Beckett recalls rehearsing it with acoustic guitars in Crowley's garage.",
+        "Peter Beckett und J.C. Crowley schrieben Baby Come Back nach Trennungen. Beckett erinnert sich an die Probe mit Akustikgitarren in Crowleys Garage."
+      ],
+      "body": [
+        "I bandets eget arkiv fortæller Peter Beckett, at de skrev hovedparten på en aften og pudsede nummeret af den næste. Deres fælles erfaring blev til en sang, der rammer mange lyttere, også uden at man kender baggrunden. Den slags historie gør en søndagsradio lidt mere personlig: pludselig hører man menneskene bag indspilningen.",
+        "In the band's archive, Peter Beckett recalls writing most of it in one evening and polishing it the next. Their shared experience became a song that resonates even when listeners don't know its origins. It's the kind of story that makes Sunday radio feel personal: suddenly you hear the people behind the record.",
+        "Im Bandarchiv erzählt Peter Beckett, dass der größte Teil an einem Abend entstand und am nächsten verfeinert wurde. Aus ihrer gemeinsamen Erfahrung wurde ein Song, der auch ohne Kenntnis der Vorgeschichte berührt. Solche Geschichten machen Sonntagsradio persönlich: Man hört plötzlich die Menschen hinter der Aufnahme."
+      ],
+      "joke": [
+        "Jeg skrev også en sang i garagen. Den fik bilen til at starte, bare for at slippe væk.",
+        "I wrote a song in my garage too. The car started just to get away.",
+        "Auch ich schrieb einen Song in der Garage. Das Auto sprang an, nur um zu flüchten."
+      ]
+    },
+    {
+      "id": "justice-flower-riff",
+      "show": "weekend",
+      "artist": "Justice",
+      "year": 2026,
+      "source": {
+        "name": "Tsugi · Xavier de Rosnay interview",
+        "url": "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+      },
+      "title": [
+        "Fra 60'er-blues til 80'er-glød",
+        "From ’60s blues to ’80s shine",
+        "Vom 60er-Blues zum 80er-Glanz"
+      ],
+      "lead": [
+        "Justice begyndte Flower In A Hurricane med en bluesrock-idé. Et synth-riff gennem guitarforstærker og phaser gav den en anden energi.",
+        "Justice began Flower In A Hurricane as a blues-rock idea. Playing the riff on a synth through a guitar amp and phaser gave it a different energy.",
+        "Justice begannen Flower In A Hurricane mit einer Bluesrock-Idee. Ein Synth-Riff über Gitarrenverstärker und Phaser brachte eine andere Energie."
+      ],
+      "body": [
+        "Xavier de Rosnay fortalte Tsugi, at den første version med King Gizzard & The Lizard Wizard havde et mere bluespræget udtryk. Duoen beholdt riffets grundidé, men ændrede lydens farve for at passe til spilsekvensen i GTA VI. Det viser, at man ikke behøver skrive melodien om for at flytte en produktion ind i en ny musikalsk æra. Lydvalg og effekter kan gøre arbejdet.",
+        "Xavier de Rosnay told Tsugi that the initial version with King Gizzard & The Lizard Wizard leaned towards blues-rock. The duo retained the riff's idea but changed its sound to suit a GTA VI game sequence. You don't always need to rewrite a melody to take a production into a new musical era. Sound design and effects can do the work.",
+        "Xavier de Rosnay erklärte Tsugi, dass die erste Fassung mit King Gizzard & The Lizard Wizard bluesiger klang. Das Duo behielt die Grundidee des Riffs, änderte aber den Klang für eine Spielszene in GTA VI. Nicht immer muss man eine Melodie umschreiben, um eine Produktion in eine andere musikalische Ära zu versetzen. Klanggestaltung und Effekte können das übernehmen."
+      ],
+      "joke": [
+        "Jeg prøvede også at give studiet 80'er-glød. Så gik den gamle forstærker i stykker.",
+        "I tried giving the studio an ’80s glow. The old amp called it a day.",
+        "Auch ich wollte 80er-Glanz im Studio. Der alte Verstärker gab auf."
+      ]
+    },
+    {
+      "id": "aligator-bank",
+      "show": "eurodance",
+      "artist": "DJ Aligator",
+      "year": 2000,
+      "source": {
+        "name": "Finansforbundet · interview with DJ Aligator",
+        "url": "https://finansforbundet.dk/dk/nyheder/2024/dj-aligator-takker-bankraadgiver-efter-24-aar-du-har-aendret-mit-liv/"
+      },
+      "title": [
+        "Da en bankrådgiver troede på fløjten",
+        "The bank adviser who believed in the whistle",
+        "Als ein Bankberater an den Pfiff glaubte"
+      ],
+      "lead": [
+        "DJ Aligator fortalte i 2024, at en bankrådgivers hjælp havde givet ham mulighed for at realisere The Whistle Song.",
+        "In 2024 DJ Aligator explained how a bank adviser's support had made The Whistle Song possible.",
+        "2024 erzählte DJ Aligator, dass die Unterstützung eines Bankberaters The Whistle Song ermöglicht hatte."
+      ],
+      "body": [
+        "Den danske producer Aliasghar Movasat ville i mange år finde den rådgiver, som havde hjulpet ham, da musikdrømmen endnu ikke var blevet den store succes. I 2024 lykkedes det. Historien er en påmindelse om, at et gennembrud også kan afhænge af mennesker bag kulissen, som tager en ung musiker alvorligt.",
+        "Danish producer Aliasghar Movasat spent years looking for the adviser who had helped him before his musical dream became a success. In 2024 he finally found him. It is a reminder that a breakthrough may depend on people behind the scenes taking an artist's ambitions seriously.",
+        "Der dänische Produzent Aliasghar Movasat suchte jahrelang den Berater, der ihm geholfen hatte, bevor sein Musiktraum Wirklichkeit wurde. 2024 fand er ihn schließlich. Ein Durchbruch hängt manchmal auch von Menschen im Hintergrund ab, die einen jungen Musiker ernst nehmen."
+      ],
+      "joke": [
+        "Min bankrådgiver siger også, jeg skal skrue ned. Det handler vist ikke om volumen.",
+        "My bank adviser also tells me to turn things down. I don't think she means the volume.",
+        "Mein Bankberater sagt auch, ich soll runterdrehen. Ich glaube, er meint nicht die Lautstärke."
+      ]
+    },
+    {
+      "id": "push-universal-bside",
+      "show": "trance",
+      "artist": "Push",
+      "year": 1998,
+      "source": {
+        "name": "Ground Control Agency · artist profile",
+        "url": "https://www.groundcontrolagency.be/en/artist/push"
+      },
+      "title": [
+        "B-siden, der stjal showet",
+        "The B-side that stole the show",
+        "Die B-Seite, die allen die Show stahl"
+      ],
+      "lead": [
+        "Universal Nation af Push var oprindeligt tænkt som B-side. Titlen hentede inspiration fra menneskemængden ved Love Parade.",
+        "Push's Universal Nation was originally intended as a B-side. The title drew inspiration from the crowds at the Love Parade.",
+        "Universal Nation von Push war ursprünglich als B-Seite gedacht. Die Menschenmenge bei der Love Parade inspirierte den Titel."
+      ],
+      "body": [
+        "Ifølge Pushs officielle bookingprofil blev nummeret til på en enkelt eftermiddag i Bonzai Records' studie. Den belgiske producer M.I.K.E. Push endte med et klubhit, som stadig forbindes med den klassiske trancelyd. A- og B-side var ikke altid lig med vigtig og uvigtig. Hvilken plade havde mon fortjent at blive vendt lidt oftere?",
+        "According to Push's booking profile, the record came together in one afternoon at Bonzai Records. Belgian producer M.I.K.E. Push ended up with a club anthem still associated with classic trance. The B-side was not always the lesser track. Which record deserved to be turned over more often?",
+        "Laut dem offiziellen Bookingprofil entstand der Track an einem Nachmittag im Studio von Bonzai Records. Für den belgischen Produzenten M.I.K.E. Push wurde daraus ein bis heute mit klassischem Trance verbundener Clubhit. Eine B-Seite war nicht unbedingt weniger wichtig. Welche Platte hätte man öfter umdrehen sollen?"
+      ],
+      "joke": [
+        "Mit kontor danser også engang imellem. Mest når jeg falder over et kabel.",
+        "My office dances too, mostly when I trip over a cable.",
+        "Auch in meinem Büro wird manchmal getanzt. Meist stolpere ich über ein Kabel."
+      ]
+    },
     {
       "id": "armin-radio",
       "show": "trance",

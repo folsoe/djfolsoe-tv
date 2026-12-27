@@ -1,1369 +1,1720 @@
 {
   "schema": 1,
-  "week": "2026-W52",
+  "week": "2026-W53",
   "status": "published",
-  "publishedAt": "2026-12-20T00:00:00+01:00",
-  "expiresAt": "2026-12-27T19:00:00+01:00",
+  "publishedAt": "2026-12-27T09:59:08.957Z",
+  "expiresAt": "2027-01-03T19:00:00+01:00",
   "shows": {
-    "trance": [
+    "popup": [
       {
-        "id": "2026-W52-trance-4",
-        "artist": "Above & Beyond, Richard Bedford",
-        "title": "Northern Soul - Extended Mix",
+        "id": "2026-W53-popup-7",
+        "artist": "Corinne Bailey Rae",
+        "title": "Put Your Records On",
         "headline": [
-          "Trance med Detroit i hjertet",
-          "A tribute to Detroit",
-          "Trance als Hommage an Detroit"
+          "Et hit begyndte på sengekanten",
+          "A hit began on the edge of a bed",
+          "Ein Hit begann auf der Bettkante"
         ],
         "text": [
-          "Above & Beyond skrev Northern Soul som en hyldest til Detroit. Richard Bedfords vokal bærer fortællingen om en by med stor betydning for dansemusikken.",
-          "Above & Beyond made Northern Soul a tribute to Detroit. Richard Bedford sings of the resilience of a city that shaped dance music.",
-          "Above & Beyond widmeten Northern Soul der Stadt Detroit. Richard Bedfords Gesang erzählt vom Durchhaltevermögen einer Stadt, die die Tanzmusik geprägt hat."
+          "Corinne Bailey Rae skrev guitaridéen til Put Your Records On hjemme på sengen og færdiggjorde sangen sammen med Steve Chrisanthou og John Beck.",
+          "Corinne Bailey Rae came up with the guitar idea for Put Your Records On on her bed, then completed the song with Steve Chrisanthou and John Beck.",
+          "Corinne Bailey Rae fand die Gitarrenidee zu Put Your Records On auf ihrem Bett und vollendete den Song mit Steve Chrisanthou und John Beck."
         ],
         "longText": [
-          "Above & Beyond skrev Northern Soul som en hyldest til Detroit. Richard Bedfords vokal bærer fortællingen om en by med stor betydning for dansemusikken.",
-          "Above & Beyond made Northern Soul a tribute to Detroit. Richard Bedford sings of the resilience of a city that shaped dance music.",
-          "Above & Beyond widmeten Northern Soul der Stadt Detroit. Richard Bedfords Gesang erzählt vom Durchhaltevermögen einer Stadt, die die Tanzmusik geprägt hat."
+          "I et interview med Guitar World fortæller Corinne, at hun allerede havde skrevet andre sange til debuten, men havde brug for et mere radiovenligt nummer. Den lille guitaridé tog hun med på toget til sangskriverne. Nogle af de bedste indslag i radioen starter altså uden et dyrt studie. Prøv at lytte efter guitaren, før resten af produktionen folder sig ud.",
+          "In Guitar World, Corinne recalls having written other songs for her debut but needing something more radio-friendly. She took her guitar idea on the train to her co-writers. A memorable radio favourite can start without an expensive studio. Listen for that guitar before the production opens out.",
+          "Im Gespräch mit Guitar World erzählt Corinne, dass für ihr Debüt noch ein radiotauglicher Song fehlte. Die Gitarrenidee nahm sie mit in den Zug zu ihren Mitschreibern. Ein Radiohit braucht nicht unbedingt ein teures Studio als Ausgangspunkt. Achtet auf die Gitarre, bevor sich das Arrangement entfaltet."
         ],
         "sources": [
-          "https://edmidentity.com/2017/11/03/above-beyond-northern-soul/"
+          "https://www.guitarworld.com/artists/guitarists/corinne-bailey-rae-black-rainbows"
         ],
-        "trackId": "trance-4",
-        "show": "trance",
-        "week": "2026-W52",
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-4",
-        "image": {
-          "url": "https://i.scdn.co/image/ab67616d00001e024352cd19d87a256fec131379",
-          "credit": "https://open.spotify.com/track/7yzNpXnAFfqFkeOuEF3CUV?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=5e0a4787-d5f6-45f0-ac0f-0ce340280f94",
-          "caption": "Northern Soul - Extended Mix · Spotify"
-        }
+        "trackId": "popup-7",
+        "show": "popup",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/pop-up/#show-playlists",
+        "questionText": [
+          "Hvilket nummer er din bedste musikalske morgenkaffe?",
+          "Which song is your perfect morning pick-me-up?",
+          "Welcher Song ist dein musikalischer Morgenkaffee?"
+        ]
       },
       {
-        "id": "2026-W52-trance-7",
-        "artist": "Ferry Corsten",
-        "title": "Beautiful",
+        "id": "2026-W53-popup-8",
+        "artist": "Jason Mraz",
+        "title": "I'm Yours",
         "headline": [
-          "Beautiful på L.E.F.",
-          "Beautiful on L.E.F.",
-          "Beautiful auf L.E.F."
+          "En demo blev til diamant",
+          "A demo went diamond",
+          "Ein Demo wurde Diamant"
         ],
         "text": [
-          "Beautiful var med på Ferry Corstens album L.E.F., der udkom i maj 2006. Albummet er et øjebliksbillede af hans lyd midt i 00’erne.",
-          "Beautiful appeared on Ferry Corsten’s May 2006 album L.E.F., a snapshot of his mid-noughties sound.",
-          "Beautiful erschien im Mai 2006 auf Ferry Corstens Album L.E.F. – ein Einblick in seinen Sound mitten in den Nullerjahren."
+          "Jason Mraz udgav en tidlig demo i 2005. På sin egen hjemmeside beskriver han sangen som en øvelse i at give slip.",
+          "Jason Mraz released an early demo in 2005. On his website he describes the song as an exercise in surrender.",
+          "Jason Mraz veröffentlichte 2005 ein frühes Demo. Auf seiner Website beschreibt er den Song als Übung im Loslassen."
         ],
         "longText": [
-          "Beautiful var med på Ferry Corstens album L.E.F., der udkom i maj 2006. Albummet er et øjebliksbillede af hans lyd midt i 00’erne.",
-          "Beautiful appeared on Ferry Corsten’s May 2006 album L.E.F., a snapshot of his mid-noughties sound.",
-          "Beautiful erschien im Mai 2006 auf Ferry Corstens Album L.E.F. – ein Einblick in seinen Sound mitten in den Nullerjahren."
+          "Jason Mraz udgav en tidlig demo i 2005. På sin egen hjemmeside beskriver han sangen som en øvelse i at give slip.",
+          "Jason Mraz released an early demo in 2005. On his website he describes the song as an exercise in surrender.",
+          "Jason Mraz veröffentlichte 2005 ein frühes Demo. Auf seiner Website beschreibt er den Song als Übung im Loslassen."
         ],
         "sources": [
-          "https://ferrycorsten.bandcamp.com/track/beautiful"
+          "https://jasonmraz.com/im-yours-certified-diamond-by-the-riaa/"
+        ],
+        "trackId": "popup-8",
+        "show": "popup",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/pop-up/#show-playlists"
+      },
+      {
+        "id": "2026-W53-popup-11",
+        "artist": "George Ezra",
+        "title": "Budapest",
+        "headline": [
+          "Toget, der kørte uden George",
+          "The train that left without George",
+          "Der Zug, der ohne George fuhr"
+        ],
+        "text": [
+          "George Ezra havde endnu ikke besøgt Budapest, da han skrev sangen. Under sin rundrejse missede han toget efter Eurovision i Malmö.",
+          "George Ezra had not visited Budapest when he wrote the song. On his travels he missed the train after Eurovision in Malmö.",
+          "George Ezra war noch nicht in Budapest gewesen, als er den Song schrieb. Nach dem Eurovision-Abend in Malmö verpasste er den Zug."
+        ],
+        "longText": [
+          "George Ezra havde endnu ikke besøgt Budapest, da han skrev sangen. Under sin rundrejse missede han toget efter Eurovision i Malmö.",
+          "George Ezra had not visited Budapest when he wrote the song. On his travels he missed the train after Eurovision in Malmö.",
+          "George Ezra war noch nicht in Budapest gewesen, als er den Song schrieb. Nach dem Eurovision-Abend in Malmö verpasste er den Zug."
+        ],
+        "sources": [
+          "https://www.inkl.com/news/george-ezra-webchat-post-your-questions-now"
+        ],
+        "trackId": "popup-11",
+        "show": "popup",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/pop-up/#show-playlists"
+      },
+      {
+        "id": "2026-W53-popup-17",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "headline": [
+          "Fra 60'er-blues til 80'er-glød",
+          "From ’60s blues to ’80s shine",
+          "Vom 60er-Blues zum 80er-Glanz"
+        ],
+        "text": [
+          "Justice begyndte Flower In A Hurricane med en bluesrock-idé. Et synth-riff gennem guitarforstærker og phaser gav den en anden energi.",
+          "Justice began Flower In A Hurricane as a blues-rock idea. Playing the riff on a synth through a guitar amp and phaser gave it a different energy.",
+          "Justice begannen Flower In A Hurricane mit einer Bluesrock-Idee. Ein Synth-Riff über Gitarrenverstärker und Phaser brachte eine andere Energie."
+        ],
+        "longText": [
+          "Xavier de Rosnay fortalte Tsugi, at den første version med King Gizzard & The Lizard Wizard havde et mere bluespræget udtryk. Duoen beholdt riffets grundidé, men ændrede lydens farve for at passe til spilsekvensen i GTA VI. Det viser, at man ikke behøver skrive melodien om for at flytte en produktion ind i en ny musikalsk æra. Lydvalg og effekter kan gøre arbejdet.",
+          "Xavier de Rosnay told Tsugi that the initial version with King Gizzard & The Lizard Wizard leaned towards blues-rock. The duo retained the riff's idea but changed its sound to suit a GTA VI game sequence. You don't always need to rewrite a melody to take a production into a new musical era. Sound design and effects can do the work.",
+          "Xavier de Rosnay erklärte Tsugi, dass die erste Fassung mit King Gizzard & The Lizard Wizard bluesiger klang. Das Duo behielt die Grundidee des Riffs, änderte aber den Klang für eine Spielszene in GTA VI. Nicht immer muss man eine Melodie umschreiben, um eine Produktion in eine andere musikalische Ära zu versetzen. Klanggestaltung und Effekte können das übernehmen."
+        ],
+        "sources": [
+          "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+        ],
+        "trackId": "popup-17",
+        "show": "popup",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/pop-up/#show-playlists",
+        "questionText": [
+          "Hvilket remake har givet dig en helt ny oplevelse?",
+          "Which rework made you hear a song differently?",
+          "Welche Neubearbeitung hat dich einen Song neu hören lassen?"
+        ]
+      },
+      {
+        "id": "2026-W53-popup-33",
+        "artist": "OneRepublic",
+        "title": "Counting Stars",
+        "headline": [
+          "Folkerytmer møder pop",
+          "Folk rhythms meet pop",
+          "Folkrhythmen treffen Pop"
+        ],
+        "text": [
+          "Ryan Tedder skrev Counting Stars til Native fra 2013. Han blev inspireret af folkens tramp og klap.",
+          "Ryan Tedder wrote Counting Stars for 2013's Native, inspired by the stomp-and-clap feel of folk.",
+          "Ryan Tedder schrieb Counting Stars für Native (2013), inspiriert vom Stampfen und Klatschen des Folk."
+        ],
+        "longText": [
+          "Ryan Tedder skrev Counting Stars til Native fra 2013. Han blev inspireret af folkens tramp og klap.",
+          "Ryan Tedder wrote Counting Stars for 2013's Native, inspired by the stomp-and-clap feel of folk.",
+          "Ryan Tedder schrieb Counting Stars für Native (2013), inspiriert vom Stampfen und Klatschen des Folk."
+        ],
+        "sources": [
+          "https://www.udiscovermusic.com/news/onerepublic-counting-stars-vevo-footnotes/"
+        ],
+        "trackId": "popup-33",
+        "show": "popup",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/pop-up/#show-playlists"
+      },
+      {
+        "id": "2026-W53-popup-44",
+        "artist": "Dua Lipa",
+        "title": "Dance The Night",
+        "headline": [
+          "Disco i Barbies verden",
+          "Disco in Barbie's world",
+          "Disco in Barbies Welt"
+        ],
+        "text": [
+          "Dua Lipas sang fra Barbie-soundtracket fra 2023 har både strygere og Mark Ronson blandt producerne.",
+          "Dua Lipa's 2023 Barbie soundtrack song features strings and Mark Ronson among its producers.",
+          "Dua Lipas Song zum Barbie-Soundtrack von 2023 enthält Streicher; Mark Ronson gehört zu den Produzenten."
+        ],
+        "longText": [
+          "Dua Lipas sang fra Barbie-soundtracket fra 2023 har både strygere og Mark Ronson blandt producerne.",
+          "Dua Lipa's 2023 Barbie soundtrack song features strings and Mark Ronson among its producers.",
+          "Dua Lipas Song zum Barbie-Soundtrack von 2023 enthält Streicher; Mark Ronson gehört zu den Produzenten."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=Z1yDjhXIDSc"
+        ],
+        "trackId": "popup-44",
+        "show": "popup",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/pop-up/#show-playlists"
+      },
+      {
+        "id": "2026-W53-popup-54",
+        "artist": "MIKA",
+        "title": "Grace Kelly",
+        "headline": [
+          "Mikas musikalske visitkort",
+          "Mika's musical calling card",
+          "Mikas musikalische Visitenkarte"
+        ],
+        "text": [
+          "Mika beskrev i et tidligt interview Grace Kelly som en nøglesang for debutpladens popvision.",
+          "In an early interview Mika described Grace Kelly as central to the pop vision of his debut album.",
+          "Mika bezeichnete Grace Kelly in einem frühen Interview als Schlüsselstück für die Popvision seines Debütalbums."
+        ],
+        "longText": [
+          "Mika beskrev i et tidligt interview Grace Kelly som en nøglesang for debutpladens popvision.",
+          "In an early interview Mika described Grace Kelly as central to the pop vision of his debut album.",
+          "Mika bezeichnete Grace Kelly in einem frühen Interview als Schlüsselstück für die Popvision seines Debütalbums."
+        ],
+        "sources": [
+          "https://www.digitalspy.com/music/a37640/mika/"
+        ],
+        "trackId": "popup-54",
+        "show": "popup",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/pop-up/#show-playlists"
+      }
+    ],
+    "trance": [
+      {
+        "id": "2026-W53-trance-1",
+        "artist": "BT",
+        "title": "Flaming June",
+        "headline": [
+          "Et instrumentalhit fra 1997",
+          "An instrumental hit from 1997",
+          "Ein Instrumentalhit von 1997"
+        ],
+        "text": [
+          "BT og Paul van Dyk stod bag Flaming June fra ESCM. Singlen blev nummer 19 i Storbritannien.",
+          "BT and Paul van Dyk were behind Flaming June from ESCM. The single reached number 19 in the UK.",
+          "BT und Paul van Dyk standen hinter Flaming June vom Album ESCM. Die Single erreichte Platz 19 in Großbritannien."
+        ],
+        "longText": [
+          "BT og Paul van Dyk stod bag Flaming June fra ESCM. Singlen blev nummer 19 i Storbritannien.",
+          "BT and Paul van Dyk were behind Flaming June from ESCM. The single reached number 19 in the UK.",
+          "BT und Paul van Dyk standen hinter Flaming June vom Album ESCM. Die Single erreichte Platz 19 in Großbritannien."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flaming_June_%28song%29"
+        ],
+        "trackId": "trance-1",
+        "show": "trance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
+      },
+      {
+        "id": "2026-W53-trance-7",
+        "artist": "Above & Beyond, Richard Bedford",
+        "title": "Sun & Moon - Above & Beyond Extended Club Mix",
+        "headline": [
+          "Når sorg bliver til dans",
+          "When heartbreak turns into dancing",
+          "Wenn Herzschmerz zum Tanz wird"
+        ],
+        "text": [
+          "Videoen til Sun & Moon fra 2011 skildrer en afsked, hvor dansegulvet bliver et frirum for følelser.",
+          "The 2011 Sun & Moon video depicts a breakup and the dance floor as a place for release.",
+          "Das Video zu Sun & Moon von 2011 zeigt eine Trennung und die Tanzfläche als Ort der Befreiung."
+        ],
+        "longText": [
+          "Videoen til Sun & Moon fra 2011 skildrer en afsked, hvor dansegulvet bliver et frirum for følelser.",
+          "The 2011 Sun & Moon video depicts a breakup and the dance floor as a place for release.",
+          "Das Video zu Sun & Moon von 2011 zeigt eine Trennung und die Tanzfläche als Ort der Befreiung."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=ll5ykbAumD4"
         ],
         "trackId": "trance-7",
         "show": "trance",
-        "week": "2026-W52",
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-7",
-        "image": {
-          "url": "https://i.scdn.co/image/ab67616d00001e027a3f37650db27b8ebb02d1e7",
-          "credit": "https://open.spotify.com/track/3BBioBvGxikn3mVT2hhrEm?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=5e0a4787-d5f6-45f0-ac0f-0ce340280f94",
-          "caption": "Beautiful · Spotify"
-        }
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-trance-10",
-        "artist": "Super8 & Tab",
-        "title": "Helsinki Scorchin' - Extended Mix",
+        "id": "2026-W53-trance-9",
+        "artist": "Push",
+        "title": "Universal Nation",
         "headline": [
-          "20 år med Helsinki Scorchin’",
-          "Twenty years of Helsinki Scorchin’",
-          "20 Jahre Helsinki Scorchin’"
+          "B-siden, der stjal showet",
+          "The B-side that stole the show",
+          "Die B-Seite, die allen die Show stahl"
         ],
         "text": [
-          "Super8 & Tabs Helsinki Scorchin’ udkom på Anjunabeats i 2006. Tyve år senere markerede duoen jubilæet med en særudgave på vinyl.",
-          "Anjunabeats released Super8 & Tab’s Helsinki Scorchin’ in 2006. Twenty years on, the duo marked the anniversary with a special vinyl edition.",
-          "Helsinki Scorchin’ von Super8 & Tab erschien 2006 bei Anjunabeats. Zwanzig Jahre später feierte das Duo das Jubiläum mit einer besonderen Vinyl-Ausgabe."
+          "Universal Nation af Push var oprindeligt tænkt som B-side. Titlen hentede inspiration fra menneskemængden ved Love Parade.",
+          "Push's Universal Nation was originally intended as a B-side. The title drew inspiration from the crowds at the Love Parade.",
+          "Universal Nation von Push war ursprünglich als B-Seite gedacht. Die Menschenmenge bei der Love Parade inspirierte den Titel."
         ],
         "longText": [
-          "Super8 & Tabs Helsinki Scorchin’ udkom på Anjunabeats i 2006. Tyve år senere markerede duoen jubilæet med en særudgave på vinyl.",
-          "Anjunabeats released Super8 & Tab’s Helsinki Scorchin’ in 2006. Twenty years on, the duo marked the anniversary with a special vinyl edition.",
-          "Helsinki Scorchin’ von Super8 & Tab erschien 2006 bei Anjunabeats. Zwanzig Jahre später feierte das Duo das Jubiläum mit einer besonderen Vinyl-Ausgabe."
+          "Ifølge Pushs officielle bookingprofil blev nummeret til på en enkelt eftermiddag i Bonzai Records' studie. Den belgiske producer M.I.K.E. Push endte med et klubhit, som stadig forbindes med den klassiske trancelyd. A- og B-side var ikke altid lig med vigtig og uvigtig. Hvilken plade havde mon fortjent at blive vendt lidt oftere?",
+          "According to Push's booking profile, the record came together in one afternoon at Bonzai Records. Belgian producer M.I.K.E. Push ended up with a club anthem still associated with classic trance. The B-side was not always the lesser track. Which record deserved to be turned over more often?",
+          "Laut dem offiziellen Bookingprofil entstand der Track an einem Nachmittag im Studio von Bonzai Records. Für den belgischen Produzenten M.I.K.E. Push wurde daraus ein bis heute mit klassischem Trance verbundener Clubhit. Eine B-Seite war nicht unbedingt weniger wichtig. Welche Platte hätte man öfter umdrehen sollen?"
         ],
         "sources": [
-          "https://anjunabeats.com/us/products/616100-helsinki-scorchin-20"
+          "https://www.groundcontrolagency.be/en/artist/push"
         ],
-        "trackId": "trance-10",
+        "trackId": "trance-9",
         "show": "trance",
-        "week": "2026-W52",
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#nummer-trance-10",
-        "image": {
-          "url": "https://i.scdn.co/image/ab67616d00001e0229e452a68c0898f35ff5dba2",
-          "credit": "https://open.spotify.com/track/50NAEeTV7LMQiMC5mRqYUd?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=5e0a4787-d5f6-45f0-ac0f-0ce340280f94",
-          "caption": "Helsinki Scorchin' - Extended Mix · Spotify"
-        }
-      }
-    ],
-    "eurodance": [],
-    "retro": [
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists",
+        "questionText": [
+          "Hvilken B-side fortjener forsiden?",
+          "Which B-side deserves the A-side?",
+          "Welche B-Seite verdient die A-Seite?"
+        ]
+      },
       {
-        "id": "2026-W52-retro-19",
-        "artist": "Queen",
-        "title": "Another One Bites The Dust",
+        "id": "2026-W53-trance-13",
+        "artist": "Veracocha, Ferry Corsten",
+        "title": "Carte Blanche",
         "headline": [
-          "John Deacons bas overtager dansegulvet",
-          "John Deacon’s bass takes over",
-          "John Deacons Bass erobert die Tanzfläche"
+          "To hollændere, én klassiker",
+          "Two Dutch producers, one classic",
+          "Zwei Niederländer, ein Klassiker"
         ],
         "text": [
-          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
-          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
-          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+          "Ferry Corsten og Vincent de Moor skabte Carte Blanche i 1999. Armada genintroducerede nummeret i en ny udgave i 2008.",
+          "Ferry Corsten and Vincent de Moor created Carte Blanche in 1999. Armada reintroduced it in a new version in 2008.",
+          "Ferry Corsten und Vincent de Moor schufen Carte Blanche 1999. Armada brachte 2008 eine neue Fassung heraus."
         ],
         "longText": [
-          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
-          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
-          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
+          "Ferry Corsten og Vincent de Moor skabte Carte Blanche i 1999. Armada genintroducerede nummeret i en ny udgave i 2008.",
+          "Ferry Corsten and Vincent de Moor created Carte Blanche in 1999. Armada reintroduced it in a new version in 2008.",
+          "Ferry Corsten und Vincent de Moor schufen Carte Blanche 1999. Armada brachte 2008 eine neue Fassung heraus."
         ],
         "sources": [
-          "https://www.youtube.com/watch?v=OdurVND-DSs"
+          "https://www.youtube.com/watch?v=ndxEmjZztks"
         ],
-        "trackId": "retro-19",
-        "show": "retro",
-        "week": "2026-W52",
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-19",
-        "image": {
-          "url": "https://i.scdn.co/image/ab67616d00001e02a4e6eac83c0fe38bf682f643",
-          "credit": "https://open.spotify.com/track/1KPuohcXPmJYQfdyg9zKmR?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
-          "caption": "The Game · Spotify"
-        }
+        "trackId": "trance-13",
+        "show": "trance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-retro-9",
-        "artist": "Donna Summer",
-        "title": "I Feel Love - 12\" Version",
+        "id": "2026-W53-trance-15",
+        "artist": "William Orbit, Ferry Corsten",
+        "title": "Barber's Adagio for Strings - Ferry Corsten Remix",
         "headline": [
-          "Fremtiden lød som en Moog",
-          "The future sounded like a Moog",
-          "Die Zukunft klang nach Moog"
+          "Fra koncertsal til klub",
+          "From concert hall to club",
+          "Vom Konzertsaal in den Club"
         ],
         "text": [
-          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
-          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
-          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+          "William Orbits udgave af Samuel Barbers Adagio fik et trance-remix af Ferry Corsten i 1999.",
+          "William Orbit's version of Samuel Barber's Adagio received a trance remix by Ferry Corsten in 1999.",
+          "William Orbits Fassung von Samuel Barbers Adagio erhielt 1999 einen Trance-Remix von Ferry Corsten."
         ],
         "longText": [
-          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
-          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
-          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
+          "William Orbits udgave af Samuel Barbers Adagio fik et trance-remix af Ferry Corsten i 1999.",
+          "William Orbit's version of Samuel Barber's Adagio received a trance remix by Ferry Corsten in 1999.",
+          "William Orbits Fassung von Samuel Barbers Adagio erhielt 1999 einen Trance-Remix von Ferry Corsten."
         ],
         "sources": [
-          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/MoroderInterview.pdf"
+          "https://www.youtube.com/watch?v=1kLl33IPwgk"
         ],
-        "trackId": "retro-9",
-        "show": "retro",
-        "week": "2026-W52",
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00",
-        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#nummer-retro-9",
-        "image": {
-          "url": "https://i.scdn.co/image/ab67616d00001e024863c8620f7c3fa135068768",
-          "credit": "https://open.spotify.com/track/7B7lf3sIze5VR2WuYttn18?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=01978572-3ec8-4fb0-bb1f-7bbd1b179f21",
-          "caption": "Bad Girls (Deluxe Edition) · Spotify"
-        }
-      }
-    ]
-  },
-  "ticker": {
-    "trance": [
-      {
-        "id": "2026-W52-trance-1",
-        "week": "2026-W52",
+        "trackId": "trance-15",
         "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvilken tranceklassiker giver dig stadig gåsehud?",
-          "Which trance classic still gives you goosebumps?",
-          "Bei welchem Trance-Klassiker bekommst du noch immer Gänsehaut?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-trance-2",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvilken sang skal på, hvis du selv må vælge?",
-          "Which song would you put on if you had the decks?",
-          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        "id": "2026-W53-trance-16",
+        "artist": "Robert Miles",
+        "title": "Children - Dream Version",
+        "headline": [
+          "Dream-trance på hitlisten",
+          "Dream trance on the chart",
+          "Dream-Trance in den Charts"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Robert Miles gjorde Children til en international tranceklassiker. Nummeret kom først ud i 1995.",
+          "Robert Miles made Children an international trance classic. The track first came out in 1995.",
+          "Robert Miles machte Children zum internationalen Trance-Klassiker. Der Titel erschien erstmals 1995."
+        ],
+        "longText": [
+          "Robert Miles gjorde Children til en international tranceklassiker. Nummeret kom først ud i 1995.",
+          "Robert Miles made Children an international trance classic. The track first came out in 1995.",
+          "Robert Miles machte Children zum internationalen Trance-Klassiker. Der Titel erschien erstmals 1995."
+        ],
+        "sources": [
+          "https://www.officialcharts.com/songs/robert-miles-children/"
+        ],
+        "trackId": "trance-16",
+        "show": "trance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-trance-3",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "humour",
-        "text": [
-          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
-          "Coffee in the cup, rhythm in our feet. The studio is ready!",
-          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        "id": "2026-W53-trance-26",
+        "artist": "Armin van Buuren, Susana",
+        "title": "Shivers - Extended Mix",
+        "headline": [
+          "Armins sangskrivertrin",
+          "Armin's songwriting step",
+          "Armins Schritt als Songwriter"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Armin beskrev albummet Shivers fra 2005 som et stort skridt ind i sangskrivning. Susana synger på titelnummeret.",
+          "Armin described the 2005 Shivers album as a major step into songwriting. Susana sings on the title track.",
+          "Armin bezeichnete Shivers (2005) als großen Schritt ins Songwriting. Susana singt den Titelsong."
+        ],
+        "longText": [
+          "Armin beskrev albummet Shivers fra 2005 som et stort skridt ind i sangskrivning. Susana synger på titelnummeret.",
+          "Armin described the 2005 Shivers album as a major step into songwriting. Susana sings on the title track.",
+          "Armin bezeichnete Shivers (2005) als großen Schritt ins Songwriting. Susana singt den Titelsong."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=NHUn3AWOw8k"
+        ],
+        "trackId": "trance-26",
+        "show": "trance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-trance-4",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvilket nummer får dig til at skrue op?",
-          "Which track makes you turn up the volume?",
-          "Bei welchem Track drehst du lauter?"
+        "id": "2026-W53-trance-27",
+        "artist": "Gareth Emery, STANDERWICK, HALIENE",
+        "title": "Saving Light",
+        "headline": [
+          "En sang med et budskab",
+          "A song with a message",
+          "Ein Song mit Botschaft"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-5",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "humour",
         "text": [
-          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
-          "Dance at your own risk. The sofa is no exemption!",
-          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+          "Monstercat udgav Saving Light i januar 2017. Videoen opfordrer til samtale, omsorg og støtte til mennesker, der har brug for det.",
+          "Monstercat released Saving Light in January 2017. The video encourages conversation, care and support for those who need it.",
+          "Monstercat veröffentlichte Saving Light im Januar 2017. Das Video wirbt für Gespräch, Fürsorge und Unterstützung."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-6",
-        "week": "2026-W52",
+        "longText": [
+          "Monstercat udgav Saving Light i januar 2017. Videoen opfordrer til samtale, omsorg og støtte til mennesker, der har brug for det.",
+          "Monstercat released Saving Light in January 2017. The video encourages conversation, care and support for those who need it.",
+          "Monstercat veröffentlichte Saving Light im Januar 2017. Das Video wirbt für Gespräch, Fürsorge und Unterstützung."
+        ],
+        "sources": [
+          "https://www.monstercat.com/release/MCS526"
+        ],
+        "trackId": "trance-27",
         "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvem lytter med? Skriv, hvor du er med fra.",
-          "Who’s listening? Tell us where you’re tuning in from.",
-          "Wer hört mit? Schreib uns, von wo du dabei bist."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-7",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "question",
-        "text": [
-          "Vælg én emote til dit humør lige nu.",
-          "Pick one emote to match your mood right now.",
-          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-8",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "humour",
-        "text": [
-          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
-          "The DJ promises good music. The dance moves are up to you.",
-          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-9",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvilket omkvæd kan du udenad?",
-          "Which chorus do you know by heart?",
-          "Welchen Refrain kannst du auswendig?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-10",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvilken sang minder dig om en rigtig god aften?",
-          "Which song takes you back to a brilliant night out?",
-          "Welcher Song erinnert dich an einen richtig schönen Abend?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-11",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "humour",
-        "text": [
-          "Advarsel: Der kan forekomme spontant fodvip.",
-          "Warning: spontaneous foot-tapping may occur.",
-          "Achtung: Spontanes Fußwippen möglich."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-12",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvilken sang fortjener en tur mere på pladespilleren?",
-          "Which track deserves another spin?",
-          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-trance-13",
-        "week": "2026-W52",
-        "show": "trance",
-        "kind": "question",
-        "text": [
-          "Hvem vil du sende en musikalsk hilsen til?",
-          "Who deserves a musical shout-out from you?",
-          "Wem möchtest du einen musikalischen Gruß schicken?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       }
     ],
-    "retro": [
+    "tranceYearEnd": [
       {
-        "id": "2026-W52-retro-1",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Hvilket retrohit fik dig først ud på dansegulvet?",
-          "Which retro hit first got you on the dance floor?",
-          "Welcher Retrohit hat dich zum ersten Mal auf die Tanzfläche gelockt?"
+        "id": "2026-W53-tranceYearEnd-1",
+        "artist": "BT",
+        "title": "Flaming June",
+        "headline": [
+          "Et instrumentalhit fra 1997",
+          "An instrumental hit from 1997",
+          "Ein Instrumentalhit von 1997"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "BT og Paul van Dyk stod bag Flaming June fra ESCM. Singlen blev nummer 19 i Storbritannien.",
+          "BT and Paul van Dyk were behind Flaming June from ESCM. The single reached number 19 in the UK.",
+          "BT und Paul van Dyk standen hinter Flaming June vom Album ESCM. Die Single erreichte Platz 19 in Großbritannien."
+        ],
+        "longText": [
+          "BT og Paul van Dyk stod bag Flaming June fra ESCM. Singlen blev nummer 19 i Storbritannien.",
+          "BT and Paul van Dyk were behind Flaming June from ESCM. The single reached number 19 in the UK.",
+          "BT und Paul van Dyk standen hinter Flaming June vom Album ESCM. Die Single erreichte Platz 19 in Großbritannien."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flaming_June_%28song%29"
+        ],
+        "trackId": "tranceYearEnd-1",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-retro-2",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Hvilken sang skal på, hvis du selv må vælge?",
-          "Which song would you put on if you had the decks?",
-          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        "id": "2026-W53-tranceYearEnd-7",
+        "artist": "Above & Beyond, Richard Bedford",
+        "title": "Sun & Moon - Above & Beyond Extended Club Mix",
+        "headline": [
+          "Når sorg bliver til dans",
+          "When heartbreak turns into dancing",
+          "Wenn Herzschmerz zum Tanz wird"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Videoen til Sun & Moon fra 2011 skildrer en afsked, hvor dansegulvet bliver et frirum for følelser.",
+          "The 2011 Sun & Moon video depicts a breakup and the dance floor as a place for release.",
+          "Das Video zu Sun & Moon von 2011 zeigt eine Trennung und die Tanzfläche als Ort der Befreiung."
+        ],
+        "longText": [
+          "Videoen til Sun & Moon fra 2011 skildrer en afsked, hvor dansegulvet bliver et frirum for følelser.",
+          "The 2011 Sun & Moon video depicts a breakup and the dance floor as a place for release.",
+          "Das Video zu Sun & Moon von 2011 zeigt eine Trennung und die Tanzfläche als Ort der Befreiung."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=ll5ykbAumD4"
+        ],
+        "trackId": "tranceYearEnd-7",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-retro-3",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "humour",
-        "text": [
-          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
-          "Coffee in the cup, rhythm in our feet. The studio is ready!",
-          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        "id": "2026-W53-tranceYearEnd-9",
+        "artist": "Push",
+        "title": "Universal Nation",
+        "headline": [
+          "B-siden, der stjal showet",
+          "The B-side that stole the show",
+          "Die B-Seite, die allen die Show stahl"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Universal Nation af Push var oprindeligt tænkt som B-side. Titlen hentede inspiration fra menneskemængden ved Love Parade.",
+          "Push's Universal Nation was originally intended as a B-side. The title drew inspiration from the crowds at the Love Parade.",
+          "Universal Nation von Push war ursprünglich als B-Seite gedacht. Die Menschenmenge bei der Love Parade inspirierte den Titel."
+        ],
+        "longText": [
+          "Ifølge Pushs officielle bookingprofil blev nummeret til på en enkelt eftermiddag i Bonzai Records' studie. Den belgiske producer M.I.K.E. Push endte med et klubhit, som stadig forbindes med den klassiske trancelyd. A- og B-side var ikke altid lig med vigtig og uvigtig. Hvilken plade havde mon fortjent at blive vendt lidt oftere?",
+          "According to Push's booking profile, the record came together in one afternoon at Bonzai Records. Belgian producer M.I.K.E. Push ended up with a club anthem still associated with classic trance. The B-side was not always the lesser track. Which record deserved to be turned over more often?",
+          "Laut dem offiziellen Bookingprofil entstand der Track an einem Nachmittag im Studio von Bonzai Records. Für den belgischen Produzenten M.I.K.E. Push wurde daraus ein bis heute mit klassischem Trance verbundener Clubhit. Eine B-Seite war nicht unbedingt weniger wichtig. Welche Platte hätte man öfter umdrehen sollen?"
+        ],
+        "sources": [
+          "https://www.groundcontrolagency.be/en/artist/push"
+        ],
+        "trackId": "tranceYearEnd-9",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists",
+        "questionText": [
+          "Hvilken B-side fortjener forsiden?",
+          "Which B-side deserves the A-side?",
+          "Welche B-Seite verdient die A-Seite?"
+        ]
       },
       {
-        "id": "2026-W52-retro-4",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Hvilket nummer får dig til at skrue op?",
-          "Which track makes you turn up the volume?",
-          "Bei welchem Track drehst du lauter?"
+        "id": "2026-W53-tranceYearEnd-13",
+        "artist": "Veracocha, Ferry Corsten",
+        "title": "Carte Blanche",
+        "headline": [
+          "To hollændere, én klassiker",
+          "Two Dutch producers, one classic",
+          "Zwei Niederländer, ein Klassiker"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Ferry Corsten og Vincent de Moor skabte Carte Blanche i 1999. Armada genintroducerede nummeret i en ny udgave i 2008.",
+          "Ferry Corsten and Vincent de Moor created Carte Blanche in 1999. Armada reintroduced it in a new version in 2008.",
+          "Ferry Corsten und Vincent de Moor schufen Carte Blanche 1999. Armada brachte 2008 eine neue Fassung heraus."
+        ],
+        "longText": [
+          "Ferry Corsten og Vincent de Moor skabte Carte Blanche i 1999. Armada genintroducerede nummeret i en ny udgave i 2008.",
+          "Ferry Corsten and Vincent de Moor created Carte Blanche in 1999. Armada reintroduced it in a new version in 2008.",
+          "Ferry Corsten und Vincent de Moor schufen Carte Blanche 1999. Armada brachte 2008 eine neue Fassung heraus."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=ndxEmjZztks"
+        ],
+        "trackId": "tranceYearEnd-13",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-retro-5",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "humour",
-        "text": [
-          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
-          "Dance at your own risk. The sofa is no exemption!",
-          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        "id": "2026-W53-tranceYearEnd-15",
+        "artist": "William Orbit, Ferry Corsten",
+        "title": "Barber's Adagio for Strings - Ferry Corsten Remix",
+        "headline": [
+          "Fra koncertsal til klub",
+          "From concert hall to club",
+          "Vom Konzertsaal in den Club"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "William Orbits udgave af Samuel Barbers Adagio fik et trance-remix af Ferry Corsten i 1999.",
+          "William Orbit's version of Samuel Barber's Adagio received a trance remix by Ferry Corsten in 1999.",
+          "William Orbits Fassung von Samuel Barbers Adagio erhielt 1999 einen Trance-Remix von Ferry Corsten."
+        ],
+        "longText": [
+          "William Orbits udgave af Samuel Barbers Adagio fik et trance-remix af Ferry Corsten i 1999.",
+          "William Orbit's version of Samuel Barber's Adagio received a trance remix by Ferry Corsten in 1999.",
+          "William Orbits Fassung von Samuel Barbers Adagio erhielt 1999 einen Trance-Remix von Ferry Corsten."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=1kLl33IPwgk"
+        ],
+        "trackId": "tranceYearEnd-15",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-retro-6",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Hvem lytter med? Skriv, hvor du er med fra.",
-          "Who’s listening? Tell us where you’re tuning in from.",
-          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        "id": "2026-W53-tranceYearEnd-16",
+        "artist": "Robert Miles",
+        "title": "Children - Dream Version",
+        "headline": [
+          "Dream-trance på hitlisten",
+          "Dream trance on the chart",
+          "Dream-Trance in den Charts"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Robert Miles gjorde Children til en international tranceklassiker. Nummeret kom først ud i 1995.",
+          "Robert Miles made Children an international trance classic. The track first came out in 1995.",
+          "Robert Miles machte Children zum internationalen Trance-Klassiker. Der Titel erschien erstmals 1995."
+        ],
+        "longText": [
+          "Robert Miles gjorde Children til en international tranceklassiker. Nummeret kom først ud i 1995.",
+          "Robert Miles made Children an international trance classic. The track first came out in 1995.",
+          "Robert Miles machte Children zum internationalen Trance-Klassiker. Der Titel erschien erstmals 1995."
+        ],
+        "sources": [
+          "https://www.officialcharts.com/songs/robert-miles-children/"
+        ],
+        "trackId": "tranceYearEnd-16",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-retro-7",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Vælg én emote til dit humør lige nu.",
-          "Pick one emote to match your mood right now.",
-          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        "id": "2026-W53-tranceYearEnd-26",
+        "artist": "Armin van Buuren, Susana",
+        "title": "Shivers - Extended Mix",
+        "headline": [
+          "Armins sangskrivertrin",
+          "Armin's songwriting step",
+          "Armins Schritt als Songwriter"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Armin beskrev albummet Shivers fra 2005 som et stort skridt ind i sangskrivning. Susana synger på titelnummeret.",
+          "Armin described the 2005 Shivers album as a major step into songwriting. Susana sings on the title track.",
+          "Armin bezeichnete Shivers (2005) als großen Schritt ins Songwriting. Susana singt den Titelsong."
+        ],
+        "longText": [
+          "Armin beskrev albummet Shivers fra 2005 som et stort skridt ind i sangskrivning. Susana synger på titelnummeret.",
+          "Armin described the 2005 Shivers album as a major step into songwriting. Susana sings on the title track.",
+          "Armin bezeichnete Shivers (2005) als großen Schritt ins Songwriting. Susana singt den Titelsong."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=NHUn3AWOw8k"
+        ],
+        "trackId": "tranceYearEnd-26",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       },
       {
-        "id": "2026-W52-retro-8",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "humour",
-        "text": [
-          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
-          "The DJ promises good music. The dance moves are up to you.",
-          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+        "id": "2026-W53-tranceYearEnd-27",
+        "artist": "Gareth Emery, STANDERWICK, HALIENE",
+        "title": "Saving Light",
+        "headline": [
+          "En sang med et budskab",
+          "A song with a message",
+          "Ein Song mit Botschaft"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-retro-9",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
         "text": [
-          "Hvilket omkvæd kan du udenad?",
-          "Which chorus do you know by heart?",
-          "Welchen Refrain kannst du auswendig?"
+          "Monstercat udgav Saving Light i januar 2017. Videoen opfordrer til samtale, omsorg og støtte til mennesker, der har brug for det.",
+          "Monstercat released Saving Light in January 2017. The video encourages conversation, care and support for those who need it.",
+          "Monstercat veröffentlichte Saving Light im Januar 2017. Das Video wirbt für Gespräch, Fürsorge und Unterstützung."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-retro-10",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Hvilken sang minder dig om en rigtig god aften?",
-          "Which song takes you back to a brilliant night out?",
-          "Welcher Song erinnert dich an einen richtig schönen Abend?"
+        "longText": [
+          "Monstercat udgav Saving Light i januar 2017. Videoen opfordrer til samtale, omsorg og støtte til mennesker, der har brug for det.",
+          "Monstercat released Saving Light in January 2017. The video encourages conversation, care and support for those who need it.",
+          "Monstercat veröffentlichte Saving Light im Januar 2017. Das Video wirbt für Gespräch, Fürsorge und Unterstützung."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-retro-11",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "humour",
-        "text": [
-          "Advarsel: Der kan forekomme spontant fodvip.",
-          "Warning: spontaneous foot-tapping may occur.",
-          "Achtung: Spontanes Fußwippen möglich."
+        "sources": [
+          "https://www.monstercat.com/release/MCS526"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-retro-12",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Hvilken sang fortjener en tur mere på pladespilleren?",
-          "Which track deserves another spin?",
-          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-retro-13",
-        "week": "2026-W52",
-        "show": "retro",
-        "kind": "question",
-        "text": [
-          "Hvem vil du sende en musikalsk hilsen til?",
-          "Who deserves a musical shout-out from you?",
-          "Wem möchtest du einen musikalischen Gruß schicken?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      }
-    ],
-    "eurodance": [
-      {
-        "id": "2026-W52-eurodance-1",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Hvilken sang skal på, hvis du selv må vælge?",
-          "Which song would you put on if you had the decks?",
-          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-2",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "humour",
-        "text": [
-          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
-          "Coffee in the cup, rhythm in our feet. The studio is ready!",
-          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-3",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Hvilket nummer får dig til at skrue op?",
-          "Which track makes you turn up the volume?",
-          "Bei welchem Track drehst du lauter?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-4",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "humour",
-        "text": [
-          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
-          "Dance at your own risk. The sofa is no exemption!",
-          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-5",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Hvem lytter med? Skriv, hvor du er med fra.",
-          "Who’s listening? Tell us where you’re tuning in from.",
-          "Wer hört mit? Schreib uns, von wo du dabei bist."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-6",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Vælg én emote til dit humør lige nu.",
-          "Pick one emote to match your mood right now.",
-          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-7",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "humour",
-        "text": [
-          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
-          "The DJ promises good music. The dance moves are up to you.",
-          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-8",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Hvilket omkvæd kan du udenad?",
-          "Which chorus do you know by heart?",
-          "Welchen Refrain kannst du auswendig?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-9",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Hvilken sang minder dig om en rigtig god aften?",
-          "Which song takes you back to a brilliant night out?",
-          "Welcher Song erinnert dich an einen richtig schönen Abend?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-10",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "humour",
-        "text": [
-          "Advarsel: Der kan forekomme spontant fodvip.",
-          "Warning: spontaneous foot-tapping may occur.",
-          "Achtung: Spontanes Fußwippen möglich."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-11",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Hvilken sang fortjener en tur mere på pladespilleren?",
-          "Which track deserves another spin?",
-          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-eurodance-12",
-        "week": "2026-W52",
-        "show": "eurodance",
-        "kind": "question",
-        "text": [
-          "Hvem vil du sende en musikalsk hilsen til?",
-          "Who deserves a musical shout-out from you?",
-          "Wem möchtest du einen musikalischen Gruß schicken?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      }
-    ],
-    "fredagsbar": [
-      {
-        "id": "2026-W52-fredagsbar-1",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Hvilken sang skal på, hvis du selv må vælge?",
-          "Which song would you put on if you had the decks?",
-          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-2",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "humour",
-        "text": [
-          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
-          "Coffee in the cup, rhythm in our feet. The studio is ready!",
-          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-3",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Hvilket nummer får dig til at skrue op?",
-          "Which track makes you turn up the volume?",
-          "Bei welchem Track drehst du lauter?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-4",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "humour",
-        "text": [
-          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
-          "Dance at your own risk. The sofa is no exemption!",
-          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-5",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Hvem lytter med? Skriv, hvor du er med fra.",
-          "Who’s listening? Tell us where you’re tuning in from.",
-          "Wer hört mit? Schreib uns, von wo du dabei bist."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-6",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Vælg én emote til dit humør lige nu.",
-          "Pick one emote to match your mood right now.",
-          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-7",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "humour",
-        "text": [
-          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
-          "The DJ promises good music. The dance moves are up to you.",
-          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-8",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Hvilket omkvæd kan du udenad?",
-          "Which chorus do you know by heart?",
-          "Welchen Refrain kannst du auswendig?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-9",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Hvilken sang minder dig om en rigtig god aften?",
-          "Which song takes you back to a brilliant night out?",
-          "Welcher Song erinnert dich an einen richtig schönen Abend?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-10",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "humour",
-        "text": [
-          "Advarsel: Der kan forekomme spontant fodvip.",
-          "Warning: spontaneous foot-tapping may occur.",
-          "Achtung: Spontanes Fußwippen möglich."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-11",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Hvilken sang fortjener en tur mere på pladespilleren?",
-          "Which track deserves another spin?",
-          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-fredagsbar-12",
-        "week": "2026-W52",
-        "show": "fredagsbar",
-        "kind": "question",
-        "text": [
-          "Hvem vil du sende en musikalsk hilsen til?",
-          "Who deserves a musical shout-out from you?",
-          "Wem möchtest du einen musikalischen Gruß schicken?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "trackId": "tranceYearEnd-27",
+        "show": "tranceYearEnd",
+        "week": "2026-W53",
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
       }
     ],
     "weekend": [
       {
-        "id": "2026-W52-weekend-1",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Hvilken sang skal på, hvis du selv må vælge?",
-          "Which song would you put on if you had the decks?",
-          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+        "id": "2026-W53-weekend-4",
+        "artist": "Kölsch, Alex Kennon",
+        "title": "Superburro - Extended Mix",
+        "headline": [
+          "Dansk-italiensk klubmøde",
+          "A Danish-Italian club meeting",
+          "Ein dänisch-italienisches Clubtreffen"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Kölsch og Alex Kennons Superburro udkom på Cr2 i november 2026.",
+          "Kölsch and Alex Kennon's Superburro appeared on Cr2 in November 2026.",
+          "Superburro von Kölsch und Alex Kennon erschien im November 2026 auf Cr2."
+        ],
+        "longText": [
+          "Kölsch og Alex Kennons Superburro udkom på Cr2 i november 2026.",
+          "Kölsch and Alex Kennon's Superburro appeared on Cr2 in November 2026.",
+          "Superburro von Kölsch und Alex Kennon erschien im November 2026 auf Cr2."
+        ],
+        "sources": [
+          "https://music.apple.com/us/album/superburro-single/6833057527"
+        ],
+        "trackId": "weekend-4",
+        "show": "weekend",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/weekend/#show-playlists"
       },
       {
-        "id": "2026-W52-weekend-2",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "humour",
-        "text": [
-          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
-          "Coffee in the cup, rhythm in our feet. The studio is ready!",
-          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+        "id": "2026-W53-weekend-5",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "headline": [
+          "Fra 60'er-blues til 80'er-glød",
+          "From ’60s blues to ’80s shine",
+          "Vom 60er-Blues zum 80er-Glanz"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Justice begyndte Flower In A Hurricane med en bluesrock-idé. Et synth-riff gennem guitarforstærker og phaser gav den en anden energi.",
+          "Justice began Flower In A Hurricane as a blues-rock idea. Playing the riff on a synth through a guitar amp and phaser gave it a different energy.",
+          "Justice begannen Flower In A Hurricane mit einer Bluesrock-Idee. Ein Synth-Riff über Gitarrenverstärker und Phaser brachte eine andere Energie."
+        ],
+        "longText": [
+          "Xavier de Rosnay fortalte Tsugi, at den første version med King Gizzard & The Lizard Wizard havde et mere bluespræget udtryk. Duoen beholdt riffets grundidé, men ændrede lydens farve for at passe til spilsekvensen i GTA VI. Det viser, at man ikke behøver skrive melodien om for at flytte en produktion ind i en ny musikalsk æra. Lydvalg og effekter kan gøre arbejdet.",
+          "Xavier de Rosnay told Tsugi that the initial version with King Gizzard & The Lizard Wizard leaned towards blues-rock. The duo retained the riff's idea but changed its sound to suit a GTA VI game sequence. You don't always need to rewrite a melody to take a production into a new musical era. Sound design and effects can do the work.",
+          "Xavier de Rosnay erklärte Tsugi, dass die erste Fassung mit King Gizzard & The Lizard Wizard bluesiger klang. Das Duo behielt die Grundidee des Riffs, änderte aber den Klang für eine Spielszene in GTA VI. Nicht immer muss man eine Melodie umschreiben, um eine Produktion in eine andere musikalische Ära zu versetzen. Klanggestaltung und Effekte können das übernehmen."
+        ],
+        "sources": [
+          "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+        ],
+        "trackId": "weekend-5",
+        "show": "weekend",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/weekend/#show-playlists",
+        "questionText": [
+          "Hvilket remake har givet dig en helt ny oplevelse?",
+          "Which rework made you hear a song differently?",
+          "Welche Neubearbeitung hat dich einen Song neu hören lassen?"
+        ]
       },
       {
-        "id": "2026-W52-weekend-3",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Hvilket nummer får dig til at skrue op?",
-          "Which track makes you turn up the volume?",
-          "Bei welchem Track drehst du lauter?"
+        "id": "2026-W53-weekend-13",
+        "artist": "Chris Lorenzo, Chromeo",
+        "title": "Fancy Footwork",
+        "headline": [
+          "Reprise med nyt fodarbejde",
+          "A reprise with new footwork",
+          "Ein Comeback mit neuer Fußarbeit"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Chris Lorenzo og Chromeo udgav denne version 30. september 2026 på Turbo Blanco; Lorenzo er krediteret som producer.",
+          "Chris Lorenzo and Chromeo released this version on Turbo Blanco on 30 September 2026; Lorenzo is credited as producer.",
+          "Chris Lorenzo und Chromeo veröffentlichten diese Fassung am 30. September 2026 auf Turbo Blanco; Lorenzo ist als Produzent genannt."
+        ],
+        "longText": [
+          "Chris Lorenzo og Chromeo udgav denne version 30. september 2026 på Turbo Blanco; Lorenzo er krediteret som producer.",
+          "Chris Lorenzo and Chromeo released this version on Turbo Blanco on 30 September 2026; Lorenzo is credited as producer.",
+          "Chris Lorenzo und Chromeo veröffentlichten diese Fassung am 30. September 2026 auf Turbo Blanco; Lorenzo ist als Produzent genannt."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=MH-oFfQMpIQ"
+        ],
+        "trackId": "weekend-13",
+        "show": "weekend",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/weekend/#show-playlists"
       },
       {
-        "id": "2026-W52-weekend-4",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "humour",
-        "text": [
-          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
-          "Dance at your own risk. The sofa is no exemption!",
-          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+        "id": "2026-W53-weekend-28",
+        "artist": "G-POL, MORTEN",
+        "title": "We Don't Need",
+        "headline": [
+          "Dansk energi på Spinnin'",
+          "Danish energy on Spinnin'",
+          "Dänische Energie auf Spinnin'"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "G-POL og MORTENs klubnummer udkom 11. december 2026 på Spinnin' Records.",
+          "G-POL and MORTEN's club track came out on 11 December 2026 on Spinnin' Records.",
+          "Der Clubtrack von G-POL und MORTEN erschien am 11. Dezember 2026 auf Spinnin' Records."
+        ],
+        "longText": [
+          "G-POL og MORTENs klubnummer udkom 11. december 2026 på Spinnin' Records.",
+          "G-POL and MORTEN's club track came out on 11 December 2026 on Spinnin' Records.",
+          "Der Clubtrack von G-POL und MORTEN erschien am 11. Dezember 2026 auf Spinnin' Records."
+        ],
+        "sources": [
+          "https://spinninrecords.com/releases/we-don-t-need-1/details"
+        ],
+        "trackId": "weekend-28",
+        "show": "weekend",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/weekend/#show-playlists"
       },
       {
-        "id": "2026-W52-weekend-5",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Hvem lytter med? Skriv, hvor du er med fra.",
-          "Who’s listening? Tell us where you’re tuning in from.",
-          "Wer hört mit? Schreib uns, von wo du dabei bist."
+        "id": "2026-W53-weekend-33",
+        "artist": "The Killers, Solomun",
+        "title": "Somebody Told Me - Solomun Remix",
+        "headline": [
+          "Rock møder Solomun",
+          "Rock meets Solomun",
+          "Rock trifft Solomun"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "text": [
+          "Solomun brugte sit remix af The Killers som afslutningsnummer, før det kom officielt ud 18. december 2026.",
+          "Solomun used his remix of The Killers as a closing track before its official release on 18 December 2026.",
+          "Solomun nutzte seinen Remix von The Killers als Abschlussstück vor der offiziellen Veröffentlichung am 18. Dezember 2026."
+        ],
+        "longText": [
+          "Solomun brugte sit remix af The Killers som afslutningsnummer, før det kom officielt ud 18. december 2026.",
+          "Solomun used his remix of The Killers as a closing track before its official release on 18 December 2026.",
+          "Solomun nutzte seinen Remix von The Killers als Abschlussstück vor der offiziellen Veröffentlichung am 18. Dezember 2026."
+        ],
+        "sources": [
+          "https://edmlife.com/solomun-turns-the-killers-somebody-told-me-into-a-closing-set-anthem-with-his-official-remix/"
+        ],
+        "trackId": "weekend-33",
+        "show": "weekend",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/weekend/#show-playlists"
       },
       {
-        "id": "2026-W52-weekend-6",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Vælg én emote til dit humør lige nu.",
-          "Pick one emote to match your mood right now.",
-          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
+        "id": "2026-W53-weekend-34",
+        "artist": "Miss Monique",
+        "title": "The Unknown - Extended Mix",
+        "headline": [
+          "En vokal i det ukendte",
+          "A voice in the unknown",
+          "Eine Stimme im Unbekannten"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-weekend-7",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "humour",
         "text": [
-          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
-          "The DJ promises good music. The dance moves are up to you.",
-          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+          "Delilah Montagus vokal er med på Miss Moniques The Unknown, som også blev præsenteret i hendes Biorhythm-sammenhæng.",
+          "Delilah Montagu's voice features on Miss Monique's The Unknown, also presented in her Biorhythm project.",
+          "Delilah Montagus Stimme ist in Miss Moniques The Unknown zu hören, auch im Rahmen ihres Biorhythm-Projekts."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-weekend-8",
-        "week": "2026-W52",
+        "longText": [
+          "Delilah Montagus vokal er med på Miss Moniques The Unknown, som også blev præsenteret i hendes Biorhythm-sammenhæng.",
+          "Delilah Montagu's voice features on Miss Monique's The Unknown, also presented in her Biorhythm project.",
+          "Delilah Montagus Stimme ist in Miss Moniques The Unknown zu hören, auch im Rahmen ihres Biorhythm-Projekts."
+        ],
+        "sources": [
+          "https://electronicgroove.com/miss-monique-shares-new-single-the-unknown/"
+        ],
+        "trackId": "weekend-34",
         "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Hvilket omkvæd kan du udenad?",
-          "Which chorus do you know by heart?",
-          "Welchen Refrain kannst du auswendig?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-weekend-9",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Hvilken sang minder dig om en rigtig god aften?",
-          "Which song takes you back to a brilliant night out?",
-          "Welcher Song erinnert dich an einen richtig schönen Abend?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-weekend-10",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "humour",
-        "text": [
-          "Advarsel: Der kan forekomme spontant fodvip.",
-          "Warning: spontaneous foot-tapping may occur.",
-          "Achtung: Spontanes Fußwippen möglich."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-weekend-11",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Hvilken sang fortjener en tur mere på pladespilleren?",
-          "Which track deserves another spin?",
-          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-weekend-12",
-        "week": "2026-W52",
-        "show": "weekend",
-        "kind": "question",
-        "text": [
-          "Hvem vil du sende en musikalsk hilsen til?",
-          "Who deserves a musical shout-out from you?",
-          "Wem möchtest du einen musikalischen Gruß schicken?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/weekend/#show-playlists"
       }
     ],
+    "retro": [
+      {
+        "id": "2026-W53-retro-1",
+        "artist": "Player",
+        "title": "Baby Come Back",
+        "headline": [
+          "To knuste hjerter i en varm garage",
+          "Two broken hearts in a sweltering garage",
+          "Zwei gebrochene Herzen in einer heißen Garage"
+        ],
+        "text": [
+          "Peter Beckett og J.C. Crowley skrev Baby Come Back efter hver deres brud. Beckett husker øvningen i Crowleys garage med akustiske guitarer.",
+          "Peter Beckett and J.C. Crowley wrote Baby Come Back after break-ups. Beckett recalls rehearsing it with acoustic guitars in Crowley's garage.",
+          "Peter Beckett und J.C. Crowley schrieben Baby Come Back nach Trennungen. Beckett erinnert sich an die Probe mit Akustikgitarren in Crowleys Garage."
+        ],
+        "longText": [
+          "I bandets eget arkiv fortæller Peter Beckett, at de skrev hovedparten på en aften og pudsede nummeret af den næste. Deres fælles erfaring blev til en sang, der rammer mange lyttere, også uden at man kender baggrunden. Den slags historie gør en søndagsradio lidt mere personlig: pludselig hører man menneskene bag indspilningen.",
+          "In the band's archive, Peter Beckett recalls writing most of it in one evening and polishing it the next. Their shared experience became a song that resonates even when listeners don't know its origins. It's the kind of story that makes Sunday radio feel personal: suddenly you hear the people behind the record.",
+          "Im Bandarchiv erzählt Peter Beckett, dass der größte Teil an einem Abend entstand und am nächsten verfeinert wurde. Aus ihrer gemeinsamen Erfahrung wurde ein Song, der auch ohne Kenntnis der Vorgeschichte berührt. Solche Geschichten machen Sonntagsradio persönlich: Man hört plötzlich die Menschen hinter der Aufnahme."
+        ],
+        "sources": [
+          "https://player-theband.net/media"
+        ],
+        "trackId": "retro-1",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists",
+        "questionText": [
+          "Hvilken sang minder dig om din første store forelskelse?",
+          "Which song reminds you of your first big love?",
+          "Welcher Song erinnert dich an deine erste große Liebe?"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-3",
+        "artist": "Little River Band",
+        "title": "Reminiscing",
+        "headline": [
+          "Gamle film, ny soul",
+          "Old films, new soul",
+          "Alte Filme, neuer Soul"
+        ],
+        "text": [
+          "Graeham Goble var inspireret af gamle sort-hvide film, Glenn Miller og Cole Porter. Han insisterede på et tredje indspilningsforsøg.",
+          "Graeham Goble was inspired by old black-and-white films, Glenn Miller and Cole Porter. He insisted on a third recording attempt.",
+          "Graeham Goble ließ sich von alten Schwarzweißfilmen, Glenn Miller und Cole Porter inspirieren. Er bestand auf einem dritten Aufnahmeversuch."
+        ],
+        "longText": [
+          "Graeham Goble var inspireret af gamle sort-hvide film, Glenn Miller og Cole Porter. Han insisterede på et tredje indspilningsforsøg.",
+          "Graeham Goble was inspired by old black-and-white films, Glenn Miller and Cole Porter. He insisted on a third recording attempt.",
+          "Graeham Goble ließ sich von alten Schwarzweißfilmen, Glenn Miller und Cole Porter inspirieren. Er bestand auf einem dritten Aufnahmeversuch."
+        ],
+        "sources": [
+          "https://shorrockbirtlesgoble.com/little-river-band-reminiscing/"
+        ],
+        "trackId": "retro-3",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists"
+      },
+      {
+        "id": "2026-W53-retro-4",
+        "artist": "Anita Baker",
+        "title": "Sweet Love",
+        "headline": [
+          "Bakers egen sang",
+          "Baker's own song",
+          "Bakers eigener Song"
+        ],
+        "text": [
+          "Anita Baker er både sanger og medforfatter på Sweet Love fra Rapture (1986), sammen med Gary Bias og Louis A. Johnson.",
+          "Anita Baker sings and co-wrote Sweet Love from Rapture (1986), with Gary Bias and Louis A. Johnson.",
+          "Anita Baker sang und schrieb Sweet Love von Rapture (1986) mit Gary Bias und Louis A. Johnson."
+        ],
+        "longText": [
+          "Anita Baker er både sanger og medforfatter på Sweet Love fra Rapture (1986), sammen med Gary Bias og Louis A. Johnson.",
+          "Anita Baker sings and co-wrote Sweet Love from Rapture (1986), with Gary Bias and Louis A. Johnson.",
+          "Anita Baker sang und schrieb Sweet Love von Rapture (1986) mit Gary Bias und Louis A. Johnson."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=2w6udgiojlE"
+        ],
+        "trackId": "retro-4",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists"
+      },
+      {
+        "id": "2026-W53-retro-7",
+        "artist": "Eagles",
+        "title": "I Can't Tell You Why - 2013 Remaster",
+        "headline": [
+          "Tre sangskrivere i Eagles",
+          "Three Eagles songwriters",
+          "Drei Eagles-Songwriter"
+        ],
+        "text": [
+          "Timothy B. Schmit, Don Henley og Glenn Frey er krediteret som sangskrivere på Eagles-klassikeren.",
+          "Timothy B. Schmit, Don Henley and Glenn Frey are credited as songwriters of the Eagles classic.",
+          "Timothy B. Schmit, Don Henley und Glenn Frey werden als Songwriter des Eagles-Klassikers genannt."
+        ],
+        "longText": [
+          "Timothy B. Schmit, Don Henley og Glenn Frey er krediteret som sangskrivere på Eagles-klassikeren.",
+          "Timothy B. Schmit, Don Henley and Glenn Frey are credited as songwriters of the Eagles classic.",
+          "Timothy B. Schmit, Don Henley und Glenn Frey werden als Songwriter des Eagles-Klassikers genannt."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=YWkkZcQcb5Q"
+        ],
+        "trackId": "retro-7",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists"
+      },
+      {
+        "id": "2026-W53-retro-33",
+        "artist": "Candi Staton",
+        "title": "Young Hearts Run Free",
+        "headline": [
+          "Disco med alvor",
+          "Disco with a serious side",
+          "Disco mit ernstem Hintergrund"
+        ],
+        "text": [
+          "Candi Statons egne oplevelser i et svært forhold var baggrund for sangens historie. Dansegulvet og alvoren går hånd i hånd.",
+          "Candi Staton's experience of a difficult relationship inspired the song's story. Dance floor energy and serious meaning coexist.",
+          "Candi Statons Erfahrung in einer schwierigen Beziehung inspirierte die Geschichte des Songs. Tanzenergie und Ernst gehen Hand in Hand."
+        ],
+        "longText": [
+          "Candi Statons egne oplevelser i et svært forhold var baggrund for sangens historie. Dansegulvet og alvoren går hånd i hånd.",
+          "Candi Staton's experience of a difficult relationship inspired the song's story. Dance floor energy and serious meaning coexist.",
+          "Candi Statons Erfahrung in einer schwierigen Beziehung inspirierte die Geschichte des Songs. Tanzenergie und Ernst gehen Hand in Hand."
+        ],
+        "sources": [
+          "https://www.rhino.com/article/june-1976-candi-staton-hits-1-with-young-hearts-run-free"
+        ],
+        "trackId": "retro-33",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists"
+      },
+      {
+        "id": "2026-W53-retro-37",
+        "artist": "A Taste Of Honey",
+        "title": "Boogie Oogie Oogie - Remastered 2004",
+        "headline": [
+          "Bas og discohistorie",
+          "Bass and disco history",
+          "Bass und Discogeschichte"
+        ],
+        "text": [
+          "A Taste of Honeys medstifter og bassist Janice-Marie Johnson skrev Boogie Oogie Oogie. Gruppen vandt en Grammy som nyt navn.",
+          "A Taste of Honey co-founder and bassist Janice-Marie Johnson wrote Boogie Oogie Oogie. The group won a Grammy as a new artist.",
+          "A Taste of Honey-Mitgründerin und Bassistin Janice-Marie Johnson schrieb Boogie Oogie Oogie. Die Gruppe gewann einen Grammy als Newcomer."
+        ],
+        "longText": [
+          "A Taste of Honeys medstifter og bassist Janice-Marie Johnson skrev Boogie Oogie Oogie. Gruppen vandt en Grammy som nyt navn.",
+          "A Taste of Honey co-founder and bassist Janice-Marie Johnson wrote Boogie Oogie Oogie. The group won a Grammy as a new artist.",
+          "A Taste of Honey-Mitgründerin und Bassistin Janice-Marie Johnson schrieb Boogie Oogie Oogie. Die Gruppe gewann einen Grammy als Newcomer."
+        ],
+        "sources": [
+          "https://www.atasteofhoneymusic.com/bio"
+        ],
+        "trackId": "retro-37",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists"
+      },
+      {
+        "id": "2026-W53-retro-45",
+        "artist": "D-A-D",
+        "title": "Sleeping My Day Away - 2009 - Remaster",
+        "headline": [
+          "Fra dansk rock til verden",
+          "From Danish rock to the world",
+          "Vom dänischen Rock in die Welt"
+        ],
+        "text": [
+          "Sleeping My Day Away åbnede D-A-Ds No Fuel Left For The Pilgrims, udgivet 3. marts 1989.",
+          "Sleeping My Day Away opened D-A-D's No Fuel Left For The Pilgrims, released on 3 March 1989.",
+          "Sleeping My Day Away eröffnete D-A-Ds No Fuel Left For The Pilgrims, erschienen am 3. März 1989."
+        ],
+        "longText": [
+          "Sleeping My Day Away åbnede D-A-Ds No Fuel Left For The Pilgrims, udgivet 3. marts 1989.",
+          "Sleeping My Day Away opened D-A-D's No Fuel Left For The Pilgrims, released on 3 March 1989.",
+          "Sleeping My Day Away eröffnete D-A-Ds No Fuel Left For The Pilgrims, erschienen am 3. März 1989."
+        ],
+        "sources": [
+          "https://d-a-d.com/no-fuel-left-for-the-pilgrims/"
+        ],
+        "trackId": "retro-45",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists"
+      },
+      {
+        "id": "2026-W53-retro-49",
+        "artist": "Tasmin Archer",
+        "title": "Sleeping Satellite - Extended Version",
+        "headline": [
+          "Et pophit fik en hilsen ude i rummet",
+          "A pop hit reached out into space",
+          "Ein Pophit grüßte ins All"
+        ],
+        "text": [
+          "Tasmin Archer sendte i 2014 en videohilsen til ESA's Rosetta-sonde. Hendes debut-single Sleeping Satellite handlede om Apollo-missionerne til Månen.",
+          "In 2014 Tasmin Archer sent a video message to ESA's Rosetta probe. Her debut single Sleeping Satellite reflected on the Apollo Moon missions.",
+          "2014 schickte Tasmin Archer der ESA-Sonde Rosetta eine Videobotschaft. Ihre Debütsingle Sleeping Satellite befasste sich mit den Apollo-Mondmissionen."
+        ],
+        "longText": [
+          "ESA fortæller, at Archer også fremførte en akustisk udgave ved den internationale astronautiske kongres i Glasgow i 2008. Ikke alle pophits får lov at bevæge sig fra radioens sendeflade til rumfartens univers. På årets sidste dag er det en fin anledning til at tænke over, hvor langt musikken kan rejse.",
+          "ESA recalls that Archer also performed an acoustic version at the International Astronautical Congress in Glasgow in 2008. Few pop hits make the leap from radio programming to the world of space exploration. On the final day of the year, it is a lovely reminder of how far music can travel.",
+          "Die ESA erinnert auch an Archers Akustikauftritt beim International Astronautical Congress 2008 in Glasgow. Nicht jeder Pophit schafft den Sprung vom Radioprogramm in die Welt der Raumfahrt. Am letzten Tag des Jahres ist das ein schöner Anlass, darüber nachzudenken, wie weit Musik reisen kann."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=ouyavO-LWxQ"
+        ],
+        "trackId": "retro-49",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists",
+        "questionText": [
+          "Hvilken sang vil du tage med ind i 2027?",
+          "Which song are you taking into 2027?",
+          "Welchen Song nimmst du mit ins Jahr 2027?"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-50",
+        "artist": "Kylie Minogue",
+        "title": "Better the Devil You Know - The Mad March Hare Mix",
+        "headline": [
+          "Kylies nye retning",
+          "Kylie's new direction",
+          "Kylies neue Richtung"
+        ],
+        "text": [
+          "Better the Devil You Know var førstesinglen fra Kylies Rhythm of Love i 1990.",
+          "Better the Devil You Know was the lead single from Kylie's Rhythm of Love in 1990.",
+          "Better the Devil You Know war die erste Single von Kylies Rhythm of Love im Jahr 1990."
+        ],
+        "longText": [
+          "Better the Devil You Know var førstesinglen fra Kylies Rhythm of Love i 1990.",
+          "Better the Devil You Know was the lead single from Kylie's Rhythm of Love in 1990.",
+          "Better the Devil You Know war die erste Single von Kylies Rhythm of Love im Jahr 1990."
+        ],
+        "sources": [
+          "https://www.stockaitkenwaterman.co.uk/kylie-better-the-devil-you-know"
+        ],
+        "trackId": "retro-50",
+        "show": "retro",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/retro-hits/#show-playlists"
+      }
+    ],
+    "tranceLaunch": [
+      {
+        "id": "2026-W53-tranceLaunch-6",
+        "artist": "Salt Tank, Michael Wood",
+        "title": "Eugina - Michael Woods Remix",
+        "headline": [
+          "En solopgangsklassiker",
+          "A sunrise classic",
+          "Ein Sonnenaufgangsklassiker"
+        ],
+        "text": [
+          "Michael Woods-remixet af Salt Tanks Eugina var med på Tiëstos In Search of Sunrise 2 fra 2000.",
+          "Michael Woods' remix of Salt Tank's Eugina appeared on Tiësto's In Search of Sunrise 2 in 2000.",
+          "Michael Woods' Remix von Salt Tanks Eugina war 2000 auf Tiëstos In Search of Sunrise 2 vertreten."
+        ],
+        "longText": [
+          "Michael Woods-remixet af Salt Tanks Eugina var med på Tiëstos In Search of Sunrise 2 fra 2000.",
+          "Michael Woods' remix of Salt Tank's Eugina appeared on Tiësto's In Search of Sunrise 2 in 2000.",
+          "Michael Woods' Remix von Salt Tanks Eugina war 2000 auf Tiëstos In Search of Sunrise 2 vertreten."
+        ],
+        "sources": [
+          "https://blackholerecordings.bandcamp.com/track/eugina-michael-woods-remix"
+        ],
+        "trackId": "tranceLaunch-6",
+        "show": "tranceLaunch",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-7",
+        "artist": "Nalin & Kane",
+        "title": "Beachball - Extended Vocal Mix",
+        "headline": [
+          "Strandklassikeren",
+          "The beach classic",
+          "Der Strandklassiker"
+        ],
+        "text": [
+          "Nalin & Kanes Beachball blev udgivet i 1997. Den vokale udgave har krediteringer til blandt andre Shondell Mims.",
+          "Nalin & Kane's Beachball was released in 1997. The vocal version credits Shondell Mims among its writers.",
+          "Nalin & Kanes Beachball erschien 1997. Die Vokalfassung nennt unter anderem Shondell Mims in den Credits."
+        ],
+        "longText": [
+          "Nalin & Kanes Beachball blev udgivet i 1997. Den vokale udgave har krediteringer til blandt andre Shondell Mims.",
+          "Nalin & Kane's Beachball was released in 1997. The vocal version credits Shondell Mims among its writers.",
+          "Nalin & Kanes Beachball erschien 1997. Die Vokalfassung nennt unter anderem Shondell Mims in den Credits."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=Vxoyvz1na-E"
+        ],
+        "trackId": "tranceLaunch-7",
+        "show": "tranceLaunch",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-8",
+        "artist": "Adam White, Andy Moor, Whiteroom",
+        "title": "The Whiteroom - Extended Mix",
+        "headline": [
+          "Et remixfrit tilbageblik",
+          "A look back at Whiteroom",
+          "Ein Rückblick auf Whiteroom"
+        ],
+        "text": [
+          "Adam White og Andy Moor udgav The Whiteroom i 2004. Nummeret optrådte i Above & Beyonds Essential Mix samme år.",
+          "Adam White and Andy Moor released The Whiteroom in 2004. It appeared in Above & Beyond's Essential Mix that year.",
+          "Adam White und Andy Moor veröffentlichten The Whiteroom 2004. Der Track erschien im Essential Mix von Above & Beyond im selben Jahr."
+        ],
+        "longText": [
+          "Adam White og Andy Moor udgav The Whiteroom i 2004. Nummeret optrådte i Above & Beyonds Essential Mix samme år.",
+          "Adam White and Andy Moor released The Whiteroom in 2004. It appeared in Above & Beyond's Essential Mix that year.",
+          "Adam White und Andy Moor veröffentlichten The Whiteroom 2004. Der Track erschien im Essential Mix von Above & Beyond im selben Jahr."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=PV9Vsk5skiM"
+        ],
+        "trackId": "tranceLaunch-8",
+        "show": "tranceLaunch",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-11",
+        "artist": "Robert Nickson",
+        "title": "Spiral - Original Mix",
+        "headline": [
+          "Over ni minutters trance",
+          "More than nine minutes of trance",
+          "Über neun Minuten Trance"
+        ],
+        "text": [
+          "Robert Nicksons Spiral kom 9. februar 2004 på A State of Trance. Originalmixet varer over ni minutter.",
+          "Robert Nickson's Spiral appeared on A State of Trance on 9 February 2004. The original mix lasts over nine minutes.",
+          "Robert Nicksons Spiral erschien am 9. Februar 2004 auf A State of Trance. Der Original Mix dauert über neun Minuten."
+        ],
+        "longText": [
+          "Robert Nicksons Spiral kom 9. februar 2004 på A State of Trance. Originalmixet varer over ni minutter.",
+          "Robert Nickson's Spiral appeared on A State of Trance on 9 February 2004. The original mix lasts over nine minutes.",
+          "Robert Nicksons Spiral erschien am 9. Februar 2004 auf A State of Trance. Der Original Mix dauert über neun Minuten."
+        ],
+        "sources": [
+          "https://astateoftrance.bandcamp.com/album/spiral"
+        ],
+        "trackId": "tranceLaunch-11",
+        "show": "tranceLaunch",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-12",
+        "artist": "Daniel Kandi",
+        "title": "Nova - Original Rise Mix",
+        "headline": [
+          "Daniel Kandis Nova",
+          "Daniel Kandi's Nova",
+          "Daniel Kandis Nova"
+        ],
+        "text": [
+          "Daniel Kandis Nova blev udgivet på Anjunabeats 5. februar 2007, med Original Rise Mix.",
+          "Daniel Kandi's Nova was released on Anjunabeats on 5 February 2007 with the Original Rise Mix.",
+          "Daniel Kandis Nova erschien am 5. Februar 2007 auf Anjunabeats mit dem Original Rise Mix."
+        ],
+        "longText": [
+          "Daniel Kandis Nova blev udgivet på Anjunabeats 5. februar 2007, med Original Rise Mix.",
+          "Daniel Kandi's Nova was released on Anjunabeats on 5 February 2007 with the Original Rise Mix.",
+          "Daniel Kandis Nova erschien am 5. Februar 2007 auf Anjunabeats mit dem Original Rise Mix."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=ftgBcZRWO6k"
+        ],
+        "trackId": "tranceLaunch-12",
+        "show": "tranceLaunch",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-23",
+        "artist": "John O'Callaghan, Audrey Gallagher, Agnelli & Nelson",
+        "title": "Big Sky - Agnelli & Nelson Extended Remix",
+        "headline": [
+          "En vokal med himmelhøjde",
+          "A sky-high vocal",
+          "Eine himmelhohe Stimme"
+        ],
+        "text": [
+          "Audrey Gallagher er krediteret som vokalist og sangskriver på John O'Callaghans Big Sky.",
+          "Audrey Gallagher is credited as vocalist and songwriter on John O'Callaghan's Big Sky.",
+          "Audrey Gallagher ist als Sängerin und Songwriterin von John O'Callaghans Big Sky genannt."
+        ],
+        "longText": [
+          "Audrey Gallagher er krediteret som vokalist og sangskriver på John O'Callaghans Big Sky.",
+          "Audrey Gallagher is credited as vocalist and songwriter on John O'Callaghan's Big Sky.",
+          "Audrey Gallagher ist als Sängerin und Songwriterin von John O'Callaghans Big Sky genannt."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=nL1NI-HSh2A"
+        ],
+        "trackId": "tranceLaunch-23",
+        "show": "tranceLaunch",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/trance-tuesday/#show-playlists"
+      }
+    ],
+    "eurodance": [
+      {
+        "id": "2026-W53-eurodance-3",
+        "artist": "Livin' Joy",
+        "title": "Dreamer - Re-Original Club Mix",
+        "headline": [
+          "Janice Robinsons stemme",
+          "Janice Robinson's voice",
+          "Janice Robinsons Stimme"
+        ],
+        "text": [
+          "Janice Robinson er stemmen bag Livin' Joys Dreamer; hun fremfører også selv nummeret mange år senere.",
+          "Janice Robinson is the voice behind Livin' Joy's Dreamer; she has also performed it herself years later.",
+          "Janice Robinson ist die Stimme hinter Livin' Joys Dreamer und singt den Titel auch Jahre später selbst."
+        ],
+        "longText": [
+          "Janice Robinson er stemmen bag Livin' Joys Dreamer; hun fremfører også selv nummeret mange år senere.",
+          "Janice Robinson is the voice behind Livin' Joy's Dreamer; she has also performed it herself years later.",
+          "Janice Robinson ist die Stimme hinter Livin' Joys Dreamer und singt den Titel auch Jahre später selbst."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=XNIx7dDeSTk"
+        ],
+        "trackId": "eurodance-3",
+        "show": "eurodance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#show-playlists"
+      },
+      {
+        "id": "2026-W53-eurodance-7",
+        "artist": "Da Hool",
+        "title": "Meet Her At The Loveparade - Hooligans 2001 Club Remix",
+        "headline": [
+          "Fra parade til hitliste",
+          "From parade to chart",
+          "Von der Parade in die Charts"
+        ],
+        "text": [
+          "Da Hools Meet Her at the Loveparade nåede nummer 15 i Storbritannien i 1998.",
+          "Da Hool's Meet Her at the Loveparade reached number 15 in the UK in 1998.",
+          "Da Hools Meet Her at the Loveparade erreichte 1998 Platz 15 in Großbritannien."
+        ],
+        "longText": [
+          "Da Hools Meet Her at the Loveparade nåede nummer 15 i Storbritannien i 1998.",
+          "Da Hool's Meet Her at the Loveparade reached number 15 in the UK in 1998.",
+          "Da Hools Meet Her at the Loveparade erreichte 1998 Platz 15 in Großbritannien."
+        ],
+        "sources": [
+          "https://www.officialcharts.com/songs/da-hool-meet-her-at-the-love-parade/"
+        ],
+        "trackId": "eurodance-7",
+        "show": "eurodance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#show-playlists"
+      },
+      {
+        "id": "2026-W53-eurodance-8",
+        "artist": "Zombie Nation",
+        "title": "Kernkraft 400 - DJ Gius Mix",
+        "headline": [
+          "Fra computerspil til klubgulv",
+          "From computer game to club floor",
+          "Vom Computerspiel auf die Tanzfläche"
+        ],
+        "text": [
+          "Zombie Nations britiske pladeselskab bekræftede i 2000, at Kernkraft 400 bygger på en musikidé fra Commodore 64-spillet Lazy Jones.",
+          "In 2000, Zombie Nation's UK label confirmed that Kernkraft 400 borrowed a musical idea from the Commodore 64 game Lazy Jones.",
+          "2000 bestätigte Zombie Nations britische Plattenfirma, dass Kernkraft 400 auf einer Musikidee aus dem C64-Spiel Lazy Jones basiert."
+        ],
+        "longText": [
+          "Kernen i klubhittet har rødder i spilmusik skrevet af David Whittaker til Lazy Jones. Det viser, hvor meget musik fra hjemmets computerskærm kunne betyde for senere elektronisk musik. En lille idé med begrænsede tekniske muligheder kan få et helt andet liv i en klubproduktion. Hør nummeret med både gamer- og DJ-ører.",
+          "The club anthem traces back to music David Whittaker composed for Lazy Jones. It shows how the soundtrack of a home computer could influence later electronic music. A small idea created within tight technical limits can take on a whole new life in a club record. Listen with both gamer and DJ ears.",
+          "Die Wurzeln des Clubhits liegen in David Whittakers Musik für Lazy Jones. Das zeigt, welchen Einfluss Heimcomputerspiele auf spätere elektronische Musik haben konnten. Eine kleine Idee aus technisch begrenzten Zeiten kann in einer Clubproduktion ein völlig neues Leben bekommen. Hört mit Gamer- und DJ-Ohren."
+        ],
+        "sources": [
+          "https://www.nme.com/news/music/zombie-nation-1307787"
+        ],
+        "trackId": "eurodance-8",
+        "show": "eurodance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#show-playlists",
+        "questionText": [
+          "Hvilket gammelt spil havde den bedste musik?",
+          "Which old game had the best music?",
+          "Welches alte Spiel hatte die beste Musik?"
+        ]
+      },
+      {
+        "id": "2026-W53-eurodance-21",
+        "artist": "Scooter",
+        "title": "The Logical Song - Extended",
+        "headline": [
+          "Scooter på hitlisten",
+          "Scooter on the charts",
+          "Scooter in den Charts"
+        ],
+        "text": [
+          "Scooters The Logical Song nåede andenpladsen på den britiske singlehitliste i 2002.",
+          "Scooter's The Logical Song reached number two on the UK singles chart in 2002.",
+          "Scooters The Logical Song erreichte 2002 Platz zwei der britischen Singlecharts."
+        ],
+        "longText": [
+          "Scooters The Logical Song nåede andenpladsen på den britiske singlehitliste i 2002.",
+          "Scooter's The Logical Song reached number two on the UK singles chart in 2002.",
+          "Scooters The Logical Song erreichte 2002 Platz zwei der britischen Singlecharts."
+        ],
+        "sources": [
+          "https://www.officialcharts.com/songs/scooter-the-logical-song/"
+        ],
+        "trackId": "eurodance-21",
+        "show": "eurodance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#show-playlists"
+      },
+      {
+        "id": "2026-W53-eurodance-22",
+        "artist": "DJ Aligator",
+        "title": "The Whistle Song - Club Mix",
+        "headline": [
+          "Da en bankrådgiver troede på fløjten",
+          "The bank adviser who believed in the whistle",
+          "Als ein Bankberater an den Pfiff glaubte"
+        ],
+        "text": [
+          "DJ Aligator fortalte i 2024, at en bankrådgivers hjælp havde givet ham mulighed for at realisere The Whistle Song.",
+          "In 2024 DJ Aligator explained how a bank adviser's support had made The Whistle Song possible.",
+          "2024 erzählte DJ Aligator, dass die Unterstützung eines Bankberaters The Whistle Song ermöglicht hatte."
+        ],
+        "longText": [
+          "Den danske producer Aliasghar Movasat ville i mange år finde den rådgiver, som havde hjulpet ham, da musikdrømmen endnu ikke var blevet den store succes. I 2024 lykkedes det. Historien er en påmindelse om, at et gennembrud også kan afhænge af mennesker bag kulissen, som tager en ung musiker alvorligt.",
+          "Danish producer Aliasghar Movasat spent years looking for the adviser who had helped him before his musical dream became a success. In 2024 he finally found him. It is a reminder that a breakthrough may depend on people behind the scenes taking an artist's ambitions seriously.",
+          "Der dänische Produzent Aliasghar Movasat suchte jahrelang den Berater, der ihm geholfen hatte, bevor sein Musiktraum Wirklichkeit wurde. 2024 fand er ihn schließlich. Ein Durchbruch hängt manchmal auch von Menschen im Hintergrund ab, die einen jungen Musiker ernst nehmen."
+        ],
+        "sources": [
+          "https://finansforbundet.dk/dk/nyheder/2024/dj-aligator-takker-bankraadgiver-efter-24-aar-du-har-aendret-mit-liv/"
+        ],
+        "trackId": "eurodance-22",
+        "show": "eurodance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#show-playlists",
+        "questionText": [
+          "Hvilket dansk klubhit skal aldrig glemmes?",
+          "Which Danish club anthem should never be forgotten?",
+          "Welcher dänische Clubhit darf nie vergessen werden?"
+        ]
+      },
+      {
+        "id": "2026-W53-eurodance-23",
+        "artist": "Barthezz",
+        "title": "On The Move - Original Mix",
+        "headline": [
+          "Bart Claessens klubbanger",
+          "Bart Claessen's club anthem",
+          "Bart Claessens Clubhit"
+        ],
+        "text": [
+          "Barthezz er Bart Claessen, som skrev og producerede On The Move. I 2001 nåede nummeret ottendepladsen i Holland.",
+          "Barthezz is Bart Claessen, who wrote and produced On The Move. It reached number eight in the Netherlands in 2001.",
+          "Barthezz ist Bart Claessen, der On The Move schrieb und produzierte. 2001 erreichte der Track Platz acht in den Niederlanden."
+        ],
+        "longText": [
+          "Barthezz er Bart Claessen, som skrev og producerede On The Move. I 2001 nåede nummeret ottendepladsen i Holland.",
+          "Barthezz is Bart Claessen, who wrote and produced On The Move. It reached number eight in the Netherlands in 2001.",
+          "Barthezz ist Bart Claessen, der On The Move schrieb und produzierte. 2001 erreichte der Track Platz acht in den Niederlanden."
+        ],
+        "sources": [
+          "https://www.top40.nl/barthezz/barthezz-on-the-move-6088"
+        ],
+        "trackId": "eurodance-23",
+        "show": "eurodance",
+        "week": "2026-W53",
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "moreUrl": "https://folsoetv.dk/shows/eurodance/#show-playlists"
+      }
+    ]
+  },
+  "ticker": {
     "popup": [
       {
-        "id": "2026-W52-popup-2",
-        "week": "2026-W52",
+        "id": "2026-W53-popup-ticker-0",
+        "week": "2026-W53",
         "show": "popup",
         "kind": "question",
         "text": [
-          "Hvilken sang skal på, hvis du selv må vælge?",
-          "Which song would you put on if you had the decks?",
-          "Welchen Song würdest du auflegen, wenn du am Mischpult stündest?"
+          "Hvilket nummer er din bedste musikalske morgenkaffe?",
+          "Which song is your perfect morning pick-me-up?",
+          "Welcher Song ist dein musikalischer Morgenkaffee?"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
       },
       {
-        "id": "2026-W52-popup-3",
-        "week": "2026-W52",
+        "id": "2026-W53-popup-ticker-1",
+        "week": "2026-W53",
         "show": "popup",
         "kind": "humour",
         "text": [
-          "Kaffe i koppen, tempo i benene. Så er studiet klar!",
-          "Coffee in the cup, rhythm in our feet. The studio is ready!",
-          "Kaffee in der Tasse, Rhythmus in den Beinen. Das Studio ist bereit!"
+          "Mit første hit på sengekanten var vækkeuret. Det blev ikke ligefrem en klubklassiker.",
+          "My first bedroom hit was the alarm clock. Not exactly a club classic.",
+          "Mein erster Hit an der Bettkante war der Wecker. Kein Clubklassiker."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      }
+    ],
+    "trance": [
       {
-        "id": "2026-W52-popup-4",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-trance-ticker-0",
+        "week": "2026-W53",
+        "show": "trance",
         "kind": "question",
         "text": [
-          "Hvilket nummer får dig til at skrue op?",
-          "Which track makes you turn up the volume?",
-          "Bei welchem Track drehst du lauter?"
+          "Hvilket breakdown skal have lov til at vare lidt længere?",
+          "Which breakdown deserves a little more time?",
+          "Welches Breakdown darf etwas länger dauern?"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
       },
       {
-        "id": "2026-W52-popup-5",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-trance-ticker-1",
+        "week": "2026-W53",
+        "show": "trance",
         "kind": "humour",
         "text": [
-          "Dansetrin på eget ansvar. Sofaen er ikke en frizone!",
-          "Dance at your own risk. The sofa is no exemption!",
-          "Tanzen auf eigene Gefahr. Auch auf dem Sofa gibt’s keine Ausreden!"
+          "Mit kontor danser også engang imellem. Mest når jeg falder over et kabel.",
+          "My office dances too, mostly when I trip over a cable.",
+          "Auch in meinem Büro wird manchmal getanzt. Meist stolpere ich über ein Kabel."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      }
+    ],
+    "tranceYearEnd": [
       {
-        "id": "2026-W52-popup-6",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-tranceYearEnd-ticker-0",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
         "kind": "question",
         "text": [
-          "Hvem lytter med? Skriv, hvor du er med fra.",
-          "Who’s listening? Tell us where you’re tuning in from.",
-          "Wer hört mit? Schreib uns, von wo du dabei bist."
+          "Hvilket breakdown skal have lov til at vare lidt længere?",
+          "Which breakdown deserves a little more time?",
+          "Welches Breakdown darf etwas länger dauern?"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
       },
       {
-        "id": "2026-W52-popup-7",
-        "week": "2026-W52",
-        "show": "popup",
-        "kind": "question",
-        "text": [
-          "Vælg én emote til dit humør lige nu.",
-          "Pick one emote to match your mood right now.",
-          "Wähle ein Emote, das deine aktuelle Stimmung trifft."
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-popup-8",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-tranceYearEnd-ticker-1",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
         "kind": "humour",
         "text": [
-          "DJ'en lover god musik. Dansetrinene må I selv stå for.",
-          "The DJ promises good music. The dance moves are up to you.",
-          "Der DJ verspricht gute Musik. Für die Tanzschritte seid ihr zuständig."
+          "Mit kontor danser også engang imellem. Mest når jeg falder over et kabel.",
+          "My office dances too, mostly when I trip over a cable.",
+          "Auch in meinem Büro wird manchmal getanzt. Meist stolpere ich über ein Kabel."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      }
+    ],
+    "weekend": [
       {
-        "id": "2026-W52-popup-9",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-weekend-ticker-0",
+        "week": "2026-W53",
+        "show": "weekend",
         "kind": "question",
         "text": [
-          "Hvilket omkvæd kan du udenad?",
-          "Which chorus do you know by heart?",
-          "Welchen Refrain kannst du auswendig?"
+          "Hvilken af de tre klubplader skal give januar sit første løft?",
+          "Which of the three club tracks should give January its first lift?",
+          "Welcher der drei Clubtracks soll den Januar eröffnen?"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
       },
       {
-        "id": "2026-W52-popup-10",
-        "week": "2026-W52",
-        "show": "popup",
-        "kind": "question",
-        "text": [
-          "Hvilken sang minder dig om en rigtig god aften?",
-          "Which song takes you back to a brilliant night out?",
-          "Welcher Song erinnert dich an einen richtig schönen Abend?"
-        ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
-      {
-        "id": "2026-W52-popup-11",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-weekend-ticker-1",
+        "week": "2026-W53",
+        "show": "weekend",
         "kind": "humour",
         "text": [
-          "Advarsel: Der kan forekomme spontant fodvip.",
-          "Warning: spontaneous foot-tapping may occur.",
-          "Achtung: Spontanes Fußwippen möglich."
+          "Jeg prøvede også at give studiet 80'er-glød. Så gik den gamle forstærker i stykker.",
+          "I tried giving the studio an ’80s glow. The old amp called it a day.",
+          "Auch ich wollte 80er-Glanz im Studio. Der alte Verstärker gab auf."
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
-      },
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      }
+    ],
+    "retro": [
       {
-        "id": "2026-W52-popup-12",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-retro-ticker-0",
+        "week": "2026-W53",
+        "show": "retro",
         "kind": "question",
         "text": [
-          "Hvilken sang fortjener en tur mere på pladespilleren?",
-          "Which track deserves another spin?",
-          "Welcher Track verdient eine weitere Runde auf dem Plattenteller?"
+          "Hvad hørte du på kassettebånd, da du var ung?",
+          "What did you listen to on cassette when you were younger?",
+          "Was hast du früher auf Kassette gehört?"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
       },
       {
-        "id": "2026-W52-popup-13",
-        "week": "2026-W52",
-        "show": "popup",
+        "id": "2026-W53-retro-ticker-1",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "humour",
+        "text": [
+          "Jeg skrev også en sang i garagen. Den fik bilen til at starte, bare for at slippe væk.",
+          "I wrote a song in my garage too. The car started just to get away.",
+          "Auch ich schrieb einen Song in der Garage. Das Auto sprang an, nur um zu flüchten."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      }
+    ],
+    "tranceLaunch": [
+      {
+        "id": "2026-W53-tranceLaunch-ticker-0",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
         "kind": "question",
         "text": [
-          "Hvem vil du sende en musikalsk hilsen til?",
-          "Who deserves a musical shout-out from you?",
-          "Wem möchtest du einen musikalischen Gruß schicken?"
+          "Hvilket breakdown skal have lov til at vare lidt længere?",
+          "Which breakdown deserves a little more time?",
+          "Welches Breakdown darf etwas länger dauern?"
         ],
-        "validFrom": "2026-12-20T00:00:00+01:00",
-        "validUntil": "2026-12-27T19:00:00+01:00"
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-1",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "humour",
+        "text": [
+          "Mit kontor danser også engang imellem. Mest når jeg falder over et kabel.",
+          "My office dances too, mostly when I trip over a cable.",
+          "Auch in meinem Büro wird manchmal getanzt. Meist stolpere ich über ein Kabel."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      }
+    ],
+    "eurodance": [
+      {
+        "id": "2026-W53-eurodance-ticker-0",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvilken klassiker kan stadig samle hele dansegulvet?",
+          "Which classic can still unite the whole dance floor?",
+          "Welcher Klassiker bringt noch heute die ganze Tanzfläche zusammen?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-1",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "humour",
+        "text": [
+          "Min bankrådgiver siger også, jeg skal skrue ned. Det handler vist ikke om volumen.",
+          "My bank adviser also tells me to turn things down. I don't think she means the volume.",
+          "Mein Bankberater sagt auch, ich soll runterdrehen. Ich glaube, er meint nicht die Lautstärke."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
       }
     ]
   },
   "columns": [],
   "tracks": {
-    "trance": [
-      {
-        "id": "trance-1",
-        "artist": "Chicane, Justine Suissa, The Thrillseekers",
-        "title": "Autumn Tactics - The Thrillseekers Remix"
-      },
-      {
-        "id": "trance-2",
-        "artist": "Ciaran McAuley",
-        "title": "Destiny"
-      },
-      {
-        "id": "trance-3",
-        "artist": "Solarstone",
-        "title": "Solarcoaster"
-      },
-      {
-        "id": "trance-4",
-        "artist": "Above & Beyond, Richard Bedford",
-        "title": "Northern Soul - Extended Mix",
-        "year": 2017,
-        "story": [
-          "Above & Beyond skrev Northern Soul som en hyldest til Detroit. Richard Bedfords vokal bærer fortællingen om en by med stor betydning for dansemusikken.",
-          "Above & Beyond made Northern Soul a tribute to Detroit. Richard Bedford sings of the resilience of a city that shaped dance music.",
-          "Above & Beyond widmeten Northern Soul der Stadt Detroit. Richard Bedfords Gesang erzählt vom Durchhaltevermögen einer Stadt, die die Tanzmusik geprägt hat."
-        ],
-        "sources": [
-          "https://edmidentity.com/2017/11/03/above-beyond-northern-soul/"
-        ]
-      },
-      {
-        "id": "trance-5",
-        "artist": "Sophie Sugar",
-        "title": "Somewhere Like A Star - Extended Mix"
-      },
-      {
-        "id": "trance-6",
-        "artist": "Ilan Bluestone, Giuseppe De Luca",
-        "title": "Frozen Ground - Extended Mix"
-      },
-      {
-        "id": "trance-7",
-        "artist": "Ferry Corsten",
-        "title": "Beautiful",
-        "year": 2006,
-        "story": [
-          "Beautiful var med på Ferry Corstens album L.E.F., der udkom i maj 2006. Albummet er et øjebliksbillede af hans lyd midt i 00’erne.",
-          "Beautiful appeared on Ferry Corsten’s May 2006 album L.E.F., a snapshot of his mid-noughties sound.",
-          "Beautiful erschien im Mai 2006 auf Ferry Corstens Album L.E.F. – ein Einblick in seinen Sound mitten in den Nullerjahren."
-        ],
-        "sources": [
-          "https://ferrycorsten.bandcamp.com/track/beautiful"
-        ]
-      },
-      {
-        "id": "trance-8",
-        "artist": "Asteroid, Mark Wilks",
-        "title": "Free Your Mind"
-      },
-      {
-        "id": "trance-9",
-        "artist": "Tritonal, Soto",
-        "title": "Piercing Quiet"
-      },
-      {
-        "id": "trance-10",
-        "artist": "Super8 & Tab",
-        "title": "Helsinki Scorchin' - Extended Mix",
-        "year": 2006,
-        "story": [
-          "Super8 & Tabs Helsinki Scorchin’ udkom på Anjunabeats i 2006. Tyve år senere markerede duoen jubilæet med en særudgave på vinyl.",
-          "Anjunabeats released Super8 & Tab’s Helsinki Scorchin’ in 2006. Twenty years on, the duo marked the anniversary with a special vinyl edition.",
-          "Helsinki Scorchin’ von Super8 & Tab erschien 2006 bei Anjunabeats. Zwanzig Jahre später feierte das Duo das Jubiläum mit einer besonderen Vinyl-Ausgabe."
-        ],
-        "sources": [
-          "https://anjunabeats.com/us/products/616100-helsinki-scorchin-20"
-        ]
-      },
-      {
-        "id": "trance-11",
-        "artist": "Chris Metcalfe, Sue McLaren",
-        "title": "Universal Healing - Extended Mix"
-      },
-      {
-        "id": "trance-12",
-        "artist": "Armin van Buuren, Justine Suissa",
-        "title": "Burned With Desire - Rising Star Vocal Mix"
-      },
-      {
-        "id": "trance-13",
-        "artist": "Airbase, Floria Ambra",
-        "title": "Denial"
-      },
-      {
-        "id": "trance-14",
-        "artist": "Stoneface & Terminal",
-        "title": "Nira - Extended Mix"
-      },
-      {
-        "id": "trance-15",
-        "artist": "Gouryella, Ferry Corsten",
-        "title": "Walhalla - Vocal Mix"
-      },
-      {
-        "id": "trance-16",
-        "artist": "The Thrillseekers, Fisher",
-        "title": "The Last Time"
-      },
-      {
-        "id": "trance-17",
-        "artist": "Aly & Fila",
-        "title": "Beyond The Lights - Extended Mix"
-      },
-      {
-        "id": "trance-18",
-        "artist": "Nitrous Oxide, tjam",
-        "title": "Different Places - Extended Mix"
-      },
-      {
-        "id": "trance-19",
-        "artist": "Craig Connelly, Christina Novelli",
-        "title": "Black Hole - Original Mix"
-      },
-      {
-        "id": "trance-20",
-        "artist": "Darren Porter",
-        "title": "Deep Blue - Radio Edit"
-      },
-      {
-        "id": "trance-21",
-        "artist": "Daniel Kandi",
-        "title": "Breathe - Original Mix"
-      },
-      {
-        "id": "trance-22",
-        "artist": "Mauro Picotto, Giuseppe Ottaviani, Dan Cooper",
-        "title": "Ibiza Dream - Dan Cooper Extended Remix"
-      },
-      {
-        "id": "trance-23",
-        "artist": "John O'Callaghan, Audrey Gallagher, Agnelli & Nelson",
-        "title": "Big Sky - Agnelli & Nelson Extended Remix"
-      },
-      {
-        "id": "trance-24",
-        "artist": "Armin van Buuren, SACHA, W&W",
-        "title": "Everlasting - W&W Out-A-Space Extended Remix"
-      },
-      {
-        "id": "trance-25",
-        "artist": "Bryan Kearney, Out of the Dust, Plumb",
-        "title": "Take This"
-      },
-      {
-        "id": "trance-26",
-        "artist": "XiJaro & Pitch, Driftmoon",
-        "title": "Rebirth - Extended Mix"
-      },
-      {
-        "id": "trance-27",
-        "artist": "Paul van Dyk, Hemstock & Jennings",
-        "title": "Nothing But You - PvD Radio Mix"
-      },
-      {
-        "id": "trance-28",
-        "artist": "Factor B, Cat Martin",
-        "title": "Crashing Over"
-      },
-      {
-        "id": "trance-29",
-        "artist": "Cold Blue",
-        "title": "Once in Time - Original Mix"
-      },
-      {
-        "id": "trance-30",
-        "artist": "Asteroid, Will Rees",
-        "title": "Feel the Pressure - Extended Mix"
-      },
-      {
-        "id": "trance-31",
-        "artist": "Ferry Tayle, Poppy, Craig Connelly",
-        "title": "The Way Back Home - Craig Connelly Remix"
-      },
-      {
-        "id": "trance-32",
-        "artist": "Agnelli & Nelson, Lange",
-        "title": "Everyday - Lange Edit"
-      },
-      {
-        "id": "trance-33",
-        "artist": "Tiësto, Kirsty Hawkshaw",
-        "title": "Just Be (feat. Kirsty Hawkshaw) - Antillas Club Mix"
-      },
-      {
-        "id": "trance-34",
-        "artist": "Paul van Dyk, Key4050, Ronski Speed",
-        "title": "Walk On The Sun"
-      },
-      {
-        "id": "trance-35",
-        "artist": "Yoel Lewis, Gareth Emery",
-        "title": "St Mary's - Yoel Lewis Remix"
-      }
-    ],
-    "eurodance": [],
     "popup": [
       {
         "id": "popup-1",
@@ -1398,12 +1749,20 @@
       {
         "id": "popup-7",
         "artist": "Corinne Bailey Rae",
-        "title": "Put Your Records On"
+        "title": "Put Your Records On",
+        "story": "Corinne Bailey Rae skrev guitaridéen til Put Your Records On hjemme på sengen og færdiggjorde sangen sammen med Steve Chrisanthou og John Beck.",
+        "sources": [
+          "https://www.guitarworld.com/artists/guitarists/corinne-bailey-rae-black-rainbows"
+        ]
       },
       {
         "id": "popup-8",
         "artist": "Jason Mraz",
-        "title": "I'm Yours"
+        "title": "I'm Yours",
+        "story": "Jason Mraz udgav en tidlig demo i 2005. På sin egen hjemmeside beskriver han sangen som en øvelse i at give slip.",
+        "sources": [
+          "https://jasonmraz.com/im-yours-certified-diamond-by-the-riaa/"
+        ]
       },
       {
         "id": "popup-9",
@@ -1418,7 +1777,11 @@
       {
         "id": "popup-11",
         "artist": "George Ezra",
-        "title": "Budapest"
+        "title": "Budapest",
+        "story": "George Ezra havde endnu ikke besøgt Budapest, da han skrev sangen. Under sin rundrejse missede han toget efter Eurovision i Malmö.",
+        "sources": [
+          "https://www.inkl.com/news/george-ezra-webchat-post-your-questions-now"
+        ]
       },
       {
         "id": "popup-12",
@@ -1448,7 +1811,11 @@
       {
         "id": "popup-17",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]"
+        "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "story": "Justice begyndte Flower In A Hurricane med en bluesrock-idé. Et synth-riff gennem guitarforstærker og phaser gav den en anden energi.",
+        "sources": [
+          "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+        ]
       },
       {
         "id": "popup-18",
@@ -1528,7 +1895,11 @@
       {
         "id": "popup-33",
         "artist": "OneRepublic",
-        "title": "Counting Stars"
+        "title": "Counting Stars",
+        "story": "Ryan Tedder skrev Counting Stars til Native fra 2013. Han blev inspireret af folkens tramp og klap.",
+        "sources": [
+          "https://www.udiscovermusic.com/news/onerepublic-counting-stars-vevo-footnotes/"
+        ]
       },
       {
         "id": "popup-34",
@@ -1583,7 +1954,11 @@
       {
         "id": "popup-44",
         "artist": "Dua Lipa",
-        "title": "Dance The Night"
+        "title": "Dance The Night",
+        "story": "Dua Lipas sang fra Barbie-soundtracket fra 2023 har både strygere og Mark Ronson blandt producerne.",
+        "sources": [
+          "https://www.youtube.com/watch?v=Z1yDjhXIDSc"
+        ]
       },
       {
         "id": "popup-45",
@@ -1633,7 +2008,11 @@
       {
         "id": "popup-54",
         "artist": "MIKA",
-        "title": "Grace Kelly"
+        "title": "Grace Kelly",
+        "story": "Mika beskrev i et tidligt interview Grace Kelly som en nøglesang for debutpladens popvision.",
+        "sources": [
+          "https://www.digitalspy.com/music/a37640/mika/"
+        ]
       },
       {
         "id": "popup-55",
@@ -1769,6 +2148,240 @@
         "id": "popup-81",
         "artist": "The Weeknd",
         "title": "Blinding Lights"
+      },
+      {
+        "id": "popup-82",
+        "artist": "Alphajack, GRATIFY",
+        "title": "Get Outta My Dreams"
+      }
+    ],
+    "trance": [
+      {
+        "id": "trance-1",
+        "artist": "BT",
+        "title": "Flaming June",
+        "story": "BT og Paul van Dyk stod bag Flaming June fra ESCM. Singlen blev nummer 19 i Storbritannien.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flaming_June_%28song%29"
+        ]
+      },
+      {
+        "id": "trance-2",
+        "artist": "Way Out West, Joanna Law",
+        "title": "The Gift (feat. Joanna Law)"
+      },
+      {
+        "id": "trance-3",
+        "artist": "YORK, Bella Claxton, Mike Momburg",
+        "title": "On The Beach - Extended Mix"
+      },
+      {
+        "id": "trance-4",
+        "artist": "Gabriel & Dresden, Jan Burton, Gabriel, Dresden",
+        "title": "Dangerous Power - Original Extended Mix"
+      },
+      {
+        "id": "trance-5",
+        "artist": "Andrew Bayer",
+        "title": "Once Lydian - Original Mix"
+      },
+      {
+        "id": "trance-6",
+        "artist": "Roman Messer, Sue McLaren",
+        "title": "Light Years"
+      },
+      {
+        "id": "trance-7",
+        "artist": "Above & Beyond, Richard Bedford",
+        "title": "Sun & Moon - Above & Beyond Extended Club Mix",
+        "story": "Videoen til Sun & Moon fra 2011 skildrer en afsked, hvor dansegulvet bliver et frirum for følelser.",
+        "sources": [
+          "https://www.youtube.com/watch?v=ll5ykbAumD4"
+        ]
+      },
+      {
+        "id": "trance-8",
+        "artist": "ARTY, Mat Zo",
+        "title": "Rebound - Original Mix"
+      },
+      {
+        "id": "trance-9",
+        "artist": "Push",
+        "title": "Universal Nation",
+        "story": "Universal Nation af Push var oprindeligt tænkt som B-side. Titlen hentede inspiration fra menneskemængden ved Love Parade.",
+        "sources": [
+          "https://www.groundcontrolagency.be/en/artist/push"
+        ]
+      },
+      {
+        "id": "trance-10",
+        "artist": "Will Lewis",
+        "title": "The First Vibration"
+      },
+      {
+        "id": "trance-11",
+        "artist": "JARR Head",
+        "title": "Café Del Mar - Extended Mix"
+      },
+      {
+        "id": "trance-12",
+        "artist": "System F",
+        "title": "Cry"
+      },
+      {
+        "id": "trance-13",
+        "artist": "Veracocha, Ferry Corsten",
+        "title": "Carte Blanche",
+        "story": "Ferry Corsten og Vincent de Moor skabte Carte Blanche i 1999. Armada genintroducerede nummeret i en ny udgave i 2008.",
+        "sources": [
+          "https://www.youtube.com/watch?v=ndxEmjZztks"
+        ]
+      },
+      {
+        "id": "trance-14",
+        "artist": "Oxia, Space 92",
+        "title": "Domino - Space 92 Extended Remix"
+      },
+      {
+        "id": "trance-15",
+        "artist": "William Orbit, Ferry Corsten",
+        "title": "Barber's Adagio for Strings - Ferry Corsten Remix",
+        "story": "William Orbits udgave af Samuel Barbers Adagio fik et trance-remix af Ferry Corsten i 1999.",
+        "sources": [
+          "https://www.youtube.com/watch?v=1kLl33IPwgk"
+        ]
+      },
+      {
+        "id": "trance-16",
+        "artist": "Robert Miles",
+        "title": "Children - Dream Version",
+        "story": "Robert Miles gjorde Children til en international tranceklassiker. Nummeret kom først ud i 1995.",
+        "sources": [
+          "https://www.officialcharts.com/songs/robert-miles-children/"
+        ]
+      },
+      {
+        "id": "trance-17",
+        "artist": "Karla Blum",
+        "title": "Ce Soir - Extended Mix"
+      },
+      {
+        "id": "trance-18",
+        "artist": "Lange, Skye",
+        "title": "Drifting Away"
+      },
+      {
+        "id": "trance-19",
+        "artist": "Ralph Fridge",
+        "title": "Angel - Club Mix"
+      },
+      {
+        "id": "trance-20",
+        "artist": "Doppenberg",
+        "title": "So Far Away"
+      },
+      {
+        "id": "trance-21",
+        "artist": "Kamaya Painters",
+        "title": "Endless Wave"
+      },
+      {
+        "id": "trance-22",
+        "artist": "Ferry Corsten, Betsie Larkin",
+        "title": "Made Of Love"
+      },
+      {
+        "id": "trance-23",
+        "artist": "Daniel Kandi",
+        "title": "Child - Original Mix"
+      },
+      {
+        "id": "trance-24",
+        "artist": "Ben Gold",
+        "title": "Alright, Here We Go! - Extended Mix"
+      },
+      {
+        "id": "trance-25",
+        "artist": "Aly & Fila, Luke Bond, Audrey Gallagher",
+        "title": "Million Voices"
+      },
+      {
+        "id": "trance-26",
+        "artist": "Armin van Buuren, Susana",
+        "title": "Shivers - Extended Mix",
+        "story": "Armin beskrev albummet Shivers fra 2005 som et stort skridt ind i sangskrivning. Susana synger på titelnummeret.",
+        "sources": [
+          "https://www.youtube.com/watch?v=NHUn3AWOw8k"
+        ]
+      },
+      {
+        "id": "trance-27",
+        "artist": "Gareth Emery, STANDERWICK, HALIENE",
+        "title": "Saving Light",
+        "story": "Monstercat udgav Saving Light i januar 2017. Videoen opfordrer til samtale, omsorg og støtte til mennesker, der har brug for det.",
+        "sources": [
+          "https://www.monstercat.com/release/MCS526"
+        ]
+      },
+      {
+        "id": "trance-28",
+        "artist": "Sneijder, Billy Gillies, Renegade System",
+        "title": "Rhino - Renegade System Extended Remix"
+      },
+      {
+        "id": "trance-29",
+        "artist": "John O'Callaghan, Sarah Howells",
+        "title": "Find Yourself"
+      },
+      {
+        "id": "trance-30",
+        "artist": "Giuseppe Ottaviani",
+        "title": "Till The Sunrise"
+      },
+      {
+        "id": "trance-31",
+        "artist": "Young Parisians, Ben Lost, Omar Sherif",
+        "title": "Jump The Next Train - Omar Sherif Extended Remix"
+      },
+      {
+        "id": "trance-32",
+        "artist": "Paul van Dyk, Vega4",
+        "title": "Time of Our Lives"
+      },
+      {
+        "id": "trance-33",
+        "artist": "Gouryella, Ferry Corsten",
+        "title": "Gouryella - Extended Mix"
+      },
+      {
+        "id": "trance-34",
+        "artist": "Orjan Nilsen",
+        "title": "La Guitarra"
+      },
+      {
+        "id": "trance-35",
+        "artist": "Armin van Buuren",
+        "title": "The Prophet - Extended Mix"
+      },
+      {
+        "id": "trance-36",
+        "artist": "Above & Beyond, OceanLab, Armin van Buuren",
+        "title": "Sky Falls Down - Armin van Buuren Remix"
+      },
+      {
+        "id": "trance-37",
+        "artist": "Modeā, Bryan Kearney",
+        "title": "Ready to Fly"
+      },
+      {
+        "id": "trance-38",
+        "artist": "Rene Ablaze, Marco Morero",
+        "title": "Midnight Radiance"
+      },
+      {
+        "id": "trance-39",
+        "artist": "SUPERSTRINGS",
+        "title": "NEON DUSK PROTOCOL"
       }
     ],
     "tranceYearEnd": [
@@ -1951,294 +2564,947 @@
         "id": "tranceYearEnd-36",
         "artist": "Above & Beyond, OceanLab, Armin van Buuren",
         "title": "Sky Falls Down - Armin van Buuren Remix"
+      },
+      {
+        "id": "tranceYearEnd-37",
+        "artist": "Modeā, Bryan Kearney",
+        "title": "Ready to Fly"
+      },
+      {
+        "id": "tranceYearEnd-38",
+        "artist": "Rene Ablaze, Marco Morero",
+        "title": "Midnight Radiance"
+      },
+      {
+        "id": "tranceYearEnd-39",
+        "artist": "SUPERSTRINGS",
+        "title": "NEON DUSK PROTOCOL"
+      }
+    ],
+    "weekend": [
+      {
+        "id": "weekend-1",
+        "artist": "Moe Turk",
+        "title": "Yelle"
+      },
+      {
+        "id": "weekend-2",
+        "artist": "HUGEL, Imael Angel, Ultra Naté",
+        "title": "Movin' To The Sun"
+      },
+      {
+        "id": "weekend-3",
+        "artist": "Prospa, Cloonee, Sybil",
+        "title": "Free Your Mind"
+      },
+      {
+        "id": "weekend-4",
+        "artist": "Kölsch, Alex Kennon",
+        "title": "Superburro - Extended Mix",
+        "story": "Kölsch og Alex Kennons Superburro udkom på Cr2 i november 2026.",
+        "sources": [
+          "https://music.apple.com/us/album/superburro-single/6833057527"
+        ]
+      },
+      {
+        "id": "weekend-5",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "story": "Justice begyndte Flower In A Hurricane med en bluesrock-idé. Et synth-riff gennem guitarforstærker og phaser gav den en anden energi.",
+        "sources": [
+          "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+        ]
+      },
+      {
+        "id": "weekend-6",
+        "artist": "Lost Frequencies",
+        "title": "Don't Forget (About Me)"
+      },
+      {
+        "id": "weekend-7",
+        "artist": "Glovibes, Alex Ramos, James Hurr",
+        "title": "All Night Long - Extended Mix"
+      },
+      {
+        "id": "weekend-8",
+        "artist": "Draxx (ITA), Nick Francis",
+        "title": "Believe - Extended Mix"
+      },
+      {
+        "id": "weekend-9",
+        "artist": "The Bausa",
+        "title": "Magnetic"
+      },
+      {
+        "id": "weekend-10",
+        "artist": "ANOTR, 54 Ultra",
+        "title": "Talk To You (ft. 54 Ultra)"
+      },
+      {
+        "id": "weekend-11",
+        "artist": "FISHER, LAUREL",
+        "title": "Staring At The Sun"
+      },
+      {
+        "id": "weekend-12",
+        "artist": "Mau P",
+        "title": "Just A Little Bit More"
+      },
+      {
+        "id": "weekend-13",
+        "artist": "Chris Lorenzo, Chromeo",
+        "title": "Fancy Footwork",
+        "story": "Chris Lorenzo og Chromeo udgav denne version 30. september 2026 på Turbo Blanco; Lorenzo er krediteret som producer.",
+        "sources": [
+          "https://www.youtube.com/watch?v=MH-oFfQMpIQ"
+        ]
+      },
+      {
+        "id": "weekend-14",
+        "artist": "D.O.D, Flynn",
+        "title": "Promise You"
+      },
+      {
+        "id": "weekend-15",
+        "artist": "Sonny Fodera, Becky Hill",
+        "title": "Say Something (Extended Mix)"
+      },
+      {
+        "id": "weekend-16",
+        "artist": "Kolter",
+        "title": "Hey Everybody - Extended Mix"
+      },
+      {
+        "id": "weekend-17",
+        "artist": "Dom Dolla, Solomun, Skepta",
+        "title": "DANGER DANGER (feat. Skepta)"
+      },
+      {
+        "id": "weekend-18",
+        "artist": "SIDEPIECE, 95 South",
+        "title": "Can I Ride"
+      },
+      {
+        "id": "weekend-19",
+        "artist": "IDEMI",
+        "title": "Feel The Power"
+      },
+      {
+        "id": "weekend-20",
+        "artist": "Chicago, ESSED",
+        "title": "Street Player (ESSED Club Edit)"
+      },
+      {
+        "id": "weekend-21",
+        "artist": "Marco Strous, Gabe, Cailin Russo",
+        "title": "TRIPLE IT"
+      },
+      {
+        "id": "weekend-22",
+        "artist": "Franky Rizardo",
+        "title": "Wanting You"
+      },
+      {
+        "id": "weekend-23",
+        "artist": "Westend, Lizzy Land, Emmy Adelle",
+        "title": "Surrender - Emmy Adelle Remix"
+      },
+      {
+        "id": "weekend-24",
+        "artist": "Silva Bumpa",
+        "title": "On 2nite - Extended Mix"
+      },
+      {
+        "id": "weekend-25",
+        "artist": "BLOND:ISH",
+        "title": "glory (new life)"
+      },
+      {
+        "id": "weekend-26",
+        "artist": "DJ Seinfeld",
+        "title": "U & I"
+      },
+      {
+        "id": "weekend-27",
+        "artist": "Kato",
+        "title": "I Found You"
+      },
+      {
+        "id": "weekend-28",
+        "artist": "G-POL, MORTEN",
+        "title": "We Don't Need",
+        "story": "G-POL og MORTENs klubnummer udkom 11. december 2026 på Spinnin' Records.",
+        "sources": [
+          "https://spinninrecords.com/releases/we-don-t-need-1/details"
+        ]
+      },
+      {
+        "id": "weekend-29",
+        "artist": "David Guetta, Hypaton",
+        "title": "You And I, Me And You - Extended"
+      },
+      {
+        "id": "weekend-30",
+        "artist": "Dimitri Vangelis & Wyman, KDH, Frank Walker",
+        "title": "Lovers - Extended Version"
+      },
+      {
+        "id": "weekend-31",
+        "artist": "Chapter & Verse",
+        "title": "Dangerous - Extended Mix"
+      },
+      {
+        "id": "weekend-32",
+        "artist": "Armand Van Helden, Tekitha, MEDUZA, Ale De Tuglie",
+        "title": "Conscience (feat. Tekitha) - MEDUZA & Ale De Tuglie Remix"
+      },
+      {
+        "id": "weekend-33",
+        "artist": "The Killers, Solomun",
+        "title": "Somebody Told Me - Solomun Remix",
+        "story": "Solomun brugte sit remix af The Killers som afslutningsnummer, før det kom officielt ud 18. december 2026.",
+        "sources": [
+          "https://edmlife.com/solomun-turns-the-killers-somebody-told-me-into-a-closing-set-anthem-with-his-official-remix/"
+        ]
+      },
+      {
+        "id": "weekend-34",
+        "artist": "Miss Monique",
+        "title": "The Unknown - Extended Mix",
+        "story": "Delilah Montagus vokal er med på Miss Moniques The Unknown, som også blev præsenteret i hendes Biorhythm-sammenhæng.",
+        "sources": [
+          "https://electronicgroove.com/miss-monique-shares-new-single-the-unknown/"
+        ]
+      },
+      {
+        "id": "weekend-35",
+        "artist": "Argy, Omiki",
+        "title": "TIKA"
+      },
+      {
+        "id": "weekend-36",
+        "artist": "TELYKAST",
+        "title": "More Of Us"
+      },
+      {
+        "id": "weekend-37",
+        "artist": "Alok, Cat Dealers",
+        "title": "Shawty (Low Low Low)"
+      },
+      {
+        "id": "weekend-38",
+        "artist": "IZKO, Keanu Silva, Justin J. Moore",
+        "title": "Love Again - Extended Mix"
+      },
+      {
+        "id": "weekend-39",
+        "artist": "David Guetta, Seth Hills",
+        "title": "Gimme That Shit Hard - Extended Mix"
+      },
+      {
+        "id": "weekend-40",
+        "artist": "R3HAB, Vion Konger, Skytech",
+        "title": "Ultimate"
+      },
+      {
+        "id": "weekend-41",
+        "artist": "Weska, Ekko",
+        "title": "Dimma (Rush)"
+      },
+      {
+        "id": "weekend-42",
+        "artist": "Faouzia, Anyma",
+        "title": "UNETHICAL - Anyma Remix"
+      },
+      {
+        "id": "weekend-43",
+        "artist": "The Chainsmokers, Crankdat",
+        "title": "The Middle"
+      },
+      {
+        "id": "weekend-44",
+        "artist": "Swedish House Mafia, Lykke Li",
+        "title": "Happiness Is So Sad"
+      },
+      {
+        "id": "weekend-45",
+        "artist": "Jay Hardway",
+        "title": "Take Your Pills"
+      },
+      {
+        "id": "weekend-46",
+        "artist": "Kaskade, deadmau5, Whethan, Ethan Snoreck",
+        "title": "Move for Me - Whethan Remix"
+      },
+      {
+        "id": "weekend-47",
+        "artist": "Marshmello, ILLENIUM, SACHA",
+        "title": "Close My Eyes (feat. SACHA)"
+      },
+      {
+        "id": "weekend-48",
+        "artist": "Tiësto, Cleopard2000, CH4YN",
+        "title": "Hard To be Around"
+      },
+      {
+        "id": "weekend-49",
+        "artist": "TOOMANYLEFTHANDS, Acid Boyz, BOILERS",
+        "title": "BOOM - Extended Mix"
+      },
+      {
+        "id": "weekend-50",
+        "artist": "John Summit",
+        "title": "LIGHTS GO OUT"
+      },
+      {
+        "id": "weekend-51",
+        "artist": "KSHMR, RYOS",
+        "title": "Coming Home - VIP Mix"
+      },
+      {
+        "id": "weekend-52",
+        "artist": "Fabian Mazur, Snavs",
+        "title": "Front2Back"
       }
     ],
     "retro": [
       {
         "id": "retro-1",
-        "artist": "Earth, Wind & Fire",
-        "title": "September"
+        "artist": "Player",
+        "title": "Baby Come Back",
+        "story": "Peter Beckett og J.C. Crowley skrev Baby Come Back efter hver deres brud. Beckett husker øvningen i Crowleys garage med akustiske guitarer.",
+        "sources": [
+          "https://player-theband.net/media"
+        ]
       },
       {
         "id": "retro-2",
-        "artist": "CHIC",
-        "title": "I Want Your Love"
+        "artist": "Søs Fenger",
+        "title": "Inderst inde"
       },
       {
         "id": "retro-3",
-        "artist": "Danseorkestret",
-        "title": "Regndans"
+        "artist": "Little River Band",
+        "title": "Reminiscing",
+        "story": "Graeham Goble var inspireret af gamle sort-hvide film, Glenn Miller og Cole Porter. Han insisterede på et tredje indspilningsforsøg.",
+        "sources": [
+          "https://shorrockbirtlesgoble.com/little-river-band-reminiscing/"
+        ]
       },
       {
         "id": "retro-4",
-        "artist": "Kool & The Gang",
-        "title": "Fresh - Original 12\" Remix"
+        "artist": "Anita Baker",
+        "title": "Sweet Love",
+        "story": "Anita Baker er både sanger og medforfatter på Sweet Love fra Rapture (1986), sammen med Gary Bias og Louis A. Johnson.",
+        "sources": [
+          "https://www.youtube.com/watch?v=2w6udgiojlE"
+        ]
       },
       {
         "id": "retro-5",
-        "artist": "George Benson",
-        "title": "Give Me the Night"
+        "artist": "Sko/Torp",
+        "title": "On A Long Lonely Night"
       },
       {
         "id": "retro-6",
-        "artist": "Shalamar",
-        "title": "A Night to Remember (Single Version)"
+        "artist": "Starship",
+        "title": "Sara"
       },
       {
         "id": "retro-7",
-        "artist": "Tøsedrengene",
-        "title": "Indianer"
+        "artist": "Eagles",
+        "title": "I Can't Tell You Why - 2013 Remaster",
+        "story": "Timothy B. Schmit, Don Henley og Glenn Frey er krediteret som sangskrivere på Eagles-klassikeren.",
+        "sources": [
+          "https://www.youtube.com/watch?v=YWkkZcQcb5Q"
+        ]
       },
       {
         "id": "retro-8",
-        "artist": "The Whispers",
-        "title": "And the Beat Goes On"
+        "artist": "Johnny Hates Jazz",
+        "title": "Shattered Dreams"
       },
       {
         "id": "retro-9",
-        "artist": "Donna Summer",
-        "title": "I Feel Love - 12\" Version",
-        "year": 1977,
-        "story": [
-          "På Donna Summers I Remember Yesterday fra 1977 skulle I Feel Love forestille fremtiden. Giorgio Moroder skabte den elektroniske lyd med en Moog-synthesizer.",
-          "I Feel Love represented the future on Donna Summer’s 1977 album I Remember Yesterday. Giorgio Moroder created its electronic sound using a Moog synthesiser.",
-          "Auf Donna Summers Album I Remember Yesterday von 1977 stand I Feel Love für die Zukunft. Giorgio Moroder erzeugte den elektronischen Klang mit einem Moog-Synthesizer."
-        ],
-        "sources": [
-          "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/MoroderInterview.pdf"
-        ]
+        "artist": "Michael Falch",
+        "title": "I et land uden høje bjerge"
       },
       {
         "id": "retro-10",
-        "artist": "Boney M., R3HAB",
-        "title": "Sunny"
+        "artist": "Cock Robin",
+        "title": "The Promise You Made"
       },
       {
         "id": "retro-11",
-        "artist": "Rick James",
-        "title": "Super Freak - 12\" Version"
+        "artist": "Al Stewart",
+        "title": "Year of the Cat"
       },
       {
         "id": "retro-12",
-        "artist": "Gasolin'",
-        "title": "Rabalderstræde"
+        "artist": "Nanna",
+        "title": "Buster"
       },
       {
         "id": "retro-13",
-        "artist": "Electric Light Orchestra",
-        "title": "Shine a Little Love"
+        "artist": "Wilson Phillips",
+        "title": "Hold On"
       },
       {
         "id": "retro-14",
-        "artist": "The Pointer Sisters",
-        "title": "Automatic - 12\" Special Remix"
+        "artist": "The Style Council",
+        "title": "Long Hot Summer - Extended Mix"
       },
       {
         "id": "retro-15",
-        "artist": "Blondie",
-        "title": "Heart Of Glass - Disco Version"
+        "artist": "Bette Midler",
+        "title": "Beast of Burden"
       },
       {
         "id": "retro-16",
-        "artist": "Bananarama",
-        "title": "Venus - Extended Version"
+        "artist": "Curiosity Killed The Cat",
+        "title": "Down to Earth"
       },
       {
         "id": "retro-17",
-        "artist": "Sneakers",
-        "title": "Sui-Sui"
+        "artist": "One Two",
+        "title": "Hvide løgne"
       },
       {
         "id": "retro-18",
-        "artist": "Rocazino",
-        "title": "Elsk Mig I Nat"
+        "artist": "Scritti Politti",
+        "title": "Perfect Way"
       },
       {
         "id": "retro-19",
-        "artist": "Queen",
-        "title": "Another One Bites The Dust",
-        "year": 1980,
-        "story": [
-          "Bassist John Deacon skrev Another One Bites the Dust. Queen hentede inspiration fra disco og funk, og nummeret blev et amerikansk nummer ét-hit i 1980.",
-          "Bassist John Deacon wrote Another One Bites the Dust. Its disco and funk influences helped Queen reach number one in the US in 1980.",
-          "Bassist John Deacon schrieb Another One Bites the Dust. Mit Einflüssen aus Disco und Funk erreichte Queen 1980 Platz eins in den USA."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=OdurVND-DSs"
-        ]
+        "artist": "T'Pau",
+        "title": "Heart And Soul"
       },
       {
         "id": "retro-20",
-        "artist": "The Police",
-        "title": "Every Little Thing She Does Is Magic"
+        "artist": "The Fixx",
+        "title": "One Thing Leads To Another"
       },
       {
         "id": "retro-21",
-        "artist": "Kim Larsen",
-        "title": "Midt om natten"
+        "artist": "Linda Ronstadt",
+        "title": "It's so Easy"
       },
       {
         "id": "retro-22",
-        "artist": "Daryl Hall & John Oates",
-        "title": "I Can't Go for That (No Can Do)"
+        "artist": "Lars H.U.G.",
+        "title": "Mon de kan reparere dig - 2003 - Remaster"
       },
       {
         "id": "retro-23",
-        "artist": "Phil Collins",
-        "title": "Sussudio - Extended Remix"
+        "artist": "The Cars",
+        "title": "Just What I Needed"
       },
       {
         "id": "retro-24",
-        "artist": "Duran Duran",
-        "title": "The Reflex - Dance Mix; 2010 Remaster"
+        "artist": "The Motels",
+        "title": "Only The Lonely - Remastered 1999"
       },
       {
         "id": "retro-25",
-        "artist": "Rick Astley",
-        "title": "Together Forever"
+        "artist": "The Real Thing",
+        "title": "You to Me Are Everything"
       },
       {
         "id": "retro-26",
-        "artist": "Lis Sørensen",
-        "title": "Mine Øjne De Skal Se"
+        "artist": "Joyce Sims",
+        "title": "Come into My Life"
       },
       {
         "id": "retro-27",
-        "artist": "Eurythmics, Annie Lennox, Dave Stewart",
-        "title": "Here Comes the Rain Again - Remastered Version"
+        "artist": "Charles & Eddie",
+        "title": "Would I Lie To You?"
       },
       {
         "id": "retro-28",
-        "artist": "Talk Talk, Tim Friese-Greene",
-        "title": "It's My Life - Extended Mix; 2003 Remaster"
+        "artist": "Shanice",
+        "title": "I Love Your Smile"
       },
       {
         "id": "retro-29",
-        "artist": "Pet Shop Boys",
-        "title": "Suburbia (The Full Horror) - 2018 Remaster"
+        "artist": "Moonjam",
+        "title": "Bag De Blå Bjerge"
       },
       {
         "id": "retro-30",
-        "artist": "New Order",
-        "title": "Bizarre Love Triangle - Extended Dance Mix"
+        "artist": "ABC",
+        "title": "When Smokey Sings"
       },
       {
         "id": "retro-31",
-        "artist": "Erasure, Vince Clarke, Andy Bell",
-        "title": "Sometimes (12\" Mix) - 12'' Mix - 2011 Remaster"
+        "artist": "Danser med Drenge",
+        "title": "Hvorlænge vil du ydmyge dig?"
       },
       {
         "id": "retro-32",
-        "artist": "Alphaville",
-        "title": "Big in Japan - Extended Remix; 2019 Remaster"
+        "artist": "Colonel Abrams",
+        "title": "Trapped"
       },
       {
         "id": "retro-33",
-        "artist": "Bronski Beat",
-        "title": "Smalltown Boy - 12\" Version"
+        "artist": "Candi Staton",
+        "title": "Young Hearts Run Free",
+        "story": "Candi Statons egne oplevelser i et svært forhold var baggrund for sangens historie. Dansegulvet og alvoren går hånd i hånd.",
+        "sources": [
+          "https://www.rhino.com/article/june-1976-candi-staton-hits-1-with-young-hearts-run-free"
+        ]
       },
       {
         "id": "retro-34",
-        "artist": "a-ha",
-        "title": "The Sun Always Shines on T.V. - Extended Version"
+        "artist": "Living In A Box",
+        "title": "Living in a Box - Extended Mix"
       },
       {
         "id": "retro-35",
-        "artist": "Sanne Salomonsen",
-        "title": "Hvis Du Forstod"
+        "artist": "Cut 'N' Move",
+        "title": "Get Serious - Take No Crap"
       },
       {
         "id": "retro-36",
-        "artist": "Whitney Houston, John \"Jellybean\" Benitez",
-        "title": "How Will I Know - Dance Remix"
+        "artist": "Alicia Bridges",
+        "title": "I Love The Nightlife"
       },
       {
         "id": "retro-37",
-        "artist": "Madonna, Michael Barbiero, Steve Thompson",
-        "title": "Open Your Heart - Extended Version"
+        "artist": "A Taste Of Honey",
+        "title": "Boogie Oogie Oogie - Remastered 2004",
+        "story": "A Taste of Honeys medstifter og bassist Janice-Marie Johnson skrev Boogie Oogie Oogie. Gruppen vandt en Grammy som nyt navn.",
+        "sources": [
+          "https://www.atasteofhoneymusic.com/bio"
+        ]
       },
       {
         "id": "retro-38",
-        "artist": "Sade",
-        "title": "Smooth Operator"
+        "artist": "Bamses Venner",
+        "title": "I En Lille Båd Der Gynger"
       },
       {
         "id": "retro-39",
-        "artist": "Thomas Helmig",
-        "title": "Det Er Mig Der Står Herude Og Banker På"
+        "artist": "Dan Hartman",
+        "title": "Instant Replay"
       },
       {
         "id": "retro-40",
-        "artist": "The Communards, Sarah Jane Morris",
-        "title": "Don't Leave Me This Way - 35 Year Remaster"
+        "artist": "Gonzalez",
+        "title": "Haven't Stopped Dancing Yet"
       },
       {
         "id": "retro-41",
-        "artist": "Swing Out Sister",
-        "title": "Breakout"
+        "artist": "Rockwell",
+        "title": "Somebody's Watching Me"
       },
       {
         "id": "retro-42",
-        "artist": "Cutting Crew",
-        "title": "(I Just) Died In Your Arms"
+        "artist": "Alphaville",
+        "title": "Sounds Like a Melody"
       },
       {
         "id": "retro-43",
-        "artist": "Nik Kershaw",
-        "title": "The Riddle"
+        "artist": "C.V. Jørgensen",
+        "title": "Costa Del Sol"
       },
       {
         "id": "retro-44",
-        "artist": "TV-2",
-        "title": "Be Bab A Lu La"
+        "artist": "The Outfield",
+        "title": "Your Love"
       },
       {
         "id": "retro-45",
-        "artist": "Roxette",
-        "title": "Joyride"
+        "artist": "D-A-D",
+        "title": "Sleeping My Day Away - 2009 - Remaster",
+        "story": "Sleeping My Day Away åbnede D-A-Ds No Fuel Left For The Pilgrims, udgivet 3. marts 1989.",
+        "sources": [
+          "https://d-a-d.com/no-fuel-left-for-the-pilgrims/"
+        ]
       },
       {
         "id": "retro-46",
-        "artist": "Lisa Stansfield",
-        "title": "All Around the World"
+        "artist": "Camouflage",
+        "title": "The Great Commandment - US 12\" Mix"
       },
       {
         "id": "retro-47",
-        "artist": "Londonbeat",
-        "title": "I've Been Thinking About You"
+        "artist": "Lars Lilholt Band",
+        "title": "Kald det kærlighed"
       },
       {
         "id": "retro-48",
-        "artist": "CeCe Peniston",
-        "title": "Finally - 12\" Choice Mix"
+        "artist": "En Vogue",
+        "title": "My Lovin' (You're Never Gonna Get It)"
       },
       {
         "id": "retro-49",
-        "artist": "GNAGS",
-        "title": "Mr. Swing King"
+        "artist": "Tasmin Archer",
+        "title": "Sleeping Satellite - Extended Version",
+        "story": "Tasmin Archer sendte i 2014 en videohilsen til ESA's Rosetta-sonde. Hendes debut-single Sleeping Satellite handlede om Apollo-missionerne til Månen.",
+        "sources": [
+          "https://www.youtube.com/watch?v=ouyavO-LWxQ"
+        ]
       },
       {
         "id": "retro-50",
-        "artist": "George Michael",
-        "title": "Too Funky - Single Edit"
+        "artist": "Kylie Minogue",
+        "title": "Better the Devil You Know - The Mad March Hare Mix",
+        "story": "Better the Devil You Know var førstesinglen fra Kylies Rhythm of Love i 1990.",
+        "sources": [
+          "https://www.stockaitkenwaterman.co.uk/kylie-better-the-devil-you-know"
+        ]
       },
       {
         "id": "retro-51",
-        "artist": "INXS",
-        "title": "Need You Tonight"
+        "artist": "Cathy Dennis",
+        "title": "Touch Me (All Night Long) - Club Mix"
       },
       {
         "id": "retro-52",
-        "artist": "TOTO",
-        "title": "Africa"
+        "artist": "Alison Limerick",
+        "title": "Where Love Lives"
+      },
+      {
+        "id": "retro-53",
+        "artist": "Billy Idol",
+        "title": "Eyes Without A Face"
+      }
+    ],
+    "tranceLaunch": [
+      {
+        "id": "tranceLaunch-1",
+        "artist": "Ferry Corsten, Chris Howard, UUFO",
+        "title": "Total Eclipse - UUFO's Progressive Mix Extended"
+      },
+      {
+        "id": "tranceLaunch-2",
+        "artist": "Eddie Lung",
+        "title": "Feeling Me Too - Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-3",
+        "artist": "Above & Beyond, Justine Suissa",
+        "title": "When I Look In Your Eyes - Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-4",
+        "artist": "Kris O'Neil",
+        "title": "Those Mornings - Original Vocal Mix"
+      },
+      {
+        "id": "tranceLaunch-5",
+        "artist": "BLR, Amber Revival, Hel:sløwed",
+        "title": "If You Only Knew x Bonaire - Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-6",
+        "artist": "Salt Tank, Michael Wood",
+        "title": "Eugina - Michael Woods Remix",
+        "story": "Michael Woods-remixet af Salt Tanks Eugina var med på Tiëstos In Search of Sunrise 2 fra 2000.",
+        "sources": [
+          "https://blackholerecordings.bandcamp.com/track/eugina-michael-woods-remix"
+        ]
+      },
+      {
+        "id": "tranceLaunch-7",
+        "artist": "Nalin & Kane",
+        "title": "Beachball - Extended Vocal Mix",
+        "story": "Nalin & Kanes Beachball blev udgivet i 1997. Den vokale udgave har krediteringer til blandt andre Shondell Mims.",
+        "sources": [
+          "https://www.youtube.com/watch?v=Vxoyvz1na-E"
+        ]
+      },
+      {
+        "id": "tranceLaunch-8",
+        "artist": "Adam White, Andy Moor, Whiteroom",
+        "title": "The Whiteroom - Extended Mix",
+        "story": "Adam White og Andy Moor udgav The Whiteroom i 2004. Nummeret optrådte i Above & Beyonds Essential Mix samme år.",
+        "sources": [
+          "https://www.youtube.com/watch?v=PV9Vsk5skiM"
+        ]
+      },
+      {
+        "id": "tranceLaunch-9",
+        "artist": "Mike Foyle",
+        "title": "Shipwrecked - Mike Foyle Vs John O'Callaghan Club Mix"
+      },
+      {
+        "id": "tranceLaunch-10",
+        "artist": "Plutian, LESSISLESS, Hazers",
+        "title": "Bound To Be Together - Plutian Extended Remix"
+      },
+      {
+        "id": "tranceLaunch-11",
+        "artist": "Robert Nickson",
+        "title": "Spiral - Original Mix",
+        "story": "Robert Nicksons Spiral kom 9. februar 2004 på A State of Trance. Originalmixet varer over ni minutter.",
+        "sources": [
+          "https://astateoftrance.bandcamp.com/album/spiral"
+        ]
+      },
+      {
+        "id": "tranceLaunch-12",
+        "artist": "Daniel Kandi",
+        "title": "Nova - Original Rise Mix",
+        "story": "Daniel Kandis Nova blev udgivet på Anjunabeats 5. februar 2007, med Original Rise Mix.",
+        "sources": [
+          "https://www.youtube.com/watch?v=ftgBcZRWO6k"
+        ]
+      },
+      {
+        "id": "tranceLaunch-13",
+        "artist": "Thomas Bronzwaer",
+        "title": "Shadow World - Original Mix"
+      },
+      {
+        "id": "tranceLaunch-14",
+        "artist": "Ronski Speed, Raz Nitzan, Adrian Broekhuyse",
+        "title": "The Space We Are (Original Mix)"
+      },
+      {
+        "id": "tranceLaunch-15",
+        "artist": "Armin van Buuren, Richard Durand, Dicosis",
+        "title": "Always You (A State of Trance 2026 ELEVATION Anthem) - Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-16",
+        "artist": "Andrew Rayel, EXTASIA, Giuseppe Ottaviani",
+        "title": "Dreaming - Giuseppe Ottaviani Remix"
+      },
+      {
+        "id": "tranceLaunch-17",
+        "artist": "Cofee",
+        "title": "Farewell to Summer - Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-18",
+        "artist": "Darren Shambhala, Dim3nsion",
+        "title": "Ascension - DIM3NSION Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-19",
+        "artist": "Airscape",
+        "title": "L'Esperanza - Original Mix"
+      },
+      {
+        "id": "tranceLaunch-20",
+        "artist": "4 Strings",
+        "title": "Acid Phase - Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-21",
+        "artist": "H3rtz, Lonskii",
+        "title": "Eternity - Extended Mix"
+      },
+      {
+        "id": "tranceLaunch-22",
+        "artist": "Activa",
+        "title": "Remember - Club Mix"
+      },
+      {
+        "id": "tranceLaunch-23",
+        "artist": "John O'Callaghan, Audrey Gallagher, Agnelli & Nelson",
+        "title": "Big Sky - Agnelli & Nelson Extended Remix",
+        "story": "Audrey Gallagher er krediteret som vokalist og sangskriver på John O'Callaghans Big Sky.",
+        "sources": [
+          "https://www.youtube.com/watch?v=nL1NI-HSh2A"
+        ]
+      },
+      {
+        "id": "tranceLaunch-24",
+        "artist": "Binary Finary, Paul van Dyk",
+        "title": "1998 - Paul van Dyk Extended Remix"
+      },
+      {
+        "id": "tranceLaunch-25",
+        "artist": "DJ Yanny, XentroniX, DJ Dean",
+        "title": "The Secret Of Love - Rave Mix"
+      },
+      {
+        "id": "tranceLaunch-26",
+        "artist": "DJ Quicksilver",
+        "title": "Eisbär - Extended Mix"
+      }
+    ],
+    "eurodance": [
+      {
+        "id": "eurodance-1",
+        "artist": "Michael Gray",
+        "title": "The Weekend - Original 12 Inch Mix"
+      },
+      {
+        "id": "eurodance-2",
+        "artist": "Fedde Le Grand",
+        "title": "Put Your Hands Up For Detroit - Club Mix"
+      },
+      {
+        "id": "eurodance-3",
+        "artist": "Livin' Joy",
+        "title": "Dreamer - Re-Original Club Mix",
+        "story": "Janice Robinson er stemmen bag Livin' Joys Dreamer; hun fremfører også selv nummeret mange år senere.",
+        "sources": [
+          "https://www.youtube.com/watch?v=XNIx7dDeSTk"
+        ]
+      },
+      {
+        "id": "eurodance-4",
+        "artist": "Eiffel 65, Gabry Ponte",
+        "title": "Move Your Body - Gabry Ponte Original Club Mix"
+      },
+      {
+        "id": "eurodance-5",
+        "artist": "Cappella",
+        "title": "U Got 2 Let The Music - Mars Plastic Mix"
+      },
+      {
+        "id": "eurodance-6",
+        "artist": "Lucid, Marc Kelso",
+        "title": "I Cant Help Myself - Kelso Vocal Mix"
+      },
+      {
+        "id": "eurodance-7",
+        "artist": "Da Hool",
+        "title": "Meet Her At The Loveparade - Hooligans 2001 Club Remix",
+        "story": "Da Hools Meet Her at the Loveparade nåede nummer 15 i Storbritannien i 1998.",
+        "sources": [
+          "https://www.officialcharts.com/songs/da-hool-meet-her-at-the-love-parade/"
+        ]
+      },
+      {
+        "id": "eurodance-8",
+        "artist": "Zombie Nation",
+        "title": "Kernkraft 400 - DJ Gius Mix",
+        "story": "Zombie Nations britiske pladeselskab bekræftede i 2000, at Kernkraft 400 bygger på en musikidé fra Commodore 64-spillet Lazy Jones.",
+        "sources": [
+          "https://www.nme.com/news/music/zombie-nation-1307787"
+        ]
+      },
+      {
+        "id": "eurodance-9",
+        "artist": "Infernal",
+        "title": "Highland Fling"
+      },
+      {
+        "id": "eurodance-10",
+        "artist": "Angel City, Dee-Luxe",
+        "title": "Do You Know (I Go Crazy) - DeeLuxe Club Mix"
+      },
+      {
+        "id": "eurodance-11",
+        "artist": "Dance Nation",
+        "title": "Sunshine - Original Vocal Mix"
+      },
+      {
+        "id": "eurodance-12",
+        "artist": "Paffendorf, The Real Booty Babes",
+        "title": "Where Are You 2007 - Paffendorf vs the Real Booty Babes Club Mix"
+      },
+      {
+        "id": "eurodance-13",
+        "artist": "Rollergirl, Rocco",
+        "title": "Superstar - Rocco Remix"
+      },
+      {
+        "id": "eurodance-14",
+        "artist": "Dee Dee",
+        "title": "Forever - Remastered Original Extended Mix"
+      },
+      {
+        "id": "eurodance-15",
+        "artist": "Aquagen",
+        "title": "Hard To Say I'm Sorry - Extended Mix"
+      },
+      {
+        "id": "eurodance-16",
+        "artist": "Springbreak",
+        "title": "Big Bad Love (Club Mix)"
+      },
+      {
+        "id": "eurodance-17",
+        "artist": "Topmodelz",
+        "title": "Living On a Prayer - Extended Mix"
+      },
+      {
+        "id": "eurodance-18",
+        "artist": "Flip & Fill",
+        "title": "I Wanna Dance With Somebody - Extended Mix"
+      },
+      {
+        "id": "eurodance-19",
+        "artist": "Cascada",
+        "title": "What Hurts The Most - Club Mix"
+      },
+      {
+        "id": "eurodance-20",
+        "artist": "Eyeopener",
+        "title": "Hungry Eyes - Extended Mix"
+      },
+      {
+        "id": "eurodance-21",
+        "artist": "Scooter",
+        "title": "The Logical Song - Extended",
+        "story": "Scooters The Logical Song nåede andenpladsen på den britiske singlehitliste i 2002.",
+        "sources": [
+          "https://www.officialcharts.com/songs/scooter-the-logical-song/"
+        ]
+      },
+      {
+        "id": "eurodance-22",
+        "artist": "DJ Aligator",
+        "title": "The Whistle Song - Club Mix",
+        "story": "DJ Aligator fortalte i 2024, at en bankrådgivers hjælp havde givet ham mulighed for at realisere The Whistle Song.",
+        "sources": [
+          "https://finansforbundet.dk/dk/nyheder/2024/dj-aligator-takker-bankraadgiver-efter-24-aar-du-har-aendret-mit-liv/"
+        ]
+      },
+      {
+        "id": "eurodance-23",
+        "artist": "Barthezz",
+        "title": "On The Move - Original Mix",
+        "story": "Barthezz er Bart Claessen, som skrev og producerede On The Move. I 2001 nåede nummeret ottendepladsen i Holland.",
+        "sources": [
+          "https://www.top40.nl/barthezz/barthezz-on-the-move-6088"
+        ]
+      },
+      {
+        "id": "eurodance-24",
+        "artist": "Members Of Mayday",
+        "title": "Sonic Empire - Extended"
+      },
+      {
+        "id": "eurodance-25",
+        "artist": "Sunbeam",
+        "title": "Outside World - Original Mix"
+      },
+      {
+        "id": "eurodance-26",
+        "artist": "DJ Gollum, Scarlet",
+        "title": "All The Things She Said - Original Mix"
+      },
+      {
+        "id": "eurodance-27",
+        "artist": "Dune",
+        "title": "Hardcore Vibes - South Bound Mix"
+      },
+      {
+        "id": "eurodance-28",
+        "artist": "Charly Lownoise & Mental Theo",
+        "title": "Wonderfull Days - Rotterdam Mix"
+      },
+      {
+        "id": "eurodance-29",
+        "artist": "Paul Elstak",
+        "title": "Rainbow in the Sky - DJ Paul's Forze Extended Mix"
       }
     ]
   },
   "playlistIds": {
-    "trance": "4jkc3mJxZYuC2UvI3kXMTs",
-    "eurodance": "0gU5vIHvGvWlpcCh0vZJMj",
     "popup": "4utJcHeXFEB4BqVVPgc4B6",
+    "trance": "06ysaeialO17YsnCgzS1gf",
     "tranceYearEnd": "06ysaeialO17YsnCgzS1gf",
-    "retro": "6TLkczsc3Zdu14GA7Vgwom"
+    "weekend": "3RoqLJprD1tKjvJYprMzZf",
+    "retro": "5m8X1pe8atn71qY7gpcnVD",
+    "tranceLaunch": "3GXa6anEwps6sBQmYMyHPW",
+    "eurodance": "0t9308Owg8M9uYuMQyHyDG"
   }
 }

@@ -1,115 +1,9 @@
 {
   "schema": 1,
-  "edition": "2026-W52-pilot",
-  "publishedAt": "2026-12-25T00:00:00+01:00",
-  "expiresAt": "2027-01-01T00:00:00+01:00",
+  "edition": "2026-W53",
+  "publishedAt": "2026-12-27T09:59:08.957Z",
+  "expiresAt": "2027-01-03T19:00:00+01:00",
   "days": [
-    {
-      "date": "2026-12-25",
-      "show": "weekend",
-      "headline": [
-        "Når bas og stortromme giver hinanden plads",
-        "Making room for the kick and bass",
-        "Wenn Bass und Kick sich Platz machen"
-      ],
-      "lead": [
-        "Den karakteristiske pumpende lyd i dansemusik kan komme fra sidechain-kompression.",
-        "That familiar pumping sound in dance music can be created with sidechain compression.",
-        "Das typische Pumpen in Dance-Musik kann durch Sidechain-Kompression entstehen."
-      ],
-      "body": [
-        "Når stortrommen slår, kan den styre kompressoren på bas eller synth, så niveauet kort falder. Når slaget er forbi, stiger niveauet igen. Lyt efter, hvordan den bevægelse kan være lige så vigtig for groovet som selve tonerne.",
-        "A kick drum can trigger compression on a bass or synth, briefly reducing its level. As the beat passes, the level rises again. Listen to how that movement can be as important to the groove as the notes themselves.",
-        "Eine Kick kann den Kompressor für Bass oder Synthesizer auslösen und damit deren Lautstärke kurz absenken. Danach steigt sie wieder an. Achtet darauf, wie wichtig diese Bewegung für den Groove sein kann."
-      ],
-      "source": {
-        "name": "Ableton",
-        "url": "https://www.ableton.com/en/blog/elphnt-introduction-sidechaining-live/"
-      },
-      "quiz": {
-        "question": [
-          "Hvilket instrument styrer ofte den pumpende sidechain-effekt?",
-          "Which instrument often triggers that pumping effect?",
-          "Welches Instrument löst häufig den pumpenden Effekt aus?"
-        ],
-        "options": [
-          [
-            "Stortrommen",
-            "Kick drum",
-            "Kickdrum"
-          ],
-          [
-            "Tamburinen",
-            "Tambourine",
-            "Tamburin"
-          ],
-          [
-            "Saxofonen",
-            "Saxophone",
-            "Saxofon"
-          ]
-        ],
-        "answer": 0
-      },
-      "topic": [
-        "Hvilken bassline kan få dig op af stolen?",
-        "Which bassline gets you out of your chair?",
-        "Welche Bassline holt dich vom Stuhl?"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "show": "retro",
-      "headline": [
-        "Pladespilleren, der blev et instrument",
-        "The turntable that became an instrument",
-        "Der Plattenspieler, der zum Instrument wurde"
-      ],
-      "lead": [
-        "Technics SL-1200 kom på markedet i 1972. Den stabile direkte fremdrift gjorde den attraktiv for DJ'er.",
-        "Technics launched the SL-1200 in 1972. Its steady direct-drive system made it appealing to DJs.",
-        "Der Technics SL-1200 kam 1972 auf den Markt. Sein stabiler Direktantrieb machte ihn für DJs attraktiv."
-      ],
-      "body": [
-        "I stedet for en rem er motoren forbundet direkte med pladetallerkenen. Til DJ-brug gjorde den hurtige opstart og hastighedskontrol det lettere at arbejde med to plader. En maskine til afspilning blev i hænderne på DJ'en også et kreativt værktøj.",
-        "The motor is connected directly to the platter rather than using a belt. Fast start-up and speed control helped DJs work with two records. In a DJ's hands, a playback machine became a creative tool.",
-        "Statt über einen Riemen treibt der Motor den Plattenteller direkt an. Schneller Anlauf und Geschwindigkeitsregelung halfen DJs beim Arbeiten mit zwei Platten. Aus einem Abspielgerät wurde in ihren Händen ein kreatives Werkzeug."
-      ],
-      "source": {
-        "name": "Technics",
-        "url": "https://www.technics.com/global/home/sl1200/heritage.html"
-      },
-      "quiz": {
-        "question": [
-          "I hvilket år kom den første SL-1200?",
-          "In which year did the first SL-1200 arrive?",
-          "In welchem Jahr erschien der erste SL-1200?"
-        ],
-        "options": [
-          [
-            "1962",
-            "1962",
-            "1962"
-          ],
-          [
-            "1972",
-            "1972",
-            "1972"
-          ],
-          [
-            "1982",
-            "1982",
-            "1982"
-          ]
-        ],
-        "answer": 1
-      },
-      "topic": [
-        "Hvad var din første plade eller kassette?",
-        "What was your first record or cassette?",
-        "Was war deine erste Schallplatte oder Kassette?"
-      ]
-    },
     {
       "date": "2026-12-27",
       "show": "eurodance",
@@ -165,214 +59,373 @@
     },
     {
       "date": "2026-12-28",
-      "show": "trance",
+      "show": "weekend",
+      "source": {
+        "name": "Guitar World · interview",
+        "url": "https://www.guitarworld.com/artists/guitarists/corinne-bailey-rae-black-rainbows"
+      },
       "headline": [
-        "OceanLab: trance med en stemme",
-        "OceanLab: trance with a voice",
-        "OceanLab: Trance mit einer Stimme"
+        "Et hit begyndte på sengekanten",
+        "A hit began on the edge of a bed",
+        "Ein Hit begann auf der Bettkante"
       ],
       "lead": [
-        "OceanLab samlede Above & Beyond og sangerinden Justine Suissa. Albummet Sirens of the Sea kom i 2008.",
-        "OceanLab brought Above & Beyond together with singer Justine Suissa. Sirens of the Sea arrived in 2008.",
-        "OceanLab vereinte Above & Beyond mit Sängerin Justine Suissa. Sirens of the Sea erschien 2008."
+        "Corinne Bailey Rae skrev guitaridéen til Put Your Records On hjemme på sengen og færdiggjorde sangen sammen med Steve Chrisanthou og John Beck.",
+        "Corinne Bailey Rae came up with the guitar idea for Put Your Records On on her bed, then completed the song with Steve Chrisanthou and John Beck.",
+        "Corinne Bailey Rae fand die Gitarrenidee zu Put Your Records On auf ihrem Bett und vollendete den Song mit Steve Chrisanthou und John Beck."
       ],
       "body": [
-        "Anjunabeats udgav i 2024 en omfattende samling med projektets numre, nye remixes og akustiske fortolkninger. Det giver en oplagt lytteleg: Hvilken del af en tranceklassiker bærer stadig følelsen, hvis du fjerner beatet?",
-        "In 2024, Anjunabeats released a collection bringing together the project's tracks, new remixes and acoustic versions. Here is a listening challenge: what part of a trance classic carries the emotion when you take the beat away?",
-        "2024 veröffentlichte Anjunabeats eine Sammlung mit den Titeln des Projekts, neuen Remixen und Akustikversionen. Eine Hörfrage dazu: Was trägt bei einem Tranceklassiker die Emotion, wenn der Beat wegfällt?"
+        "I et interview med Guitar World fortæller Corinne, at hun allerede havde skrevet andre sange til debuten, men havde brug for et mere radiovenligt nummer. Den lille guitaridé tog hun med på toget til sangskriverne. Nogle af de bedste indslag i radioen starter altså uden et dyrt studie. Prøv at lytte efter guitaren, før resten af produktionen folder sig ud.",
+        "In Guitar World, Corinne recalls having written other songs for her debut but needing something more radio-friendly. She took her guitar idea on the train to her co-writers. A memorable radio favourite can start without an expensive studio. Listen for that guitar before the production opens out.",
+        "Im Gespräch mit Guitar World erzählt Corinne, dass für ihr Debüt noch ein radiotauglicher Song fehlte. Die Gitarrenidee nahm sie mit in den Zug zu ihren Mitschreibern. Ein Radiohit braucht nicht unbedingt ein teures Studio als Ausgangspunkt. Achtet auf die Gitarre, bevor sich das Arrangement entfaltet."
       ],
-      "source": {
-        "name": "Anjunabeats",
-        "url": "https://anjunabeats.com/products/442765-oceanlab-the-anthology"
-      },
       "quiz": {
         "question": [
-          "Hvem er OceanLabs sangerinde?",
-          "Who sings with OceanLab?",
-          "Wer ist die Sängerin bei OceanLab?"
+          "Hvor fandt Corinne guitaridéen?",
+          "Where did Corinne find the guitar idea?",
+          "Wo fand Corinne die Gitarrenidee?"
         ],
         "options": [
           [
-            "JES",
-            "JES",
-            "JES"
+            "På en seng",
+            "On her bed",
+            "Auf ihrem Bett"
           ],
           [
-            "Emma Hewitt",
-            "Emma Hewitt",
-            "Emma Hewitt"
+            "På en festival",
+            "At a festival",
+            "Auf einem Festival"
           ],
           [
-            "Justine Suissa",
-            "Justine Suissa",
-            "Justine Suissa"
-          ]
-        ],
-        "answer": 2
-      },
-      "topic": [
-        "Er det stemmen eller melodien, der giver dig gåsehud?",
-        "Is it the voice or the melody that gives you goosebumps?",
-        "Ist es die Stimme oder die Melodie, die dir Gänsehaut macht?"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "show": "retro",
-      "headline": [
-        "Shattered Dreams tog den lange vej til toppen",
-        "Shattered Dreams took the scenic route",
-        "Shattered Dreams nahm den langen Weg nach oben"
-      ],
-      "lead": [
-        "Johnny Hates Jazz begyndte på nummer 92 på den britiske singlehitliste i marts 1987 og nåede nummer 5 i maj.",
-        "Johnny Hates Jazz entered the UK singles chart at number 92 in March 1987 and climbed to number five in May.",
-        "Johnny Hates Jazz stiegen im März 1987 auf Platz 92 der britischen Singlecharts ein und erreichten im Mai Platz fünf."
-      ],
-      "body": [
-        "Et hit behøver ikke slå igennem på første uge. Shattered Dreams var i alt på den britiske top 100 i 16 uger. Hvilket nummer husker du som en sang, der langsomt voksede på dig, indtil radioen næsten ikke kunne spille andet?",
-        "A hit does not have to explode in its first week. Shattered Dreams spent 16 weeks in the UK Top 100. Which record slowly grew on you until it felt as if it was everywhere on the radio?",
-        "Ein Hit muss nicht in der ersten Woche durchstarten. Shattered Dreams blieb insgesamt 16 Wochen in den britischen Top 100. Welcher Song wuchs dir langsam ans Herz, bis du ihn gefühlt überall im Radio gehört hast?"
-      ],
-      "source": {
-        "name": "Official Charts",
-        "url": "https://www.officialcharts.com/songs/johnny-hates-jazz-shattered-dreams/"
-      },
-      "quiz": {
-        "question": [
-          "Hvilken gruppe stod bag Shattered Dreams?",
-          "Which group recorded Shattered Dreams?",
-          "Welche Gruppe nahm Shattered Dreams auf?"
-        ],
-        "options": [
-          [
-            "ABC",
-            "ABC",
-            "ABC"
-          ],
-          [
-            "Johnny Hates Jazz",
-            "Johnny Hates Jazz",
-            "Johnny Hates Jazz"
-          ],
-          [
-            "Go West",
-            "Go West",
-            "Go West"
-          ]
-        ],
-        "answer": 1
-      },
-      "topic": [
-        "Hvilket radiohit tog tid at blive din favorit?",
-        "Which radio hit took a while to become your favourite?",
-        "Welcher Radiohit wurde erst mit der Zeit dein Favorit?"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "show": "eurodance",
-      "headline": [
-        "Detroit på toppen af klubhitlisten",
-        "Detroit at the top of the dance chart",
-        "Detroit an der Spitze der Dancecharts"
-      ],
-      "lead": [
-        "Fedde Le Grands Put Your Hands Up For Detroit lå nummer 1 på den britiske dance-singlehitliste i ugen fra 31. december 2006.",
-        "Fedde Le Grand's Put Your Hands Up For Detroit topped the UK Dance Singles Chart in the week beginning 31 December 2006.",
-        "Fedde Le Grands Put Your Hands Up For Detroit stand in der Woche ab dem 31. Dezember 2006 an der Spitze der britischen Dance-Singlecharts."
-      ],
-      "body": [
-        "Det havde på det tidspunkt samlet 20 uger på listen. Et enkelt genkendeligt hook kan samle en hel klub. Lyt efter kontrasten mellem den markante rytme og pauserne i et godt DJ-mix – det er ofte der, forventningen bliver bygget op.",
-        "By then it had spent 20 weeks on the chart. One distinctive hook can unite a whole club. Listen for the contrast between a strong rhythm and the spaces in a good DJ mix – that is often where anticipation builds.",
-        "Zu diesem Zeitpunkt war der Titel seit 20 Wochen in den Charts. Ein unverwechselbarer Hook kann einen ganzen Club verbinden. Hört im DJ-Mix auf den Kontrast zwischen Rhythmus und Pausen – dort entsteht oft die Spannung."
-      ],
-      "source": {
-        "name": "Official Charts",
-        "url": "https://www.officialcharts.com/charts/dance-singles-chart/20061231/104/"
-      },
-      "quiz": {
-        "question": [
-          "Hvilken by er nævnt i Fedde Le Grands hit?",
-          "Which city features in Fedde Le Grand's hit title?",
-          "Welche Stadt steht im Titel von Fedde Le Grands Hit?"
-        ],
-        "options": [
-          [
-            "Chicago",
-            "Chicago",
-            "Chicago"
-          ],
-          [
-            "Detroit",
-            "Detroit",
-            "Detroit"
-          ],
-          [
-            "Berlin",
-            "Berlin",
-            "Berlin"
-          ]
-        ],
-        "answer": 1
-      },
-      "topic": [
-        "Hvilket nummer får hænderne op hver eneste gang?",
-        "Which tune gets your hands in the air every time?",
-        "Bei welchem Track gehen deine Hände jedes Mal hoch?"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "show": "retro",
-      "headline": [
-        "Da Player bad om en chance til",
-        "When Player asked for another chance",
-        "Als Player um eine zweite Chance bat"
-      ],
-      "lead": [
-        "Player kom ind på den britiske singlehitliste med Baby Come Back i februar 1978 og nåede nummer 32.",
-        "Player entered the UK singles chart with Baby Come Back in February 1978 and reached number 32.",
-        "Player stiegen im Februar 1978 mit Baby Come Back in die britischen Singlecharts ein und erreichten Platz 32."
-      ],
-      "body": [
-        "En hitlisteplacering fortæller kun en del af historien. Et omkvæd kan leve videre i radioen, pladesamlinger og menneskers minder længe efter, at nummeret forlader hitlisten. Det er netop dét, vi leder efter i Retro Hits.",
-        "A chart position tells only part of the story. A chorus can live on in radio shows, record collections and people's memories long after the single leaves the chart. That is exactly what we look for in Retro Hits.",
-        "Eine Chartplatzierung erzählt nur einen Teil der Geschichte. Ein Refrain kann im Radio, in Plattensammlungen und in Erinnerungen noch lange weiterleben. Genau danach suchen wir bei Retro Hits."
-      ],
-      "source": {
-        "name": "Official Charts",
-        "url": "https://www.officialcharts.com/songs/player-baby-come-back/"
-      },
-      "quiz": {
-        "question": [
-          "Hvilket år kom Player på den britiske hitliste med Baby Come Back?",
-          "In which year did Player enter the UK chart with Baby Come Back?",
-          "In welchem Jahr kam Player mit Baby Come Back in die britischen Charts?"
-        ],
-        "options": [
-          [
-            "1978",
-            "1978",
-            "1978"
-          ],
-          [
-            "1988",
-            "1988",
-            "1988"
-          ],
-          [
-            "1998",
-            "1998",
-            "1998"
+            "I en elevator",
+            "In a lift",
+            "Im Aufzug"
           ]
         ],
         "answer": 0
       },
       "topic": [
-        "Hvilken sang vil du tage med ind i det nye år?",
-        "Which song would you take into the new year?",
-        "Welchen Song nimmst du mit ins neue Jahr?"
+        "Hvilket nummer er din bedste musikalske morgenkaffe?",
+        "Which song is your perfect morning pick-me-up?",
+        "Welcher Song ist dein musikalischer Morgenkaffee?"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "show": "trance",
+      "source": {
+        "name": "Ground Control Agency · artist profile",
+        "url": "https://www.groundcontrolagency.be/en/artist/push"
+      },
+      "headline": [
+        "B-siden, der stjal showet",
+        "The B-side that stole the show",
+        "Die B-Seite, die allen die Show stahl"
+      ],
+      "lead": [
+        "Universal Nation af Push var oprindeligt tænkt som B-side. Titlen hentede inspiration fra menneskemængden ved Love Parade.",
+        "Push's Universal Nation was originally intended as a B-side. The title drew inspiration from the crowds at the Love Parade.",
+        "Universal Nation von Push war ursprünglich als B-Seite gedacht. Die Menschenmenge bei der Love Parade inspirierte den Titel."
+      ],
+      "body": [
+        "Ifølge Pushs officielle bookingprofil blev nummeret til på en enkelt eftermiddag i Bonzai Records' studie. Den belgiske producer M.I.K.E. Push endte med et klubhit, som stadig forbindes med den klassiske trancelyd. A- og B-side var ikke altid lig med vigtig og uvigtig. Hvilken plade havde mon fortjent at blive vendt lidt oftere?",
+        "According to Push's booking profile, the record came together in one afternoon at Bonzai Records. Belgian producer M.I.K.E. Push ended up with a club anthem still associated with classic trance. The B-side was not always the lesser track. Which record deserved to be turned over more often?",
+        "Laut dem offiziellen Bookingprofil entstand der Track an einem Nachmittag im Studio von Bonzai Records. Für den belgischen Produzenten M.I.K.E. Push wurde daraus ein bis heute mit klassischem Trance verbundener Clubhit. Eine B-Seite war nicht unbedingt weniger wichtig. Welche Platte hätte man öfter umdrehen sollen?"
+      ],
+      "quiz": {
+        "question": [
+          "Hvad var Universal Nation først tænkt som?",
+          "What was Universal Nation originally meant to be?",
+          "Als was war Universal Nation ursprünglich gedacht?"
+        ],
+        "options": [
+          [
+            "B-side",
+            "B-side",
+            "B-Seite"
+          ],
+          [
+            "Festivaljingle",
+            "Festival jingle",
+            "Festival-Jingle"
+          ],
+          [
+            "Synthreklame",
+            "Synth advert",
+            "Synthesizer-Werbung"
+          ]
+        ],
+        "answer": 0
+      },
+      "topic": [
+        "Hvilken B-side fortjener forsiden?",
+        "Which B-side deserves the A-side?",
+        "Welche B-Seite verdient die A-Seite?"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "show": "eurodance",
+      "source": {
+        "name": "NME · label statement",
+        "url": "https://www.nme.com/news/music/zombie-nation-1307787"
+      },
+      "headline": [
+        "Fra computerspil til klubgulv",
+        "From computer game to club floor",
+        "Vom Computerspiel auf die Tanzfläche"
+      ],
+      "lead": [
+        "Zombie Nations britiske pladeselskab bekræftede i 2000, at Kernkraft 400 bygger på en musikidé fra Commodore 64-spillet Lazy Jones.",
+        "In 2000, Zombie Nation's UK label confirmed that Kernkraft 400 borrowed a musical idea from the Commodore 64 game Lazy Jones.",
+        "2000 bestätigte Zombie Nations britische Plattenfirma, dass Kernkraft 400 auf einer Musikidee aus dem C64-Spiel Lazy Jones basiert."
+      ],
+      "body": [
+        "Kernen i klubhittet har rødder i spilmusik skrevet af David Whittaker til Lazy Jones. Det viser, hvor meget musik fra hjemmets computerskærm kunne betyde for senere elektronisk musik. En lille idé med begrænsede tekniske muligheder kan få et helt andet liv i en klubproduktion. Hør nummeret med både gamer- og DJ-ører.",
+        "The club anthem traces back to music David Whittaker composed for Lazy Jones. It shows how the soundtrack of a home computer could influence later electronic music. A small idea created within tight technical limits can take on a whole new life in a club record. Listen with both gamer and DJ ears.",
+        "Die Wurzeln des Clubhits liegen in David Whittakers Musik für Lazy Jones. Das zeigt, welchen Einfluss Heimcomputerspiele auf spätere elektronische Musik haben konnten. Eine kleine Idee aus technisch begrenzten Zeiten kann in einer Clubproduktion ein völlig neues Leben bekommen. Hört mit Gamer- und DJ-Ohren."
+      ],
+      "quiz": {
+        "question": [
+          "Hvilken computer hører til historien?",
+          "Which computer is part of the story?",
+          "Welcher Computer gehört zur Geschichte?"
+        ],
+        "options": [
+          [
+            "Amiga",
+            "Amiga",
+            "Amiga"
+          ],
+          [
+            "Commodore 64",
+            "Commodore 64",
+            "Commodore 64"
+          ],
+          [
+            "Atari ST",
+            "Atari ST",
+            "Atari ST"
+          ]
+        ],
+        "answer": 1
+      },
+      "topic": [
+        "Hvilket gammelt spil havde den bedste musik?",
+        "Which old game had the best music?",
+        "Welches alte Spiel hatte die beste Musik?"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "show": "retro",
+      "source": {
+        "name": "European Space Agency · artist message",
+        "url": "https://www.youtube.com/watch?v=ouyavO-LWxQ"
+      },
+      "headline": [
+        "Et pophit fik en hilsen ude i rummet",
+        "A pop hit reached out into space",
+        "Ein Pophit grüßte ins All"
+      ],
+      "lead": [
+        "Tasmin Archer sendte i 2014 en videohilsen til ESA's Rosetta-sonde. Hendes debut-single Sleeping Satellite handlede om Apollo-missionerne til Månen.",
+        "In 2014 Tasmin Archer sent a video message to ESA's Rosetta probe. Her debut single Sleeping Satellite reflected on the Apollo Moon missions.",
+        "2014 schickte Tasmin Archer der ESA-Sonde Rosetta eine Videobotschaft. Ihre Debütsingle Sleeping Satellite befasste sich mit den Apollo-Mondmissionen."
+      ],
+      "body": [
+        "ESA fortæller, at Archer også fremførte en akustisk udgave ved den internationale astronautiske kongres i Glasgow i 2008. Ikke alle pophits får lov at bevæge sig fra radioens sendeflade til rumfartens univers. På årets sidste dag er det en fin anledning til at tænke over, hvor langt musikken kan rejse.",
+        "ESA recalls that Archer also performed an acoustic version at the International Astronautical Congress in Glasgow in 2008. Few pop hits make the leap from radio programming to the world of space exploration. On the final day of the year, it is a lovely reminder of how far music can travel.",
+        "Die ESA erinnert auch an Archers Akustikauftritt beim International Astronautical Congress 2008 in Glasgow. Nicht jeder Pophit schafft den Sprung vom Radioprogramm in die Welt der Raumfahrt. Am letzten Tag des Jahres ist das ein schöner Anlass, darüber nachzudenken, wie weit Musik reisen kann."
+      ],
+      "quiz": {
+        "question": [
+          "Hvad hed ESA's kometsonde?",
+          "What was ESA's comet probe called?",
+          "Wie hieß die Kometensonde der ESA?"
+        ],
+        "options": [
+          [
+            "Voyager",
+            "Voyager",
+            "Voyager"
+          ],
+          [
+            "Rosetta",
+            "Rosetta",
+            "Rosetta"
+          ],
+          [
+            "Hubble",
+            "Hubble",
+            "Hubble"
+          ]
+        ],
+        "answer": 1
+      },
+      "topic": [
+        "Hvilken sang vil du tage med ind i 2027?",
+        "Which song are you taking into 2027?",
+        "Welchen Song nimmst du mit ins Jahr 2027?"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "show": "eurodance",
+      "source": {
+        "name": "Finansforbundet · interview with DJ Aligator",
+        "url": "https://finansforbundet.dk/dk/nyheder/2024/dj-aligator-takker-bankraadgiver-efter-24-aar-du-har-aendret-mit-liv/"
+      },
+      "headline": [
+        "Da en bankrådgiver troede på fløjten",
+        "The bank adviser who believed in the whistle",
+        "Als ein Bankberater an den Pfiff glaubte"
+      ],
+      "lead": [
+        "DJ Aligator fortalte i 2024, at en bankrådgivers hjælp havde givet ham mulighed for at realisere The Whistle Song.",
+        "In 2024 DJ Aligator explained how a bank adviser's support had made The Whistle Song possible.",
+        "2024 erzählte DJ Aligator, dass die Unterstützung eines Bankberaters The Whistle Song ermöglicht hatte."
+      ],
+      "body": [
+        "Den danske producer Aliasghar Movasat ville i mange år finde den rådgiver, som havde hjulpet ham, da musikdrømmen endnu ikke var blevet den store succes. I 2024 lykkedes det. Historien er en påmindelse om, at et gennembrud også kan afhænge af mennesker bag kulissen, som tager en ung musiker alvorligt.",
+        "Danish producer Aliasghar Movasat spent years looking for the adviser who had helped him before his musical dream became a success. In 2024 he finally found him. It is a reminder that a breakthrough may depend on people behind the scenes taking an artist's ambitions seriously.",
+        "Der dänische Produzent Aliasghar Movasat suchte jahrelang den Berater, der ihm geholfen hatte, bevor sein Musiktraum Wirklichkeit wurde. 2024 fand er ihn schließlich. Ein Durchbruch hängt manchmal auch von Menschen im Hintergrund ab, die einen jungen Musiker ernst nehmen."
+      ],
+      "quiz": {
+        "question": [
+          "Hvem hjalp DJ Aligator, før gennembruddet?",
+          "Who helped DJ Aligator before his breakthrough?",
+          "Wer half DJ Aligator vor seinem Durchbruch?"
+        ],
+        "options": [
+          [
+            "En bankrådgiver",
+            "A bank adviser",
+            "Ein Bankberater"
+          ],
+          [
+            "En fodbolddommer",
+            "A football referee",
+            "Ein Fußballschiedsrichter"
+          ],
+          [
+            "En tv-vært",
+            "A TV presenter",
+            "Ein TV-Moderator"
+          ]
+        ],
+        "answer": 0
+      },
+      "topic": [
+        "Hvilket dansk klubhit skal aldrig glemmes?",
+        "Which Danish club anthem should never be forgotten?",
+        "Welcher dänische Clubhit darf nie vergessen werden?"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "show": "weekend",
+      "source": {
+        "name": "Tsugi · Xavier de Rosnay interview",
+        "url": "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+      },
+      "headline": [
+        "Fra 60'er-blues til 80'er-glød",
+        "From ’60s blues to ’80s shine",
+        "Vom 60er-Blues zum 80er-Glanz"
+      ],
+      "lead": [
+        "Justice begyndte Flower In A Hurricane med en bluesrock-idé. Et synth-riff gennem guitarforstærker og phaser gav den en anden energi.",
+        "Justice began Flower In A Hurricane as a blues-rock idea. Playing the riff on a synth through a guitar amp and phaser gave it a different energy.",
+        "Justice begannen Flower In A Hurricane mit einer Bluesrock-Idee. Ein Synth-Riff über Gitarrenverstärker und Phaser brachte eine andere Energie."
+      ],
+      "body": [
+        "Xavier de Rosnay fortalte Tsugi, at den første version med King Gizzard & The Lizard Wizard havde et mere bluespræget udtryk. Duoen beholdt riffets grundidé, men ændrede lydens farve for at passe til spilsekvensen i GTA VI. Det viser, at man ikke behøver skrive melodien om for at flytte en produktion ind i en ny musikalsk æra. Lydvalg og effekter kan gøre arbejdet.",
+        "Xavier de Rosnay told Tsugi that the initial version with King Gizzard & The Lizard Wizard leaned towards blues-rock. The duo retained the riff's idea but changed its sound to suit a GTA VI game sequence. You don't always need to rewrite a melody to take a production into a new musical era. Sound design and effects can do the work.",
+        "Xavier de Rosnay erklärte Tsugi, dass die erste Fassung mit King Gizzard & The Lizard Wizard bluesiger klang. Das Duo behielt die Grundidee des Riffs, änderte aber den Klang für eine Spielszene in GTA VI. Nicht immer muss man eine Melodie umschreiben, um eine Produktion in eine andere musikalische Ära zu versetzen. Klanggestaltung und Effekte können das übernehmen."
+      ],
+      "quiz": {
+        "question": [
+          "Hvilken lyd gav Justice riffet en ny karakter med?",
+          "What gave the riff a new character?",
+          "Womit verliehen Justice dem Riff einen neuen Charakter?"
+        ],
+        "options": [
+          [
+            "En blokfløjte",
+            "A recorder",
+            "Eine Blockflöte"
+          ],
+          [
+            "En violin",
+            "A violin",
+            "Eine Geige"
+          ],
+          [
+            "Synth og phaser",
+            "Synth and phaser",
+            "Synth und Phaser"
+          ]
+        ],
+        "answer": 2
+      },
+      "topic": [
+        "Hvilket remake har givet dig en helt ny oplevelse?",
+        "Which rework made you hear a song differently?",
+        "Welche Neubearbeitung hat dich einen Song neu hören lassen?"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "show": "retro",
+      "source": {
+        "name": "Peter Beckett's Player · artist archive",
+        "url": "https://player-theband.net/media"
+      },
+      "headline": [
+        "To knuste hjerter i en varm garage",
+        "Two broken hearts in a sweltering garage",
+        "Zwei gebrochene Herzen in einer heißen Garage"
+      ],
+      "lead": [
+        "Peter Beckett og J.C. Crowley skrev Baby Come Back efter hver deres brud. Beckett husker øvningen i Crowleys garage med akustiske guitarer.",
+        "Peter Beckett and J.C. Crowley wrote Baby Come Back after break-ups. Beckett recalls rehearsing it with acoustic guitars in Crowley's garage.",
+        "Peter Beckett und J.C. Crowley schrieben Baby Come Back nach Trennungen. Beckett erinnert sich an die Probe mit Akustikgitarren in Crowleys Garage."
+      ],
+      "body": [
+        "I bandets eget arkiv fortæller Peter Beckett, at de skrev hovedparten på en aften og pudsede nummeret af den næste. Deres fælles erfaring blev til en sang, der rammer mange lyttere, også uden at man kender baggrunden. Den slags historie gør en søndagsradio lidt mere personlig: pludselig hører man menneskene bag indspilningen.",
+        "In the band's archive, Peter Beckett recalls writing most of it in one evening and polishing it the next. Their shared experience became a song that resonates even when listeners don't know its origins. It's the kind of story that makes Sunday radio feel personal: suddenly you hear the people behind the record.",
+        "Im Bandarchiv erzählt Peter Beckett, dass der größte Teil an einem Abend entstand und am nächsten verfeinert wurde. Aus ihrer gemeinsamen Erfahrung wurde ein Song, der auch ohne Kenntnis der Vorgeschichte berührt. Solche Geschichten machen Sonntagsradio persönlich: Man hört plötzlich die Menschen hinter der Aufnahme."
+      ],
+      "quiz": {
+        "question": [
+          "Hvor øvede de sangen med akustiske guitarer?",
+          "Where did they rehearse the song on acoustic guitars?",
+          "Wo probten sie den Song mit Akustikgitarren?"
+        ],
+        "options": [
+          [
+            "I en garage",
+            "In a garage",
+            "In einer Garage"
+          ],
+          [
+            "På en færge",
+            "On a ferry",
+            "Auf einer Fähre"
+          ],
+          [
+            "På en skole",
+            "At a school",
+            "In einer Schule"
+          ]
+        ],
+        "answer": 0
+      },
+      "topic": [
+        "Hvilken sang minder dig om din første store forelskelse?",
+        "Which song reminds you of your first big love?",
+        "Welcher Song erinnert dich an deine erste große Liebe?"
       ]
     }
   ],
@@ -380,140 +433,140 @@
     "trance": {
       "name": "Trance Tuesday",
       "feature": [
-        "Melodien, der løfter os",
-        "Melodies that lift us",
-        "Melodien, die uns tragen"
+        "Årets sidste trance-rejse",
+        "The final trance journey of the year",
+        "Die letzte Trance-Reise des Jahres"
       ],
       "short": [
-        "Lyt efter rejsen fra det rolige breakdown til det store klimaks.",
-        "Listen to the journey from the quiet breakdown to the big climax.",
-        "Achtet auf den Weg vom ruhigen Breakdown zum großen Höhepunkt."
+        "Fra BT til Push og de store melodier. Vi slutter året med en rejse, ikke en sprint.",
+        "From BT to Push and the big melodies. We finish the year with a journey, not a sprint.",
+        "Von BT bis Push und den großen Melodien. Zum Jahresende eine Reise statt eines Sprints."
       ],
       "topic": [
-        "Hvad skal en perfekt trance-aften indeholde: vokal, progressiv eller uplifting?",
-        "What makes your perfect trance night: vocal, progressive or uplifting?",
-        "Was gehört zu deinem perfekten Tranceabend: Vocal, Progressive oder Uplifting?"
+        "Hvilket breakdown skal have lov til at vare lidt længere?",
+        "Which breakdown deserves a little more time?",
+        "Welches Breakdown darf etwas länger dauern?"
       ],
       "recommendations": [
-        "Nalin & Kane – Beachball",
-        "Robert Nickson – Spiral",
-        "Daniel Kandi – Nova"
+        "Push – Universal Nation",
+        "William Orbit – Barber's Adagio for Strings (Ferry Corsten Remix)",
+        "Robert Miles – Children"
       ],
       "poll": {
         "question": [
-          "Hvilken tranceperle får din stemme?",
-          "Which trance gem gets your vote?",
-          "Welcher Tranceklassiker bekommt deine Stimme?"
+          "Hvilken af disse får din stemme?",
+          "Which of these gets your vote?",
+          "Welcher dieser Titel bekommt deine Stimme?"
         ],
         "options": [
-          "Nalin & Kane – Beachball",
-          "Robert Nickson – Spiral",
-          "Daniel Kandi – Nova"
+          "Push – Universal Nation",
+          "William Orbit – Barber's Adagio for Strings (Ferry Corsten Remix)",
+          "Robert Miles – Children"
         ]
       }
     },
     "eurodance": {
       "name": "Classic Dance #90 #00",
       "feature": [
-        "Tilbage i klubben",
-        "Back in the club",
-        "Zurück in den Club"
+        "Clubland uden håndbremse",
+        "Clubland with the brakes off",
+        "Clubland ohne Handbremse"
       ],
       "short": [
-        "Lange klubmix, gamle dansegulve og de numre, du aldrig helt glemte.",
-        "Extended club mixes, old dancefloors and the records you never quite forgot.",
-        "Lange Clubmixe, alte Tanzflächen und Tracks, die du nie ganz vergessen hast."
+        "Klubmix, danske fløjtesignaler og eurodance med plads til fællessang.",
+        "Club mixes, Danish whistle magic and eurodance with room to sing along.",
+        "Clubmixe, dänische Pfeifsignale und Eurodance zum Mitsingen."
       ],
       "topic": [
-        "90'erne eller 00'erne? Hvilket årti vandt dit dansegulv?",
-        "The '90s or the '00s—which decade won your dancefloor?",
-        "90er oder 2000er – welches Jahrzehnt gewann deine Tanzfläche?"
+        "Hvilken klassiker kan stadig samle hele dansegulvet?",
+        "Which classic can still unite the whole dance floor?",
+        "Welcher Klassiker bringt noch heute die ganze Tanzfläche zusammen?"
       ],
       "recommendations": [
-        "Michael Gray – The Weekend",
-        "Livin’ Joy – Dreamer",
-        "Da Hool – Meet Her at the Loveparade"
+        "DJ Aligator – The Whistle Song",
+        "Scooter – The Logical Song",
+        "Barthezz – On The Move"
       ],
       "poll": {
         "question": [
-          "Hvilket klubhit skal øverst på seernes liste?",
-          "Which club anthem belongs at the top of your list?",
-          "Welcher Clubhit gehört ganz oben auf eure Liste?"
+          "Hvilken af disse får din stemme?",
+          "Which of these gets your vote?",
+          "Welcher dieser Titel bekommt deine Stimme?"
         ],
         "options": [
-          "Michael Gray – The Weekend",
-          "Livin’ Joy – Dreamer",
-          "Da Hool – Meet Her at the Loveparade"
+          "DJ Aligator – The Whistle Song",
+          "Scooter – The Logical Song",
+          "Barthezz – On The Move"
         ]
       }
     },
     "weekend": {
       "name": "Weekend",
       "feature": [
-        "Din weekend, dit dansegulv",
-        "Your weekend, your dancefloor",
-        "Dein Wochenende, deine Tanzfläche"
+        "Første dansegulv i 2027",
+        "The first dance floor of 2027",
+        "Die erste Tanzfläche 2027"
       ],
       "short": [
-        "Fra den første varme groove til en hel aften med energi og fællesskab.",
-        "From the first warm groove to a night full of energy and good company.",
-        "Vom ersten warmen Groove bis zum Abend voller Energie und guter Gesellschaft."
+        "House, melodisk klubmusik og nyt dansk drive. Lørdag starter weekenden med fuld energi.",
+        "House, melodic club music and fresh Danish energy. Saturday brings the weekend to life.",
+        "House, melodische Clubmusik und frische dänische Energie. Samstag startet das Wochenende."
       ],
       "topic": [
-        "Starter din weekend med house, EDM eller et klassisk klubhit?",
-        "Does your weekend begin with house, EDM or a classic club anthem?",
-        "Beginnt dein Wochenende mit House, EDM oder einem Clubklassiker?"
+        "Hvilken af de tre klubplader skal give januar sit første løft?",
+        "Which of the three club tracks should give January its first lift?",
+        "Welcher der drei Clubtracks soll den Januar eröffnen?"
       ],
       "recommendations": [
-        "Kölsch, Alex Kennon – Superburro",
-        "Lost Frequencies – Don’t Forget (About Me)",
-        "Chris Lorenzo, Chromeo – Fancy Footwork"
+        "Kölsch & Alex Kennon – Superburro",
+        "G-POL & MORTEN – We Don't Need",
+        "Miss Monique – The Unknown"
       ],
       "poll": {
         "question": [
-          "Hvilket nummer sætter gang i weekenden?",
-          "Which track gets your weekend going?",
-          "Welcher Track bringt dein Wochenende in Schwung?"
+          "Hvilken af disse får din stemme?",
+          "Which of these gets your vote?",
+          "Welcher dieser Titel bekommt deine Stimme?"
         ],
         "options": [
-          "Kölsch, Alex Kennon – Superburro",
-          "Lost Frequencies – Don’t Forget (About Me)",
-          "Chris Lorenzo, Chromeo – Fancy Footwork"
+          "Kölsch & Alex Kennon – Superburro",
+          "G-POL & MORTEN – We Don't Need",
+          "Miss Monique – The Unknown"
         ]
       }
     },
     "retro": {
       "name": "Retro Hits",
       "feature": [
-        "En sang, et minde",
-        "One song, one memory",
-        "Ein Song, eine Erinnerung"
+        "Tidsmaskinen er tilbage",
+        "The time machine is back",
+        "Die Zeitmaschine ist zurück"
       ],
       "short": [
-        "Danske og internationale radiofavoritter fra dengang pladesamlingen fortalte din historie.",
-        "Danish and international radio favourites from when your record collection told your story.",
-        "Dänische und internationale Radiofavoriten aus der Zeit, als deine Plattensammlung deine Geschichte erzählte."
+        "Fra blød soul til dansk rock, disco og tidlig 90’er-dans: hver plade åbner en ny skuffe med minder.",
+        "From mellow soul to Danish rock, disco and early 90s dance: each record opens another drawer of memories.",
+        "Von sanftem Soul über dänischen Rock und Disco bis zum frühen 90er-Dance: jede Platte weckt Erinnerungen."
       ],
       "topic": [
-        "Hvilken sang minder dig om din første bil, fest eller forelskelse?",
-        "Which song reminds you of your first car, party or romance?",
-        "Welcher Song erinnert dich an dein erstes Auto, die erste Party oder die erste Liebe?"
+        "Hvad hørte du på kassettebånd, da du var ung?",
+        "What did you listen to on cassette when you were younger?",
+        "Was hast du früher auf Kassette gehört?"
       ],
       "recommendations": [
         "Player – Baby Come Back",
-        "Søs Fenger – Inderst inde",
-        "Johnny Hates Jazz – Shattered Dreams"
+        "Candi Staton – Young Hearts Run Free",
+        "D-A-D – Sleeping My Day Away"
       ],
       "poll": {
         "question": [
-          "Hvilken retrofavorit har den største plads i hjertet?",
-          "Which retro favourite has the biggest place in your heart?",
-          "Welcher Retro-Favorit hat den größten Platz in deinem Herzen?"
+          "Hvilken af disse får din stemme?",
+          "Which of these gets your vote?",
+          "Welcher dieser Titel bekommt deine Stimme?"
         ],
         "options": [
           "Player – Baby Come Back",
-          "Søs Fenger – Inderst inde",
-          "Johnny Hates Jazz – Shattered Dreams"
+          "Candi Staton – Young Hearts Run Free",
+          "D-A-D – Sleeping My Day Away"
         ]
       }
     }
