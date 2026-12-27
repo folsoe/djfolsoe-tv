@@ -6,8 +6,6 @@
   const locales=['da-DK','en-GB','de-DE'],langs=['da','en','de'];
   const $=s=>panel.querySelector(s),t=(v,l)=>v[l]||v[0];
   const rows=[
-    {date:'25–26/12',title:['Sendefri','No broadcast','Sendefrei'],tone:'off'},
-    {date:'27/12 · 08:00–12:00',title:['Retro Hits','Retro Hits','Retro Hits'],tone:'retro',at:'2026-12-27T08:00:00+01:00'},
     {date:'28/12 · 08:00–12:00',title:['Pop Up · Morning Hits','Pop Up · Morning Hits','Pop Up · Morning Hits'],tone:'morning',at:'2026-12-28T08:00:00+01:00'},
     {date:'29/12 · 18:00–21:00',title:['Trance Tuesday','Trance Tuesday','Trance Tuesday'],tone:'trance',at:'2026-12-29T18:00:00+01:00'},
     {date:'30/12',title:['Sendefri','No broadcast','Sendefrei'],tone:'off'},
@@ -15,7 +13,6 @@
   ];
   const copy={
     heading:['På vej mod','On the way to','Auf dem Weg ins Jahr'],
-    intro:['Vi er tilbage søndag 27. december kl. 08.00 med fire timers Retro Hits. Mandag står på Morning Hits, og tirsdag spiller vi årets sidste Trance Tuesday.','We’re back on Sunday 27 December at 08:00 CET with four hours of Retro Hits. Morning Hits follows on Monday, then the final Trance Tuesday of the year.','Am Sonntag, 27. Dezember, sind wir um 8 Uhr MEZ mit vier Stunden Retro Hits zurück. Am Montag folgen Morning Hits und am Dienstag der letzte Trance Tuesday des Jahres.'],
     later:['De sidste musikshows i 2026 – og en stor overraskelse den 31. december.','The final music shows of 2026 – and a big surprise on 31 December.','Die letzten Musikshows 2026 – und eine große Überraschung am 31. Dezember.'],
     tease:['En nytårsoverraskelse venter','A New Year’s surprise awaits','Eine Silvesterüberraschung wartet'],
     revealing:['Afsløringen er i gang','The reveal is underway','Die Enthüllung beginnt'],
@@ -99,7 +96,7 @@
     const key=l+':'+unlocked+':'+!!loaded+':'+Math.floor(now/60000);
     if(key!==lastPaint){lastPaint=key;syncMotion();if(!raf)runMotion();
       const title=$('#road27-title');title.firstChild.textContent=copy.heading[l]+' ';
-      text('.road27-intro',(now<Date.parse('2026-12-27T08:00:00+01:00')?copy.intro:copy.later)[l]);
+      text('.road27-intro',copy.later[l]);
       text('[data-road-stage-label]',unlocked?(loaded?t(loaded.stageLabel,l):copy.revealing[l]):copy.tease[l]);
       text('#road27-countdown-label',(unlocked?copy.midnight:copy.revealClock)[l]);
       text('[data-road-clock-date]',(unlocked?copy.midnightDate:copy.clockDate)[l]);
