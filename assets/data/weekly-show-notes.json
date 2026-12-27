@@ -1542,6 +1542,177 @@
         ],
         "validFrom": "2026-12-27T09:59:08.957Z",
         "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-popup-ticker-2",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Hvem er vågen før kaffen? Send din bedste morgenemote.",
+          "Who's awake before the coffee? Drop your best morning emote.",
+          "Wer ist vor dem Kaffee wach? Schick dein bestes Morgenemote."
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-popup-ticker-3",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "humour",
+        "text": [
+          "Kaffemaskinen er freelanceproducer i dagens program.",
+          "The coffee machine is today's freelance producer.",
+          "Die Kaffeemaschine ist heute unser freier Produzent."
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-popup-ticker-4",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Dansk eller international morgenradio? Hvad vælger du?",
+          "Danish or international morning radio? Your pick?",
+          "Dänisches oder internationales Morgenradio? Was wählst du?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-popup-ticker-5",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "humour",
+        "text": [
+          "Håret er på pause, men studiet er gået live.",
+          "My hair is off duty, but the studio is live.",
+          "Die Frisur hat frei, aber das Studio ist live."
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-popup-ticker-6",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Et hit begyndte på sengekanten – kendte du historien?",
+          "A hit began on the edge of a bed – did you know the story?",
+          "Ein Hit begann auf der Bettkante – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "popup-7",
+        "sources": [
+          "https://www.guitarworld.com/artists/guitarists/corinne-bailey-rae-black-rainbows"
+        ]
+      },
+      {
+        "id": "2026-W53-popup-ticker-7",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "En demo blev til diamant – kendte du historien?",
+          "A demo went diamond – did you know the story?",
+          "Ein Demo wurde Diamant – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "popup-8",
+        "sources": [
+          "https://jasonmraz.com/im-yours-certified-diamond-by-the-riaa/"
+        ]
+      },
+      {
+        "id": "2026-W53-popup-ticker-8",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Toget, der kørte uden George – kendte du historien?",
+          "The train that left without George – did you know the story?",
+          "Der Zug, der ohne George fuhr – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "popup-11",
+        "sources": [
+          "https://www.inkl.com/news/george-ezra-webchat-post-your-questions-now"
+        ]
+      },
+      {
+        "id": "2026-W53-popup-ticker-9",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Fra 60'er-blues til 80'er-glød – kendte du historien?",
+          "From ’60s blues to ’80s shine – did you know the story?",
+          "Vom 60er-Blues zum 80er-Glanz – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "popup-17",
+        "sources": [
+          "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+        ]
+      },
+      {
+        "id": "2026-W53-popup-ticker-10",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Folkerytmer møder pop – kendte du historien?",
+          "Folk rhythms meet pop – did you know the story?",
+          "Folkrhythmen treffen Pop – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "popup-33",
+        "sources": [
+          "https://www.udiscovermusic.com/news/onerepublic-counting-stars-vevo-footnotes/"
+        ]
+      },
+      {
+        "id": "2026-W53-popup-ticker-11",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Disco i Barbies verden – kendte du historien?",
+          "Disco in Barbie's world – did you know the story?",
+          "Disco in Barbies Welt – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "popup-44",
+        "sources": [
+          "https://www.youtube.com/watch?v=Z1yDjhXIDSc"
+        ]
+      },
+      {
+        "id": "2026-W53-popup-ticker-12",
+        "week": "2026-W53",
+        "show": "popup",
+        "kind": "question",
+        "text": [
+          "Mikas musikalske visitkort – kendte du historien?",
+          "Mika's musical calling card – did you know the story?",
+          "Mikas musikalische Visitenkarte – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "popup-54",
+        "sources": [
+          "https://www.digitalspy.com/music/a37640/mika/"
+        ]
       }
     ],
     "trance": [
@@ -1570,6 +1741,194 @@
         ],
         "validFrom": "2026-12-27T09:59:08.957Z",
         "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-trance-ticker-2",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Hvilket drop ville du tage med ind i 2027?",
+          "Which drop would you take into 2027?",
+          "Welchen Drop nimmst du mit ins Jahr 2027?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-trance-ticker-3",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "humour",
+        "text": [
+          "Mit nytårsforsæt: kortere breakdowns. Vi ved begge, det ikke holder.",
+          "My resolution: shorter breakdowns. We both know it won't last.",
+          "Mein Vorsatz: kürzere Breakdowns. Wir wissen beide, das wird nichts."
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-trance-ticker-4",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Progressive, vocal eller uplifting – hvor er du hjemme?",
+          "Progressive, vocal or uplifting – where do you feel at home?",
+          "Progressive, Vocal oder Uplifting – wo bist du zu Hause?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-trance-ticker-5",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "humour",
+        "text": [
+          "En trance-DJ måler ikke tiden i minutter, men i forventning.",
+          "A trance DJ measures time in anticipation, not minutes.",
+          "Ein Trance-DJ misst Zeit in Vorfreude, nicht in Minuten."
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-trance-ticker-6",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Et instrumentalhit fra 1997 – kendte du historien?",
+          "An instrumental hit from 1997 – did you know the story?",
+          "Ein Instrumentalhit von 1997 – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-1",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flaming_June_%28song%29"
+        ]
+      },
+      {
+        "id": "2026-W53-trance-ticker-7",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Når sorg bliver til dans – kendte du historien?",
+          "When heartbreak turns into dancing – did you know the story?",
+          "Wenn Herzschmerz zum Tanz wird – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-7",
+        "sources": [
+          "https://www.youtube.com/watch?v=ll5ykbAumD4"
+        ]
+      },
+      {
+        "id": "2026-W53-trance-ticker-8",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "B-siden, der stjal showet – kendte du historien?",
+          "The B-side that stole the show – did you know the story?",
+          "Die B-Seite, die allen die Show stahl – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-9",
+        "sources": [
+          "https://www.groundcontrolagency.be/en/artist/push"
+        ]
+      },
+      {
+        "id": "2026-W53-trance-ticker-9",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "To hollændere, én klassiker – kendte du historien?",
+          "Two Dutch producers, one classic – did you know the story?",
+          "Zwei Niederländer, ein Klassiker – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-13",
+        "sources": [
+          "https://www.youtube.com/watch?v=ndxEmjZztks"
+        ]
+      },
+      {
+        "id": "2026-W53-trance-ticker-10",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Fra koncertsal til klub – kendte du historien?",
+          "From concert hall to club – did you know the story?",
+          "Vom Konzertsaal in den Club – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-15",
+        "sources": [
+          "https://www.youtube.com/watch?v=1kLl33IPwgk"
+        ]
+      },
+      {
+        "id": "2026-W53-trance-ticker-11",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Dream-trance på hitlisten – kendte du historien?",
+          "Dream trance on the chart – did you know the story?",
+          "Dream-Trance in den Charts – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-16",
+        "sources": [
+          "https://www.officialcharts.com/songs/robert-miles-children/"
+        ]
+      },
+      {
+        "id": "2026-W53-trance-ticker-12",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "Armins sangskrivertrin – kendte du historien?",
+          "Armin's songwriting step – did you know the story?",
+          "Armins Schritt als Songwriter – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-26",
+        "sources": [
+          "https://www.youtube.com/watch?v=NHUn3AWOw8k"
+        ]
+      },
+      {
+        "id": "2026-W53-trance-ticker-13",
+        "week": "2026-W53",
+        "show": "trance",
+        "kind": "question",
+        "text": [
+          "En sang med et budskab – kendte du historien?",
+          "A song with a message – did you know the story?",
+          "Ein Song mit Botschaft – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-27",
+        "sources": [
+          "https://www.monstercat.com/release/MCS526"
+        ]
       }
     ],
     "tranceYearEnd": [
@@ -1598,6 +1957,194 @@
         ],
         "validFrom": "2026-12-27T09:59:08.957Z",
         "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-2",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "Hvilket drop ville du tage med ind i 2027?",
+          "Which drop would you take into 2027?",
+          "Welchen Drop nimmst du mit ins Jahr 2027?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-3",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "humour",
+        "text": [
+          "Mit nytårsforsæt: kortere breakdowns. Vi ved begge, det ikke holder.",
+          "My resolution: shorter breakdowns. We both know it won't last.",
+          "Mein Vorsatz: kürzere Breakdowns. Wir wissen beide, das wird nichts."
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-4",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "Progressive, vocal eller uplifting – hvor er du hjemme?",
+          "Progressive, vocal or uplifting – where do you feel at home?",
+          "Progressive, Vocal oder Uplifting – wo bist du zu Hause?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-5",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "humour",
+        "text": [
+          "En trance-DJ måler ikke tiden i minutter, men i forventning.",
+          "A trance DJ measures time in anticipation, not minutes.",
+          "Ein Trance-DJ misst Zeit in Vorfreude, nicht in Minuten."
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-6",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "Et instrumentalhit fra 1997 – kendte du historien?",
+          "An instrumental hit from 1997 – did you know the story?",
+          "Ein Instrumentalhit von 1997 – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-1",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flaming_June_%28song%29"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-7",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "Når sorg bliver til dans – kendte du historien?",
+          "When heartbreak turns into dancing – did you know the story?",
+          "Wenn Herzschmerz zum Tanz wird – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-7",
+        "sources": [
+          "https://www.youtube.com/watch?v=ll5ykbAumD4"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-8",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "B-siden, der stjal showet – kendte du historien?",
+          "The B-side that stole the show – did you know the story?",
+          "Die B-Seite, die allen die Show stahl – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-9",
+        "sources": [
+          "https://www.groundcontrolagency.be/en/artist/push"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-9",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "To hollændere, én klassiker – kendte du historien?",
+          "Two Dutch producers, one classic – did you know the story?",
+          "Zwei Niederländer, ein Klassiker – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-13",
+        "sources": [
+          "https://www.youtube.com/watch?v=ndxEmjZztks"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-10",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "Fra koncertsal til klub – kendte du historien?",
+          "From concert hall to club – did you know the story?",
+          "Vom Konzertsaal in den Club – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-15",
+        "sources": [
+          "https://www.youtube.com/watch?v=1kLl33IPwgk"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-11",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "Dream-trance på hitlisten – kendte du historien?",
+          "Dream trance on the chart – did you know the story?",
+          "Dream-Trance in den Charts – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-16",
+        "sources": [
+          "https://www.officialcharts.com/songs/robert-miles-children/"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-12",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "Armins sangskrivertrin – kendte du historien?",
+          "Armin's songwriting step – did you know the story?",
+          "Armins Schritt als Songwriter – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-26",
+        "sources": [
+          "https://www.youtube.com/watch?v=NHUn3AWOw8k"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceYearEnd-ticker-13",
+        "week": "2026-W53",
+        "show": "tranceYearEnd",
+        "kind": "question",
+        "text": [
+          "En sang med et budskab – kendte du historien?",
+          "A song with a message – did you know the story?",
+          "Ein Song mit Botschaft – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-27T09:59:08.957Z",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "trance-27",
+        "sources": [
+          "https://www.monstercat.com/release/MCS526"
+        ]
       }
     ],
     "weekend": [
@@ -1626,6 +2173,160 @@
         ],
         "validFrom": "2026-12-29T00:00:00+01:00",
         "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-weekend-ticker-2",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvad skal kickstarte dit 2027: house eller melodisk dance?",
+          "What kicks off your 2027: house or melodic dance?",
+          "Was startet dein 2027: House oder melodischer Dance?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-weekend-ticker-3",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "humour",
+        "text": [
+          "Dansegulvet er åbent. Sofahjørnet tæller som VIP.",
+          "The dance floor is open. The sofa corner counts as VIP.",
+          "Die Tanzfläche ist offen. Die Sofaecke gilt als VIP."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-weekend-ticker-4",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Hvilket dansk klubnavn skal vi lytte efter i år?",
+          "Which Danish club artist should we listen out for this year?",
+          "Auf welchen dänischen Club-Act sollten wir dieses Jahr achten?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-weekend-ticker-5",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "humour",
+        "text": [
+          "På lørdage bliver støvsugeren til røgmaskine. I fantasien.",
+          "On Saturdays the vacuum turns into a smoke machine. In my imagination.",
+          "Samstags wird der Staubsauger zur Nebelmaschine. In meiner Fantasie."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-weekend-ticker-6",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Dansk-italiensk klubmøde – kendte du historien?",
+          "A Danish-Italian club meeting – did you know the story?",
+          "Ein dänisch-italienisches Clubtreffen – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "weekend-4",
+        "sources": [
+          "https://music.apple.com/us/album/superburro-single/6833057527"
+        ]
+      },
+      {
+        "id": "2026-W53-weekend-ticker-7",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Fra 60'er-blues til 80'er-glød – kendte du historien?",
+          "From ’60s blues to ’80s shine – did you know the story?",
+          "Vom 60er-Blues zum 80er-Glanz – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "weekend-5",
+        "sources": [
+          "https://www.tsugi.fr/xavier-de-rosnay-justice-le-score-de-gta-vi-est-un-album-de-justice-et-meme-plus-que-ca/"
+        ]
+      },
+      {
+        "id": "2026-W53-weekend-ticker-8",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Reprise med nyt fodarbejde – kendte du historien?",
+          "A reprise with new footwork – did you know the story?",
+          "Ein Comeback mit neuer Fußarbeit – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "weekend-13",
+        "sources": [
+          "https://www.youtube.com/watch?v=MH-oFfQMpIQ"
+        ]
+      },
+      {
+        "id": "2026-W53-weekend-ticker-9",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Dansk energi på Spinnin' – kendte du historien?",
+          "Danish energy on Spinnin' – did you know the story?",
+          "Dänische Energie auf Spinnin' – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "weekend-28",
+        "sources": [
+          "https://spinninrecords.com/releases/we-don-t-need-1/details"
+        ]
+      },
+      {
+        "id": "2026-W53-weekend-ticker-10",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "Rock møder Solomun – kendte du historien?",
+          "Rock meets Solomun – did you know the story?",
+          "Rock trifft Solomun – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "weekend-33",
+        "sources": [
+          "https://edmlife.com/solomun-turns-the-killers-somebody-told-me-into-a-closing-set-anthem-with-his-official-remix/"
+        ]
+      },
+      {
+        "id": "2026-W53-weekend-ticker-11",
+        "week": "2026-W53",
+        "show": "weekend",
+        "kind": "question",
+        "text": [
+          "En vokal i det ukendte – kendte du historien?",
+          "A voice in the unknown – did you know the story?",
+          "Eine Stimme im Unbekannten – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "weekend-34",
+        "sources": [
+          "https://electronicgroove.com/miss-monique-shares-new-single-the-unknown/"
+        ]
       }
     ],
     "retro": [
@@ -1654,6 +2355,211 @@
         ],
         "validFrom": "2026-12-29T00:00:00+01:00",
         "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-retro-ticker-2",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Hvilken kassette har du stadig liggende et sted?",
+          "Which cassette do you still have tucked away somewhere?",
+          "Welche Kassette hast du noch irgendwo liegen?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-retro-ticker-3",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "humour",
+        "text": [
+          "Mit gamle kassettebånd har flere kilometer end min cykel.",
+          "My old cassette has more mileage than my bike.",
+          "Meine alte Kassette hat mehr Kilometer als mein Fahrrad."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-retro-ticker-4",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Dansegulvet i 1978 eller rockradio i 1989?",
+          "The dance floor in 1978 or rock radio in 1989?",
+          "Tanzfläche 1978 oder Rockradio 1989?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-retro-ticker-5",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "humour",
+        "text": [
+          "Retro-morgenens dresscode: sutsko med pladesamlerattitude.",
+          "Retro morning dress code: slippers with a record collector's attitude.",
+          "Retro-Morgen-Dresscode: Hausschuhe mit Plattensammler-Attitüde."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-retro-ticker-6",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "To knuste hjerter i en varm garage – kendte du historien?",
+          "Two broken hearts in a sweltering garage – did you know the story?",
+          "Zwei gebrochene Herzen in einer heißen Garage – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-1",
+        "sources": [
+          "https://player-theband.net/media"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-7",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Gamle film, ny soul – kendte du historien?",
+          "Old films, new soul – did you know the story?",
+          "Alte Filme, neuer Soul – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-3",
+        "sources": [
+          "https://shorrockbirtlesgoble.com/little-river-band-reminiscing/"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-8",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Bakers egen sang – kendte du historien?",
+          "Baker's own song – did you know the story?",
+          "Bakers eigener Song – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-4",
+        "sources": [
+          "https://www.youtube.com/watch?v=2w6udgiojlE"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-9",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Tre sangskrivere i Eagles – kendte du historien?",
+          "Three Eagles songwriters – did you know the story?",
+          "Drei Eagles-Songwriter – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-7",
+        "sources": [
+          "https://www.youtube.com/watch?v=YWkkZcQcb5Q"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-10",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Disco med alvor – kendte du historien?",
+          "Disco with a serious side – did you know the story?",
+          "Disco mit ernstem Hintergrund – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-33",
+        "sources": [
+          "https://www.rhino.com/article/june-1976-candi-staton-hits-1-with-young-hearts-run-free"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-11",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Bas og discohistorie – kendte du historien?",
+          "Bass and disco history – did you know the story?",
+          "Bass und Discogeschichte – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-37",
+        "sources": [
+          "https://www.atasteofhoneymusic.com/bio"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-12",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Fra dansk rock til verden – kendte du historien?",
+          "From Danish rock to the world – did you know the story?",
+          "Vom dänischen Rock in die Welt – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-45",
+        "sources": [
+          "https://d-a-d.com/no-fuel-left-for-the-pilgrims/"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-13",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Et pophit fik en hilsen ude i rummet – kendte du historien?",
+          "A pop hit reached out into space – did you know the story?",
+          "Ein Pophit grüßte ins All – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-49",
+        "sources": [
+          "https://www.youtube.com/watch?v=ouyavO-LWxQ"
+        ]
+      },
+      {
+        "id": "2026-W53-retro-ticker-14",
+        "week": "2026-W53",
+        "show": "retro",
+        "kind": "question",
+        "text": [
+          "Kylies nye retning – kendte du historien?",
+          "Kylie's new direction – did you know the story?",
+          "Kylies neue Richtung – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "retro-50",
+        "sources": [
+          "https://www.stockaitkenwaterman.co.uk/kylie-better-the-devil-you-know"
+        ]
       }
     ],
     "tranceLaunch": [
@@ -1682,6 +2588,160 @@
         ],
         "validFrom": "2026-12-29T00:00:00+01:00",
         "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-2",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "Beachball, Spiral eller Nova – hvilken perle skal frem?",
+          "Beachball, Spiral or Nova – which gem gets your pick?",
+          "Beachball, Spiral oder Nova – welche Perle ist dein Favorit?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-3",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "humour",
+        "text": [
+          "Spiral på ni minutter? Jeg når lige at finde kaffekoppen.",
+          "Nine-minute Spiral? Just enough time to find my coffee mug.",
+          "Neun Minuten Spiral? Genug Zeit, meine Kaffeetasse zu finden."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-4",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "Hvilken tranceplade startede din musikrejse?",
+          "Which trance record started your musical journey?",
+          "Welche Trance-Platte hat deine Musikreise begonnen?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-5",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "humour",
+        "text": [
+          "Mit nytårsfitnessprogram består af faderløft.",
+          "My New Year fitness programme consists of lifting faders.",
+          "Mein Neujahrs-Fitnessprogramm besteht aus Faderheben."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-6",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "En solopgangsklassiker – kendte du historien?",
+          "A sunrise classic – did you know the story?",
+          "Ein Sonnenaufgangsklassiker – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "tranceLaunch-6",
+        "sources": [
+          "https://blackholerecordings.bandcamp.com/track/eugina-michael-woods-remix"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-7",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "Strandklassikeren – kendte du historien?",
+          "The beach classic – did you know the story?",
+          "Der Strandklassiker – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "tranceLaunch-7",
+        "sources": [
+          "https://www.youtube.com/watch?v=Vxoyvz1na-E"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-8",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "Et remixfrit tilbageblik – kendte du historien?",
+          "A look back at Whiteroom – did you know the story?",
+          "Ein Rückblick auf Whiteroom – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "tranceLaunch-8",
+        "sources": [
+          "https://www.youtube.com/watch?v=PV9Vsk5skiM"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-9",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "Over ni minutters trance – kendte du historien?",
+          "More than nine minutes of trance – did you know the story?",
+          "Über neun Minuten Trance – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "tranceLaunch-11",
+        "sources": [
+          "https://astateoftrance.bandcamp.com/album/spiral"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-10",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "Daniel Kandis Nova – kendte du historien?",
+          "Daniel Kandi's Nova – did you know the story?",
+          "Daniel Kandis Nova – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "tranceLaunch-12",
+        "sources": [
+          "https://www.youtube.com/watch?v=ftgBcZRWO6k"
+        ]
+      },
+      {
+        "id": "2026-W53-tranceLaunch-ticker-11",
+        "week": "2026-W53",
+        "show": "tranceLaunch",
+        "kind": "question",
+        "text": [
+          "En vokal med himmelhøjde – kendte du historien?",
+          "A sky-high vocal – did you know the story?",
+          "Eine himmelhohe Stimme – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "tranceLaunch-23",
+        "sources": [
+          "https://www.youtube.com/watch?v=nL1NI-HSh2A"
+        ]
       }
     ],
     "eurodance": [
@@ -1710,6 +2770,160 @@
         ],
         "validFrom": "2026-12-29T00:00:00+01:00",
         "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-2",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "90'ernes rave eller 00'ernes Clubland?",
+          "90s rave or 00s Clubland?",
+          "90er-Rave oder 00er-Clubland?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-3",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "humour",
+        "text": [
+          "Fløjten er stemt. Naboerne er ikke blevet spurgt.",
+          "The whistle is tuned. The neighbours weren't consulted.",
+          "Die Pfeife ist gestimmt. Die Nachbarn wurden nicht gefragt."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-4",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Hvilket klubomkvæd kan du stadig udenad?",
+          "Which club chorus do you still know by heart?",
+          "Welchen Clubrefrain kennst du noch auswendig?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-5",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "humour",
+        "text": [
+          "Dagens konditest: ét extended mix uden at sætte sig.",
+          "Today's fitness test: one extended mix without sitting down.",
+          "Heutiger Fitnesstest: ein Extended Mix ohne Hinsetzen."
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00"
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-6",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Janice Robinsons stemme – kendte du historien?",
+          "Janice Robinson's voice – did you know the story?",
+          "Janice Robinsons Stimme – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "eurodance-3",
+        "sources": [
+          "https://www.youtube.com/watch?v=XNIx7dDeSTk"
+        ]
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-7",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Fra parade til hitliste – kendte du historien?",
+          "From parade to chart – did you know the story?",
+          "Von der Parade in die Charts – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "eurodance-7",
+        "sources": [
+          "https://www.officialcharts.com/songs/da-hool-meet-her-at-the-love-parade/"
+        ]
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-8",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Fra computerspil til klubgulv – kendte du historien?",
+          "From computer game to club floor – did you know the story?",
+          "Vom Computerspiel auf die Tanzfläche – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "eurodance-8",
+        "sources": [
+          "https://www.nme.com/news/music/zombie-nation-1307787"
+        ]
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-9",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Scooter på hitlisten – kendte du historien?",
+          "Scooter on the charts – did you know the story?",
+          "Scooter in den Charts – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "eurodance-21",
+        "sources": [
+          "https://www.officialcharts.com/songs/scooter-the-logical-song/"
+        ]
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-10",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Da en bankrådgiver troede på fløjten – kendte du historien?",
+          "The bank adviser who believed in the whistle – did you know the story?",
+          "Als ein Bankberater an den Pfiff glaubte – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "eurodance-22",
+        "sources": [
+          "https://finansforbundet.dk/dk/nyheder/2024/dj-aligator-takker-bankraadgiver-efter-24-aar-du-har-aendret-mit-liv/"
+        ]
+      },
+      {
+        "id": "2026-W53-eurodance-ticker-11",
+        "week": "2026-W53",
+        "show": "eurodance",
+        "kind": "question",
+        "text": [
+          "Bart Claessens klubbanger – kendte du historien?",
+          "Bart Claessen's club anthem – did you know the story?",
+          "Bart Claessens Clubhit – kanntest du die Geschichte?"
+        ],
+        "validFrom": "2026-12-29T00:00:00+01:00",
+        "validUntil": "2027-01-03T19:00:00+01:00",
+        "trackId": "eurodance-23",
+        "sources": [
+          "https://www.top40.nl/barthezz/barthezz-on-the-move-6088"
+        ]
       }
     ]
   },

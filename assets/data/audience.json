@@ -1,22 +1,17 @@
 {
-  "from": "2026-12-20T00:00:00+01:00",
-  "until": "2026-12-31T00:00:00+01:00",
+  "from": "2026-12-27T19:00:00+01:00",
+  "until": "2027-01-03T19:00:00+01:00",
   "chat": [
-    "Hvilken sang kan få dig op af sofaen? Svar med en emote og et musikønske!",
-    "Which song gets you off the sofa? Drop an emote and a request!",
-    "Welcher Song holt dich vom Sofa? Schick ein Emote und einen Musikwunsch!"
+    "Emote-tjek! Send et humørikon – hvilket nummer redder din dag?",
+    "Emote check! Drop your mood – which song makes your day?",
+    "Emote-Check! Zeig deine Stimmung – welcher Song rettet deinen Tag?"
   ],
   "community": [
-    "Jeg har gemt en plads til dig. Følg mig på Twitch, og kom ind og sig hej!",
-    "I've saved you a spot. Follow me on Twitch and come say hello!",
-    "Ich habe dir einen Platz freigehalten. Folge mir auf Twitch und sag Hallo!"
+    "Dit dansegulv er her. Følg mig på Twitch, og gør 2027 til vores musikår!",
+    "Your dance floor is here. Follow me on Twitch and make 2027 our music year!",
+    "Deine Tanzfläche ist hier. Folge mir auf Twitch – 2027 wird unser Musikjahr!"
   ],
   "shows": [
-    {
-      "title": "Retro Hits",
-      "start": "2026-12-27T08:00:00+01:00",
-      "end": "2026-12-27T12:00:00+01:00"
-    },
     {
       "title": "Pop Up · Morning Hits",
       "start": "2026-12-28T08:00:00+01:00",
@@ -26,6 +21,16 @@
       "title": "Trance Tuesday",
       "start": "2026-12-29T18:00:00+01:00",
       "end": "2026-12-29T21:00:00+01:00"
+    },
+    {
+      "title": "Weekend",
+      "start": "2027-01-02T16:00:00+01:00",
+      "end": "2027-01-02T19:00:00+01:00"
+    },
+    {
+      "title": "Retro Hits",
+      "start": "2027-01-03T08:00:00+01:00",
+      "end": "2027-01-03T12:00:00+01:00"
     }
   ],
   "personal": true
