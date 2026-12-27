@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "directorySource": "https://twitchtracker.com/channels/ranking/danish",
   "channels": [
     {
@@ -171,6 +171,20 @@
       "source": "https://streamdjs.com/djs/dj-flint",
       "reviewedAt": "2026-12-26",
       "evidence": "Danish DJ; Eurodance, hands-up and trance DJ sets"
+    },
+    {
+      "login": "otto_skov",
+      "name": "Otto Skov",
+      "source": "https://streamdjs.com/djs/otto-skov",
+      "reviewedAt": "2026-12-27",
+      "evidence": "Danish-language DJ channel playing pop, with broadcasts in the DJs category."
+    },
+    {
+      "login": "djtazdk",
+      "name": "DJ TaZ DK",
+      "source": "https://streamdjs.com/djs/djtazdk",
+      "reviewedAt": "2026-12-27",
+      "evidence": "DJ streams in Danish and English, with house, techno and trance in the DJs category."
     }
   ]
 }
