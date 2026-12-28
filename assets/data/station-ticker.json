@@ -136,50 +136,6 @@
       "until": "2026-12-15T21:00:00+01:00"
     },
     {
-      "id": "daily-2026-12-27-djvejnaa",
-      "kind": "community",
-      "href": "https://www.twitch.tv/djvejnaa",
-      "until": "2026-12-28T12:00:00+01:00",
-      "text": [
-        "Kanalportræt · DJ Vejnaa finder vinyl og favoritter fra 80’erne og 90’erne frem på Twitch",
-        "Channel spotlight · DJ Vejnaa spins vinyl and favourites from the ’80s and ’90s on Twitch",
-        "Kanalporträt · DJ Vejnaa legt auf Twitch Vinyl und Lieblingstracks aus den 80ern und 90ern auf"
-      ]
-    },
-    {
-      "id": "daily-2026-12-27-heart-of-music",
-      "kind": "community",
-      "href": "https://www.twitch.tv/heart_of_music",
-      "until": "2026-12-28T12:00:00+01:00",
-      "text": [
-        "Kanalportræt · Heart Of Music spiller house, techno og trance på Twitch",
-        "Channel spotlight · Heart Of Music plays house, techno and trance on Twitch",
-        "Kanalporträt · Heart Of Music legt auf Twitch House, Techno und Trance auf"
-      ]
-    },
-    {
-      "id": "daily-2026-12-27-egoe-music",
-      "kind": "community",
-      "href": "https://www.twitch.tv/egoe_music",
-      "until": "2026-12-28T12:00:00+01:00",
-      "text": [
-        "Kanaltip · Hos egoe_music mødes eurodance, klubnumre og retrohits",
-        "Channel tip · Find eurodance, club tracks and retro hits at egoe_music",
-        "Kanaltipp · Bei egoe_music treffen Eurodance, Clubtracks und Retrohits aufeinander"
-      ]
-    },
-    {
-      "id": "daily-2026-12-27-otto-skov",
-      "kind": "community",
-      "href": "https://www.twitch.tv/otto_skov",
-      "until": "2026-12-28T12:00:00+01:00",
-      "text": [
-        "Kanalportræt · Otto Skov serverer pop og tørre jokes på sin dansksprogede Twitch-kanal",
-        "Channel spotlight · Otto Skov serves up pop and dry humour on his Danish-language Twitch channel",
-        "Kanalporträt · Otto Skov verbindet Pop mit trockenem Humor auf seinem dänischsprachigen Twitch-Kanal"
-      ]
-    },
-    {
       "id": "launch-2027-weekend",
       "kind": "community",
       "href": "/#show-playlists",
@@ -225,6 +181,50 @@
         "Classic Dance #90 #00 · 07/01 kl. 18:30–21:30 · 2027-spillelisten er klar!",
         "Classic Dance #90 #00 · 07/01 18:30–21:30 CET · The 2027 playlist is ready!",
         "Classic Dance #90 #00 · 07.01. 18:30–21:30 Uhr MEZ · Die Playlist für 2027 ist bereit!"
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-retrofox",
+      "kind": "community",
+      "href": "https://www.twitch.tv/retrofoxdj",
+      "until": "2026-12-29T12:00:00+01:00",
+      "text": [
+        "Kanalportræt · RetroFoxDJ spiller pop fra 70’erne, 80’erne og 90’erne med afstikkere til rock og country",
+        "Channel spotlight · RetroFoxDJ plays ’70s, ’80s and ’90s pop with detours into rock and country",
+        "Kanalporträt · RetroFoxDJ spielt Pop aus den 70ern, 80ern und 90ern mit Abstechern zu Rock und Country"
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-elle",
+      "kind": "community",
+      "href": "https://www.twitch.tv/dj_elle",
+      "until": "2026-12-29T12:00:00+01:00",
+      "text": [
+        "Kanalportræt · DJ Elle gik fra diskoteker i 90’erne og 00’erne og mobildisko til Twitch",
+        "Channel spotlight · DJ Elle went from ’90s and ’00s clubs and mobile discos to Twitch",
+        "Kanalporträt · DJ Elle wechselte von Clubs der 90er und 2000er und mobilen Discos zu Twitch"
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-grooves",
+      "kind": "community",
+      "href": "https://www.twitch.tv/d1rtygrooves",
+      "until": "2026-12-29T12:00:00+01:00",
+      "text": [
+        "Kanaltip · d1rtyGrooves mixer hands up, trance og eurodance fra cd og vinyl",
+        "Channel tip · d1rtyGrooves mixes hands up, trance and eurodance from CD and vinyl",
+        "Kanaltipp · d1rtyGrooves mixt Hands Up, Trance und Eurodance von CD und Vinyl"
+      ]
+    },
+    {
+      "id": "daily-2026-12-28-cirkus",
+      "kind": "community",
+      "href": "https://www.facebook.com/events/1168907095769254/",
+      "until": "2026-12-28T16:00:00+01:00",
+      "text": [
+        "28. dec. kl. 16 · Meat City Music Club, København · Cirkus uden Cykellygter med bl.a. Bongo & Pusk og tadoh",
+        "28 Dec, 16:00 · Meat City Music Club, Copenhagen · Cirkus uden Cykellygter with Bongo & Pusk, tadoh and more",
+        "28. Dez., 16 Uhr · Meat City Music Club, Kopenhagen · Cirkus uden Cykellygter mit u. a. Bongo & Pusk und tadoh"
       ]
     }
   ],

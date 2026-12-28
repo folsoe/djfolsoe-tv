@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "directorySource": "https://twitchtracker.com/channels/ranking/danish",
   "channels": [
     {
@@ -185,6 +185,13 @@
       "source": "https://streamdjs.com/djs/djtazdk",
       "reviewedAt": "2026-12-27",
       "evidence": "DJ streams in Danish and English, with house, techno and trance in the DJs category."
+    },
+    {
+      "login": "retrofoxdj",
+      "name": "RetroFoxDJ",
+      "source": "https://twitchtracker.com/retrofoxdj",
+      "reviewedAt": "2026-12-28",
+      "evidence": "Danish-language DJ channel playing pop from the 1970s to the 1990s, plus country and rock."
     }
   ]
 }
