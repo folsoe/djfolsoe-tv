@@ -148,3 +148,76 @@ html[data-djf-home] #main#main #road27 .road27-motion{position:absolute;z-index:
 #road27[data-motion="paused"] :is(.road27-fireworks,.road27-spotlights,.road27-lights,.road27-reveal-pyro){visibility:hidden}
 @media(max-width:440px){html[data-djf-home] #main#main #road27 .road27-motion{padding:5px 8px;min-height:30px;font-size:.65rem;top:6px;right:6px}#road27 .road27-stage-tag{font-size:.64rem;max-width:90%}}
 @media(prefers-reduced-motion:reduce){#road27::after,#road27 *::before,#road27 *::after{animation:none!important}#road27 .road27-reveal-pyro{display:none!important}}
+
+/* January launch: compact calendar links in the existing New Year feature. */
+#road27 .road27-january{margin:0 0 14px;min-width:0}
+html[data-djf-home] #main#main #road27 #road27-january-title{margin:0 0 8px;padding:0;color:#ffe1a1!important;font:800 clamp(.83rem,1.05vw,.98rem)/1.25 var(--station-text,system-ui,sans-serif);letter-spacing:.045em;text-transform:uppercase;text-shadow:none!important}
+#road27 .road27-january-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;min-width:0}
+html[data-djf-home] #main#main #road27 .road27-january-card{
+  min-width:0;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:4px 8px;
+  min-height:59px;padding:9px 10px 9px 12px;border:1px solid #ffffff24;border-left:3px solid var(--road27-show-accent,#ffd480);
+  border-radius:8px;background:linear-gradient(115deg,#ffffff0c,#ffffff04);color:#fff3e5!important;text-decoration:none!important;
+  transition:background .15s,border-color .15s,box-shadow .15s;line-height:1.2;
+}
+#road27 .road27-january-card[data-show="weekend"]{--road27-show-accent:#ff9e61}
+#road27 .road27-january-card[data-show="retro"]{--road27-show-accent:#ffa0c6}
+#road27 .road27-january-card[data-show="trance"]{--road27-show-accent:#60dfed}
+#road27 .road27-january-card[data-show="eurodance"]{--road27-show-accent:#e8ff68}
+#road27 .road27-january-name{grid-column:1;grid-row:1;color:#fff4ec;font-size:clamp(.84rem,1.1vw,.98rem);font-weight:800;min-width:0;overflow-wrap:anywhere;letter-spacing:normal}
+#road27 .road27-january-time{grid-column:1;grid-row:2;color:#ffdd9e;font-size:clamp(.75rem,.94vw,.86rem);font-weight:700;font-variant-numeric:tabular-nums;min-width:0}
+#road27 .road27-january-arrow{grid-column:2;grid-row:1/span 2;align-self:center;color:var(--road27-show-accent,#ffd480);font-size:1.12rem;font-weight:850}
+html[data-djf-home] #main#main #road27 .road27-january-card:is(:hover,:focus-visible){background:#ffffff18;border-color:var(--road27-show-accent,#ffd480);box-shadow:0 0 12px #fff2;outline:2px solid transparent;filter:none}
+html[data-djf-home] #main#main #road27 .road27-january-card:focus-visible{outline-color:#fff1b1;outline-offset:2px}
+@media(max-width:440px){#road27 .road27-january-grid{grid-template-columns:minmax(0,1fr)}html[data-djf-home] #main#main #road27 .road27-january-card{min-height:53px;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){#road27 .road27-january-card{transition:none!important}}
+
+/* Permanent rolling programme; independent of the New Year's reveal. */
+html[data-djf-home] #main#main #upcoming-shows[hidden],#upcoming-shows img[hidden]{display:none!important}
+html[data-djf-home] #main#main #upcoming-shows{
+  --next-accent:#67e8f9;display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);align-items:center;gap:clamp(16px,2.4vw,36px);
+  position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;margin:clamp(14px,2vw,24px) 0!important;padding:clamp(18px,2.6vw,36px);
+  border:1px solid color-mix(in srgb,var(--next-accent) 70%,#665779)!important;border-radius:24px;
+  background:radial-gradient(ellipse at 2% 5%,#552459 0%,transparent 55%),radial-gradient(ellipse at 90% 100%,color-mix(in srgb,var(--next-accent) 24%,#17223d) 0%,transparent 52%),linear-gradient(130deg,#17132e,#080d21)!important;
+  box-shadow:0 14px 40px #0005,inset 0 1px 0 #fff2;color:#fff!important
+}
+#upcoming-shows::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#ff9c59,#ffa0c6,#67e8f9,#eaff46);pointer-events:none}
+#upcoming-shows .upcoming-copy,#upcoming-shows .upcoming-stage{min-width:0}
+#upcoming-shows .upcoming-brand{display:flex;align-items:center;gap:7px;letter-spacing:.13em;font-weight:800;font-size:.78rem;color:#e0e6ff}
+#upcoming-shows .upcoming-brand span{width:9px;height:9px;border-radius:50%;background:var(--next-accent);box-shadow:0 0 12px var(--next-accent)}
+html[data-djf-home] #main#main #upcoming-shows h2{color:#fff9ee!important;text-shadow:0 3px 20px #000a!important;font:900 clamp(2rem,4vw,3.8rem)/1.04 var(--station-display,system-ui,sans-serif);letter-spacing:-.05em;margin:10px 0 12px;max-width:none;overflow-wrap:anywhere}
+html[data-djf-home] #main#main #upcoming-shows p.upcoming-intro{color:#e9e4fa!important;font:500 clamp(.93rem,1.15vw,1.04rem)/1.45 var(--station-text,system-ui,sans-serif);margin:0 0 14px;text-shadow:none!important}
+#upcoming-shows .upcoming-rows{display:grid;gap:7px;margin:12px 0 14px}
+html[data-djf-home] #main#main #upcoming-shows .upcoming-row{
+  display:grid;grid-template-columns:50px minmax(0,1fr) auto;align-items:center;gap:10px;min-width:0;padding:7px 10px;
+  text-decoration:none!important;color:#f9f4ff!important;border:1px solid #ffffff20;border-left:3px solid var(--show-accent,#67e8f9);border-radius:8px;
+  background:#ffffff0b;transition:background .15s,box-shadow .15s;
+}
+#upcoming-shows .upcoming-row[data-next="true"]{background:linear-gradient(100deg,color-mix(in srgb,var(--show-accent) 19%,#24203c),#322744);border-color:color-mix(in srgb,var(--show-accent) 48%,#594b68);border-left-width:4px}
+#upcoming-shows .upcoming-row img{width:50px;height:42px;object-fit:contain;display:block;min-width:0}
+#upcoming-shows .upcoming-row-copy{display:grid;gap:3px;min-width:0}
+#upcoming-shows .upcoming-row-copy strong{font:800 clamp(.88rem,1.2vw,1.02rem)/1.2 var(--station-text,system-ui,sans-serif);overflow-wrap:anywhere}
+#upcoming-shows .upcoming-row-date{font:700 clamp(.73rem,.98vw,.86rem)/1.2 var(--station-text,system-ui,sans-serif);color:#e5e0fa;font-variant-numeric:tabular-nums}
+#upcoming-shows .upcoming-row-end{color:var(--show-accent);font-weight:780;font-size:.74rem;white-space:nowrap}
+html[data-djf-home] #main#main #upcoming-shows .upcoming-row:is(:hover,:focus-visible){background:#ffffff18;outline:2px solid var(--show-accent);outline-offset:1px}
+#upcoming-shows .upcoming-empty{color:#fff!important;font-weight:700}
+#upcoming-shows .upcoming-actions{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+html[data-djf-home] #main#main #upcoming-shows .upcoming-watch{display:inline-flex;align-items:center;min-height:44px;background:var(--next-accent)!important;color:#161420!important;border-radius:8px;padding:8px 16px;font-weight:850;text-decoration:none!important}
+html[data-djf-home] #main#main #upcoming-shows .upcoming-listen{display:inline-flex;align-items:center;min-height:44px;color:#eddaff!important;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+#upcoming-shows .upcoming-stage{display:grid;gap:10px}
+#upcoming-shows .upcoming-art{position:relative;display:grid;place-items:center;aspect-ratio:2/1;min-width:0;overflow:hidden;border:1px solid color-mix(in srgb,var(--next-accent) 75%,#5f4378);border-radius:17px;background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--next-accent) 24%,#16132b),#10152c 75%);box-shadow:0 0 25px color-mix(in srgb,var(--next-accent) 25%,transparent)}
+#upcoming-shows .upcoming-art img{width:75%;height:75%;object-fit:contain;display:block;filter:drop-shadow(0 5px 14px #0008)}
+#upcoming-shows .upcoming-art-copy{position:absolute;bottom:10px;left:10px;right:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#090e22e8;border:1px solid #ffffff28;border-radius:8px;padding:8px 10px}
+#upcoming-shows .upcoming-art-label{color:var(--next-accent);font-size:.77rem;font-weight:850;letter-spacing:.04em;text-transform:uppercase}
+#upcoming-shows .upcoming-feature-title{color:#fff;font-size:clamp(.83rem,1.2vw,1.05rem);font-weight:850}
+#upcoming-shows .upcoming-countdown{position:relative;overflow:hidden;padding:10px 13px 12px;border:1px solid #ffffff34;border-radius:15px;background:linear-gradient(130deg,#28213c,#10182c)}
+#upcoming-shows .upcoming-countdown-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+#upcoming-shows .upcoming-countdown-head strong{color:var(--next-accent);font-weight:850;font-size:.81rem;text-transform:uppercase;letter-spacing:.055em}
+#upcoming-shows .upcoming-clock-date{color:#e9ddf9;font-size:.78rem}
+#upcoming-shows .upcoming-digits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+#upcoming-shows .upcoming-digits>div{display:grid;place-items:center;gap:2px;min-width:0;border:1px solid #ffffff22;border-radius:8px;background:#0d1025c9;padding:5px 2px 6px}
+#upcoming-shows .upcoming-digits b{color:var(--next-accent);font:900 clamp(1.4rem,3.3vw,2.4rem)/1.05 var(--station-display,system-ui,sans-serif);font-variant-numeric:tabular-nums;letter-spacing:-.05em;text-shadow:0 0 14px color-mix(in srgb,var(--next-accent) 38%,transparent)}
+#upcoming-shows .upcoming-digits span{color:#e0daf4;font-weight:650;font-size:clamp(.61rem,1vw,.76rem)}
+#upcoming-shows .upcoming-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){html[data-djf-home] #main#main #upcoming-shows{grid-template-columns:1fr;gap:16px;padding:clamp(13px,3.5vw,25px)}#upcoming-shows .upcoming-stage{grid-row:1}#upcoming-shows .upcoming-digits b{font-size:clamp(1.55rem,6.6vw,2.6rem)}}
+@media(max-width:440px){html[data-djf-home] #main#main #upcoming-shows .upcoming-row{grid-template-columns:40px minmax(0,1fr);gap:4px 8px;padding:7px 8px}#upcoming-shows .upcoming-row img{width:40px;height:38px;grid-row:1/span 2}#upcoming-shows .upcoming-row-end{grid-column:2;font-size:.68rem}#upcoming-shows .upcoming-art-copy{padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){#upcoming-shows *{transition:none!important}}

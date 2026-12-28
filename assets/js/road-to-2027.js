@@ -10,9 +10,14 @@
     {date:'30/12',title:['Sendefri','No broadcast','Sendefrei'],tone:'off'},
     {date:'31/12',title:['Hemmelig nytårsoverraskelse','Secret New Year’s surprise','Geheime Silvesterüberraschung'],tone:'secret',at:'2026-12-31T12:00:00+01:00'}
   ];
+  const january=[{"key":"weekend","title":"Weekend","date":"2027-01-02","time":"16:00–19:00"},{"key":"retro","title":"Retro Hits","date":"2027-01-03","time":"08:00–12:00"},{"key":"trance","title":"Trance Tuesday","date":"2027-01-05","time":"18:30–21:30"},{"key":"eurodance","title":"Classic Dance #90 #00","date":"2027-01-07","time":"18:30–21:30"}];
+  const regularPlaylistAt=Date.parse('2026-12-29T21:00:00+01:00');
+  let januaryKey='';
   const copy={
     heading:['På vej mod','On the way to','Auf dem Weg ins Jahr'],
-    later:['Årets sidste Trance Tuesday – og en stor overraskelse den 31. december.','The final Trance Tuesday of the year – and a big surprise on 31 December.','Der letzte Trance Tuesday des Jahres – und eine große Überraschung am 31. Dezember.'],
+    later:["Årets sidste Trance Tuesday, en hemmelig nytårsoverraskelse og starten på musikåret 2027.","The final Trance Tuesday of the year, a secret New Year’s surprise and the start of our 2027 music year.","Der letzte Trance Tuesday des Jahres, eine geheime Silvesterüberraschung und der Start ins Musikjahr 2027."],
+    januaryHeading:['De første shows i 2027','The first shows of 2027','Die ersten Shows 2027'],
+    januaryPlaylist:['Se playlisten','See the playlist','Playlist ansehen'],
     tease:['En nytårsoverraskelse venter','A New Year’s surprise awaits','Eine Silvesterüberraschung wartet'],
     revealing:['Afsløringen er i gang','The reveal is underway','Die Enthüllung beginnt'],
     revealClock:['Afsløring om','Reveal in','Enthüllung in'],
@@ -84,6 +89,24 @@
       div.append(date,title);return div;
     }));
   }
+  function paintJanuary(now,l){
+    const isLaunch=now<regularPlaylistAt,key=l+':'+isLaunch;
+    if(januaryKey===key)return;
+    const grid=$('.road27-january-grid');
+    if(!grid)return;
+    const active=grid.contains(document.activeElement)?document.activeElement?.dataset?.show:null;
+    januaryKey=key;text('#road27-january-title',copy.januaryHeading[l]);
+    grid.replaceChildren(...january.map(s=>{
+      const a=document.createElement('a');a.className='road27-january-card';a.dataset.show=s.key;
+      a.href='#'+(isLaunch?'launch-playlist-':'playlist-')+s.key;
+      const name=document.createElement('strong');name.className='road27-january-name';name.textContent=s.title;
+      const time=document.createElement('span');time.className='road27-january-time';time.textContent=s.date.slice(8)+'/'+s.date.slice(5,7)+' · '+s.time;
+      const arrow=document.createElement('span');arrow.className='road27-january-arrow';arrow.textContent='→';arrow.setAttribute('aria-hidden','true');
+      a.setAttribute('aria-label',s.title+' · '+time.textContent+' · '+copy.januaryPlaylist[l]);
+      a.append(name,time,arrow);return a;
+    }));
+    if(active)grid.querySelector('[data-show="'+active+'"]')?.focus({preventScroll:true});
+  }
   function draw(){
     const now=Date.now();panel.hidden=now<start||now>=end;if(panel.hidden)return;
     const l=Math.max(0,langs.indexOf(document.documentElement.lang.slice(0,2)));
@@ -100,7 +123,7 @@
       text('#road27-countdown-label',(unlocked?copy.midnight:copy.revealClock)[l]);
       text('[data-road-clock-date]',(unlocked?copy.midnightDate:copy.clockDate)[l]);
       const watch=$('.road27-copy .road27-watch');watch.firstChild.textContent=copy.watch[l]+' ';
-      text('.road27-copy .road27-listen',copy.listen[l]);paintRows(now,l,unlocked);
+      text('.road27-copy .road27-listen',copy.listen[l]);paintRows(now,l,unlocked);paintJanuary(now,l);
       const reveal=$('.road27-reveal');reveal.hidden=!unlocked;
       if(unlocked){
         text('[data-road-reveal-kicker]',loaded?t(loaded.kicker,l):copy.pendingKicker[l]);
