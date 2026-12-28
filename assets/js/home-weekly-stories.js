@@ -18,7 +18,7 @@
     life: ['Musikminder', 'Music memories', 'Musikerinnerungen'],
     humor: ['Fra studiet · fiktiv', 'From the studio · fiction', 'Aus dem Studio · fiktiv'],
   };
-  let bulletin, currentLists, launchLists; const previewAt=Date.parse('2026-12-29T00:00:00+01:00'), launchAt=Date.parse('2026-12-29T21:00:00+01:00');
+  let bulletin, currentLists, launchLists; const previewAt=Date.parse('2026-12-28T00:00:00+01:00'), launchAt=Date.parse('2026-12-29T21:00:00+01:00');
   const languageIndex = () => Math.max(0, languages.indexOf(document.documentElement.lang.split('-')[0]));
   const copy = (values, lang) => Array.isArray(values) && typeof values[lang] === 'string' ? values[lang] : '';
 
