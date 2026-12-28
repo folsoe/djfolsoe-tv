@@ -6,14 +6,13 @@
   const locales=['da-DK','en-GB','de-DE'],langs=['da','en','de'];
   const $=s=>panel.querySelector(s),t=(v,l)=>v[l]||v[0];
   const rows=[
-    {date:'28/12 · 08:00–12:00',title:['Pop Up · Morning Hits','Pop Up · Morning Hits','Pop Up · Morning Hits'],tone:'morning',at:'2026-12-28T08:00:00+01:00'},
     {date:'29/12 · 18:00–21:00',title:['Trance Tuesday','Trance Tuesday','Trance Tuesday'],tone:'trance',at:'2026-12-29T18:00:00+01:00'},
     {date:'30/12',title:['Sendefri','No broadcast','Sendefrei'],tone:'off'},
     {date:'31/12',title:['Hemmelig nytårsoverraskelse','Secret New Year’s surprise','Geheime Silvesterüberraschung'],tone:'secret',at:'2026-12-31T12:00:00+01:00'}
   ];
   const copy={
     heading:['På vej mod','On the way to','Auf dem Weg ins Jahr'],
-    later:['De sidste musikshows i 2026 – og en stor overraskelse den 31. december.','The final music shows of 2026 – and a big surprise on 31 December.','Die letzten Musikshows 2026 – und eine große Überraschung am 31. Dezember.'],
+    later:['Årets sidste Trance Tuesday – og en stor overraskelse den 31. december.','The final Trance Tuesday of the year – and a big surprise on 31 December.','Der letzte Trance Tuesday des Jahres – und eine große Überraschung am 31. Dezember.'],
     tease:['En nytårsoverraskelse venter','A New Year’s surprise awaits','Eine Silvesterüberraschung wartet'],
     revealing:['Afsløringen er i gang','The reveal is underway','Die Enthüllung beginnt'],
     revealClock:['Afsløring om','Reveal in','Enthüllung in'],

@@ -56,7 +56,7 @@
     const open = new Set([...root.querySelectorAll('details[open]')].map(item => item.dataset.story));
     let available=shows;
     if(bulletin.week==='2026-W53'){
-      const december=[['popup','Pop Up · Morning Hits','/shows/pop-up/'],['tranceYearEnd','Trance Tuesday · 29/12','/shows/trance-tuesday/']];
+      const december=[['tranceYearEnd','Trance Tuesday · 29/12','/shows/trance-tuesday/']];
       const january=[['weekend','Weekend · 02/01','/shows/weekend/'],['retro','Retro Hits · 03/01','/shows/retro-hits/'],['tranceLaunch','Trance Tuesday · 05/01','/shows/trance-tuesday/'],['eurodance','Classic Dance #90 #00 · 07/01','/shows/eurodance/']];
       available=(Date.now()<previewAt?december:Date.now()<launchAt?[...december,...january]:january).filter(([k])=>bulletin.playlistIds[k]===(k==='tranceLaunch'?launchLists?.shows?.trance?.id:january.some(([j])=>j===k)?launchLists?.shows?.[k]?.id:currentLists?.shows?.[k]?.id));
     }
