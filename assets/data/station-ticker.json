@@ -61,30 +61,6 @@
       ]
     },
     {
-      "id": "road27-1",
-      "kind": "community",
-      "href": "/#playlist-tranceYearEnd",
-      "from": "2026-12-27T12:00:00+01:00",
-      "until": "2026-12-29T21:00:00+01:00",
-      "text": [
-        "På vej mod 2027 · Trance Tuesday 29/12 kl. 18–21 · Ingen stream 30/12",
-        "On the way to 2027 · Trance Tuesday 29/12 18–21 CET · No stream 30/12",
-        "Auf dem Weg ins Jahr 2027 · Trance Tuesday 29.12. 18–21 Uhr · 30.12. sendefrei"
-      ]
-    },
-    {
-      "id": "road27-2",
-      "kind": "community",
-      "href": "https://www.twitch.tv/djfolsoe",
-      "from": "2026-12-29T21:00:00+01:00",
-      "until": "2026-12-31T00:00:00+01:00",
-      "text": [
-        "På vej mod 2027 · Vi holder fri den 30. december.",
-        "On the way to 2027 · No stream on 30 December.",
-        "Auf dem Weg ins Jahr 2027 · Am 30. Dezember ist sendefrei."
-      ]
-    },
-    {
       "id": "djfolsoe-discord-community",
       "kind": "community",
       "href": "https://folsoetv.dk/discord/",
@@ -235,12 +211,6 @@
       "at": "2026-12-27T08:00:00+01:00",
       "end": "2026-12-27T12:00:00+01:00",
       "href": "/#playlist-retro"
-    },
-    {
-      "title": "Trance Tuesday",
-      "at": "2026-12-29T18:00:00+01:00",
-      "end": "2026-12-29T21:00:00+01:00",
-      "href": "/#playlist-tranceYearEnd"
     }
   ]
 }

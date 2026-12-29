@@ -34,10 +34,8 @@
     "tranceYearEnd": {
       "name": "Trance Tuesday",
       "id": "06ysaeialO17YsnCgzS1gf",
-      "date": "2026-12-29",
-      "start": "18:00",
-      "end": "21:00",
-      "path": "/shows/trance-tuesday/"
+      "path": "/shows/trance-tuesday/",
+      "archive": true
     }
   },
   "week": "2026-W52",
