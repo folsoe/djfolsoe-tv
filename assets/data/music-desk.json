@@ -1,7 +1,54 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stories": [
+    {
+      "id": "hessle-audio-20-kappa-futurfestival-2027",
+      "date": "2026-12-29",
+      "kind": "upcoming",
+      "title": [
+        "Hessle Audio fylder 20 år og samler stifterne ved DJ-pulten i Torino",
+        "Hessle Audio’s founders share the decks in Turin for the label’s 20th",
+        "Hessle Audio wird 20 und bringt seine Gründer in Turin ans DJ-Pult"
+      ],
+      "intro": [
+        "Ben UFO, Pearson Sound og Pangaea markerer jubilæet på Kappa FuturFestival. Deres fælles historie begyndte med dubstep på Sub FM.",
+        "Ben UFO, Pearson Sound and Pangaea mark the anniversary at Kappa FuturFestival. Their story together began with dubstep on Sub FM.",
+        "Ben UFO, Pearson Sound und Pangaea feiern das Jubiläum beim Kappa FuturFestival. Ihre gemeinsame Geschichte begann mit Dubstep auf Sub FM."
+      ],
+      "story": [
+        "Kappa FuturFestival har sat Hessle Audios tre stiftere på programmet til et fælles jubilæumssæt. Ben UFO, Pearson Sound og Pangaea markerer 20 år med deres pladeselskab ved festivalen, som finder sted 2.–4. juli 2027 i Parco Dora i Torino.\n\nHistorien begyndte i Leeds i 2007. I et interview med Red Bull Music Academy fortæller Ben UFO om tiden på Sub FM, hvor trioen spillede dubstep og løbende fik tilsendt ny musik. Hessle Audio gav dem en måde at udgive de numre, der ellers først og fremmest cirkulerede blandt DJs. Kataloget voksede med forbindelser til house, techno og jungle. På opsamlingen 116 & Rising fra 2011 står Pangaeas Run Out og Pearson Sounds Stifle side om side med bidrag fra blandt andre Blawan og James Blake.\n\nDet gør jubilæet til mere end et tilbageblik på en bestemt periode i britisk klubmusik. De tre stiftere har brugt både radioen, pladeselskabet og DJ-pulten til at sætte plader fra forskellige scener i forbindelse med hinanden. I Torino er det den fælles praksis, de vender tilbage til.",
+        "Kappa FuturFestival has booked Hessle Audio’s three founders for a joint anniversary set. Ben UFO, Pearson Sound and Pangaea will mark 20 years of their label at the festival, which takes place at Turin’s Parco Dora from 2 to 4 July 2027.\n\nThe story began in Leeds in 2007. In a Red Bull Music Academy interview, Ben UFO recalls the trio playing dubstep on Sub FM and receiving new music week after week. Hessle Audio gave them a way to release records that were circulating among DJs. The catalogue grew to make connections with house, techno and jungle. Its 2011 compilation 116 & Rising places Pangaea’s Run Out and Pearson Sound’s Stifle alongside contributions from artists including Blawan and James Blake.\n\nThat history makes the anniversary more than a look back at one era of British club music. The founders have used radio, the label and the DJ booth to bring records from different scenes together. In Turin, they return to the practice they built together.",
+        "Das Kappa FuturFestival hat die drei Gründer von Hessle Audio für ein gemeinsames Jubiläumsset angekündigt. Ben UFO, Pearson Sound und Pangaea feiern 20 Jahre ihres Labels beim Festival, das vom 2. bis 4. Juli 2027 im Parco Dora in Turin stattfindet.\n\nDie Geschichte begann 2007 in Leeds. Im Gespräch mit der Red Bull Music Academy erinnert sich Ben UFO an Sub FM, wo das Trio Dubstep spielte und Woche für Woche neue Musik zugeschickt bekam. Hessle Audio bot den dreien die Möglichkeit, Stücke zu veröffentlichen, die bis dahin vor allem unter DJs kursierten. Der Katalog knüpfte mit der Zeit Verbindungen zu House, Techno und Jungle. Auf der Compilation 116 & Rising von 2011 stehen Pangaeas Run Out und Pearson Sounds Stifle neben Beiträgen von Blawan und James Blake.\n\nDamit ist das Jubiläum mehr als ein Rückblick auf eine bestimmte Phase britischer Clubmusik. Im Radio, auf dem Label und am DJ-Pult brachten die Gründer Platten aus unterschiedlichen Szenen zusammen. In Turin kehren sie zu dieser gemeinsamen Praxis zurück."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kappafuturfestival.it/en/",
+          "label": "Kappa FuturFestival · Dates and venue"
+        },
+        {
+          "url": "https://news.pollstar.com/2026/12/18/kappa-futurfestival-unveils-phase-one-lineup-for-2027-edition/",
+          "label": "Pollstar · Hessle Audio anniversary booking"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VBGsW402bgQ",
+          "label": "Red Bull Music Academy · Ben UFO on Sub FM and Hessle Audio"
+        },
+        {
+          "url": "https://www.tailored-communication.com/record-labels/hessle-audio",
+          "label": "Tailored Communication · Label history"
+        },
+        {
+          "url": "https://hessleaudio.kudosrecords.co.uk/release/hesdd1/various-artists-hessle-audio-116-and-rising",
+          "label": "Hessle Audio / Kudos · 116 & Rising"
+        }
+      ],
+      "image": {
+        "url": "https://static.pollstar.com/wp-content/uploads/2026/12/KFF27_Line-Up-Phase-One-Version-02_16x9.jpg",
+        "credit": "https://news.pollstar.com/2026/12/18/kappa-futurfestival-unveils-phase-one-lineup-for-2027-edition/",
+        "caption": "Kappa FuturFestival 2027 · Phase One line-up"
+      }
+    },
     {
       "id": "will-rees-marcella-woods-anything-for-you-2026",
       "date": "2026-12-28",
@@ -199,53 +246,6 @@
         "url": "https://f4.bcbits.com/img/a1565132863_5.jpg",
         "credit": "https://sterlingrecords.bandcamp.com/album/test-us",
         "caption": "Silva Bumpa & Kepler · Test Us · Sterling"
-      }
-    },
-    {
-      "id": "solomun-the-killers-somebody-told-me-2026",
-      "date": "2026-12-22",
-      "kind": "release",
-      "title": [
-        "Solomun udgiver sit afslutningsnummer med The Killers",
-        "Solomun releases the Killers remix he saved for the end of his sets",
-        "Solomun veröffentlicht seinen Killers-Remix fürs Setfinale"
-      ],
-      "intro": [
-        "Remixet af Somebody Told Me blev spillet på festivaler i flere måneder, før det udkom på Island Records.",
-        "The Somebody Told Me remix spent months in festival sets before its release on Island Records.",
-        "Der Remix von Somebody Told Me lief monatelang in Festivalsets, bevor er bei Island Records erschien."
-      ],
-      "story": [
-        "Solomun brugte sit remix af The Killers’ Somebody Told Me til at runde DJ-sæt af, længe inden publikum kunne finde det som single. Ifølge EDM Life dukkede versionen op på EDC Las Vegas i maj og blev siden spillet på blandt andet Kappa FuturFestival i Torino. Den 18. december udkom remixet officielt på Island Records.\n\nSomebody Told Me stammer fra The Killers’ debutalbum Hot Fuss fra 2004. Singlen nåede tredjepladsen i Storbritannien i januar 2005. I Solomuns version får Brandon Flowers’ vokal stadig lov at føre an. Under den lægger produceren en fremaddrivende bas og forskudt percussion, som giver omkvædet et tydeligere klubpræg. Det forklarer også, hvorfor sangen fungerer som sidste nummer i et DJ-sæt. Publikum får et omkvæd, de kan synge med på, mens rytmen holder dansegulvet i gang helt til slut.",
-        "Solomun was using his remix of the Killers’ Somebody Told Me to close DJ sets long before listeners could get it as a single. EDM Life traces it back to EDC Las Vegas in May and reports that it later featured at events including Kappa FuturFestival in Turin. Island Records released the remix on 18 December.\n\nSomebody Told Me appeared on the Killers’ 2004 debut album Hot Fuss and reached No. 3 on the UK singles chart in January 2005. Solomun keeps Brandon Flowers’ vocal out front, with a driving bassline and shuffling percussion giving the chorus a different footing. That helps explain its place at the end of a set. The crowd gets a chorus it can sing back while the rhythm keeps the floor moving right to the finish.",
-        "Solomun beschloss seine DJ-Sets mit seinem Remix von Somebody Told Me, lange bevor die Version als Single erhältlich war. Laut EDM Life war sie im Mai beim EDC Las Vegas zu hören und lief später unter anderem beim Kappa FuturFestival in Turin. Am 18. Dezember veröffentlichte Island Records den Remix.\n\nSomebody Told Me stammt vom Killers-Debütalbum Hot Fuss aus dem Jahr 2004. Im Januar 2005 erreichte die Single Platz drei der britischen Charts. Solomun lässt Brandon Flowers’ Gesang im Vordergrund und setzt darunter einen treibenden Bass und eine tänzelnde Percussion. So erklärt sich auch der Platz am Ende des Sets. Das Publikum kann den Refrain mitsingen, während der Rhythmus die Tanzfläche bis zum Schluss in Bewegung hält."
-      ],
-      "sources": [
-        {
-          "url": "https://music.apple.com/us/album/somebody-told-me-solomun-remix-single/6842645529",
-          "label": "Apple Music · Island Records release"
-        },
-        {
-          "url": "https://edmlife.com/solomun-turns-the-killers-somebody-told-me-into-a-closing-set-anthem-with-his-official-remix/",
-          "label": "EDM Life · Festival sets"
-        },
-        {
-          "url": "https://electronicgroove.com/solomun-reimagines-the-killers-somebody-told-me/",
-          "label": "Electronic Groove · Remix"
-        },
-        {
-          "url": "https://www.officialcharts.com/songs/killers-somebody-told-me/",
-          "label": "Official Charts · UK singles chart"
-        },
-        {
-          "url": "https://www.officialcharts.com/albums/killers-hot-fuss/",
-          "label": "Official Charts · Hot Fuss"
-        }
-      ],
-      "image": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/cb/35/87cb35d9-a04f-f3fb-844d-281dfb26ff9b/ticket.nvrrljwr.jpg/1200x630wp-60.jpg",
-        "credit": "https://music.apple.com/us/album/somebody-told-me-solomun-remix-single/6842645529",
-        "caption": "The Killers · Somebody Told Me (Solomun Remix) · Island Records"
       }
     }
   ]
