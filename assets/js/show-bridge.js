@@ -48,7 +48,7 @@ function liveState(raw,now=Date.now()){
 }
 function nextShow(raw,now=Date.now()){
  if(now>=programmeStart)return nextRegular(now);
- if(now>=Date.parse("2026-12-25T00:00:00+01:00")&&now<Date.parse("2027-01-01T00:00:00+01:00")){const list=[{"title":"Retro Hits","at":"2026-12-27T08:00:00+01:00","end":"2026-12-27T12:00:00+01:00"},{"title":"Trance Tuesday","at":"2026-12-29T18:00:00+01:00","end":"2026-12-29T21:00:00+01:00"}];const n=list.find(x=>Date.parse(x.at)>now);return n?{state:"ready",title:n.title,at:Date.parse(n.at),end:Date.parse(n.end)}:{state:"empty"};}
+ if(now>=Date.parse("2026-12-25T00:00:00+01:00")&&now<Date.parse("2027-01-01T00:00:00+01:00")){const list=[{"title":"Retro Hits","at":"2026-12-27T08:00:00+01:00","end":"2026-12-27T12:00:00+01:00"}];const n=list.find(x=>Date.parse(x.at)>now);return n?{state:"ready",title:n.title,at:Date.parse(n.at),end:Date.parse(n.end)}:nextRegular(now);}
  const holiday2026=[{"title":"Retro Hits","at":"2026-12-20T12:00:00+01:00","end":"2026-12-20T16:00:00+01:00"}];
  if(now>=Date.parse('2026-12-18T00:00:00+01:00') && now<Date.parse('2026-12-25T00:00:00+01:00')){
  const s=holiday2026.find(x=>Date.parse(x.at)>now);

@@ -6,16 +6,14 @@
   const locales=['da-DK','en-GB','de-DE'],langs=['da','en','de'];
   const $=s=>panel.querySelector(s),t=(v,l)=>v[l]||v[0];
   const rows=[
-    {date:'29/12 · 18:00–21:00',title:['Trance Tuesday','Trance Tuesday','Trance Tuesday'],tone:'trance',at:'2026-12-29T18:00:00+01:00'},
-    {date:'30/12',title:['Sendefri','No broadcast','Sendefrei'],tone:'off'},
     {date:'31/12',title:['Hemmelig nytårsoverraskelse','Secret New Year’s surprise','Geheime Silvesterüberraschung'],tone:'secret',at:'2026-12-31T12:00:00+01:00'}
   ];
   const january=[{"key":"weekend","title":"Weekend","date":"2027-01-02","time":"16:00–19:00"},{"key":"retro","title":"Retro Hits","date":"2027-01-03","time":"08:00–12:00"},{"key":"trance","title":"Trance Tuesday","date":"2027-01-05","time":"18:30–21:30"},{"key":"eurodance","title":"Classic Dance #90 #00","date":"2027-01-07","time":"18:30–21:30"}];
-  const regularPlaylistAt=Date.parse('2026-12-29T21:00:00+01:00');
+  const regularPlaylistAt=Date.parse('2026-12-29T00:00:00+01:00');
   let januaryKey='';
   const copy={
     heading:['På vej mod','On the way to','Auf dem Weg ins Jahr'],
-    later:["Årets sidste Trance Tuesday, en hemmelig nytårsoverraskelse og starten på musikåret 2027.","The final Trance Tuesday of the year, a secret New Year’s surprise and the start of our 2027 music year.","Der letzte Trance Tuesday des Jahres, eine geheime Silvesterüberraschung und der Start ins Musikjahr 2027."],
+    later:["En hemmelig nytårsoverraskelse venter – og vi gør klar til musikåret 2027.","A secret New Year’s surprise awaits – and we’re getting ready for our 2027 music year.","Eine geheime Silvesterüberraschung wartet – und wir machen uns bereit für das Musikjahr 2027."],
     januaryHeading:['De første shows i 2027','The first shows of 2027','Die ersten Shows 2027'],
     januaryPlaylist:['Se playlisten','See the playlist','Playlist ansehen'],
     tease:['En nytårsoverraskelse venter','A New Year’s surprise awaits','Eine Silvesterüberraschung wartet'],
