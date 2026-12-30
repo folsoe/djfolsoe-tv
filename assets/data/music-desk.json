@@ -1,7 +1,50 @@
 {
   "schema": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stories": [
+    {
+      "id": "estefano-haze-trancex-culture-box-2027",
+      "date": "2026-12-30",
+      "kind": "upcoming",
+      "title": [
+        "Estefano Haze fandt synthesizeren til et rave. Nu deler han plakat med to af sine samarbejdspartnere",
+        "Estefano Haze discovered synths at a rave. Now he shares a bill with two collaborators",
+        "Estefano Haze entdeckte Synthesizer auf einem Rave. Jetzt steht er mit zwei Studiopartnern auf dem Programm"
+      ],
+      "intro": [
+        "Den aarhusianske producer er på TRANCEX-programmet i København 2. januar sammen med Novotech og Flexus. Deres fælles historie ligger også på plade.",
+        "The Aarhus producer joins Novotech and Flexus on the TRANCEX bill in Copenhagen on 2 January. Their musical ties go back to two IONO releases.",
+        "Der Produzent aus Aarhus steht am 2. Januar mit Novotech und Flexus bei TRANCEX in Kopenhagen auf dem Programm. Zwei IONO-Veröffentlichungen zeigen, was sie verbindet."
+      ],
+      "story": [
+        "Når Culture Box åbner Black Box for TRANCEX den 2. januar 2027, står Estefano Haze på programmet sammen med blandt andre Novotech og Flexus. De to navne dukker også op i den aarhusianske producers udgivelseshistorie. Med Novotech lavede han Bodyscan, som udkom på IONO Music i november 2019. Med Flexus udgav han Solkysten på samme label i december 2022.\n\nIfølge IONOs artistprofil begyndte Estefano Haze med guitar, klaver og trommer og spillede blues og rock. Et møde med en turnerende producer til et undergrundsrave introducerede ham til synthesizere og til at komponere på en computer. De to samarbejder viser, hvad den ændring gav plads til. På Bodyscan ligger skarpe trommer og dyb bas under de løbende synthfigurer. Solkysten lader de brede synthflader og vokalen fylde mere, mens pulsen fortsat driver nummeret frem.\n\nCulture Box beskriver aftenen som psytrance og progressive lyde. De to udgivelser giver den beskrivelse noget konkret at hænge på. De forbinder tre af navnene på plakaten og viser, hvor forskelligt melodien kan bruges inden for samme klubtradition.",
+        "When Culture Box opens its Black Box for TRANCEX on 2 January 2027, Estefano Haze shares the bill with Novotech and Flexus among others. Both names also appear in the Aarhus producer’s discography. He made Bodyscan with Novotech for IONO Music in November 2019, and released Solkysten with Flexus on the same label in December 2022.\n\nAccording to IONO’s artist profile, Estefano Haze started out on guitar, piano and drums, playing blues and rock. Meeting a touring producer at an underground rave introduced him to synthesisers and computer-based composition. The two collaborations show where that shift took him. On Bodyscan, sharp drums and deep bass sit beneath running synth figures. Solkysten gives the wide pads and the vocal more space while the pulse keeps the track moving.\n\nCulture Box describes the night as a meeting of psytrance and progressive sounds. The two releases give that description some substance. They link three names on the bill and show how differently melody can work within the same club tradition.",
+        "Wenn Culture Box am 2. Januar 2027 seine Black Box für TRANCEX öffnet, steht Estefano Haze neben Novotech, Flexus und weiteren Acts auf dem Programm. Beide Namen tauchen auch in der Diskografie des Produzenten aus Aarhus auf. Mit Novotech veröffentlichte er im November 2019 Bodyscan auf IONO Music. Im Dezember 2022 folgte beim selben Label Solkysten mit Flexus.\n\nLaut seinem Profil bei IONO begann Estefano Haze mit Gitarre, Klavier und Schlagzeug und spielte Blues und Rock. Auf einem Underground-Rave lernte er einen tourenden Produzenten kennen, der ihn an Synthesizer und das Komponieren am Computer heranführte. Die beiden Kooperationen zeigen, wohin ihn dieser Wechsel führte. In Bodyscan liegen prägnante Drums und tiefer Bass unter den laufenden Synthesizerfiguren. Solkysten lässt den breiten Klangflächen und dem Gesang mehr Raum, während der Puls das Stück weiterträgt.\n\nCulture Box kündigt einen Abend mit Psytrance und progressiven Sounds an. Die beiden Veröffentlichungen geben dieser Beschreibung Kontur. Sie verbinden drei Namen auf dem Programm und zeigen, wie unterschiedlich Melodien innerhalb derselben Clubtradition eingesetzt werden können."
+      ],
+      "sources": [
+        {
+          "url": "https://culture-box.com/event/sat-2-january-2027/",
+          "label": "Culture Box · TRANCEX, 2 January 2027"
+        },
+        {
+          "url": "https://www.ionomusic.com/artists/estefano-haze/",
+          "label": "IONO Music · Estefano Haze artist profile"
+        },
+        {
+          "url": "https://www.ionomusic.com/estefano-haze-novotech-bodyscan/",
+          "label": "IONO Music · Bodyscan"
+        },
+        {
+          "url": "https://www.ionomusic.com/estefano-haze-flexus-solkysten/",
+          "label": "IONO Music · Solkysten"
+        }
+      ],
+      "image": {
+        "url": "https://www.ionomusic.com/artists/estefano-haze-facebook-selected.jpg",
+        "credit": "https://www.ionomusic.com/artists/estefano-haze/",
+        "caption": "Estefano Haze · IONO Music"
+      }
+    },
     {
       "id": "hessle-audio-20-kappa-futurfestival-2027",
       "date": "2026-12-29",
@@ -207,45 +250,6 @@
         "url": "https://resources.tidal.com/images/20fa88c7/8b0c/48ea/bf57/d11066540a17/640x640.jpg",
         "credit": "https://tidal.com/album/lilac/580547432",
         "caption": "Tommy Farrow · Lilac · Purified Records"
-      }
-    },
-    {
-      "id": "silva-bumpa-kepler-test-us-2026",
-      "date": "2026-12-23",
-      "kind": "release",
-      "title": [
-        "Silva Bumpa og Kepler tog Test Us fra DJ-sættene til Sterling",
-        "Silva Bumpa and Kepler take Test Us from their DJ sets to Sterling",
-        "Silva Bumpa und Kepler bringen Test Us aus ihren DJ-Sets zu Sterling"
-      ],
-      "intro": [
-        "Producerne spillede deres første fælles single før udgivelsen, som faldt samme dag som Sterlings klubaften i Manchester.",
-        "The producers played their first joint single ahead of its release, which coincided with Sterling’s club night in Manchester.",
-        "Die Produzenten spielten ihre erste gemeinsame Single schon vor der Veröffentlichung, die mit Sterlings Clubnacht in Manchester zusammenfiel."
-      ],
-      "story": [
-        "Silva Bumpa og Leeds-produceren Kepler lod deres første fælles single, Test Us, cirkulere i DJ-sæt, inden den udkom på Silva Bumpas label Sterling den 18. december. Ifølge pladeselskabet spillede begge producere nummeret før udgivelsen. Sterling nævner også Chris Stussy blandt de DJs, der tog det op. Udgivelsen faldt samme dag som Sterlings aften hos The Warehouse Project i Manchester, hvor programmet blandt andre talte Silva Bumpa, Dr Banana og Reeshy.\n\nPå Test Us er vokalen klippet i korte bidder, der lander mellem slagene. Keplers rullende groove holder nummeret i bevægelse, mens den bøjede subbas giver det tyngden fra speed garage. Der er plads mellem de enkelte lyde, så de små forskydninger i trommerne kan høres. Det er her, samarbejdet bliver konkret. Vokalstumperne og bassen skubber til samme rytme fra hver sin side, og det giver nummeret fremdrift uden at fylde alle takter ud.",
-        "Silva Bumpa and Leeds producer Kepler put their first joint single, Test Us, into circulation in DJ sets before releasing it on Bumpa’s Sterling label on 18 December. The label says both producers played it ahead of release and names Chris Stussy among the DJs who picked it up. The single landed on the same day as Sterling’s night at The Warehouse Project in Manchester, where the bill included Silva Bumpa, Dr Banana and Reeshy.\n\nOn Test Us, scraps of chopped vocals land between the beats. Kepler’s rolling groove keeps the track moving, while the bending sub-bass gives it the weight of speed garage. The production leaves enough space to hear the small shifts in the drums. That is where the two approaches click. The vocal fragments and the bass push against the same rhythm from different sides, giving the track momentum without filling every bar.",
-        "Silva Bumpa und der Produzent Kepler aus Leeds spielten ihre erste gemeinsame Single Test Us bereits in DJ-Sets, bevor sie am 18. Dezember auf Bumpas Label Sterling erschien. Laut Label legten beide Produzenten das Stück schon vor der Veröffentlichung auf. Auch Chris Stussy gehörte zu den DJs, die es spielten. Die Single erschien am Tag von Sterlings Clubnacht beim Warehouse Project in Manchester, bei der neben Silva Bumpa auch Dr Banana und Reeshy auf dem Programm standen.\n\nIn Test Us sitzen kurze Gesangsfetzen zwischen den Schlägen. Keplers rollender Groove hält das Stück in Bewegung, während der sich biegende Subbass ihm das Gewicht von Speed Garage gibt. Zwischen den einzelnen Klängen bleibt Platz für die kleinen Verschiebungen im Schlagzeug. Darin greifen die beiden Ansätze ineinander. Die Gesangsfetzen und der Bass setzen ihre Akzente an verschiedenen Stellen desselben Rhythmus und treiben den Track voran."
-      ],
-      "sources": [
-        {
-          "url": "https://sterlingrecords.bandcamp.com/album/test-us",
-          "label": "Sterling · Test Us"
-        },
-        {
-          "url": "https://www.youredm.com/2026/12/22/silva-bumpa-and-kepler-team-up-on-new-single-test-us/",
-          "label": "Your EDM · First collaboration"
-        },
-        {
-          "url": "https://wespeakmedia2.com/silva-bumpa-and-kepler-link-up-for-peak-time-ukg-single-test-us/",
-          "label": "We Speak Media · Early DJ support"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a1565132863_5.jpg",
-        "credit": "https://sterlingrecords.bandcamp.com/album/test-us",
-        "caption": "Silva Bumpa & Kepler · Test Us · Sterling"
       }
     }
   ]
