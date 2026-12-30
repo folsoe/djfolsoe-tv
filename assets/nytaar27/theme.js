@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const root=document.documentElement;
-  if(window.djfParty27||!root.matches('[data-djf-home],[data-djf-public]'))return;
+  if(window.djfParty27||!root.hasAttribute('data-djf-home'))return;
   window.djfParty27=true;
   const base=new URL('.',document.currentScript.src);
   const start=Date.parse('2026-12-30T00:00:00+01:00'),end=Date.parse('2027-01-01T06:00:00+01:00');
