@@ -2,18 +2,18 @@
   'use strict';
   const panel=document.getElementById('road27');
   if(!panel)return;
-  const start=Date.parse('2026-12-25T00:00:00+01:00'),revealAt=Date.parse('2026-12-31T12:00:00+01:00'),end=Date.parse('2027-01-01T00:00:00+01:00');
+  const start=Date.parse('2026-12-25T00:00:00+01:00'),revealAt=Date.parse('2026-12-30T00:00:00+01:00'),midnightAt=Date.parse('2027-01-01T00:00:00+01:00'),end=Date.parse('2027-01-01T06:00:00+01:00');
   const locales=['da-DK','en-GB','de-DE'],langs=['da','en','de'];
   const $=s=>panel.querySelector(s),t=(v,l)=>v[l]||v[0];
   const rows=[
-    {date:'31/12',title:['Hemmelig nytårsoverraskelse','Secret New Year’s surprise','Geheime Silvesterüberraschung'],tone:'secret',at:'2026-12-31T12:00:00+01:00'}
+    {date:'31/12',title:["Nytårsfesten · DJ KESSE DK & DJ FOLSOE","New Year’s Eve party · DJ KESSE DK & DJ FOLSOE","Silvesterparty · DJ KESSE DK & DJ FOLSOE"],tone:'secret',at:'2026-12-30T00:00:00+01:00'}
   ];
   const january=[{"key":"weekend","title":"Weekend","date":"2027-01-02","time":"16:00–19:00"},{"key":"retro","title":"Retro Hits","date":"2027-01-03","time":"08:00–12:00"},{"key":"trance","title":"Trance Tuesday","date":"2027-01-05","time":"18:30–21:30"},{"key":"eurodance","title":"Classic Dance #90 #00","date":"2027-01-07","time":"18:30–21:30"}];
   const regularPlaylistAt=Date.parse('2026-12-29T00:00:00+01:00');
   let januaryKey='';
   const copy={
-    heading:['På vej mod','On the way to','Auf dem Weg ins Jahr'],
-    later:["En hemmelig nytårsoverraskelse venter – og vi gør klar til musikåret 2027.","A secret New Year’s surprise awaits – and we’re getting ready for our 2027 music year.","Eine geheime Silvesterüberraschung wartet – und wir machen uns bereit für das Musikjahr 2027."],
+    heading:['Musikåret','Coming in','Musikjahr'],
+    later:["Efter nytår fortsætter musikken med fire faste shows hver uge.","The party continues in January with four regular shows every week.","Im Januar geht die Party mit vier festen Shows pro Woche weiter."],
     januaryHeading:['De første shows i 2027','The first shows of 2027','Die ersten Shows 2027'],
     januaryPlaylist:['Se playlisten','See the playlist','Playlist ansehen'],
     tease:['En nytårsoverraskelse venter','A New Year’s surprise awaits','Eine Silvesterüberraschung wartet'],
@@ -28,7 +28,7 @@
     pendingKicker:['31. december','31 December','31. Dezember'], pauseEffects:['Sæt effekter på pause','Pause visual effects','Effekte pausieren'], playEffects:['Start effekter','Resume visual effects','Effekte fortsetzen']
   };
   let loaded=null,loading=false,lastTry=0,lastPaint='';
-  const revealUrl='/assets/data/road27-reveal.json';
+  const revealUrl='/assets/data/road27-reveal.json?v=20261230-party';
   const validText=v=>Array.isArray(v)&&v.length===3&&v.every(s=>typeof s==='string'&&s.trim()&&s.length<700);
   async function loadReveal(now){
     if(now<revealAt||now>=end||loaded||loading||now-lastTry<20000)return;
@@ -109,7 +109,8 @@
     const now=Date.now();panel.hidden=now<start||now>=end;if(panel.hidden)return;
     const l=Math.max(0,langs.indexOf(document.documentElement.lang.slice(0,2)));
     const unlocked=now>=revealAt;panel.dataset.phase=unlocked?'reveal':'tease';
-    const current=unlocked?end:revealAt, left=Math.max(0,Math.ceil((current-now)/1000));
+    panel.dataset.afterMidnight=String(now>=midnightAt);$('.road27-countdown').hidden=now>=midnightAt;
+    const current=unlocked?midnightAt:revealAt, left=Math.max(0,Math.ceil((current-now)/1000));
     const parts={days:Math.floor(left/86400),hours:Math.floor(left/3600)%24,minutes:Math.floor(left/60)%60,seconds:left%60};
     for(const k of Object.keys(parts)){const digit=$('[data-road-part="'+k+'"]'),value=String(parts[k]).padStart(2,'0');if(digit.textContent!==value){digit.textContent=value;if(!paused&&digit.animate)digit.animate([{transform:'translateY(4px)',opacity:.58},{transform:'translateY(0)',opacity:1}],{duration:280,easing:'ease-out'});}text('[data-road-unit="'+k+'"]',copy[k][l]);}
     text('[data-road-clock-text]',Object.keys(parts).map(k=>parts[k]+' '+copy[k][l]).join(', '));
@@ -117,16 +118,16 @@
     if(key!==lastPaint){lastPaint=key;syncMotion();if(!raf)runMotion();
       const title=$('#road27-title');title.firstChild.textContent=copy.heading[l]+' ';
       text('.road27-intro',copy.later[l]);
-      text('[data-road-stage-label]',unlocked?(loaded?t(loaded.stageLabel,l):copy.revealing[l]):copy.tease[l]);
+      text('[data-road-stage-label]',unlocked?(loaded?t(loaded.stageLabel,l):["Nytårsfesten er afsløret!","The New Year’s Eve party is on!","Die Silvesterparty steht fest!"][l]):copy.tease[l]);
       text('#road27-countdown-label',(unlocked?copy.midnight:copy.revealClock)[l]);
       text('[data-road-clock-date]',(unlocked?copy.midnightDate:copy.clockDate)[l]);
       const watch=$('.road27-copy .road27-watch');watch.firstChild.textContent=copy.watch[l]+' ';
       text('.road27-copy .road27-listen',copy.listen[l]);paintRows(now,l,unlocked);paintJanuary(now,l);
       const reveal=$('.road27-reveal');reveal.hidden=!unlocked;
       if(unlocked){
-        text('[data-road-reveal-kicker]',loaded?t(loaded.kicker,l):copy.pendingKicker[l]);
-        text('[data-road-reveal-title]',loaded?t(loaded.title,l):copy.revealing[l]);
-        text('[data-road-reveal-message]',loaded?t(loaded.message,l):copy.pending[l]);
+        text('[data-road-reveal-kicker]',loaded?t(loaded.kicker,l):["NYTÅRSFESTEN 2026/2027","NEW YEAR'S EVE PARTY 2026/2027","SILVESTERPARTY 2026/2027"][l]);
+        text('[data-road-reveal-title]',loaded?t(loaded.title,l):["DJ KESSE DK × DJ FOLSOE","DJ KESSE DK × DJ FOLSOE","DJ KESSE DK × DJ FOLSOE"][l]);
+        text('[data-road-reveal-message]',loaded?t(loaded.message,l):["To DJs. Én stor fest. Alle er inviteret! Den 31. december skruer DJ KESSE DK og DJ FOLSOE op for de store dance- og festhits og fejrer indgangen til 2027 sammen med dig på Twitch. Uanset hvor du fejrer nytår, er der plads til dig her.","Two DJs. One big party. Everyone’s invited! On 31 December, DJ KESSE DK and DJ FOLSOE bring the dancefloor to you with party favourites as we welcome 2027 together on Twitch. Wherever you’re celebrating, you’re part of the party.","Zwei DJs. Eine große Party. Alle sind eingeladen! Am 31. Dezember feiern DJ KESSE DK und DJ FOLSOE mit euch auf Twitch ins neue Jahr – mit Dance-Hits und bester Partymusik. Egal, wo ihr Silvester verbringt: Feiert mit uns!"][l]);
         text('[data-road-reveal-twitch]',copy.watch[l]+' ↗');
       }
     }
