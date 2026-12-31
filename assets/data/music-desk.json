@@ -1,7 +1,54 @@
 {
   "schema": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
+    {
+      "id": "always-you-asot-tune-of-the-year-2026",
+      "date": "2026-12-31",
+      "kind": "release",
+      "title": [
+        "Fra et festivalsæt i Miami til førstepladsen i ASOTs lytterafstemning",
+        "From a Miami festival set to No. 1 in the ASOT listener vote",
+        "Vom Festivalset in Miami auf Platz eins der ASOT-Hörerwahl"
+      ],
+      "intro": [
+        "Always You var Armin van Buuren og Richard Durands første samarbejde. Med Dicosis på vokal endte jubilæumsnummeret som lytternes favorit.",
+        "Always You was Armin van Buuren and Richard Durand’s first collaboration. With Dicosis on vocals, the anniversary anthem became the listeners’ favourite.",
+        "Always You war die erste Zusammenarbeit von Armin van Buuren und Richard Durand. Mit Dicosis am Mikrofon wurde die Jubiläumshymne zum Hörerfavoriten."
+      ],
+      "story": [
+        "Det første fælles nummer fra Armin van Buuren og Richard Durand blev årets favorit blandt lytterne til A State of Trance. Always You med Dicosis på vokal tog førstepladsen i lytterafstemningen, som programmet afslørede 24. december i afsnit 1309. Det var også nummeret, ASOT havde valgt som officiel hymne til sit 25-årsjubilæum.\n\nInden Armada udgav singlen i februar 2026, havde van Buuren introduceret den i sit sæt på ASOT-scenen ved Ultra Music Festival i Miami. Ifølge pladeselskabet blev det siden et fast indslag i begge produceres sæt. Klaveret åbner nummeret og giver plads til Dicosis' vokal, før de lange synthmelodier bygger op til klimakset. Det giver sangen en tydelig melodi at vende tilbage til, også når arrangementet vokser til festivalstørrelse.\n\nAfstemningen er ASOT-lytternes egen. Key4050 og Bo Bruces Empty Space blev nummer to. For Always You blev førstepladsen sidste led i et forløb, der begyndte foran et festivalpublikum og fortsatte i de to produceres sæt, før radiolytterne gav deres svar.",
+        "Armin van Buuren and Richard Durand’s first joint track became the A State of Trance listeners’ favourite of the year. Always You, with vocals by Dicosis, took first place in the listener vote revealed in episode 1309 on 24 December. ASOT had also chosen the track as the official anthem for its 25th anniversary.\n\nBefore Armada released the single in February 2026, van Buuren had introduced it in his set on the ASOT stage at Ultra Music Festival in Miami. The label says it went on to become a regular in both producers’ sets. Piano opens the track, leaving room for Dicosis’s voice before the long synth lines build towards the climax. That gives the song a clear melody to return to as the arrangement grows to festival scale.\n\nThe vote belonged to the show’s listeners. Key4050 and Bo Bruce’s Empty Space came second. For Always You, the win capped a run that began in front of a festival crowd and continued in both producers’ sets before the radio audience had its say.",
+        "Der erste gemeinsame Track von Armin van Buuren und Richard Durand wurde zum Jahresfavoriten der Hörerinnen und Hörer von A State of Trance. Always You mit Dicosis am Mikrofon landete in der Hörerwahl auf Platz eins. Das Ergebnis wurde am 24. Dezember in Folge 1309 bekannt gegeben. ASOT hatte das Stück auch als offizielle Hymne zum 25-jährigen Jubiläum ausgewählt.\n\nBevor Armada die Single im Februar 2026 veröffentlichte, hatte van Buuren sie auf der ASOT-Bühne beim Ultra Music Festival in Miami vorgestellt. Laut Label wurde sie danach fester Bestandteil der Sets beider Produzenten. Das Klavier eröffnet den Track und lässt Dicosis’ Stimme Raum, bevor die langen Synthesizerlinien auf den Höhepunkt zulaufen. So bleibt die Melodie auch dann klar erkennbar, wenn das Arrangement auf Festivalgröße anwächst.\n\nAbgestimmt hat das Publikum der Radiosendung. Empty Space von Key4050 und Bo Bruce belegte den zweiten Platz. Für Always You war der Sieg der Abschluss eines Wegs, der vor einem Festivalpublikum begann und durch die Sets beider Produzenten führte, ehe die Radiohörer abstimmten."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=Phbnp1Z82No",
+          "label": "Armin van Buuren · A State of Trance 1309"
+        },
+        {
+          "url": "https://www.djmag.de/einzelnews/asot-tune-of-the-year-2026-always-you",
+          "label": "DJ Mag Deutschland · Listener vote"
+        },
+        {
+          "url": "https://weraveyou.com/2026/12/a-state-of-trance-tune-of-the-year-2026/",
+          "label": "We Rave You · Top 10, 30 December"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oGyHnVZ9Ay0",
+          "label": "Armada Music · Collaboration and live history"
+        },
+        {
+          "url": "https://music.apple.com/us/album/always-you-a-state-of-trance-2026-elevation-anthem-single/1876506534",
+          "label": "Apple Music · Single and credits"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/05/49/81054988-d9e2-06c3-238e-74aac595f9ba/8718522589775.png/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/always-you-a-state-of-trance-2026-elevation-anthem-single/1876506534",
+        "caption": "Armin van Buuren, Richard Durand & Dicosis · Always You · Armada Music"
+      }
+    },
     {
       "id": "estefano-haze-trancex-culture-box-2027",
       "date": "2026-12-30",
@@ -207,49 +254,6 @@
         "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/58/d9/9e58d988-c5f6-264c-b4cc-469b195da984/cover.jpg/1200x630wp-60.jpg",
         "credit": "https://music.apple.com/us/album/washa-single/6824756136",
         "caption": "Enoo Napa, SOMMERS (UK) & T-Man · Washa"
-      }
-    },
-    {
-      "id": "tommy-farrow-lilac-purified-2026",
-      "date": "2026-12-24",
-      "kind": "release",
-      "title": [
-        "Tommy Farrow gjorde Lilac færdig til sidste nummer på The Cause",
-        "Tommy Farrow finished Lilac to close his set at The Cause",
-        "Tommy Farrow stellte Lilac für sein Setfinale im The Cause fertig"
-      ],
-      "intro": [
-        "Den britiske producer gav sig selv en deadline i juni. Inden singlen udkom, havde Nora En Pure også spillet den i Purified Radio.",
-        "The British producer set himself a June deadline. Nora En Pure picked up the track for Purified Radio before the single came out.",
-        "Der britische Produzent setzte sich eine Frist bis Juni. Noch vor der Singleveröffentlichung spielte Nora En Pure den Track in Purified Radio."
-      ],
-      "story": [
-        "Tommy Farrow havde arbejdet på Lilac i omkring to år, da han satte sig en konkret deadline. Nummeret skulle være klar til at lukke hans Purified-sæt på klubben The Cause i London i juni. Det lykkedes, fortæller Farrow i Purified Records’ artikel hos Beatportal. Den 18. december udgav selskabet det som single.\n\nMellem klubaftenen og udgivelsen fik nummeret et nyt publikum. Nora En Pure tog det med i Purified Radio 534 i november og spillede det igen i afsnit 538 i december. De to tracklister dokumenterer, hvordan Lilac fandt vej fra Farrows eget sæt til en anden DJs rotation, før det kom i handlen.\n\nDen korte synthfigur og de luftige vokalbidder giver nummeret en melodi, der kan bære en afslutning. Radioplaceringen viser en anden funktion. I novemberudsendelsen ligger Lilac midt i sættet, hvor melodien giver et løft, før mixet fortsætter.",
-        "Tommy Farrow had been working on Lilac for about two years when he gave himself a deadline. He wanted the track ready to close his Purified set at London club The Cause in June. He made it in time, Farrow told Purified Records in a piece for Beatportal. The label released it as a single on 18 December.\n\nBetween the club night and the release, the track found another audience. Nora En Pure played it on Purified Radio 534 in November and returned to it in episode 538 in December. The two tracklists document how Lilac moved from Farrow’s own set into another DJ’s rotation before it went on sale.\n\nThe clipped synth figure and airy vocal fragments give the track a melody that can carry a finale. Its radio placement shows another use. In the November episode, Lilac comes in midway through the set, giving the mix a melodic lift before it moves on.",
-        "Tommy Farrow arbeitete seit rund zwei Jahren an Lilac, als er sich einen festen Termin setzte. Der Track sollte im Juni als letzter Titel seines Purified-Sets im Londoner Club The Cause laufen. Er wurde rechtzeitig fertig, erzählt Farrow in einem Beitrag von Purified Records für Beatportal. Am 18. Dezember veröffentlichte das Label das Stück als Single.\n\nZwischen Clubnacht und Veröffentlichung erreichte der Track ein weiteres Publikum. Nora En Pure spielte ihn im November in Purified Radio 534 und legte ihn im Dezember in Folge 538 erneut auf. Die beiden Tracklisten zeigen, wie Lilac aus Farrows eigenem Set in die Rotation einer anderen DJ gelangte, bevor die Single erhältlich war.\n\nDas kurze Synthesizermotiv und die luftigen Gesangsfragmente ergeben eine Melodie, die ein Setfinale tragen kann. Die Radiosendung zeigt eine weitere Möglichkeit. In der Novemberfolge läuft Lilac mitten im Set und setzt einen melodischen Höhepunkt, bevor der Mix weitergeht."
-      ],
-      "sources": [
-        {
-          "url": "https://tidal.com/album/lilac/580547432",
-          "label": "TIDAL · Lilac"
-        },
-        {
-          "url": "https://www.beatportal.com/articles/1763005-tommy-farrow-returns-to-purified-records-with-long-awaited-set-closer-lilac",
-          "label": "Purified Records via Beatportal · Farrow on finishing Lilac"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=Dnd2kNqcI0Q",
-          "label": "Nora En Pure · Purified Radio 534 tracklist"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ab4y-S3YhSA",
-          "label": "Nora En Pure · Purified Radio 538 tracklist"
-        }
-      ],
-      "image": {
-        "url": "https://resources.tidal.com/images/20fa88c7/8b0c/48ea/bf57/d11066540a17/640x640.jpg",
-        "credit": "https://tidal.com/album/lilac/580547432",
-        "caption": "Tommy Farrow · Lilac · Purified Records"
       }
     }
   ]
