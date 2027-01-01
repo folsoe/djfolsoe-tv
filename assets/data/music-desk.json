@@ -1,7 +1,54 @@
 {
   "schema": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
+    {
+      "id": "purple-disco-machine-cosmic-stardust-year-end-2026",
+      "date": "2027-01-01",
+      "kind": "set",
+      "title": [
+        "Purple Disco Machine satte sit næste album i selskab med Gino Soccio",
+        "Purple Disco Machine put his next album in the company of Gino Soccio",
+        "Purple Disco Machine stellt sein nächstes Album neben Gino Soccio"
+      ],
+      "intro": [
+        "Den tyske producer rundede året af med et discomix. I decemberudgaven af Purple Disco Tales satte han også en forsmag på Cosmotropia ind mellem nye fortolkninger af ældre klubnumre.",
+        "The German producer closed the year with a disco mix. In December’s Purple Disco Tales he also placed a preview of Cosmotropia among fresh takes on older club records.",
+        "Der deutsche Produzent verabschiedete das Jahr mit einem Disco-Mix. In der Dezemberausgabe von Purple Disco Tales stellte er zudem einen Vorgeschmack auf Cosmotropia neben neue Fassungen älterer Clubstücke."
+      ],
+      "story": [
+        "Purple Disco Machine rundede 2026 af med et mix på Instagram, der ifølge We Rave You åbner med Magic Fly. I den separate decemberudgave af hans radioshow Purple Disco Tales kan man høre, hvordan den ældre disco også indgår i hans planer for 2027. Her spiller han Cosmic Stardust Disco fra sit kommende album Cosmotropia i et sæt, hvor Gino Soccios Remember optræder i et remix af Chrissy og The Blessed Madonna.\n\nDe to numre ligger med flere andre plader imellem sig, men tracklisten viser et fælles greb. En ældre discoplade kan få en ny plads i sættet gennem et remix, mens en ny produktion kan trække på de klange, der først gav genren dens særpræg. Cosmic Stardust Disco kom som single 27. november. På sin egen hjemmeside peger produceren på 70’ernes og 80’ernes kosmiske disco og spacerock som inspiration til albummet, der er annonceret til 30. april 2027. Decemberudsendelsen giver den reference en konkret sammenhæng længe før hele pladen udkommer.",
+        "Purple Disco Machine closed 2026 with an Instagram mix that opens with Magic Fly, according to We Rave You. The separate December edition of his Purple Disco Tales radio show gives a sense of how older disco records also fit into his plans for 2027. He plays Cosmic Stardust Disco from his upcoming album Cosmotropia in a set that also features Gino Soccio’s Remember, remixed by Chrissy and The Blessed Madonna.\n\nSeveral records sit between the two, but the tracklist shows how the ideas fit together. A remix gives an older disco record a new role in the set, while a new production can draw on the sounds that gave the genre its character. Cosmic Stardust Disco came out as a single on 27 November. On his website the producer cites the cosmic disco and space rock of the 1970s and 1980s as inspirations for the album, due on 30 April 2027. The December show puts those references into context months before the full record arrives.",
+        "Purple Disco Machine beendete 2026 mit einem Instagram-Mix, der laut We Rave You mit Magic Fly beginnt. In der separaten Dezemberausgabe seiner Radioshow Purple Disco Tales lässt sich hören, wie ältere Disco-Platten auch zu seinen Plänen für 2027 passen. Dort spielt er Cosmic Stardust Disco aus dem kommenden Album Cosmotropia. Im selben Set läuft Gino Soccios Remember im Remix von Chrissy und The Blessed Madonna.\n\nZwischen den beiden Stücken liegen mehrere andere Tracks, doch die Titelliste zeigt, wie die Ideen zusammenpassen. Ein Remix gibt einer älteren Disco-Platte einen neuen Platz im Set. Eine neue Produktion kann wiederum auf die Klänge zurückgreifen, die das Genre geprägt haben. Cosmic Stardust Disco erschien am 27. November als Single. Auf seiner Website nennt der Produzent Cosmic Disco und Space Rock der 70er und 80er als Einflüsse für das Album, das am 30. April 2027 erscheinen soll. Die Dezemberausgabe gibt diesen Bezügen schon Monate vorher einen musikalischen Zusammenhang."
+      ],
+      "sources": [
+        {
+          "url": "https://weraveyou.com/2026/12/purple-disco-machine-closes-out-2026-with-a-disco-filled-year-end-mix/",
+          "label": "We Rave You · Year-end mix, 31 December"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mIbMxA3H8nk",
+          "label": "Purple Disco Machine · December tracklist"
+        },
+        {
+          "url": "https://purplediscomachine.com/blogs/news/purple-disco-machine-announces-new-album-cosmotropia",
+          "label": "Purple Disco Machine · Album announcement"
+        },
+        {
+          "url": "https://tidal.com/album/cosmic-stardust-disco/574648088",
+          "label": "TIDAL · Single release date"
+        },
+        {
+          "url": "https://music.apple.com/us/album/cosmotropia/6813527295",
+          "label": "Apple Music · Cosmotropia"
+        }
+      ],
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/e7/27/8de72756-50ad-de81-a58b-a35510bf01f3/196874804513.jpg/1200x630wp-60.jpg",
+        "credit": "https://music.apple.com/us/album/cosmotropia/6813527295",
+        "caption": "Purple Disco Machine · Cosmotropia · Columbia"
+      }
+    },
     {
       "id": "always-you-asot-tune-of-the-year-2026",
       "date": "2026-12-31",
@@ -215,45 +262,6 @@
         "url": "https://f4.bcbits.com/img/a1925728957_5.jpg",
         "credit": "https://djsabrinatheteenagedj.bandcamp.com/album/mystic",
         "caption": "DJ Sabrina The Teenage DJ · Mystic"
-      }
-    },
-    {
-      "id": "enoo-napa-sommers-t-man-washa-2026",
-      "date": "2026-12-25",
-      "kind": "release",
-      "title": [
-        "Et strandet gqom-remix blev til Washa med Enoo Napa",
-        "A stalled gqom remix led to Enoo Napa’s Washa",
-        "Aus einem gescheiterten Gqom-Remix wurde Enoo Napas Washa"
-      ],
-      "intro": [
-        "I et nyt interview fortæller Enoo Napa, hvordan problemer med rettighederne til iParty fik ham og SOMMERS til at skrive et nyt nummer med T-Man.",
-        "In a new interview, Enoo Napa explains how trouble clearing iParty led him and SOMMERS to make an original track with T-Man.",
-        "In einem neuen Interview erzählt Enoo Napa, wie Probleme mit den Rechten an iParty ihn und SOMMERS zu einem neuen Stück mit T-Man führten."
-      ],
-      "story": [
-        "Enoo Napa og de London-baserede brødre i SOMMERS havde allerede spillet deres remix af det sydafrikanske gqom-nummer iParty for et klubpublikum. Da det blev svært at få rettighederne på plads, inviterede de sangens vokalist T-Man med ind i et nyt projekt. Det fortæller Enoo Napa i et interview hos Beatportal den 23. december. Resultatet, Washa, udkom den 27. november på SOMMERS’ NOLAND RECORDS.\n\nDe lagde arrangementet om, og T-Man skrev en ny tekst på isiZulu. Enoo Napa beskriver de korte råb og drilske vendinger i vokalen som noget, han genkender fra sydafrikanske fester, hvor folk bruger dem til at få hinanden med. Den måde at henvende sig til et dansegulv på blev en del af det nye nummer sammen med træk fra gqom, kwaito og Afro Tech.\n\nDet, de ville bevare fra remixet, var den reaktion, de havde oplevet i klubberne. Med T-Man i studiet kunne de bygge en ny sang omkring den erfaring. Samarbejdet gav samtidig Enoo Napa en vokaltradition at arbejde med, som han fortæller, at han ikke tidligere havde brugt på den måde.",
-        "Enoo Napa and the London-based brothers behind SOMMERS had already played their remix of the South African gqom track iParty to club crowds. When it proved difficult to clear the rights, they invited the song’s vocalist, T-Man, into a new project. Enoo Napa recounted the process in a Beatportal interview on 23 December. The resulting track, Washa, came out on 27 November on SOMMERS’ NOLAND RECORDS.\n\nThe producers rearranged the music and T-Man wrote new words in isiZulu. Enoo Napa describes the short chants and teasing phrases in the vocal as something he recognises from South African parties, where people use them to draw each other in. That way of addressing a dancefloor became part of the new track alongside elements of gqom, kwaito and Afro Tech.\n\nWhat the producers wanted to carry over from the remix was the response they had seen in clubs. Having T-Man in the studio let them build a new song around that experience. It also gave Enoo Napa a chance to work with a vocal tradition that he says he had never used in quite this way.",
-        "Enoo Napa und die in London lebenden Brüder von SOMMERS hatten ihren Remix des südafrikanischen Gqom-Tracks iParty bereits vor Clubpublikum gespielt. Als sich die Rechte nur schwer klären ließen, luden sie den Sänger des Originals, T-Man, zu einem neuen Projekt ein. Das erzählt Enoo Napa im Beatportal-Interview vom 23. Dezember. Das Ergebnis, Washa, erschien am 27. November auf SOMMERS’ Label NOLAND RECORDS.\n\nDie Produzenten bauten das Arrangement um, und T-Man schrieb einen neuen Text auf isiZulu. Die kurzen Rufe und neckischen Wendungen im Gesang kennt Enoo Napa von südafrikanischen Partys, wo die Leute einander damit zum Mitmachen animieren. Diese Art, das Publikum auf der Tanzfläche anzusprechen, ging neben Elementen aus Gqom, Kwaito und Afro Tech in das neue Stück ein.\n\nVom Remix wollten die Produzenten vor allem die Reaktion bewahren, die sie in den Clubs erlebt hatten. Mit T-Man im Studio konnten sie aus dieser Erfahrung einen eigenen Song entwickeln. Für Enoo Napa war es zugleich eine Gelegenheit, mit einer Gesangstradition zu arbeiten, die er nach eigener Aussage zuvor so noch nie eingesetzt hatte."
-      ],
-      "sources": [
-        {
-          "url": "https://www.beatportal.com/articles/1772347-enoo-napa-on-preserving-the-essence-of-afro-house-while-pushing-its-boundaries",
-          "label": "Beatportal · Enoo Napa interview, 23 December"
-        },
-        {
-          "url": "https://sommersuk.com/music/washa/",
-          "label": "SOMMERS · Washa"
-        },
-        {
-          "url": "https://music.apple.com/us/album/washa-single/6824756136",
-          "label": "Apple Music · Release date and credits"
-        }
-      ],
-      "image": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/58/d9/9e58d988-c5f6-264c-b4cc-469b195da984/cover.jpg/1200x630wp-60.jpg",
-        "credit": "https://music.apple.com/us/album/washa-single/6824756136",
-        "caption": "Enoo Napa, SOMMERS (UK) & T-Man · Washa"
       }
     }
   ]
