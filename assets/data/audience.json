@@ -26,7 +26,7 @@
   "personal": true,
   "spotlight": {
     "schema": 1,
-    "edition": "2027-01-02-signature",
+    "edition": "2027-01-02-spotlight-eight",
     "cards": [
       {
         "id": "floor-rescue",
@@ -257,6 +257,270 @@
           "Vælg en sang, du vil anbefale de andre, og del den i Discord.",
           "Pick a track you’d recommend to the others and share it on Discord.",
           "Empfiehl den anderen einen Track und teile ihn auf Discord."
+        ]
+      },
+      {
+        "id": "playlist-four-shows",
+        "kind": "playlist",
+        "head": [
+          [
+            "TAG BEATET",
+            "MED HJEM!"
+          ],
+          [
+            "TAKE THE",
+            "BEAT HOME!"
+          ],
+          [
+            "NIMM DEN",
+            "BEAT MIT!"
+          ]
+        ],
+        "body": [
+          "Fire shows, fire musikprofiler. Find din næste Spotify-playliste.",
+          "Four shows, four sounds. Find your next Spotify playlist.",
+          "Vier Shows, vier Sounds. Finde deine nächste Spotify-Playlist."
+        ],
+        "action": [
+          "Find ugens playlister",
+          "Find this week’s playlists",
+          "Playlists der Woche"
+        ],
+        "detail": [
+          "Fra trance og dance til Weekend og Retro Hits. Find de aktuelle showlister samlet på folsoetv.dk.",
+          "From trance and dance to Weekend and Retro Hits, find the current show playlists in one place.",
+          "Von Trance und Dance bis Weekend und Retro Hits: Alle aktuellen Show-Playlists an einem Ort."
+        ]
+      },
+      {
+        "id": "playlist-discovery",
+        "kind": "playlist",
+        "head": [
+          [
+            "DIT NÆSTE",
+            "MUSIKFUND!"
+          ],
+          [
+            "YOUR NEXT",
+            "MUSIC DISCOVERY!"
+          ],
+          [
+            "DEIN NÄCHSTER",
+            "MUSIKFUND!"
+          ]
+        ],
+        "body": [
+          "Vælg en showplayliste, og find et nummer, du ikke allerede har i rotation.",
+          "Pick a show playlist and discover a track that isn’t already in your rotation.",
+          "Wähle eine Show-Playlist und entdecke einen Track, den du noch nicht oft hörst."
+        ],
+        "action": [
+          "Gå på musikjagt",
+          "Discover the playlists",
+          "Auf Musikentdeckung gehen"
+        ],
+        "detail": [
+          "Gem din favorit på Spotify, og kom med dit bud, næste gang vi sender.",
+          "Save your favourite on Spotify and bring your pick to the next stream.",
+          "Speichere deinen Favoriten auf Spotify und bring deinen Tipp zum nächsten Stream mit."
+        ]
+      },
+      {
+        "id": "quiz-bpm",
+        "kind": "quiz",
+        "head": [
+          [
+            "HURTIG",
+            "MUSIKQUIZ!"
+          ],
+          [
+            "QUICK",
+            "MUSIC QUIZ!"
+          ],
+          [
+            "KURZES",
+            "MUSIKQUIZ!"
+          ]
+        ],
+        "body": [
+          "Hvad står BPM for? A: Beats per minute · B: Bass per mix · C: Beat power mode",
+          "What does BPM stand for? A: Beats per minute · B: Bass per mix · C: Beat power mode",
+          "Wofür steht BPM? A: Beats per minute · B: Bass per mix · C: Beat power mode"
+        ],
+        "action": [
+          "Prøv dagens quiz",
+          "Try today’s quiz",
+          "Zum Tagesquiz"
+        ],
+        "detail": [
+          "Svaret er A: antal slag pr. minut. Prøv den aktuelle musikquiz i Musikredaktionen.",
+          "Answer: A, the number of beats per minute. Try the current quiz in the music desk.",
+          "Richtig ist A: Schläge pro Minute. Probiere das aktuelle Quiz in der Musikredaktion."
+        ]
+      },
+      {
+        "id": "quiz-vinyl",
+        "kind": "quiz",
+        "head": [
+          [
+            "VINYL",
+            "ELLER VILDT?"
+          ],
+          [
+            "VINYL",
+            "TRIVIA!"
+          ],
+          [
+            "VINYL-",
+            "WISSEN!"
+          ]
+        ],
+        "body": [
+          "Hvad angiver 33⅓ og 45 på pladespilleren? A: Omdrejninger · B: Lydstyrke · C: Spor",
+          "What do 33⅓ and 45 on a turntable indicate? A: RPM · B: Volume · C: Tracks",
+          "Was bedeuten 33⅓ und 45 am Plattenspieler? A: Drehzahl · B: Lautstärke · C: Titel"
+        ],
+        "action": [
+          "Flere musikspørgsmål",
+          "More music questions",
+          "Weitere Musikfragen"
+        ],
+        "detail": [
+          "Svaret er A: omdrejninger pr. minut. Test mere af din musikviden i dagens quiz.",
+          "Answer: A, revolutions per minute. Test more of your music knowledge in today’s quiz.",
+          "Richtig ist A: Umdrehungen pro Minute. Teste dein Musikwissen im Tagesquiz."
+        ]
+      },
+      {
+        "id": "desk-lost-tribe",
+        "kind": "news",
+        "head": [
+          [
+            "NYT FRA",
+            "MUSIKREDAKTIONEN"
+          ],
+          [
+            "FROM THE",
+            "MUSIC DESK"
+          ],
+          [
+            "AUS DER",
+            "MUSIKREDAKTION"
+          ]
+        ],
+        "body": [
+          "Lost Papas følger deres fælles debut op med tre psytrance-numre på EP’en Lost Tribe.",
+          "Lost Papas follow their joint debut with three psytrance tracks on the Lost Tribe EP.",
+          "Lost Papas legen mit drei Psytrance-Tracks auf der EP Lost Tribe nach."
+        ],
+        "action": [
+          "Læs historien",
+          "Read the story",
+          "Die Story lesen"
+        ],
+        "detail": [
+          "Musikredaktionen fortæller historien bag samarbejdet. Læs artiklen med kilder på folsoetv.dk.",
+          "The music desk explores the collaboration behind the release. Read the sourced story on folsoetv.dk.",
+          "Die Musikredaktion erzählt die Geschichte der Zusammenarbeit. Lies den Artikel mit Quellen auf folsoetv.dk."
+        ]
+      },
+      {
+        "id": "desk-discover",
+        "kind": "news",
+        "head": [
+          [
+            "BAG OM",
+            "MUSIKKEN!"
+          ],
+          [
+            "BEHIND",
+            "THE MUSIC!"
+          ],
+          [
+            "HINTER",
+            "DER MUSIK!"
+          ]
+        ],
+        "body": [
+          "Ny musik, gamle klassikere og historierne, der forbinder dem.",
+          "New music, old classics and the stories that connect them.",
+          "Neue Musik, alte Klassiker und die Geschichten, die sie verbinden."
+        ],
+        "action": [
+          "Åbn Musikredaktionen",
+          "Open the music desk",
+          "Zur Musikredaktion"
+        ],
+        "detail": [
+          "Gå på opdagelse i musikhistorier, nye udgivelser og kilder – også når vi er offline.",
+          "Discover music stories, new releases and their sources, even when we’re off air.",
+          "Entdecke Musikgeschichten, Neuerscheinungen und Quellen, auch wenn wir offline sind."
+        ]
+      },
+      {
+        "id": "backstage-break",
+        "kind": "backstage",
+        "head": [
+          [
+            "LYT EFTER",
+            "DET LILLE SKIFT!"
+          ],
+          [
+            "LISTEN FOR",
+            "THE SWITCH!"
+          ],
+          [
+            "HÖR AUF",
+            "DEN WECHSEL!"
+          ]
+        ],
+        "body": [
+          "Lyt efter det øjeblik, bassen forsvinder, og hvordan energien bygges op igen.",
+          "Listen for the moment the bass drops out, and how the energy builds again.",
+          "Achte darauf, wann der Bass aussetzt und wie sich die Energie wieder aufbaut."
+        ],
+        "action": [
+          "Oplev Live Lounge",
+          "Explore Live Lounge",
+          "Zur Live Lounge"
+        ],
+        "detail": [
+          "Bag pulten handler det også om de små detaljer. Find flere lytteøvelser i vores fælles Live Lounge.",
+          "Behind the decks, the small details matter too. Find more listening prompts in Live Lounge.",
+          "Hinter den Decks zählen auch kleine Details. Weitere Hörübungen findest du in der Live Lounge."
+        ]
+      },
+      {
+        "id": "backstage-flow",
+        "kind": "backstage",
+        "head": [
+          [
+            "MÆRK",
+            "FLOWET!"
+          ],
+          [
+            "FEEL",
+            "THE FLOW!"
+          ],
+          [
+            "FÜHL",
+            "DEN FLOW!"
+          ]
+        ],
+        "body": [
+          "Hvordan ændrer energien sig, når to numre mødes i et DJ-mix?",
+          "How does the energy change when two tracks meet in a DJ mix?",
+          "Wie verändert sich die Energie, wenn zwei Tracks im DJ-Mix aufeinandertreffen?"
+        ],
+        "action": [
+          "Gå bag DJ-pulten",
+          "Go behind the decks",
+          "Hinter die Decks"
+        ],
+        "detail": [
+          "Prøv at lægge mærke til, hvornår overgangen føles naturlig. Del din oplevelse i chatten, når vi er live.",
+          "Notice when the transition feels natural. Share what you hear in chat when we’re live.",
+          "Achte darauf, wann sich der Übergang natürlich anfühlt. Erzähl im Chat davon, wenn wir live sind."
         ]
       }
     ]

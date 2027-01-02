@@ -13,12 +13,12 @@ const words={
  other:['Udforsk showet','Explore the show','Entdecke die Show'],
  schedule:['Se kommende shows','See upcoming shows','Kommende Shows ansehen'],
  // Each button restarts the time allowance, but focus/hover protects reading.
- tabsName:{chat:['Chatmission','Chat mission','Chat-Mission'],twitch:['Næste show','Next show','Nächste Show'],facebook:['Musiksnakken','Music talk','Musiktalk'],discord:['Fællesskabet','Community','Community']}
+ tabsName:{chat:['Chatmission','Chat mission','Chat-Mission'],twitch:['Næste show','Next show','Nächste Show'],facebook:['Musiksnakken','Music talk','Musiktalk'],discord:['Fællesskabet','Community','Community'],playlist:['Ugens playlister','Weekly playlists','Wochen-Playlists'],quiz:['Musikquiz','Music quiz','Musikquiz'],news:['Musikredaktionen','Music desk','Musikredaktion'],backstage:['Bag DJ-pulten','Behind the decks','Hinter den Decks']}
 };
 const el=(tag,cls)=>Object.assign(document.createElement(tag),cls?{className:cls}:{});
 const section=el('section');section.id='djf-spotlight';section.setAttribute('translate','no');
 const top=el('div','spot-top'),controls=el('div','spot-tabs'),pause=el('button','spot-pause');controls.setAttribute('role','group');pause.type='button';
-const tabs=['chat','twitch','facebook','discord'].map(kind=>{
+const tabs=core.kinds.map(kind=>{
  const b=el('button','spot-tab');b.type='button';b.dataset.kind=kind;b.setAttribute('aria-controls','spot-panel');
  const dot=el('span','spot-tab-dot');dot.setAttribute('aria-hidden','true');const label=el('span','spot-tab-label');b.append(dot,label);controls.append(b);return b;
 });
@@ -32,7 +32,7 @@ const foot=el('div','spot-bottom'),footLeft=el('span'),footRight=el('span');foot
 panel.append(artWrap,info,foot);section.append(top,panel);
 const shared=el('style');shared.textContent=core.css;section.prepend(shared);hero.before(section);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-let active=0,steps=[0,0,0,0],paused=reduce.matches,deadline=Date.now()+15000,signature='',hover=false,source;
+let active=0,steps=core.kinds.map(()=>0),paused=reduce.matches,deadline=Date.now()+15000,signature='',hover=false,source;
 function render(force=false){
  const l=lang(),kind=core.kinds[active],v=source.view(kind,l,steps[active]);
  const id=source.key()+'|'+active+'|'+steps[active]+'|'+l+'|'+paused;
@@ -56,7 +56,7 @@ function activate(i,advance=false){
 }
 tabs.forEach((b,i)=>b.addEventListener('click',()=>activate(i)));
 pause.addEventListener('click',()=>{paused=!paused;deadline=Date.now()+15000;render(true);});
-next.addEventListener('click',()=>{const kind=core.kinds[active];if(['chat','facebook','discord'].includes(kind))steps[active]++;else active=(active+1)%tabs.length;deadline=Date.now()+15000;render(true);});
+next.addEventListener('click',()=>{const kind=core.kinds[active];steps[active]++;active=(active+1)%tabs.length;deadline=Date.now()+15000;render(true);});
 section.addEventListener('pointerenter',()=>hover=true);section.addEventListener('pointerleave',()=>{hover=false;deadline=Date.now()+15000});
 section.addEventListener('focusout',()=>{deadline=Date.now()+15000});
 reduce.addEventListener?.('change',e=>{if(e.matches){paused=true;render(true)}});

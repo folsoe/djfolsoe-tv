@@ -7,7 +7,7 @@ html[data-djf-visual] #djf-spotlight {
 }
 #djf-spotlight *{box-sizing:border-box}
 #djf-spotlight .spot-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;background:linear-gradient(110deg,#2c2241,#14182a);border-bottom:1px solid #d5c6e224}
-#djf-spotlight .spot-tabs{display:flex;align-items:center;flex-wrap:wrap;gap:7px;min-width:0}
+#djf-spotlight .spot-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:7px;min-width:0;flex:1}
 #djf-spotlight :is(.spot-tab,.spot-pause,.spot-next,.spot-second,.spot-cta){
  display:inline-flex!important;min-height:44px!important;align-items:center!important;justify-content:center!important;gap:8px;
  border:1px solid #8e7f9e57!important;border-radius:9px!important;background:#ffffff0b!important;
@@ -19,6 +19,13 @@ html[data-djf-visual] #djf-spotlight {
 #djf-spotlight .spot-tab[data-kind="twitch"]{--tab-color:#ffab68}
 #djf-spotlight .spot-tab[data-kind="facebook"]{--tab-color:#7ee8ff}
 #djf-spotlight .spot-tab[data-kind="discord"]{--tab-color:#ceb7ff}
+#djf-spotlight .spot-tab[data-kind="playlist"]{--tab-color:#65f2a4}
+#djf-spotlight .spot-tab[data-kind="quiz"]{--tab-color:#ffd46f}
+#djf-spotlight .spot-tab[data-kind="news"]{--tab-color:#ff8acb}
+#djf-spotlight .spot-tab[data-kind="backstage"]{--tab-color:#a7c3ff}
+#djf-spotlight .spot-tab{justify-content:flex-start!important;min-width:0;text-align:left!important}
+#djf-spotlight .spot-tab-label{min-width:0;overflow-wrap:anywhere}
+#djf-spotlight .spot-pause{flex:none;align-self:flex-start}
 #djf-spotlight .spot-tab[aria-pressed="true"]{border-color:var(--spot-accent)!important;background:color-mix(in srgb,var(--spot-accent) 15%,#171625)!important;color:var(--spot-accent)!important}
 #djf-spotlight :is(button,a):hover{border-color:var(--spot-accent)!important}
 #djf-spotlight :is(button,a):focus-visible{outline:2px solid #fff!important;outline-offset:3px}
@@ -38,10 +45,12 @@ html[data-djf-visual] #djf-spotlight {
  #djf-spotlight .spot-info{grid-template-columns:1fr;gap:14px;align-items:start}
  #djf-spotlight .spot-actions{justify-content:flex-start}
  #djf-spotlight .spot-top{align-items:flex-start;flex-wrap:wrap}
+ #djf-spotlight .spot-tabs{flex-basis:100%}
  #djf-spotlight .spot-pause{margin-left:auto!important}
 }
 @media(max-width:480px){
  #djf-spotlight .spot-art-wrap{height:200px}
+ #djf-spotlight .spot-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
  #djf-spotlight .spot-top{padding:9px 10px;gap:7px}
  #djf-spotlight .spot-tab{font-size:12px!important;padding:8px!important;min-height:40px!important}
  #djf-spotlight .spot-pause{font-size:12px!important;min-height:37px!important;padding:7px 10px!important}
