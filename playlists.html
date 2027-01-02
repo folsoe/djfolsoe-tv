@@ -1,4 +1,4 @@
-<!doctype html><html data-djf-public data-station-network lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DJ FOLSOE TIDAL Playlister</title><link rel="stylesheet" href="assets/v3.css">  <link rel="stylesheet" href="/assets/css/facebook-dock.css?v=28110">
+<!doctype html><html data-djf-visual="station" data-djf-header="signature" data-djf-public data-station-network lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DJ FOLSOE TIDAL Playlister</title><link rel="stylesheet" href="assets/v3.css">  <link rel="stylesheet" href="/assets/css/facebook-dock.css?v=28110">
   <link rel="stylesheet" href="/assets/css/site-unified.css?v=28200">
 
 <!-- Shared language layer: public pages only; layout and show IDs unchanged. -->
@@ -11,6 +11,48 @@
 <script src="/assets/js/station-network.js?v=public-design" defer></script>
 <link rel="stylesheet" href="/assets/css/home-palette.css?v=4">
 <link rel="stylesheet" href="/assets/css/station-public.css?v=1">
-</head><body><header><nav class="nav"><div class="brand">DJ FOLSOE <span>TIDAL PLAYLISTS</span></div><a href="index.html">Database</a><a href="admin.html">Admin</a></nav></header><main><section class="hero"><h1>Ugens <span class="accent">TIDAL-playlister</span></h1><p class="muted">Playlistarkivet opdateres med JSON efter overførsel til TIDAL.</p></section><section class="card" style="margin-top:16px"><h2>Seneste</h2><div id="latest" class="playlist muted">Ingen playlist publiceret endnu.</div></section><section class="card" style="margin-top:16px"><h2>Arkiv</h2><div id="archive" class="grid"></div></section></main>  <script src="/assets/js/facebook-dock.js?v=28110"></script>
+<link rel="stylesheet" href="/assets/css/djf-signature-2027.css?v=20270102">
+<link rel="stylesheet" href="/assets/css/station-ticker.css?v=20261225">
+<link rel="stylesheet" href="/assets/css/station-masthead.css?v=20270102">
+<script defer src="/assets/js/show-bridge.js?v=20261229-program-update"></script>
+<script defer src="/assets/js/station-ticker.js?v=20270102-shared2"></script>
+<script defer src="/assets/js/station-masthead.js?v=20270102-2"></script></head><body><header id="djf-masthead" translate="no" aria-label="DJ FOLSOE">
+  <aside id="station-ticker" aria-label="DJ FOLSOE ticker">
+    <a class="station-ticker-logo" href="/" aria-label="DJ FOLSOE">
+      <span class="station-logo-lockup"><img src="/assets/img/brand/station-logo-inverse.svg" alt="DJ FOLSOE" width="407" height="96"><span class="station-logo-season" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span class="station-logo-hat"></span><span class="station-logo-party">🎉</span><span class="station-logo-fountain"></span></span></span>
+    </a>
+    <a class="station-ticker-item" data-ticker-item href="/#show-playlists">
+      <span class="station-ticker-tag" data-ticker-tag>SPOTIFY</span><span class="station-ticker-message" data-ticker-message>Ugens DJ FOLSOE-playlister og sanghistorier</span><span class="station-ticker-arrow" aria-hidden="true">↗</span>
+    </a>
+    <div class="station-ticker-clock"><span data-ticker-date></span><time data-ticker-time></time></div>
+  </aside>
+  <div class="djf-masthead-navigation">
+    <nav class="djf-main-nav" aria-label="Navigation">
+      <a href="/" data-mast-copy="home" data-mast-route="home">Forside</a>
+      <a href="/shows/" data-mast-copy="shows" data-mast-route="shows">Find dit show</a>
+      <a href="/watch-live/" data-mast-copy="live" data-mast-route="live">Se live</a>
+      <a href="/commands/" data-mast-copy="join" data-mast-route="join">Vær med</a>
+      <a href="/#musiknyheder" data-mast-copy="news" data-mast-route="news">Musiknyheder</a>
+      <details class="djf-mast-more"><summary data-mast-copy="more">Mere</summary>
+        <div class="djf-mast-menu">
+          <a href="/music/" data-mast-copy="music" data-mast-route="music">Musikunivers</a>
+          <a href="/guides/" data-mast-copy="guides" data-mast-route="guides">Lytteguider</a>
+          <a href="/charts/" data-mast-copy="charts" data-mast-route="charts">Hitlister</a>
+          <a href="/archive/" data-mast-copy="archive" data-mast-route="archive">Arkiv</a>
+          <a href="/community/" data-mast-copy="community" data-mast-route="community">Fællesskab</a>
+          <a href="/dj-denmark/" data-mast-copy="denmark" data-mast-route="denmark">Danske DJs</a>
+          <a href="/about-dj-folsoe/" data-mast-copy="about" data-mast-route="about">Om DJ FOLSOE</a>
+          <a href="/discord/">Discord</a>
+          <a href="https://djfolsoe-shop.fourthwall.com/" data-mast-copy="shop">Shop</a>
+        </div>
+      </details>
+    </nav>
+    <div class="djf-mast-languages" role="group" aria-label="Vælg sprog">
+      <button type="button" data-mast-lang="da" lang="da" aria-label="Dansk" aria-pressed="true">DA</button>
+      <button type="button" data-mast-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-mast-lang="de" lang="de" aria-label="Deutsch" aria-pressed="false">DE</button>
+    </div>
+  </div>
+</header><main><nav class="nav" aria-label="Playlistarkiv"><a href="index.html">Database</a><a href="admin.html">Admin</a></nav><section class="hero"><h1>Ugens <span class="accent">TIDAL-playlister</span></h1><p class="muted">Playlistarkivet opdateres med JSON efter overførsel til TIDAL.</p></section><section class="card" style="margin-top:16px"><h2>Seneste</h2><div id="latest" class="playlist muted">Ingen playlist publiceret endnu.</div></section><section class="card" style="margin-top:16px"><h2>Arkiv</h2><div id="archive" class="grid"></div></section></main>  <script src="/assets/js/facebook-dock.js?v=28110"></script>
   <script src="/assets/js/site-unified.js?v=28200"></script>
 </body></html>

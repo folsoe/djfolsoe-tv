@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const root = document.documentElement, mast = document.getElementById('djf-masthead');
-  if (!mast || window.DJF_MASTHEAD_READY) return;
+  if (!mast || !root.hasAttribute('data-djf-header') || window.DJF_MASTHEAD_READY) return;
   window.DJF_MASTHEAD_READY = true;
   const langs = ['da','en','de'], storageKey = 'djf.site.language.v1';
   const copy = {
@@ -31,11 +31,11 @@
     if (/^\/(shows|showhub)\//.test(path)) return 'shows';
     if (/^\/watch-live\//.test(path)) return 'live';
     if (/^\/commands(?:\.html|\/)/.test(path)) return 'join';
-    if (/^\/music\//.test(path)) return 'music';
+    if (/^\/music\//.test(path)||path==='/playlists.html') return 'music';
     if (/^\/guides\//.test(path)) return 'guides';
     if (/^\/charts\//.test(path)) return 'charts';
     if (/^\/(archive|editorial)\//.test(path)) return 'archive';
-    if (/^\/community(?:\.html|\/)/.test(path)) return 'community';
+    if (/^\/community(?:\.html|\/)/.test(path)||path==='/presence.html') return 'community';
     if (/^\/dj-denmark\//.test(path)) return 'denmark';
     if (/^\/about-dj-folsoe\//.test(path)) return 'about';
     return '';

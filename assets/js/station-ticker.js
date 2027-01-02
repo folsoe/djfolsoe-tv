@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const root = document.getElementById('station-ticker');
-  if (!root || window.DJF_TICKER_READY) return;
+  if (!root || window.DJF_TICKER_READY || (root.closest('#djf-masthead') && !document.documentElement.hasAttribute('data-djf-header'))) return;
   window.DJF_TICKER_READY = true;
   const item = root.querySelector('[data-ticker-item]');
   const tag = root.querySelector('[data-ticker-tag]');
