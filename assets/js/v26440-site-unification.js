@@ -5,7 +5,7 @@
  const path=location.pathname;
  const isHome=path==='/'||path.endsWith('/index.html')&&path.split('/').filter(Boolean).length===1;
  document.body.classList.add('djfUnifiedPublic');
- if(!isHome){
+ if(!isHome&&!document.getElementById('djf-masthead')){
    const old=[...document.body.children].find(x=>x.tagName==='HEADER'); if(old) old.classList.add('djfLegacyHeaderHidden');
    const mast=document.createElement('header'); mast.className='djfUnifiedMasthead';
    mast.innerHTML=`<div class="djfMastTop"><a class="djfMastCell djfMastBrand" href="/"><span class="djfMastBrandMark">DJF</span><span><strong>DJ FOLSOE</strong><small>ON TWITCH · LIVE DJ SETS</small></span></a><section class="djfMastCell"><span class="djfMastIcon">♫</span><span><small>FOLSOE TV</small><strong>${document.title.split('|')[0].split('·')[0].trim()||'DJ FOLSOE'}</strong><b>Music · shows · community</b></span></section><section class="djfMastCell"><span class="djfMastIcon">●</span><span><small>CHANNEL STATUS</small><strong id="djfUnifiedStatus">DJ FOLSOE</strong><b id="djfUnifiedNext">Official Twitch schedule</b></span></section><section class="djfMastCell djfMastSupport"><span class="djfMastIcon"><img src="/assets/img/vipps-dk-blue.png" width="32" height="32" alt=""></span><span><small>SUPPORT THE STREAM</small><strong>Vipps</strong><b>1267PN</b></span></section></div><nav class="djfMastNav"><a href="/">HOME</a><i></i><a href="/watch-live/">LIVE</a><i></i><a href="/shows/">SHOWS</a><i></i><a href="https://twitch.tv/djfolsoe/schedule" target="_blank" rel="noopener">SCHEDULE</a><i></i><a href="/music/">MUSIC</a><i></i><a href="/guides/">GUIDES</a><i></i><a href="/charts/">CHARTS</a><i></i><a href="/archive/">ARCHIVE</a><i></i><a href="/about-dj-folsoe/">ABOUT</a><i></i><a href="https://djfolsoe-shop.fourthwall.com/" target="_blank" rel="noopener">SHOP ↗</a><i></i><a href="https://twitch.tv/djfolsoe" target="_blank" rel="noopener">TWITCH ↗</a></nav>`;
@@ -31,7 +31,7 @@
 /* Load the shared public DJ FOLSOE identity exactly once. */
 (()=>{if(window.DJF_STATION_BOOT||/(?:admin|overlay|streamelements|twitch-connect)/i.test(location.pathname))return;window.DJF_STATION_BOOT=true;
 const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/css/station-2026.css?v=overlay-20261015';document.head.append(css);
-const js=document.createElement('script');js.src='/assets/js/station-2026.js?v=overlay-20261015';js.defer=true;document.head.append(js);})();
+const js=document.createElement('script');js.src='/assets/js/station-2026.js?v=20270102-masthead';js.defer=true;document.head.append(js);})();
 
 /* Share one language preference across the existing public pages. */
 (()=>{if(/(?:admin|overlay|streamelements|twitch-connect)/i.test(location.pathname)||window.DJF_I18N||document.querySelector('script[src*="/site-i18n.js"]'))return;

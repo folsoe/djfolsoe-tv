@@ -5,7 +5,7 @@
   window.DJF_STATION_2026 = true;
   const body = document.body;
   body.classList.add('djfStation26');
-  function placeLanguage(){const bar=document.querySelector('.djfLanguageBar');if(bar&&body.firstElementChild!==bar)body.prepend(bar);}
+  function placeLanguage(){if(document.getElementById('djf-masthead'))return;const bar=document.querySelector('.djfLanguageBar');if(bar&&body.firstElementChild!==bar)body.prepend(bar);}
   placeLanguage();window.addEventListener('load',placeLanguage,{once:true});
   const shows = [
     ['trance','trance-tuesday','TRANCE TUESDAY','#9bf9ff',['Melodier uden loft.','Melodies without limits.','Melodien ohne Grenzen.']],
@@ -95,7 +95,7 @@
  document.querySelectorAll('.broadcastBrandCopy strong,.djfMastBrand strong,.mast .brand strong').forEach(slot=>{if(slot.querySelector('.djfOverlayLogo'))return;slot.replaceChildren(mark());slot.setAttribute('translate','no');});
  const art=document.querySelector('.s26Ident');if(art&&!art.querySelector('.djfOverlayLogo')){art.replaceChildren(mark());}
  document.querySelectorAll('.siteFooter,.broadcastFooter').forEach(f=>{if(!f.querySelector('.djfOverlayLogo')){const a=document.createElement('a');a.href='/';a.className='djfFooterLogo';a.setAttribute('aria-label','DJ FOLSOE');a.append(mark());f.prepend(a);}});
- if(!document.querySelector('.broadcastBrand,.djfMastBrand,.mast .brand,.djfSimpleBrand')){const a=document.createElement('a');a.href='/';a.className='djfSimpleBrand';a.append(mark());document.body.prepend(a);}
+ if(!document.querySelector('.broadcastBrand,.djfMastBrand,.mast .brand,.djfSimpleBrand,#djf-masthead')){const a=document.createElement('a');a.href='/';a.className='djfSimpleBrand';a.append(mark());document.body.prepend(a);}
  }
  apply();brandSlots();window.addEventListener('load',brandSlots,{once:true});
  window.addEventListener('djf:v26110-site-applied',apply);

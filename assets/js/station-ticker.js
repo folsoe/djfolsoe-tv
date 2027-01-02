@@ -1,7 +1,8 @@
 (() => {
   'use strict';
   const root = document.getElementById('station-ticker');
-  if (!root) return;
+  if (!root || window.DJF_TICKER_READY) return;
+  window.DJF_TICKER_READY = true;
   const item = root.querySelector('[data-ticker-item]');
   const tag = root.querySelector('[data-ticker-tag]');
   const message = root.querySelector('[data-ticker-message]');
@@ -37,6 +38,7 @@
     try {
       const url = new URL(value, location.origin);
       if (url.protocol !== 'https:') return '';
+      if (url.origin === location.origin) url.searchParams.set('lang',languages[lang()]);
       const allowed = url.origin === location.origin || /^(?:(?:www\.)?twitch\.tv|(?:www\.)?facebook\.com|djcosmo\.dk|www\.tiktok\.com|www\.instagram\.com|open\.spotify\.com)$/.test(url.hostname);
       return allowed ? url.href : '';
     } catch { return ''; }
@@ -67,8 +69,8 @@
       window.DJF_BRIDGE?.next(lang()) || local(['Tirsdag 18.00 · torsdag 18.00 · søndag 08.00','Tuesday 18:00 · Thursday 18:00 · Sunday 08:00','Dienstag 18:00 · Donnerstag 18:00 · Sonntag 08:00']);
     const community = communityFeed();
     const sequence = [...community.live];
-    if (own.live && Date.now() - own.received < 120000) sequence.push({id:'own-live',kind:'live',href:twitchUrl('djfolsoe'),text:own.title ? 'DJ FOLSOE · '+own.title : 'DJ FOLSOE'});
-    const fresh = Date.now() - own.received < 120000;
+    if (own.live && Date.now() - own.received < time.live + 30000) sequence.push({id:'own-live',kind:'live',href:twitchUrl('djfolsoe'),text:own.title ? 'DJ FOLSOE · '+own.title : 'DJ FOLSOE'});
+    const fresh = Date.now() - own.received < time.live + 30000;
     const number = new Intl.NumberFormat(local(['da-DK','en-GB','de-DE']));
     if (fresh && own.live && Number.isInteger(own.viewers) && own.viewers >= 0) sequence.push({id:'viewers',kind:'channel',href:twitchUrl('djfolsoe'),text:number.format(own.viewers)+' '+local(['seere lige nu','watching now','schauen gerade zu'])});
     if (fresh && Number.isInteger(own.followers) && own.followers >= 0) sequence.push({id:'followers',kind:'channel',href:twitchUrl('djfolsoe'),text:number.format(own.followers)+' '+local(['følgere på Twitch','Twitch followers','Twitch-Follower'])});
@@ -267,6 +269,7 @@
   }
   window.addEventListener('djf:twitch-status', event => {
     const {status,payload} = event.detail || {};
+    if(status !== 'live' && status !== 'offline') {own = {}; if(!root.contains(document.activeElement)) render(); return;}
     const previouslyOffline = own.status === 'offline';
     const stream = Array.isArray(payload?.data) ? payload.data[0] : payload?.data?.stream || payload?.data || payload?.stream || payload;
     const title = typeof stream?.title === 'string' ? stream.title.trim() : '';
@@ -279,7 +282,7 @@
   });
   window.addEventListener('djf:bridge', () => render());
   window.addEventListener('djf:languagechange', () => { render(); renderClock(); });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderClock(); render(); refreshCommunity(); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderClock(); render(); refreshCommunity(); refreshOwn(); } });
 
   const seasonalDate = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/Copenhagen', month: 'numeric', day: 'numeric'
@@ -319,12 +322,26 @@
       if (!root.contains(document.activeElement)) render();
     }).catch(() => {});
   }
+  let ownBusy = false;
+  async function refreshOwn() {
+    if (document.getElementById('live-state') || ownBusy || document.hidden) return;
+    if (typeof window.DJF_BRIDGE?.liveState !== 'function') return;
+    ownBusy = true;
+    try {
+      const payload = await read('https://djfolsoe-tv-api.sunefolsoe.workers.dev/api/twitch');
+      const status = window.DJF_BRIDGE.liveState(payload);
+      window.dispatchEvent(new CustomEvent('djf:twitch-status',{detail:{status,payload}}));
+    } catch { /* No status invented; the existing freshness gate expires stale data. */ }
+    finally { ownBusy = false; }
+  }
   refreshEditorial();
+  refreshOwn();
   setInterval(() => { if (!document.hidden) refreshEditorial(); }, time.editorial);
   setInterval(() => {
     if (document.hidden) return;
     if (!root.contains(document.activeElement)) render();
     refreshCommunity();
+    refreshOwn();
   }, time.live);
 })();
 

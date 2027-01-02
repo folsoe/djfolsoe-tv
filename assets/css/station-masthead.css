@@ -1,0 +1,122 @@
+/* DJ FOLSOE Signature 2027 — shared public masthead. */
+html[data-djf-header] body > :is(.djfUnifiedMasthead,.djfSimpleBrand,.djfLanguageBar) { display:none!important }
+html[data-djf-header] body > header#djf-masthead {
+  --mast-ink:#fff9fc; --mast-muted:#dbd1e5; --mast-accent:#ffa465;
+  display:block!important;box-sizing:border-box!important;position:relative!important;inset:auto!important;
+  width:calc(100% - 2 * clamp(14px,4vw,56px))!important;max-width:1328px!important;min-width:0!important;
+  margin:clamp(10px,1.3vw,18px) auto clamp(16px,2vw,24px)!important;padding:0!important;
+  min-height:0!important;height:auto!important;overflow:visible!important;
+  border:1px solid #62516d!important;border-radius:20px!important;
+  background:radial-gradient(ellipse at 10% 0%,#3d2856 0%,transparent 58%),linear-gradient(120deg,#20192d,#111524 82%)!important;
+  box-shadow:0 12px 32px #08071040!important;color:var(--mast-ink)!important;
+  isolation:isolate;z-index:20;text-align:left!important;
+}
+html[data-djf-header] #djf-masthead::before {
+  content:""!important;position:absolute!important;inset:0 16px auto!important;width:auto!important;height:2px!important;
+  background:linear-gradient(90deg,#ffa465,#f6a4d2 34%,#90e4f2 68%,#dfff68)!important;border-radius:20px!important;pointer-events:none;opacity:.95!important;
+}
+html[data-djf-header] #djf-masthead::after {content:none!important}
+html[data-djf-header] #djf-masthead * {box-sizing:border-box}
+html[data-djf-header] #djf-masthead #station-ticker {
+  --ticker-accent:var(--mast-accent);--ticker-ink:var(--mast-ink);
+  display:grid!important;grid-template-columns:minmax(160px,226px) minmax(0,1fr) minmax(90px,auto)!important;
+  align-items:stretch!important;gap:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;
+  min-height:76px!important;height:auto!important;background:transparent!important;
+  border:0!important;border-bottom:1px solid #e6d9fc26!important;border-radius:19px 19px 0 0!important;overflow:hidden!important;
+}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-logo {
+  display:grid!important;place-items:center!important;align-self:stretch!important;
+  width:100%!important;min-width:0!important;max-width:none!important;margin:0!important;padding:12px 18px!important;
+  border:0!important;border-right:1px solid #e6d9fc20!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;
+}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-logo::before,
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-logo::after {content:none!important}
+html[data-djf-header] #djf-masthead #station-ticker .station-logo-lockup {display:block!important;width:100%!important;max-width:190px!important;height:auto!important}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-logo img {
+  display:block!important;width:100%!important;height:auto!important;max-width:100%!important;max-height:52px!important;
+  object-fit:contain!important;margin:0!important;padding:0!important;filter:none!important;transform:none!important;border:0!important;box-shadow:none!important;
+}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-item {
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important;
+  min-width:0!important;max-width:none!important;width:auto!important;height:auto!important;margin:0!important;padding:11px 20px!important;
+  color:var(--mast-ink)!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;text-decoration:none!important;
+}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-tag {
+  flex:0 0 auto;color:#211523!important;background:var(--mast-accent)!important;border:0!important;border-radius:6px!important;
+  padding:6px 9px!important;font-size:11px!important;line-height:1.2!important;letter-spacing:.045em!important;font-weight:800!important;white-space:nowrap!important
+}
+html[data-djf-header] #djf-masthead #station-ticker[data-mode="live"] .station-ticker-tag {background:#ff7999!important}
+html[data-djf-header] #djf-masthead #station-ticker[data-mode="breaking"] .station-ticker-tag {background:#ffdf68!important}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-message {
+  min-width:0!important;overflow-wrap:anywhere!important;font-size:clamp(13px,1.22vw,16px)!important;line-height:1.35!important;font-weight:700!important;color:var(--mast-ink)!important
+}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-arrow {color:var(--mast-accent)!important}
+html[data-djf-header] #djf-masthead #station-ticker .station-ticker-clock {
+  display:grid!important;align-content:center!important;justify-items:end!important;gap:4px!important;
+  padding:12px 20px!important;border:0!important;border-left:1px solid #e6d9fc20!important;
+  background:transparent!important;color:var(--mast-ink)!important;white-space:nowrap!important
+}
+html[data-djf-header] #djf-masthead .station-ticker-clock span {font-size:11px!important;color:var(--mast-muted)!important}
+html[data-djf-header] #djf-masthead .station-ticker-clock time {font-size:22px!important;font-weight:800!important;line-height:1!important;letter-spacing:-.03em}
+html[data-djf-header] #djf-masthead .djf-masthead-navigation {
+  display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;
+  margin:0!important;padding:9px 14px!important;width:100%!important;min-width:0!important;
+}
+html[data-djf-header] #djf-masthead nav.djf-main-nav {
+  display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:flex-start!important;gap:3px!important;
+  width:auto!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:0!important;
+  border:0!important;background:none!important;box-shadow:none!important;overflow:visible!important;
+}
+html[data-djf-header] #djf-masthead .djf-main-nav :is(a,summary),
+html[data-djf-header] #djf-masthead .djf-mast-languages button {
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:auto!important;max-width:100%!important;min-width:0!important;min-height:38px!important;height:auto!important;
+  margin:0!important;padding:8px 11px!important;border:1px solid transparent!important;border-radius:8px!important;
+  color:var(--mast-ink)!important;background:none!important;box-shadow:none!important;
+  font-family:inherit!important;font-size:13px!important;font-weight:700!important;line-height:1.2!important;letter-spacing:0!important;
+  text-align:center!important;text-decoration:none!important;text-transform:none!important;white-space:nowrap!important;cursor:pointer!important;
+}
+html[data-djf-header] #djf-masthead .djf-main-nav :is(a,summary):is(:hover,:focus-visible),
+html[data-djf-header] #djf-masthead .djf-mast-languages button:is(:hover,:focus-visible){background:#ffffff12!important;border-color:#e6d9fc4c!important;color:#fff!important}
+html[data-djf-header] #djf-masthead .djf-main-nav a[aria-current],
+html[data-djf-header] #djf-masthead .djf-mast-more[data-current] > summary{color:#e8ff9b!important;border-color:#dfff6848!important;background:#dfff6810!important}
+html[data-djf-header] #djf-masthead .djf-main-nav a::before,
+html[data-djf-header] #djf-masthead .djf-main-nav a::after{content:none!important}
+html[data-djf-header] #djf-masthead .djf-mast-more {position:relative!important;display:block!important;flex:0 0 auto!important;margin:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;min-width:0!important;width:auto!important}
+html[data-djf-header] #djf-masthead .djf-mast-more summary {list-style:none!important;gap:8px!important}
+html[data-djf-header] #djf-masthead .djf-mast-more summary::-webkit-details-marker{display:none}
+html[data-djf-header] #djf-masthead .djf-mast-more summary::after {content:"⌄"!important;position:static!important;display:inline!important;background:none!important;color:var(--mast-muted)!important;line-height:1;font-size:15px!important}
+html[data-djf-header] #djf-masthead .djf-mast-more:not([open]) .djf-mast-menu {display:none!important}
+html[data-djf-header] #djf-masthead .djf-mast-more[open] .djf-mast-menu {
+  display:grid!important;position:absolute!important;top:calc(100% + 6px)!important;left:0!important;z-index:50!important;
+  gap:3px!important;width:218px!important;max-width:calc(100vw - 40px)!important;padding:8px!important;margin:0!important;
+  background:#201b30!important;border:1px solid #685475!important;border-radius:13px!important;box-shadow:0 12px 35px #0b0810b0!important
+}
+html[data-djf-header] #djf-masthead .djf-mast-menu a {justify-content:flex-start!important;width:100%!important;text-align:left!important}
+html[data-djf-header] #djf-masthead .djf-mast-languages {
+  display:flex!important;flex:0 0 auto!important;align-items:center!important;gap:4px!important;
+  margin:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important
+}
+html[data-djf-header] #djf-masthead .djf-mast-languages button {min-width:39px!important;padding:8px!important;border-color:#e6d9fc35!important}
+html[data-djf-header] #djf-masthead .djf-mast-languages button[aria-pressed="true"] {background:var(--mast-accent)!important;color:#201522!important;border-color:var(--mast-accent)!important}
+html[data-djf-header] #djf-masthead :is(a,button,summary):focus-visible {outline:2px solid #e8ff9b!important;outline-offset:2px!important}
+@media(max-width:850px){
+  html[data-djf-header] #djf-masthead .djf-masthead-navigation {flex-wrap:wrap!important}
+  html[data-djf-header] #djf-masthead .djf-mast-more[open] .djf-mast-menu {left:auto!important;right:0!important}
+}
+@media(max-width:640px){
+  html[data-djf-header] #djf-masthead #station-ticker {grid-template-columns:minmax(0,1fr) auto!important;min-height:0!important}
+  html[data-djf-header] #djf-masthead #station-ticker .station-ticker-logo {grid-area:1/1;justify-items:start!important;padding:13px 15px!important;border:0!important}
+  html[data-djf-header] #djf-masthead #station-ticker .station-logo-lockup {max-width:161px!important}
+  html[data-djf-header] #djf-masthead #station-ticker .station-ticker-clock {grid-area:1/2;padding:12px 14px!important;border:0!important}
+  html[data-djf-header] #djf-masthead #station-ticker .station-ticker-item {grid-area:2/1/3/3;border-top:1px solid #e6d9fc20!important;padding:10px 12px!important;gap:8px!important}
+  html[data-djf-header] #djf-masthead .djf-masthead-navigation {padding:8px!important;gap:8px!important}
+  html[data-djf-header] #djf-masthead nav.djf-main-nav {width:100%!important;gap:2px!important}
+  html[data-djf-header] #djf-masthead .djf-main-nav :is(a,summary) {padding:8px!important;font-size:12px!important;min-height:38px!important}
+  html[data-djf-header] #djf-masthead .djf-mast-more[open] .djf-mast-menu {left:auto!important;right:0!important;max-width:calc(100vw - 48px)!important}
+  html[data-djf-header] #djf-masthead .djf-mast-languages {margin-left:auto!important}
+}
+@media(max-width:420px){
+  html[data-djf-header] #djf-masthead .djf-mast-more {position:static!important}
+  html[data-djf-header] #djf-masthead .djf-mast-more[open] .djf-mast-menu {top:calc(100% + 6px)!important;left:8px!important;right:8px!important;width:auto!important;max-width:none!important}
+}
