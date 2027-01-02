@@ -147,7 +147,7 @@ const css=`
 function paint(e,v){
  const changed=e.dataset.spotId!==v.id||e.dataset.spotKind!==v.kind;
  e.className='fanArt'+(v.logo?' has-show':'')+(changed?' spot-kick':'');
- e.dataset.spotId=v.id;e.dataset.spotKind=v.kind;e.dataset.spotTheme=v.theme||'';
+ e.dataset.spotId=v.id;e.dataset.spotKind=v.kind;e.dataset.spotTheme=v.theme||'';e.dataset.spotLogo=v.logo||'';
  e.style.setProperty('--spot-accent',v.accent);e.style.setProperty('--spot-tint',v.tint);e.style.setProperty('--spot-mix',v.mix||v.accent);
  e.style.setProperty('--spot-pic','url("'+v.art+'")');e.style.setProperty('--spot-pos',v.pos);
  e.style.setProperty('--spot-font',Math.min(v.theme&&v.logo?6.1:6.6,(v.theme&&v.logo?90:112)/Math.max(...v.head.split('|').map(s=>Array.from(s).length)))+'cqw');
@@ -159,15 +159,18 @@ function paint(e,v){
   const brand=document.createElement('span');brand.className='spot-brand';brand.textContent='DJ FOLSOE';
   const lines=document.createElement('span');lines.className='spot-lines';lines.setAttribute('aria-hidden','true');
   const glint=document.createElement('span');glint.className='spot-glint';glint.setAttribute('aria-hidden','true');
-  const logo=document.createElement('img');logo.className='spot-logo';logo.alt='';logo.hidden=true;logo.addEventListener('error',()=>{logo.dataset.failedSrc=logo.getAttribute('src')||'';logo.hidden=true;e.classList.remove('has-show')});
+  const logo=document.createElement('img');logo.className='spot-logo';logo.alt='';logo.hidden=true;logo.addEventListener('error',()=>{const src=logo.getAttribute('src')||'';if(src!==e.dataset.spotLogo)return;logo.dataset.failedSrc=src;logo.hidden=true;e.classList.remove('has-show')});
+  logo.addEventListener('load',()=>{const src=logo.getAttribute('src')||'';if(src&&src===e.dataset.spotLogo&&logo.currentSrc===src&&logo.naturalWidth){logo.dataset.loadedSrc=src;logo.hidden=false;e.classList.add('has-show')}});
   const eq=document.createElement('span');eq.className='spot-eq';eq.setAttribute('aria-hidden','true');
   [53,88,41,95,65,33,76,48].forEach((n,i)=>{const b=document.createElement('i');b.style.setProperty('--h',n+'%');b.style.setProperty('--delay',(i*0.095)+'s');eq.append(b)});
   e.append(brand,glint,logo,lines,eq);
  }
  const logo=e.querySelector('.spot-logo');
- if(v.logo&&logo.getAttribute('src')!==v.logo){delete logo.dataset.failedSrc;logo.src=v.logo;}
- logo.hidden=!v.logo||logo.dataset.failedSrc===v.logo;
- if(logo.hidden)e.classList.remove('has-show');
+ if(v.logo&&logo.getAttribute('src')!==v.logo){logo.hidden=true;delete logo.dataset.failedSrc;delete logo.dataset.loadedSrc;logo.src=v.logo;}
+ // Never show the prior theme's image while a newly requested logo is still loading.
+ if(v.logo&&logo.complete&&logo.currentSrc===v.logo&&logo.naturalWidth)logo.dataset.loadedSrc=v.logo;
+ logo.hidden=!v.logo||logo.dataset.failedSrc===v.logo||logo.dataset.loadedSrc!==v.logo;
+ if(logo.dataset.failedSrc===v.logo||!v.logo)e.classList.remove('has-show');
  // Guard the logo safe-zone for long German or compact Danish headlines. No animation/timer added.
  if(v.theme&&v.logo&&!logo.hidden&&h.clientWidth){let fs=parseFloat(getComputedStyle(h).fontSize);for(let n=0;n<6&&h.scrollWidth>h.clientWidth;n++){fs=Math.max(15,fs-1);h.style.fontSize=fs+'px';} }
 
