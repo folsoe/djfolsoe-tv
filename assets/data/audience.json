@@ -23,5 +23,242 @@
       "end": "2027-01-03T12:00:00+01:00"
     }
   ],
-  "personal": true
+  "personal": true,
+  "spotlight": {
+    "schema": 1,
+    "edition": "2027-01-02-signature",
+    "cards": [
+      {
+        "id": "floor-rescue",
+        "kind": "chat",
+        "head": [
+          [
+            "RED DIT",
+            "DANSEGULV!"
+          ],
+          [
+            "SAVE THE",
+            "DANCE FLOOR!"
+          ],
+          [
+            "RETTE DIE",
+            "TANZFLÄCHE!"
+          ]
+        ],
+        "body": [
+          "Ét nummer, og festen er reddet. Hvilket vælger du?",
+          "One track to rescue the party. What would you pick?",
+          "Ein Track rettet die Party. Welchen wählst du?"
+        ],
+        "action": [
+          "Skriv dit bud på Twitch",
+          "Share your pick on Twitch",
+          "Dein Tipp im Twitch-Chat"
+        ],
+        "detail": [
+          "Ingen forkert musiksmag her. Send kunstner og titel i chatten, når Sune er live.",
+          "No wrong answers here. Share the artist and track in chat when Sune is live.",
+          "Hier gibt es keine falsche Musikrichtung. Nenne Interpret und Titel im Chat, wenn Sune live ist."
+        ]
+      },
+      {
+        "id": "rewind-memory",
+        "kind": "chat",
+        "head": [
+          [
+            "SPOL",
+            "TILBAGE!"
+          ],
+          [
+            "HIT",
+            "REWIND!"
+          ],
+          [
+            "SPUL",
+            "ZURÜCK!"
+          ]
+        ],
+        "body": [
+          "Hvilken sang kan sende dig direkte tilbage til en bestemt aften?",
+          "Which song takes you straight back to a particular night?",
+          "Welcher Song versetzt dich sofort zurück zu einem bestimmten Abend?"
+        ],
+        "action": [
+          "Del dit musikminde",
+          "Share your music memory",
+          "Teile deine Musikerinnerung"
+        ],
+        "detail": [
+          "Skriv sangens titel og et par ord om mindet i Twitch-chatten.",
+          "Share the song title and a few words about the memory in Twitch chat.",
+          "Schreib den Titel und ein paar Worte zu deiner Erinnerung in den Twitch-Chat."
+        ]
+      },
+      {
+        "id": "front-row",
+        "kind": "twitch",
+        "head": [
+          [
+            "DIN PLADS",
+            "ER KLAR!"
+          ],
+          [
+            "YOUR SPOT",
+            "IS READY!"
+          ],
+          [
+            "DEIN PLATZ",
+            "IST FREI!"
+          ]
+        ],
+        "body": [
+          "Musikken, chatten og det næste show. Kom med på Twitch.",
+          "The music, the chat and the next show. Join us on Twitch.",
+          "Musik, Chat und die nächste Show. Sei auf Twitch dabei."
+        ],
+        "action": [
+          "Se med på Twitch",
+          "Watch on Twitch",
+          "Auf Twitch zuschauen"
+        ],
+        "detail": [
+          "Følg kanalen, så du kan få besked, når vi går live.",
+          "Follow the channel to get notified when we go live.",
+          "Folge dem Kanal, damit du den nächsten Livestream nicht verpasst."
+        ]
+      },
+      {
+        "id": "between-streams",
+        "kind": "facebook",
+        "head": [
+          [
+            "MUSIKKEN",
+            "STOPPER IKKE!"
+          ],
+          [
+            "THE MUSIC",
+            "DOESN’T STOP!"
+          ],
+          [
+            "MUSIK KENNT",
+            "KEINE PAUSE!"
+          ]
+        ],
+        "body": [
+          "Et godt musikminde fortjener mere end én afspilning.",
+          "A great music memory deserves more than one play.",
+          "Eine schöne Musikerinnerung verdient mehr als einmal Abspielen."
+        ],
+        "action": [
+          "Følg med på Facebook",
+          "Follow on Facebook",
+          "Auf Facebook folgen"
+        ],
+        "detail": [
+          "Find showopslag og musiknyt. Fortæl, hvilket album du aldrig bliver træt af.",
+          "Find show updates and music news. Tell us which album you never tire of.",
+          "Entdecke Show-Ankündigungen und Musiknews. Welches Album wird dir nie langweilig?"
+        ]
+      },
+      {
+        "id": "album-debate",
+        "kind": "facebook",
+        "head": [
+          [
+            "ÉT ALBUM.",
+            "HELE VEJEN!"
+          ],
+          [
+            "ONE ALBUM.",
+            "NO SKIPS!"
+          ],
+          [
+            "EIN ALBUM.",
+            "OHNE SKIP!"
+          ]
+        ],
+        "body": [
+          "Hvilken plade kan du høre fra start til slut uden at springe over?",
+          "Which album can you play from start to finish without skipping a track?",
+          "Welches Album hörst du von Anfang bis Ende, ohne einen Titel zu überspringen?"
+        ],
+        "action": [
+          "Del dit albumvalg",
+          "Share your album pick",
+          "Teile deinen Albumtipp"
+        ],
+        "detail": [
+          "Følg Facebook-siden for showopslag og flere musikspørgsmål.",
+          "Follow the Facebook page for show updates and more music questions.",
+          "Folge der Facebook-Seite für Show-News und weitere Musikfragen."
+        ]
+      },
+      {
+        "id": "record-shelf",
+        "kind": "discord",
+        "head": [
+          [
+            "VIS DIN",
+            "PLADEHYLDE!"
+          ],
+          [
+            "SHOW US",
+            "YOUR RECORDS!"
+          ],
+          [
+            "ZEIG DEINE",
+            "PLATTEN!"
+          ]
+        ],
+        "body": [
+          "Vinyl, CD eller en koncertbillet? Del noget, der betyder noget.",
+          "Vinyl, CDs or a gig ticket? Share something that means something to you.",
+          "Vinyl, CD oder Konzertticket? Teile etwas, das dir wichtig ist."
+        ],
+        "action": [
+          "Kom med på Discord",
+          "Join us on Discord",
+          "Komm auf unseren Discord"
+        ],
+        "detail": [
+          "Læg et billede i #seer-billeder. Det vises kun andre steder, hvis du har givet lov.",
+          "Post a photo in #seer-billeder. It is only shared elsewhere with your permission.",
+          "Poste ein Foto in #seer-billeder. Es wird nur mit deiner Zustimmung woanders gezeigt."
+        ]
+      },
+      {
+        "id": "aftershow",
+        "kind": "discord",
+        "head": [
+          [
+            "EFTER",
+            "SIDSTE BEAT!"
+          ],
+          [
+            "AFTER THE",
+            "LAST BEAT!"
+          ],
+          [
+            "NACH DEM",
+            "LETZTEN BEAT!"
+          ]
+        ],
+        "body": [
+          "Snakken behøver ikke slutte, når streamen gør.",
+          "The conversation needn’t end when the stream does.",
+          "Das Gespräch muss nicht mit dem Stream enden."
+        ],
+        "action": [
+          "Åbn fællesskabet",
+          "Join the community",
+          "Zur Community"
+        ],
+        "detail": [
+          "Vælg en sang, du vil anbefale de andre, og del den i Discord.",
+          "Pick a track you’d recommend to the others and share it on Discord.",
+          "Empfiehl den anderen einen Track und teile ihn auf Discord."
+        ]
+      }
+    ]
+  }
 }
