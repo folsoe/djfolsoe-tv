@@ -26,7 +26,7 @@
   "personal": true,
   "spotlight": {
     "schema": 1,
-    "edition": "2027-01-02-spotlight-eight",
+    "edition": "2027-01-02-spotlight-themes",
     "cards": [
       {
         "id": "floor-rescue",
@@ -523,6 +523,1406 @@
           "Achte darauf, wann sich der Übergang natürlich anfühlt. Erzähl im Chat davon, wenn wir live sind."
         ]
       }
-    ]
+    ],
+    "themeCards": {
+      "trance": [
+        {
+          "id": "trance-chat-a",
+          "kind": "chat",
+          "head": [
+            [
+              "MÆRK",
+              "GÅSEHUDEN!"
+            ],
+            [
+              "FEEL THE",
+              "GOOSEBUMPS!"
+            ],
+            [
+              "SPÜR DIE",
+              "GÄNSEHAUT!"
+            ]
+          ],
+          "body": [
+            "Hvilket trance-break giver dig stadig gåsehud?",
+            "Which trance breakdown still gives you goosebumps?",
+            "Bei welchem Trance-Break bekommst du noch immer Gänsehaut?"
+          ],
+          "action": [
+            "Del dit bud på Twitch",
+            "Share your pick on Twitch",
+            "Dein Tipp im Twitch-Chat"
+          ],
+          "detail": [
+            "Skriv kunstner og titel i Twitch-chatten, når Sune er live.",
+            "Share the artist and track in Twitch chat when Sune is live.",
+            "Nenne Interpret und Titel im Twitch-Chat, wenn Sune live ist."
+          ]
+        },
+        {
+          "id": "trance-facebook-a",
+          "kind": "facebook",
+          "head": [
+            [
+              "MELODI ELLER",
+              "DROP?"
+            ],
+            [
+              "MELODY OR",
+              "DROP?"
+            ],
+            [
+              "MELODIE ODER",
+              "DROP?"
+            ]
+          ],
+          "body": [
+            "Hvad rammer dig hårdest: den lange opbygning eller det store melodiske klimaks?",
+            "What gets you most: the long build-up or the big melodic climax?",
+            "Was berührt dich mehr: der lange Aufbau oder der große melodische Höhepunkt?"
+          ],
+          "action": [
+            "Følg med på Facebook",
+            "Follow on Facebook",
+            "Auf Facebook folgen"
+          ],
+          "detail": [
+            "Fortæl om dit musikvalg, og følg showopslag på Facebook.",
+            "Tell us about your pick and follow show updates on Facebook.",
+            "Erzähle von deinem Musiktipp und folge den Show-Ankündigungen auf Facebook."
+          ]
+        },
+        {
+          "id": "trance-discord-a",
+          "kind": "discord",
+          "head": [
+            [
+              "TRANCE",
+              "FAMILIEN!"
+            ],
+            [
+              "TRANCE",
+              "FAMILY!"
+            ],
+            [
+              "TRANCE-",
+              "FAMILIE!"
+            ]
+          ],
+          "body": [
+            "Del dit bedste trance-minde eller en gemt klubklassiker med fællesskabet.",
+            "Share your favourite trance memory or a hidden club gem with the community.",
+            "Teile deine schönste Trance-Erinnerung oder einen Club-Geheimtipp mit der Community."
+          ],
+          "action": [
+            "Kom med på Discord",
+            "Join us on Discord",
+            "Komm auf unseren Discord"
+          ],
+          "detail": [
+            "Fortsæt snakken med de andre musikelskere på stationens Discord.",
+            "Keep the conversation going with fellow music lovers on the station’s Discord.",
+            "Tausche dich im Discord der Station mit anderen Musikfans aus."
+          ]
+        },
+        {
+          "id": "trance-playlist-a",
+          "kind": "playlist",
+          "head": [
+            [
+              "TRE TIMER",
+              "MED TRANCE!"
+            ],
+            [
+              "THREE HOURS",
+              "OF TRANCE!"
+            ],
+            [
+              "DREI STUNDEN",
+              "TRANCE!"
+            ]
+          ],
+          "body": [
+            "Find ugens Trance Tuesday-liste med melodiske, lange klubversioner.",
+            "Find this week’s Trance Tuesday playlist for melodic, extended club tracks.",
+            "Entdecke die Trance-Tuesday-Playlist der Woche mit melodischen Extended Mixes."
+          ],
+          "action": [
+            "Find ugens playlister",
+            "Find this week’s playlists",
+            "Playlists der Woche"
+          ],
+          "detail": [
+            "De aktuelle offentlige Spotify-showlister findes samlet på folsoetv.dk.",
+            "Find the current public Spotify show playlists together on folsoetv.dk.",
+            "Alle aktuellen öffentlichen Spotify-Show-Playlists findest du auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "trance-quiz-a",
+          "kind": "quiz",
+          "head": [
+            [
+              "TRANCE",
+              "QUIZ!"
+            ],
+            [
+              "TRANCE",
+              "QUIZ!"
+            ],
+            [
+              "TRANCE-",
+              "QUIZ!"
+            ]
+          ],
+          "body": [
+            "Hvad kaldes passagen, hvor rytmen ofte trækkes tilbage før opbygningen? A: Break · B: Outro",
+            "What’s the passage where the rhythm often drops away before the build? A: Break · B: Outro",
+            "Wie heißt die Passage, in der der Rhythmus vor dem Aufbau oft aussetzt? A: Break · B: Outro"
+          ],
+          "action": [
+            "Prøv dagens quiz",
+            "Try today’s quiz",
+            "Zum Tagesquiz"
+          ],
+          "detail": [
+            "Svaret er A: Break. Prøv den aktuelle musikquiz i Musikredaktionen.",
+            "Answer: A, breakdown. Try today’s music quiz.",
+            "Richtig ist A: Break. Probiere das heutige Musikquiz."
+          ]
+        },
+        {
+          "id": "trance-news-a",
+          "kind": "news",
+          "head": [
+            [
+              "B-SIDEN DER",
+              "STJAL SHOWET!"
+            ],
+            [
+              "THE B-SIDE",
+              "THAT STOLE IT!"
+            ],
+            [
+              "DIE B-SEITE",
+              "WAR DER HIT!"
+            ]
+          ],
+          "body": [
+            "Pushs Universal Nation var oprindeligt tænkt som B-side. Læs historien i musikmagasinet.",
+            "Push’s Universal Nation was originally intended as a B-side. Find the story in our magazine.",
+            "Universal Nation von Push war zunächst als B-Seite gedacht. Die Story steht im Musikmagazin."
+          ],
+          "action": [
+            "Læs i musikmagasinet",
+            "Explore the music magazine",
+            "Zum Musikmagazin"
+          ],
+          "detail": [
+            "Find de kildebelagte historier i det eksisterende musikmagasin på folsoetv.dk.",
+            "Explore the sourced stories in our music magazine on folsoetv.dk.",
+            "Entdecke die Geschichten mit Quellen im Musikmagazin auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "trance-backstage-a",
+          "kind": "backstage",
+          "head": [
+            [
+              "FØLG",
+              "MELODIEN!"
+            ],
+            [
+              "FOLLOW",
+              "THE MELODY!"
+            ],
+            [
+              "FOLGE DER",
+              "MELODIE!"
+            ]
+          ],
+          "body": [
+            "Lyt til det samme melodimotiv gennem breaket. Hvordan vokser det, når rytmen vender tilbage?",
+            "Follow the same melody through the breakdown. How does it grow when the rhythm returns?",
+            "Verfolge dasselbe Motiv im Break. Wie wächst es, wenn der Rhythmus zurückkehrt?"
+          ],
+          "action": [
+            "Oplev Live Lounge",
+            "Explore Live Lounge",
+            "Zur Live Lounge"
+          ],
+          "detail": [
+            "Prøv flere lytteøvelser i Live Lounge og del din oplevelse i chatten.",
+            "Explore more listening exercises in Live Lounge and share what you hear in chat.",
+            "Entdecke weitere Hörübungen in der Live Lounge und erzähle im Chat, was dir auffällt."
+          ]
+        }
+      ],
+      "eurodance": [
+        {
+          "id": "eurodance-chat-a",
+          "kind": "chat",
+          "head": [
+            [
+              "TILBAGE PÅ",
+              "DANSEGULVET!"
+            ],
+            [
+              "BACK ON THE",
+              "DANCE FLOOR!"
+            ],
+            [
+              "ZURÜCK AUF DIE",
+              "TANZFLÄCHE!"
+            ]
+          ],
+          "body": [
+            "Hvilket dancehit fra 90’erne eller 00’erne får stadig dine danseben i gang?",
+            "Which ’90s or ’00s dance hit still gets your feet moving?",
+            "Welcher Dance-Hit der 90er oder 2000er bringt dich immer noch zum Tanzen?"
+          ],
+          "action": [
+            "Del dit bud på Twitch",
+            "Share your pick on Twitch",
+            "Dein Tipp im Twitch-Chat"
+          ],
+          "detail": [
+            "Skriv kunstner og titel i Twitch-chatten, når Sune er live.",
+            "Share the artist and track in Twitch chat when Sune is live.",
+            "Nenne Interpret und Titel im Twitch-Chat, wenn Sune live ist."
+          ]
+        },
+        {
+          "id": "eurodance-facebook-a",
+          "kind": "facebook",
+          "head": [
+            [
+              "DET ÉNE",
+              "KLUBHIT!"
+            ],
+            [
+              "THAT ONE",
+              "CLUB HIT!"
+            ],
+            [
+              "DIESER EINE",
+              "CLUB-HIT!"
+            ]
+          ],
+          "body": [
+            "Hvilken clubklassiker ville du spille fra start til slut, uden at forkorte den?",
+            "Which club classic deserves to be played in full, without cutting it short?",
+            "Welchen Club-Klassiker würdest du von Anfang bis Ende spielen, ohne ihn zu kürzen?"
+          ],
+          "action": [
+            "Følg med på Facebook",
+            "Follow on Facebook",
+            "Auf Facebook folgen"
+          ],
+          "detail": [
+            "Fortæl om dit musikvalg, og følg showopslag på Facebook.",
+            "Tell us about your pick and follow show updates on Facebook.",
+            "Erzähle von deinem Musiktipp und folge den Show-Ankündigungen auf Facebook."
+          ]
+        },
+        {
+          "id": "eurodance-discord-a",
+          "kind": "discord",
+          "head": [
+            [
+              "KLUBMINDER",
+              "FREM I LYSET!"
+            ],
+            [
+              "CLUB MEMORIES",
+              "BACK IN THE MIX!"
+            ],
+            [
+              "CLUB-ERINNERUNGEN",
+              "ZURÜCK IM MIX!"
+            ]
+          ],
+          "body": [
+            "Del et gammelt cover, en klubhistorie eller et glemt dancehit på Discord.",
+            "Share an old cover, a club memory or a forgotten dance hit on Discord.",
+            "Teile ein altes Cover, eine Club-Erinnerung oder einen vergessenen Dance-Hit auf Discord."
+          ],
+          "action": [
+            "Kom med på Discord",
+            "Join us on Discord",
+            "Komm auf unseren Discord"
+          ],
+          "detail": [
+            "Fortsæt snakken med de andre musikelskere på stationens Discord.",
+            "Keep the conversation going with fellow music lovers on the station’s Discord.",
+            "Tausche dich im Discord der Station mit anderen Musikfans aus."
+          ]
+        },
+        {
+          "id": "eurodance-playlist-a",
+          "kind": "playlist",
+          "head": [
+            [
+              "KLASSIKERNE",
+              "I LANG VERSION!"
+            ],
+            [
+              "CLUB CLASSICS",
+              "EXTENDED!"
+            ],
+            [
+              "CLUB-KLASSIKER",
+              "IM EXTENDED MIX!"
+            ]
+          ],
+          "body": [
+            "Find ugens Classic Dance-liste: Eurodance, klubhits og lange versioner fra 90’erne og 00’erne.",
+            "Explore this week’s Classic Dance list: Eurodance, club hits and extended ’90s/’00s versions.",
+            "Entdecke die Classic-Dance-Playlist: Eurodance, Club-Hits und lange Mixes der 90er und 2000er."
+          ],
+          "action": [
+            "Find ugens playlister",
+            "Find this week’s playlists",
+            "Playlists der Woche"
+          ],
+          "detail": [
+            "De aktuelle offentlige Spotify-showlister findes samlet på folsoetv.dk.",
+            "Find the current public Spotify show playlists together on folsoetv.dk.",
+            "Alle aktuellen öffentlichen Spotify-Show-Playlists findest du auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "eurodance-quiz-a",
+          "kind": "quiz",
+          "head": [
+            [
+              "KLUB",
+              "QUIZ!"
+            ],
+            [
+              "CLUB",
+              "QUIZ!"
+            ],
+            [
+              "CLUB-",
+              "QUIZ!"
+            ]
+          ],
+          "body": [
+            "Hvilken version er normalt længere og lavet til DJ-mix? A: Radio Edit · B: Extended Mix",
+            "Which version is usually longer and designed for DJ mixing? A: Radio Edit · B: Extended Mix",
+            "Welche Version ist meist länger und für DJ-Mixes gedacht? A: Radio Edit · B: Extended Mix"
+          ],
+          "action": [
+            "Prøv dagens quiz",
+            "Try today’s quiz",
+            "Zum Tagesquiz"
+          ],
+          "detail": [
+            "Svaret er B: Extended Mix. Prøv dagens musikquiz.",
+            "Answer: B, Extended Mix. Try today’s music quiz.",
+            "Richtig ist B: Extended Mix. Probiere das heutige Musikquiz."
+          ]
+        },
+        {
+          "id": "eurodance-news-a",
+          "kind": "news",
+          "head": [
+            [
+              "FLØJTEN DER",
+              "BLEV ET HIT!"
+            ],
+            [
+              "THE WHISTLE",
+              "THAT TOOK OFF!"
+            ],
+            [
+              "DER PFIFF",
+              "WURDE ZUM HIT!"
+            ]
+          ],
+          "body": [
+            "En bankrådgiver hjalp DJ Aligator med at realisere The Whistle Song. Læs historien.",
+            "A bank adviser helped DJ Aligator make The Whistle Song happen. Read the story.",
+            "Ein Bankberater half DJ Aligator, The Whistle Song zu verwirklichen. Lies die Geschichte."
+          ],
+          "action": [
+            "Læs i musikmagasinet",
+            "Explore the music magazine",
+            "Zum Musikmagazin"
+          ],
+          "detail": [
+            "Find de kildebelagte historier i det eksisterende musikmagasin på folsoetv.dk.",
+            "Explore the sourced stories in our music magazine on folsoetv.dk.",
+            "Entdecke die Geschichten mit Quellen im Musikmagazin auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "eurodance-backstage-a",
+          "kind": "backstage",
+          "head": [
+            [
+              "OMKVÆDET",
+              "RAMMER IGEN!"
+            ],
+            [
+              "HERE COMES",
+              "THE CHORUS!"
+            ],
+            [
+              "DA KOMMT",
+              "DER REFRAIN!"
+            ]
+          ],
+          "body": [
+            "Lyt til intro, beat og omkvæd i en lang klubversion. Hvor ville du selv begynde at mixe?",
+            "Listen to the intro, beat and chorus of an extended club mix. Where would you start mixing?",
+            "Höre Intro, Beat und Refrain eines Extended Mixes. Wo würdest du mit dem Mixen beginnen?"
+          ],
+          "action": [
+            "Oplev Live Lounge",
+            "Explore Live Lounge",
+            "Zur Live Lounge"
+          ],
+          "detail": [
+            "Prøv flere lytteøvelser i Live Lounge og del din oplevelse i chatten.",
+            "Explore more listening exercises in Live Lounge and share what you hear in chat.",
+            "Entdecke weitere Hörübungen in der Live Lounge und erzähle im Chat, was dir auffällt."
+          ]
+        }
+      ],
+      "weekend": [
+        {
+          "id": "weekend-chat-a",
+          "kind": "chat",
+          "head": [
+            [
+              "SKRU OP FOR",
+              "WEEKENDEN!"
+            ],
+            [
+              "TURN UP",
+              "THE WEEKEND!"
+            ],
+            [
+              "DREH DAS",
+              "WOCHENENDE AUF!"
+            ]
+          ],
+          "body": [
+            "Hvilket nummer sætter din weekendstemning lige nu – fra sofaen til dansegulvet?",
+            "Which track sets your weekend mood right now – from the sofa to the dance floor?",
+            "Welcher Song passt gerade zu deinem Wochenende – vom Sofa bis zur Tanzfläche?"
+          ],
+          "action": [
+            "Del dit bud på Twitch",
+            "Share your pick on Twitch",
+            "Dein Tipp im Twitch-Chat"
+          ],
+          "detail": [
+            "Skriv kunstner og titel i Twitch-chatten, når Sune er live.",
+            "Share the artist and track in Twitch chat when Sune is live.",
+            "Nenne Interpret und Titel im Twitch-Chat, wenn Sune live ist."
+          ]
+        },
+        {
+          "id": "weekend-facebook-a",
+          "kind": "facebook",
+          "head": [
+            [
+              "DIT NÆSTE",
+              "WEEKENDHIT!"
+            ],
+            [
+              "YOUR NEXT",
+              "WEEKEND HIT!"
+            ],
+            [
+              "DEIN NÄCHSTER",
+              "WOCHENENDHIT!"
+            ]
+          ],
+          "body": [
+            "Hvilken ny eller gammel udgivelse vil du have flere til at opdage?",
+            "Which new release or old favourite do you want more people to discover?",
+            "Welche Neuerscheinung oder welchen Klassiker sollten mehr Menschen entdecken?"
+          ],
+          "action": [
+            "Følg med på Facebook",
+            "Follow on Facebook",
+            "Auf Facebook folgen"
+          ],
+          "detail": [
+            "Fortæl om dit musikvalg, og følg showopslag på Facebook.",
+            "Tell us about your pick and follow show updates on Facebook.",
+            "Erzähle von deinem Musiktipp und folge den Show-Ankündigungen auf Facebook."
+          ]
+        },
+        {
+          "id": "weekend-discord-a",
+          "kind": "discord",
+          "head": [
+            [
+              "GOD ENERGI",
+              "HELE VEJEN!"
+            ],
+            [
+              "GOOD VIBES",
+              "ALL THE WAY!"
+            ],
+            [
+              "GUTE VIBES",
+              "OHNE ENDE!"
+            ]
+          ],
+          "body": [
+            "Del et musikfund med weekendfællesskabet – et godt nummer er værd at sende videre.",
+            "Share a music discovery with the weekend crew – a great track is worth passing on.",
+            "Teile einen Musikfund mit der Weekend-Community – gute Tracks sollte man weiterempfehlen."
+          ],
+          "action": [
+            "Kom med på Discord",
+            "Join us on Discord",
+            "Komm auf unseren Discord"
+          ],
+          "detail": [
+            "Fortsæt snakken med de andre musikelskere på stationens Discord.",
+            "Keep the conversation going with fellow music lovers on the station’s Discord.",
+            "Tausche dich im Discord der Station mit anderen Musikfans aus."
+          ]
+        },
+        {
+          "id": "weekend-playlist-a",
+          "kind": "playlist",
+          "head": [
+            [
+              "WEEKENDENS",
+              "MUSIKFUND!"
+            ],
+            [
+              "WEEKEND",
+              "DISCOVERIES!"
+            ],
+            [
+              "WOCHENEND-",
+              "MUSIKFUNDE!"
+            ]
+          ],
+          "body": [
+            "Find ugens Weekend-playliste med nye hits, dansefavoritter og musikalske overraskelser.",
+            "Find this week’s Weekend playlist: new hits, dance favourites and musical surprises.",
+            "Entdecke die Weekend-Playlist mit neuen Hits, Dance-Favoriten und musikalischen Überraschungen."
+          ],
+          "action": [
+            "Find ugens playlister",
+            "Find this week’s playlists",
+            "Playlists der Woche"
+          ],
+          "detail": [
+            "De aktuelle offentlige Spotify-showlister findes samlet på folsoetv.dk.",
+            "Find the current public Spotify show playlists together on folsoetv.dk.",
+            "Alle aktuellen öffentlichen Spotify-Show-Playlists findest du auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "weekend-quiz-a",
+          "kind": "quiz",
+          "head": [
+            [
+              "WEEKEND",
+              "QUIZ!"
+            ],
+            [
+              "WEEKEND",
+              "QUIZ!"
+            ],
+            [
+              "WEEKEND-",
+              "QUIZ!"
+            ]
+          ],
+          "body": [
+            "Hvad betyder BPM? A: Beats per minute · B: Bass per mix · C: Beat power mode",
+            "What does BPM mean? A: Beats per minute · B: Bass per mix · C: Beat power mode",
+            "Was bedeutet BPM? A: Beats per minute · B: Bass per mix · C: Beat power mode"
+          ],
+          "action": [
+            "Prøv dagens quiz",
+            "Try today’s quiz",
+            "Zum Tagesquiz"
+          ],
+          "detail": [
+            "Svaret er A: slag pr. minut. Prøv dagens musikquiz.",
+            "Answer: A, beats per minute. Try today’s music quiz.",
+            "Richtig ist A: Schläge pro Minute. Probiere das heutige Musikquiz."
+          ]
+        },
+        {
+          "id": "weekend-news-a",
+          "kind": "news",
+          "head": [
+            [
+              "FØR FESTIVALEN",
+              "KOM GUITAREN!"
+            ],
+            [
+              "BEFORE THE",
+              "FESTIVAL BEAT!"
+            ],
+            [
+              "VOR DEM BEAT",
+              "KAM DIE GITARRE!"
+            ]
+          ],
+          "body": [
+            "Aviciis Wake Me Up begyndte som en akustisk demo. Læs historien i musikmagasinet.",
+            "Avicii’s Wake Me Up began as an acoustic demo. Read the story in our music magazine.",
+            "Aviciis Wake Me Up begann als Akustikdemo. Lies die Geschichte im Musikmagazin."
+          ],
+          "action": [
+            "Læs i musikmagasinet",
+            "Explore the music magazine",
+            "Zum Musikmagazin"
+          ],
+          "detail": [
+            "Find de kildebelagte historier i det eksisterende musikmagasin på folsoetv.dk.",
+            "Explore the sourced stories in our music magazine on folsoetv.dk.",
+            "Entdecke die Geschichten mit Quellen im Musikmagazin auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "weekend-backstage-a",
+          "kind": "backstage",
+          "head": [
+            [
+              "FIND DIT",
+              "WEEKENDGROOVE!"
+            ],
+            [
+              "FIND YOUR",
+              "WEEKEND GROOVE!"
+            ],
+            [
+              "FINDE DEINEN",
+              "WEEKEND-GROOVE!"
+            ]
+          ],
+          "body": [
+            "Lyt efter klap, percussion og hi-hat. Hvilken lille detalje får dig til at bevæge dig?",
+            "Listen for claps, percussion and hi-hats. Which little detail makes you move?",
+            "Achte auf Claps, Percussion und Hi-Hats. Welche kleine Nuance bringt dich in Bewegung?"
+          ],
+          "action": [
+            "Oplev Live Lounge",
+            "Explore Live Lounge",
+            "Zur Live Lounge"
+          ],
+          "detail": [
+            "Prøv flere lytteøvelser i Live Lounge og del din oplevelse i chatten.",
+            "Explore more listening exercises in Live Lounge and share what you hear in chat.",
+            "Entdecke weitere Hörübungen in der Live Lounge und erzähle im Chat, was dir auffällt."
+          ]
+        }
+      ],
+      "retro": [
+        {
+          "id": "retro-chat-a",
+          "kind": "chat",
+          "head": [
+            [
+              "SPOL",
+              "TIDEN TILBAGE!"
+            ],
+            [
+              "TURN BACK",
+              "THE CLOCK!"
+            ],
+            [
+              "DREH DIE ZEIT",
+              "ZURÜCK!"
+            ]
+          ],
+          "body": [
+            "Hvilket retrohit sender dig direkte tilbage til en bestemt dag, fest eller ungdomstid?",
+            "Which retro hit takes you straight back to a day, a party or your younger years?",
+            "Welcher Retro-Hit versetzt dich sofort in einen bestimmten Tag, eine Party oder deine Jugend?"
+          ],
+          "action": [
+            "Del dit bud på Twitch",
+            "Share your pick on Twitch",
+            "Dein Tipp im Twitch-Chat"
+          ],
+          "detail": [
+            "Skriv kunstner og titel i Twitch-chatten, når Sune er live.",
+            "Share the artist and track in Twitch chat when Sune is live.",
+            "Nenne Interpret und Titel im Twitch-Chat, wenn Sune live ist."
+          ]
+        },
+        {
+          "id": "retro-facebook-a",
+          "kind": "facebook",
+          "head": [
+            [
+              "KAFFE OG",
+              "KLASSIKERE!"
+            ],
+            [
+              "COFFEE AND",
+              "CLASSICS!"
+            ],
+            [
+              "KAFFEE UND",
+              "KLASSIKER!"
+            ]
+          ],
+          "body": [
+            "Hvilken gammel plade fortjener en tur på pladespilleren igen, og hvorfor?",
+            "Which old record deserves another spin, and why?",
+            "Welche alte Platte verdient noch eine Runde auf dem Plattenspieler, und warum?"
+          ],
+          "action": [
+            "Følg med på Facebook",
+            "Follow on Facebook",
+            "Auf Facebook folgen"
+          ],
+          "detail": [
+            "Fortæl om dit musikvalg, og følg showopslag på Facebook.",
+            "Tell us about your pick and follow show updates on Facebook.",
+            "Erzähle von deinem Musiktipp und folge den Show-Ankündigungen auf Facebook."
+          ]
+        },
+        {
+          "id": "retro-discord-a",
+          "kind": "discord",
+          "head": [
+            [
+              "DIN MUSIK-",
+              "TIDSMASKINE!"
+            ],
+            [
+              "YOUR MUSIC",
+              "TIME MACHINE!"
+            ],
+            [
+              "DEINE MUSIK-",
+              "ZEITMASCHINE!"
+            ]
+          ],
+          "body": [
+            "Del et pladecover, musikminde eller en koncertbillet fra dengang på Discord.",
+            "Share an old record cover, music memory or gig ticket on Discord.",
+            "Teile ein altes Plattencover, eine Musikerinnerung oder eine Konzertkarte auf Discord."
+          ],
+          "action": [
+            "Kom med på Discord",
+            "Join us on Discord",
+            "Komm auf unseren Discord"
+          ],
+          "detail": [
+            "Fortsæt snakken med de andre musikelskere på stationens Discord.",
+            "Keep the conversation going with fellow music lovers on the station’s Discord.",
+            "Tausche dich im Discord der Station mit anderen Musikfans aus."
+          ]
+        },
+        {
+          "id": "retro-playlist-a",
+          "kind": "playlist",
+          "head": [
+            [
+              "RETRO HITS",
+              "MED HJEM!"
+            ],
+            [
+              "TAKE RETRO",
+              "HITS HOME!"
+            ],
+            [
+              "RETRO HITS",
+              "FÜR ZU HAUSE!"
+            ]
+          ],
+          "body": [
+            "Find ugens Retro Hits-liste med 70’er-, 80’er- og tidlige 90’er-favoritter.",
+            "Find this week’s Retro Hits playlist with ’70s, ’80s and early ’90s favourites.",
+            "Entdecke die Retro-Hits-Playlist mit Favoriten der 70er, 80er und frühen 90er."
+          ],
+          "action": [
+            "Find ugens playlister",
+            "Find this week’s playlists",
+            "Playlists der Woche"
+          ],
+          "detail": [
+            "De aktuelle offentlige Spotify-showlister findes samlet på folsoetv.dk.",
+            "Find the current public Spotify show playlists together on folsoetv.dk.",
+            "Alle aktuellen öffentlichen Spotify-Show-Playlists findest du auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "retro-quiz-a",
+          "kind": "quiz",
+          "head": [
+            [
+              "RETRO",
+              "QUIZ!"
+            ],
+            [
+              "RETRO",
+              "QUIZ!"
+            ],
+            [
+              "RETRO-",
+              "QUIZ!"
+            ]
+          ],
+          "body": [
+            "Hvad angiver 33⅓ og 45 på pladespilleren? A: Omdrejninger · B: Lydstyrke · C: Spor",
+            "What do 33⅓ and 45 on a turntable indicate? A: RPM · B: Volume · C: Tracks",
+            "Was bedeuten 33⅓ und 45 am Plattenspieler? A: Drehzahl · B: Lautstärke · C: Titel"
+          ],
+          "action": [
+            "Prøv dagens quiz",
+            "Try today’s quiz",
+            "Zum Tagesquiz"
+          ],
+          "detail": [
+            "Svaret er A: omdrejninger pr. minut. Prøv dagens musikquiz.",
+            "Answer: A, revolutions per minute. Try today’s music quiz.",
+            "Richtig ist A: Umdrehungen pro Minute. Probiere das heutige Musikquiz."
+          ]
+        },
+        {
+          "id": "retro-news-a",
+          "kind": "news",
+          "head": [
+            [
+              "TRE FORSØG",
+              "FØR HITLISTEN!"
+            ],
+            [
+              "THREE TRIES",
+              "BEFORE THE HIT!"
+            ],
+            [
+              "DREI ANLÄUFE",
+              "BIS ZUM HIT!"
+            ]
+          ],
+          "body": [
+            "a-ha indspillede Take On Me i tre forskellige versioner før gennembruddet. Læs historien.",
+            "a-ha recorded three versions of Take On Me before their breakthrough. Read the story.",
+            "a-ha nahm Take On Me in drei Versionen auf, bevor der Durchbruch gelang. Lies die Geschichte."
+          ],
+          "action": [
+            "Læs i musikmagasinet",
+            "Explore the music magazine",
+            "Zum Musikmagazin"
+          ],
+          "detail": [
+            "Find de kildebelagte historier i det eksisterende musikmagasin på folsoetv.dk.",
+            "Explore the sourced stories in our music magazine on folsoetv.dk.",
+            "Entdecke die Geschichten mit Quellen im Musikmagazin auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "retro-backstage-a",
+          "kind": "backstage",
+          "head": [
+            [
+              "FØLG",
+              "BASLINJEN!"
+            ],
+            [
+              "FOLLOW THE",
+              "BASSLINE!"
+            ],
+            [
+              "FOLGE DER",
+              "BASSLINE!"
+            ]
+          ],
+          "body": [
+            "Lyt under vokalen: følger bassen trommerne, eller tager den sin helt egen vej?",
+            "Listen beneath the vocals: does the bass follow the drums or go its own way?",
+            "Höre unter den Gesang: Folgt der Bass dem Schlagzeug oder geht er eigene Wege?"
+          ],
+          "action": [
+            "Oplev Live Lounge",
+            "Explore Live Lounge",
+            "Zur Live Lounge"
+          ],
+          "detail": [
+            "Prøv flere lytteøvelser i Live Lounge og del din oplevelse i chatten.",
+            "Explore more listening exercises in Live Lounge and share what you hear in chat.",
+            "Entdecke weitere Hörübungen in der Live Lounge und erzähle im Chat, was dir auffällt."
+          ]
+        }
+      ],
+      "fredagsbar": [
+        {
+          "id": "fredagsbar-chat-a",
+          "kind": "chat",
+          "head": [
+            [
+              "FREDAGSBAREN",
+              "MED BEATS!"
+            ],
+            [
+              "FRIDAY BAR",
+              "WITH BEATS!"
+            ],
+            [
+              "FREITAGSBAR",
+              "MIT BEATS!"
+            ]
+          ],
+          "body": [
+            "Hvilket nummer er din ultimative start på fredagsfesten?",
+            "What’s your ultimate track to kick off a Friday party?",
+            "Welcher Song ist für dich der perfekte Start in die Freitagsparty?"
+          ],
+          "action": [
+            "Del dit bud på Twitch",
+            "Share your pick on Twitch",
+            "Dein Tipp im Twitch-Chat"
+          ],
+          "detail": [
+            "Skriv kunstner og titel i Twitch-chatten, når Sune er live.",
+            "Share the artist and track in Twitch chat when Sune is live.",
+            "Nenne Interpret und Titel im Twitch-Chat, wenn Sune live ist."
+          ]
+        },
+        {
+          "id": "fredagsbar-facebook-a",
+          "kind": "facebook",
+          "head": [
+            [
+              "ÉN SANG",
+              "HELE BAREN!"
+            ],
+            [
+              "ONE SONG",
+              "FOR THE ROOM!"
+            ],
+            [
+              "EIN SONG",
+              "FÜR ALLE!"
+            ]
+          ],
+          "body": [
+            "Hvilket nummer får hele selskabet til at synge med, uanset musiksmag?",
+            "Which track gets everyone singing along, whatever their music taste?",
+            "Bei welchem Song singt die ganze Runde mit, ganz egal, was sie sonst hört?"
+          ],
+          "action": [
+            "Følg med på Facebook",
+            "Follow on Facebook",
+            "Auf Facebook folgen"
+          ],
+          "detail": [
+            "Fortæl om dit musikvalg, og følg showopslag på Facebook.",
+            "Tell us about your pick and follow show updates on Facebook.",
+            "Erzähle von deinem Musiktipp und folge den Show-Ankündigungen auf Facebook."
+          ]
+        },
+        {
+          "id": "fredagsbar-discord-a",
+          "kind": "discord",
+          "head": [
+            [
+              "FREDAGENS",
+              "GODE SELSKAB!"
+            ],
+            [
+              "FRIDAY",
+              "GOOD COMPANY!"
+            ],
+            [
+              "FREITAG IN",
+              "GUTER GESELLSCHAFT!"
+            ]
+          ],
+          "body": [
+            "Del fredagens bedste musikfund på Discord, og tag stemningen med hjem.",
+            "Share your Friday music discovery on Discord and take the atmosphere home.",
+            "Teile deinen Freitags-Musikfund auf Discord und nimm die Stimmung mit nach Hause."
+          ],
+          "action": [
+            "Kom med på Discord",
+            "Join us on Discord",
+            "Komm auf unseren Discord"
+          ],
+          "detail": [
+            "Fortsæt snakken med de andre musikelskere på stationens Discord.",
+            "Keep the conversation going with fellow music lovers on the station’s Discord.",
+            "Tausche dich im Discord der Station mit anderen Musikfans aus."
+          ]
+        },
+        {
+          "id": "fredagsbar-playlist-a",
+          "kind": "playlist",
+          "head": [
+            [
+              "FYRAFTEN",
+              "MED BEATS!"
+            ],
+            [
+              "CLOCK OFF",
+              "TURN UP!"
+            ],
+            [
+              "FEIERABEND",
+              "MIT BEATS!"
+            ]
+          ],
+          "body": [
+            "Find inspiration til fyraften i de aktuelle DJ FOLSOE-showplaylister.",
+            "Find some after-work inspiration in the current DJ FOLSOE show playlists.",
+            "Hol dir Feierabend-Inspiration aus den aktuellen DJ-FOLSOE-Show-Playlists."
+          ],
+          "action": [
+            "Find ugens playlister",
+            "Find this week’s playlists",
+            "Playlists der Woche"
+          ],
+          "detail": [
+            "De aktuelle offentlige Spotify-showlister findes samlet på folsoetv.dk.",
+            "Find the current public Spotify show playlists together on folsoetv.dk.",
+            "Alle aktuellen öffentlichen Spotify-Show-Playlists findest du auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "fredagsbar-quiz-a",
+          "kind": "quiz",
+          "head": [
+            [
+              "FREDAGS",
+              "QUIZ!"
+            ],
+            [
+              "FRIDAY",
+              "QUIZ!"
+            ],
+            [
+              "FREITAGS-",
+              "QUIZ!"
+            ]
+          ],
+          "body": [
+            "Hvad kalder man en glidende overgang mellem to numre? A: Crossfade · B: Replay",
+            "What’s a smooth transition between two tracks called? A: Crossfade · B: Replay",
+            "Wie nennt man den gleitenden Übergang zwischen zwei Tracks? A: Crossfade · B: Replay"
+          ],
+          "action": [
+            "Prøv dagens quiz",
+            "Try today’s quiz",
+            "Zum Tagesquiz"
+          ],
+          "detail": [
+            "Svaret er A: Crossfade. Prøv dagens musikquiz.",
+            "Answer: A, crossfade. Try today’s music quiz.",
+            "Richtig ist A: Crossfade. Probiere das heutige Musikquiz."
+          ]
+        },
+        {
+          "id": "fredagsbar-news-a",
+          "kind": "news",
+          "head": [
+            [
+              "MUSIKKEN",
+              "BAG FESTEN!"
+            ],
+            [
+              "BEHIND THE",
+              "PARTY TRACKS!"
+            ],
+            [
+              "HINTER DEN",
+              "PARTY-TRACKS!"
+            ]
+          ],
+          "body": [
+            "Find historierne bag klubklassikere og musikalske overraskelser i musikmagasinet.",
+            "Discover the stories behind club classics and musical surprises in our magazine.",
+            "Entdecke die Geschichten hinter Club-Klassikern und musikalischen Überraschungen im Magazin."
+          ],
+          "action": [
+            "Læs i musikmagasinet",
+            "Explore the music magazine",
+            "Zum Musikmagazin"
+          ],
+          "detail": [
+            "Find de kildebelagte historier i det eksisterende musikmagasin på folsoetv.dk.",
+            "Explore the sourced stories in our music magazine on folsoetv.dk.",
+            "Entdecke die Geschichten mit Quellen im Musikmagazin auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "fredagsbar-backstage-a",
+          "kind": "backstage",
+          "head": [
+            [
+              "HVAD SKAL",
+              "MED VIDERE?"
+            ],
+            [
+              "WHAT COMES",
+              "NEXT?"
+            ],
+            [
+              "WAS KOMMT",
+              "ALS NÄCHSTES?"
+            ]
+          ],
+          "body": [
+            "Når et nummer slutter, skal det næste så fortsætte energien eller give en festlig overraskelse?",
+            "As a track ends, should the next keep the energy going or bring a party surprise?",
+            "Soll der nächste Track die Energie halten oder für eine Überraschung auf der Tanzfläche sorgen?"
+          ],
+          "action": [
+            "Oplev Live Lounge",
+            "Explore Live Lounge",
+            "Zur Live Lounge"
+          ],
+          "detail": [
+            "Prøv flere lytteøvelser i Live Lounge og del din oplevelse i chatten.",
+            "Explore more listening exercises in Live Lounge and share what you hear in chat.",
+            "Entdecke weitere Hörübungen in der Live Lounge und erzähle im Chat, was dir auffällt."
+          ]
+        }
+      ],
+      "popup": [
+        {
+          "id": "popup-chat-a",
+          "kind": "chat",
+          "head": [
+            [
+              "MUSIKALSKE",
+              "OVERRASKELSER!"
+            ],
+            [
+              "EXPECT THE",
+              "UNEXPECTED!"
+            ],
+            [
+              "RECHNE MIT",
+              "ÜBERRASCHUNGEN!"
+            ]
+          ],
+          "body": [
+            "Hvilken uventet musikretning eller favorit vil du foreslå til denne pop-up?",
+            "What unexpected genre or favourite would you suggest for this pop-up?",
+            "Welche unerwartete Musikrichtung oder welchen Favoriten schlägst du für diesen Pop-up vor?"
+          ],
+          "action": [
+            "Del dit bud på Twitch",
+            "Share your pick on Twitch",
+            "Dein Tipp im Twitch-Chat"
+          ],
+          "detail": [
+            "Skriv kunstner og titel i Twitch-chatten, når Sune er live.",
+            "Share the artist and track in Twitch chat when Sune is live.",
+            "Nenne Interpret und Titel im Twitch-Chat, wenn Sune live ist."
+          ]
+        },
+        {
+          "id": "popup-facebook-a",
+          "kind": "facebook",
+          "head": [
+            [
+              "MUSIK UDEN",
+              "GENREGRÆNSER!"
+            ],
+            [
+              "NO GENRE",
+              "LIMITS!"
+            ],
+            [
+              "MUSIK OHNE",
+              "GENREGRENZEN!"
+            ]
+          ],
+          "body": [
+            "Hvilket nummer på tværs af genrer overraskede dig positivt senest?",
+            "Which track outside your usual genres surprised you most recently?",
+            "Welcher Track außerhalb deiner gewohnten Genres hat dich zuletzt positiv überrascht?"
+          ],
+          "action": [
+            "Følg med på Facebook",
+            "Follow on Facebook",
+            "Auf Facebook folgen"
+          ],
+          "detail": [
+            "Fortæl om dit musikvalg, og følg showopslag på Facebook.",
+            "Tell us about your pick and follow show updates on Facebook.",
+            "Erzähle von deinem Musiktipp und folge den Show-Ankündigungen auf Facebook."
+          ]
+        },
+        {
+          "id": "popup-discord-a",
+          "kind": "discord",
+          "head": [
+            [
+              "PLADS TIL",
+              "ALLE BEATS!"
+            ],
+            [
+              "ROOM FOR",
+              "EVERY BEAT!"
+            ],
+            [
+              "PLATZ FÜR",
+              "JEDEN BEAT!"
+            ]
+          ],
+          "body": [
+            "Del dit mest uventede musikfund på Discord – fra klassikere til nye udgivelser.",
+            "Share your most unexpected find on Discord, from classics to new releases.",
+            "Teile deinen überraschendsten Musikfund auf Discord – von Klassikern bis Neuerscheinungen."
+          ],
+          "action": [
+            "Kom med på Discord",
+            "Join us on Discord",
+            "Komm auf unseren Discord"
+          ],
+          "detail": [
+            "Fortsæt snakken med de andre musikelskere på stationens Discord.",
+            "Keep the conversation going with fellow music lovers on the station’s Discord.",
+            "Tausche dich im Discord der Station mit anderen Musikfans aus."
+          ]
+        },
+        {
+          "id": "popup-playlist-a",
+          "kind": "playlist",
+          "head": [
+            [
+              "PÅ MUSIKJAGT",
+              "UDEN KORT!"
+            ],
+            [
+              "MUSIC HUNT",
+              "NO MAP!"
+            ],
+            [
+              "MUSIKJAGD",
+              "OHNE KARTE!"
+            ]
+          ],
+          "body": [
+            "Udforsk de aktuelle showplaylister og sammensæt din egen musikalske pop-up.",
+            "Explore the current show playlists and put together your own musical pop-up.",
+            "Entdecke die aktuellen Show-Playlists und stelle deinen eigenen musikalischen Pop-up zusammen."
+          ],
+          "action": [
+            "Find ugens playlister",
+            "Find this week’s playlists",
+            "Playlists der Woche"
+          ],
+          "detail": [
+            "De aktuelle offentlige Spotify-showlister findes samlet på folsoetv.dk.",
+            "Find the current public Spotify show playlists together on folsoetv.dk.",
+            "Alle aktuellen öffentlichen Spotify-Show-Playlists findest du auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "popup-quiz-a",
+          "kind": "quiz",
+          "head": [
+            [
+              "POP-UP",
+              "QUIZ!"
+            ],
+            [
+              "POP-UP",
+              "QUIZ!"
+            ],
+            [
+              "POP-UP-",
+              "QUIZ!"
+            ]
+          ],
+          "body": [
+            "Hvad kaldes den del af en sang, der typisk vender tilbage med samme tekst og melodi? A: Omkvæd · B: Intro",
+            "Which song section usually returns with the same words and melody? A: Chorus · B: Intro",
+            "Welcher Songteil kehrt meist mit gleichem Text und Melodie zurück? A: Refrain · B: Intro"
+          ],
+          "action": [
+            "Prøv dagens quiz",
+            "Try today’s quiz",
+            "Zum Tagesquiz"
+          ],
+          "detail": [
+            "Svaret er A: Omkvæd. Prøv dagens musikquiz.",
+            "Answer: A, chorus. Try today’s music quiz.",
+            "Richtig ist A: Refrain. Probiere das heutige Musikquiz."
+          ]
+        },
+        {
+          "id": "popup-news-a",
+          "kind": "news",
+          "head": [
+            [
+              "MUSIK UDEN",
+              "FORUDSIGELSE!"
+            ],
+            [
+              "MUSIC WITHOUT",
+              "A SCRIPT!"
+            ],
+            [
+              "MUSIK OHNE",
+              "DREHBUCH!"
+            ]
+          ],
+          "body": [
+            "Gå på jagt efter historier på tværs af trance, dance, Weekend og Retro Hits i musikmagasinet.",
+            "Explore stories across trance, dance, Weekend and Retro Hits in our music magazine.",
+            "Stöbere im Musikmagazin nach Geschichten rund um Trance, Dance, Weekend und Retro Hits."
+          ],
+          "action": [
+            "Læs i musikmagasinet",
+            "Explore the music magazine",
+            "Zum Musikmagazin"
+          ],
+          "detail": [
+            "Find de kildebelagte historier i det eksisterende musikmagasin på folsoetv.dk.",
+            "Explore the sourced stories in our music magazine on folsoetv.dk.",
+            "Entdecke die Geschichten mit Quellen im Musikmagazin auf folsoetv.dk."
+          ]
+        },
+        {
+          "id": "popup-backstage-a",
+          "kind": "backstage",
+          "head": [
+            [
+              "FIND DEN",
+              "UVENTEDE BRO!"
+            ],
+            [
+              "FIND THE",
+              "SURPRISE LINK!"
+            ],
+            [
+              "FINDE DIE",
+              "ÜBERRASCHUNG!"
+            ]
+          ],
+          "body": [
+            "Lyt efter, hvad to meget forskellige genrer har til fælles: rytme, vokal eller stemning.",
+            "Listen for what two very different genres share: rhythm, vocals or mood.",
+            "Achte darauf, was zwei sehr unterschiedliche Genres verbindet: Rhythmus, Gesang oder Stimmung."
+          ],
+          "action": [
+            "Oplev Live Lounge",
+            "Explore Live Lounge",
+            "Zur Live Lounge"
+          ],
+          "detail": [
+            "Prøv flere lytteøvelser i Live Lounge og del din oplevelse i chatten.",
+            "Explore more listening exercises in Live Lounge and share what you hear in chat.",
+            "Entdecke weitere Hörübungen in der Live Lounge und erzähle im Chat, was dir auffällt."
+          ]
+        }
+      ]
+    }
   }
 }
