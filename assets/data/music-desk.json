@@ -1,7 +1,50 @@
 {
   "schema": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "stories": [
+    {
+      "id": "lost-papas-lost-tribe-sangoma-2026",
+      "date": "2027-01-02",
+      "kind": "ep",
+      "title": [
+        "Lost Papas giver et mangeårigt psytrance-samarbejde tre nye numre",
+        "Lost Papas add three tracks to a long-running psytrance partnership",
+        "Lost Papas setzen ihre langjährige Psytrance-Zusammenarbeit mit drei neuen Tracks fort"
+      ],
+      "intro": [
+        "Djantrix var med på Rezonants første udgivelse. Nu følger de deres fælles debut som Lost Papas op med EP’en Lost Tribe.",
+        "Djantrix appeared on Rezonant’s first release. Now they follow their Lost Papas debut with the Lost Tribe EP.",
+        "Djantrix war an Rezonants erster Veröffentlichung beteiligt. Auf ihr gemeinsames Debüt als Lost Papas folgt nun die EP Lost Tribe."
+      ],
+      "story": [
+        "Djantrix og Rezonant er tilbage som Lost Papas med Lost Tribe, en EP med tre numre, som udkom 29. december 2026 på Sangoma Records. Makkerparret fra den nordmakedonske og serbiske psytrancescene havde udgivet musik sammen, længe før det fik sit eget navn. Ifølge pladeselskabets profil af Rezonant var hans første udgivelse under det navn netop et samarbejde med Djantrix på Digital Om.\n\nDe to havde været venner i flere år, da de blev fædre. Ifølge Sangoma bragte det dem tættere på hinanden og gav dem ideen til navnet Lost Papas. Debuten Papas on Acid udkom i oktober 2023 og gjorde den fælles erfaring til en del af projektets identitet. På den nye EP går de fra Aura over Completely Lost til titelnummeret Lost Tribe. De har stadig hver deres artistnavn, men EP’en viser, hvad et særskilt fælles projekt giver dem plads til. Et samarbejde, der begyndte på Rezonants første udgivelse, har nu sit eget navn, katalog og visuelle udtryk, med et nyt cover tegnet af Mike Fudge.",
+        "Djantrix and Rezonant return as Lost Papas with Lost Tribe, a three-track EP released on Sangoma Records on 29 December 2026. The pair, from the North Macedonian and Serbian psytrance scenes, were making records together long before the partnership had its own name. Sangoma’s Rezonant profile traces his first release under that alias to a collaboration with Djantrix on Digital Om.\n\nThe two had been friends for years when they became fathers. Sangoma says that brought them closer and gave them the idea for the name Lost Papas. Their October 2023 debut, Papas on Acid, made that shared experience part of the project’s identity. The new EP runs from Aura through Completely Lost to its title track. Both producers still have their own artist names, but the EP shows what a separate project can give a partnership. A collaboration that goes back to Rezonant’s first record now has a name, a catalogue and a visual identity of its own, with new cover art by Mike Fudge.",
+        "Djantrix und Rezonant melden sich als Lost Papas zurück. Ihre EP Lost Tribe mit drei Tracks erschien am 29. Dezember 2026 bei Sangoma Records. Die beiden Produzenten aus der nordmazedonischen und der serbischen Psytrance-Szene veröffentlichten schon gemeinsam Musik, lange bevor ihre Zusammenarbeit einen eigenen Namen hatte. Laut Rezonants Profil bei Sangoma war seine erste Veröffentlichung unter diesem Namen eine Kooperation mit Djantrix auf Digital Om.\n\nDie beiden waren seit Jahren befreundet, als sie Väter wurden. Laut Sangoma brachte sie diese Erfahrung einander näher und lieferte die Idee für den Namen Lost Papas. Ihr Debüt Papas on Acid vom Oktober 2023 machte das gemeinsame Erlebnis zum Teil der Identität des Projekts. Die neue EP führt von Aura über Completely Lost zum Titelstück Lost Tribe. Beide treten weiterhin unter ihren eigenen Künstlernamen auf. Ihre Zusammenarbeit, die bis zu Rezonants erster Platte zurückreicht, hat inzwischen einen eigenen Namen, einen eigenen Katalog und mit dem neuen Cover von Mike Fudge auch einen eigenen visuellen Auftritt."
+      ],
+      "sources": [
+        {
+          "url": "https://sangomarecs.bandcamp.com/album/lost-tribe",
+          "label": "Sangoma Records · Lost Tribe, tracklist and artwork"
+        },
+        {
+          "url": "https://www.sangomarecords.com/artists/lostpapas/",
+          "label": "Sangoma Records · Lost Papas profile"
+        },
+        {
+          "url": "https://www.sangomarecords.com/artists/rezonant/",
+          "label": "Sangoma Records · Rezonant’s first release"
+        },
+        {
+          "url": "https://sangomarecs.bandcamp.com/track/papas-on-acid",
+          "label": "Sangoma Records · Papas on Acid, 2023"
+        }
+      ],
+      "image": {
+        "url": "https://f4.bcbits.com/img/a3346150954_5.jpg",
+        "credit": "https://sangomarecs.bandcamp.com/album/lost-tribe",
+        "caption": "Lost Papas · Lost Tribe · Artwork: Mike Fudge"
+      }
+    },
     {
       "id": "purple-disco-machine-cosmic-stardust-year-end-2026",
       "date": "2027-01-01",
@@ -223,45 +266,6 @@
         "url": "https://linkstorage.linkfire.com/medialinks/images/561d2e14-c753-417b-a402-79e8aa7d14fb/artwork-600x315.jpg",
         "credit": "https://fsoe.lnk.to/afy",
         "caption": "Will Rees & Marcella Woods · Anything For You · FSOE"
-      }
-    },
-    {
-      "id": "dj-sabrina-the-teenage-dj-mystic-2026",
-      "date": "2026-12-27",
-      "kind": "release",
-      "title": [
-        "DJ Sabrina udgav tre timers Mystic direkte på Bandcamp",
-        "DJ Sabrina released three hours of Mystic straight to Bandcamp",
-        "DJ Sabrina veröffentlichte drei Stunden Mystic direkt auf Bandcamp"
-      ],
-      "intro": [
-        "Den London-baserede producer mixede frem til udgivelsesdagen og lod køberne få albummet før de store streamingtjenester.",
-        "The London-based producer was still mixing on release day and gave download buyers the album ahead of the major streaming services.",
-        "Die Londoner Produzentin mischte bis zum Veröffentlichungstag und bot das Album zuerst zum Download an."
-      ],
-      "story": [
-        "DJ Sabrina The Teenage DJ udgav Mystic uden varsel den 24. december. Den London-baserede producer havde mixet i flere uger og arbejdede stadig på albummet samme dag, fortalte hun i et opslag gengivet af Pitchfork. Bandcamp fik udgivelsen først, og det digitale køb kom med et ekstra hæfte.\n\nMystic følger efter Fantasy og samler 28 numre på omkring tre timer. Still Standing, Be (With U) og Junior Beat var allerede udgivet, før de fik deres plads på albummet. Formatet sætter enkeltudgivelserne i en ny sammenhæng. Nu indgår de i en rækkefølge, der kan høres over en hel aften og har plads til langt flere afstikkere end de numre, der kom først.\n\nValget af Bandcamp havde også et konkret formål. Sabrina bad lytterne købe den digitale udgave for at hjælpe albummet ind på den britiske hitliste for albumdownloads. Det gav det direkte salg en særskilt rolle i udgivelsen, flere dage før den bredere streaminglancering, som hun annoncerede til ugen efter.",
-        "DJ Sabrina The Teenage DJ surprised listeners with Mystic on 24 December. The London-based producer had spent weeks mixing and was still working on the album that day, she said in a post reported by Pitchfork. Bandcamp got the release first, and the download came with a bonus booklet.\n\nFollowing Fantasy, Mystic stretches 28 tracks across roughly three hours. Still Standing, Be (With U) and Junior Beat had already appeared before taking their places on the album. The scale gives those early releases a new context. They now sit in a sequence that can fill an evening, with room for many more detours than the first singles suggested.\n\nThere was a specific reason to put Bandcamp first. Sabrina asked listeners to buy the download to help the record reach the UK Album Download Chart. That gave direct sales a distinct role in the release, days ahead of the wider streaming launch she announced for the following week.",
-        "DJ Sabrina The Teenage DJ überraschte am 24. Dezember mit Mystic. Die Londoner Produzentin hatte wochenlang gemischt und arbeitete am Veröffentlichungstag noch am Album, wie sie in einem von Pitchfork zitierten Beitrag erzählte. Bandcamp bekam die Veröffentlichung zuerst, der Download enthielt ein zusätzliches Begleitheft.\n\nAuf Fantasy folgt mit Mystic ein Album, das 28 Stücke über rund drei Stunden verteilt. Still Standing, Be (With U) und Junior Beat waren bereits erschienen, bevor sie ihren Platz auf dem Album fanden. Dort bekommen die Vorabveröffentlichungen einen neuen Zusammenhang. Sie sind Teil einer Abfolge, die einen ganzen Abend füllen kann und Platz für weit mehr Abzweigungen lässt, als die ersten Singles vermuten ließen.\n\nDie Entscheidung für Bandcamp hatte einen konkreten Grund. Sabrina bat darum, den Download zu kaufen, um das Album in die britischen Album-Downloadcharts zu bringen. Damit bekam der Direktverkauf eine eigene Rolle, mehrere Tage vor dem breiteren Streamingstart, den sie für die folgende Woche angekündigt hatte."
-      ],
-      "sources": [
-        {
-          "url": "https://djsabrinatheteenagedj.bandcamp.com/album/mystic",
-          "label": "DJ Sabrina The Teenage DJ · Mystic on Bandcamp"
-        },
-        {
-          "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
-          "label": "Pitchfork · Artist statement and release rollout"
-        },
-        {
-          "url": "https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music",
-          "label": "Stereogum · Track count and earlier singles"
-        }
-      ],
-      "image": {
-        "url": "https://f4.bcbits.com/img/a1925728957_5.jpg",
-        "credit": "https://djsabrinatheteenagedj.bandcamp.com/album/mystic",
-        "caption": "DJ Sabrina The Teenage DJ · Mystic"
       }
     }
   ]
