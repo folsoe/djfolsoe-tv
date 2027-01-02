@@ -1,0 +1,291 @@
+/* DJ FOLSOE • Signature 2027
+   Public design layer. The approved upcoming-shows panel is the visual reference.
+   No schedule, editorial, language, playback or CMS behavior lives here. */
+html[data-djf-visual][data-station-network] {
+  --djf-canvas:#161321;
+  --djf-panel:#171a2d;
+  --djf-card:#1c1c32;
+  --djf-card-quiet:#13172a;
+  --djf-text:#fff8f1;
+  --djf-muted:#ded9ed;
+  --djf-link:#f0d7ff;
+  --djf-border:#51445f;
+  --djf-accent:#ff9c59;
+  --djf-rainbow:linear-gradient(90deg,#ff9c59,#ffa0c6,#67e8f9,#eaff46);
+  --djf-section:radial-gradient(ellipse at 2% 5%,#48274f 0%,transparent 55%),radial-gradient(ellipse at 95% 100%,#263349 0%,transparent 48%),linear-gradient(130deg,#1b172d,#101527 84%);
+  --djf-card-bg:linear-gradient(120deg,#ffffff06,#ffffff02),var(--djf-card);
+  --djf-blue-panel:radial-gradient(ellipse at 2% 2%,#302667,transparent 65%),linear-gradient(120deg,#171c35,#0b1222);
+  --home-canvas:var(--djf-canvas);
+  --home-panel:var(--djf-panel);
+  --home-panel-end:#101527;
+  --home-on-dark:var(--djf-text);
+  --home-muted-dark:var(--djf-muted);
+  --home-card:var(--djf-card);
+  --home-card-quiet:var(--djf-card-quiet);
+  --home-ink:var(--djf-text);
+  --home-muted:var(--djf-muted);
+  --home-link:var(--djf-link);
+  --home-accent:var(--djf-accent);
+  --home-line:var(--djf-border);
+  --home-card-line:var(--djf-border);
+  --home-radius:22px;
+  --station-ink:var(--djf-text);
+  --station-muted:var(--djf-muted);
+  --station-link:var(--djf-link);
+  --station-line:var(--djf-border);
+  --station-surface:var(--djf-card);
+  --station-tint:var(--djf-card-quiet);
+  --station-lilac:#292440;
+  --station-sea:#172d32;
+  --station-rose:#332337;
+  --station-accent:var(--djf-accent);
+  --station-radius:22px;
+  --station-shadow:0 12px 32px #08071838;
+  --page-ink:var(--djf-text);
+  --page-muted:var(--djf-muted);
+  --page-link:var(--djf-link);
+  --line:var(--djf-border);
+  --muted:var(--djf-muted);
+  --paper:var(--djf-text);
+  color-scheme:dark!important;
+  background:var(--djf-canvas)!important;
+  color:var(--djf-text);
+}
+html[data-djf-visual="trance"] {--djf-accent:#67e8f9!important}
+html[data-djf-visual="eurodance"] {--djf-accent:#eaff46!important}
+html[data-djf-visual="weekend"] {--djf-accent:#ff9c59!important}
+html[data-djf-visual="retro"] {--djf-accent:#ffbd88!important}
+html[data-djf-visual="popup"] {--djf-accent:#ff876f!important}
+html[data-djf-visual="fredagsbar"] {--djf-accent:#d8a6ff!important}
+html[data-djf-visual][data-station-network] body {
+  background:var(--djf-canvas)!important;
+  color:var(--djf-text)!important;
+  color-scheme:dark;
+}
+html[data-djf-visual][data-station-network] body :is(h1,h2,h3,h4) {
+  color:var(--djf-text)!important;
+  font-family:var(--station-display,system-ui,sans-serif);
+  letter-spacing:-.035em;
+}
+html[data-djf-visual][data-station-network] body :is(p,li,summary,label,time,small,.lead,.quiet) {
+  color:var(--djf-muted)!important;
+}
+html[data-djf-visual][data-station-network] body :is(a:not(.skip),.text-link) {
+  color:var(--djf-link)!important;
+}
+html[data-djf-visual][data-station-network] body :is(a,button,input,textarea,select,summary):focus-visible {
+  outline:2px solid var(--djf-accent)!important;
+  outline-offset:3px;
+  box-shadow:none!important;
+}
+html[data-djf-visual][data-station-network] body > :is(header,nav.seo-nav,footer,.seoFooter,.station-compact-header),
+html[data-djf-visual][data-station-network] body :is(.djfUnifiedMasthead,.djfMastTop,.djfMastNav,.broadcastHeader,.djfLanguageBar) {
+  background:var(--djf-blue-panel)!important;
+  border:1px solid var(--djf-border)!important;
+  border-radius:16px!important;
+  color:var(--djf-text)!important;
+  box-shadow:none!important;
+}
+html[data-djf-visual][data-station-network] body > header :is(a,button),html[data-djf-visual][data-station-network] body > footer a {
+  color:var(--djf-text)!important;
+}
+html[data-djf-visual][data-station-network] body > footer a:hover {color:var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body > header :is(img.station-brand,.brand img),html[data-djf-visual][data-station-network] .station-brand {object-fit:contain}
+html[data-djf-visual][data-station-network] body main :is(.hero,.page-hero,.v26340SubHero,.guideHero,.archive-hero,.editorial-hero,.v26400-chartHero,.djf-hero,.seoHero),
+html[data-djf-visual][data-station-network] body main#main#main > :is(.hero-music-tv,#musiknyheder,#musikunivers,#redaktionen,.home-live),
+html[data-djf-visual][data-station-network] body > main.seoHero {
+  background:var(--djf-section)!important;
+  border:1px solid var(--djf-border)!important;
+  border-top:3px solid transparent!important;
+  border-radius:24px!important;
+  background-image:var(--djf-section)!important;
+  box-shadow:inset 0 2px var(--djf-accent),0 14px 40px #0004!important;
+  color:var(--djf-text)!important;
+  min-width:0;
+}
+html[data-djf-visual][data-station-network] body main#main#main > :is(#musiknyheder,#redaktionen) {--djf-accent:#67e8f9}
+html[data-djf-visual][data-station-network] body main#main#main > #musikunivers {--djf-accent:#eaff46;background:var(--djf-blue-panel)!important}
+html[data-djf-visual][data-station-network] body main :is(.hero,.page-hero,.v26340SubHero) h1 {
+  font-size:clamp(2rem,4.6vw,4.4rem)!important;
+  line-height:1.04!important;
+  letter-spacing:-.05em;
+  overflow-wrap:anywhere;
+}
+html[data-djf-visual][data-station-network] body main :is(.eyebrow,.v26340Kicker,.v26350Authority__eyebrow,.archive-kicker,.editorial-kicker,.v26400-k,.editorial-tagline) {color:var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body main :is(.card,.panel,.show-card,.signal,.welcome,.participation article,.guideArticle,.relatedGuide,.archive-card,.archive-grid > a,.guideGrid > a,.topicGrid > a,.topicCard,.editorial-card,.v26350Authority,.v26351Story,.v26351Story__section,.v26351Story__signature,.searchEntry,.searchEntryPanel,.editorial-opening,.editorial-chapter,.editorial-listening,.editorial-conversation,.editorial-faq,.editorial-next,.editorial-stories,.editorial-story-grid article,.editorial-prose,.djf-playlist-card,.episode,.v26400-chartBox,.v26400-decade,.v26400-decades,.v26400-retroFeature,.v26410-retroFeature,.v26400-top10,.v26400-playlist,.v26410-row,.v26410-empty,.v26410-archiveList,.djf-section,.djf-profile,.request-box,.djf-weekly-note,.djf-home-week-card,.home-editorial-card,.djf-home-week-question,.station-explore,.station-explore-card,.archive-note,.chart-link,.sound-stage-feature,.sound-stage-choice,.tidalCard,.chartRow),
+html[data-djf-visual][data-station-network] body main#main#main :is(.djf-desk-story,.news-live-week-card,.show-card,.djf-playlist-card,.station-explore-card,.home-editorial-card,.djf-home-week-card,.djf-weekly-note-grid article) {
+  --page-ink:var(--djf-text);--page-muted:var(--djf-muted);--page-link:var(--djf-link);
+  background:var(--djf-card-bg)!important;
+  color:var(--djf-text)!important;
+  color-scheme:dark!important;
+  border:1px solid var(--djf-border)!important;
+  border-radius:16px!important;
+  box-shadow:none!important;
+  min-width:0;
+}
+html[data-djf-visual][data-station-network] body main :is(.signal,.welcome,.v26350Authority,.request-box,.chart-link,.editorial-opening,.editorial-listening,.editorial-conversation,.editorial-faq,.editorial-next) {
+  background:var(--djf-blue-panel)!important;
+  border-inline-start:3px solid var(--djf-accent)!important;
+}
+html[data-djf-visual][data-station-network] body main :is(.v26340BroadcastRail,.station-directory,.seoFooter,.v26430Ribbon,.station-filter,.editorial-jump),
+html[data-djf-visual][data-station-network] body > .searchEntry {
+  background:var(--djf-blue-panel)!important;
+  color:var(--djf-text)!important;
+  border-color:var(--djf-border)!important;
+  border-radius:16px!important;
+}
+html[data-djf-visual][data-station-network] body main :is(.v26340BroadcastRail a,.station-directory li a,.editorial-jump a,.station-filter button),
+html[data-djf-visual][data-station-network] body :is(.languages button:not([aria-pressed=true]),.djfLanguageBar button:not([aria-pressed=true]),.secondary) {
+  background:var(--djf-card-quiet)!important;
+  color:var(--djf-text)!important;
+  border:1px solid var(--djf-border)!important;
+  border-radius:9px!important;
+}
+html[data-djf-visual][data-station-network] body main :is(.v26340BroadcastRail a,.station-directory li a) {border-inline-start:3px solid var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body main :is(.v26340BroadcastRail a,.station-directory li a) :is(strong,span,small) {color:var(--djf-text)!important}
+html[data-djf-visual][data-station-network] body main :is(.station-directory li a,.v26340BroadcastRail a):is(:hover,:focus-visible) {background:#292640!important;border-color:var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body main :is(.station-directory a[data-live=true]) {border-inline-start-color:#a8ed91!important}
+html[data-djf-visual][data-station-network] body :is(input:not([type=checkbox]):not([type=radio]),select,textarea) {
+  background:#101527!important;color:var(--djf-text)!important;
+  border:1px solid #6e6283!important;border-radius:8px;
+}
+html[data-djf-visual][data-station-network] body :is(input,textarea)::placeholder {color:#bdb2cd;opacity:1}
+html[data-djf-visual][data-station-network] body :is(.primary,.mobile-watch,button[type=submit],.languages button[aria-pressed=true],.djfLanguageBar button[aria-pressed=true],nav[aria-label="Sprog"] button[aria-pressed=true],.djfMastNav a[aria-current=page]),
+html[data-djf-visual][data-station-network] body main :is(.actions,.seoActions,.v26340HeroActions,.searchEntryActions,.archive-actions) > a:first-child,
+html[data-djf-visual][data-station-network] body main :is(.station-filter button[aria-pressed=true],.signal > button,.home-live-twitch),
+html[data-djf-visual][data-station-network] body main#main#main :is(.hero-music-tv .primary,.signal > button,.music-hub-nav > a:first-child,.djf-playlist-actions button) {
+  background:var(--djf-accent)!important;
+  color:#171321!important;
+  border:1px solid var(--djf-accent)!important;
+  border-radius:8px!important;
+  font-weight:800;
+}
+html[data-djf-visual][data-station-network] body :is(.primary,.mobile-watch,button[type=submit],.languages button[aria-pressed=true]) :is(span,strong,b) {color:inherit!important}
+html[data-djf-visual][data-station-network] body main :is(.actions,.seoActions,.v26340HeroActions,.searchEntryActions,.archive-actions) > a:not(:first-child),
+html[data-djf-visual][data-station-network] body main#main#main :is(.hero-music-tv .secondary,.music-hub-nav > a:not(:first-child)) {
+  background:#202139!important;color:var(--djf-text)!important;border-color:var(--djf-border)!important;border-radius:8px!important;
+}
+html[data-djf-visual][data-station-network] body main :is(.primary,.secondary,.actions a,.djf-playlist-actions button,.station-filter button):not(:disabled):hover {filter:brightness(1.12)}
+/* Programme already has the desired visual style; fix the old link/palette bleed. */
+html[data-djf-visual][data-station-network] #weekly-programme {
+  background:var(--djf-blue-panel)!important;border:1px solid #596b9b!important;border-radius:24px!important
+}
+html[data-djf-visual][data-station-network] #weekly-programme :is(.programme-slot,.programme-slot span,.programme-watch) {color:#fff8f1!important}
+html[data-djf-visual][data-station-network] #weekly-programme .programme-slot strong {color:var(--slot-color)!important}
+html[data-djf-visual][data-station-network] #weekly-programme .programme-slot {background:#ffffff0b!important;border-left-color:var(--slot-color)!important}
+html[data-djf-visual][data-station-network] #weekly-programme .programme-slot:is(:hover,:focus-visible) {background:#ffffff18!important}
+html[data-djf-visual][data-station-network] #weekly-programme .programme-watch {text-decoration:underline;text-underline-offset:4px}
+html[data-djf-visual][data-station-network] #weekly-programme header {background:transparent!important;border:0!important;box-shadow:none!important}
+html[data-djf-visual][data-station-network] #weekly-programme .programme-slot img {object-fit:contain!important}
+/* Official show marks are reused unchanged, with the same accent as the programme. */
+html[data-djf-visual][data-station-network] body main :is(.show-card,.djf-playlist-card) {
+  --djf-tile-accent:var(--show-card-accent,var(--playlist-accent,var(--djf-accent)));
+  border-inline-start:3px solid var(--djf-tile-accent)!important;
+}
+.show-card[href*="/trance-tuesday/"] {--show-card-accent:#67e8f9}
+.show-card[href*="/eurodance/"] {--show-card-accent:#eaff46}
+.show-card[href*="/weekend/"] {--show-card-accent:#ff9c59}
+.show-card[href*="/retro-hits/"] {--show-card-accent:#ffbd88}
+.show-card[href*="/pop-up/"] {--show-card-accent:#ff876f}
+.show-card[href*="/fredagsbar/"] {--show-card-accent:#d8a6ff}
+html[data-djf-visual][data-station-network] body main#main#main .show-card {
+  display:flex;flex-direction:column;gap:.65rem;
+  padding:clamp(14px,1.8vw,22px)!important;
+  background:var(--djf-card-bg)!important;
+  border:1px solid var(--djf-border)!important;
+  border-left:3px solid var(--djf-tile-accent)!important;
+  border-radius:13px!important;
+  text-decoration:none!important;
+}
+html[data-djf-visual][data-station-network] body main#main#main .show-card::before,html[data-djf-visual][data-station-network] body main#main#main .show-card::after {display:none!important}
+html[data-djf-visual][data-station-network] body main#main#main .show-card :is(h3,p) {margin:0!important;line-height:1.35!important}
+html[data-djf-visual][data-station-network] body main#main#main .show-card h3 {color:var(--djf-text)!important;font-size:clamp(1.05rem,1.7vw,1.45rem)!important}
+html[data-djf-visual][data-station-network] body main#main#main .show-card p {color:var(--djf-muted)!important;font-size:.95rem!important}
+html[data-djf-visual][data-station-network] body main#main#main .show-card > span:last-child {color:var(--djf-tile-accent)!important;margin: auto 0 0!important;position:static!important;font-size:.87rem!important;font-weight:800}
+html[data-djf-visual][data-station-network] body main#main#main .show-card .djf-show-logo {
+  display:block;width:100%;height:clamp(105px,11vw,168px);object-fit:contain!important;
+  padding:12px;border:1px solid color-mix(in srgb,var(--djf-tile-accent) 46%,#3b344a);
+  border-radius:10px;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--djf-tile-accent) 20%,#16132b),#10152c 76%);
+}
+html[data-djf-visual][data-station-network] body main#main#main .show-card:is(:hover,:focus-visible) {
+  border-color:var(--djf-tile-accent)!important;
+  box-shadow:0 0 16px color-mix(in srgb,var(--djf-tile-accent) 14%,transparent)!important;
+}
+html[data-djf-visual][data-station-network] body main .page-hero:has(>.djf-channel-art),
+html[data-djf-visual][data-station-network] body main .v26340SubHero:has(>.djf-channel-art) {
+  display:grid!important;grid-template-columns:minmax(0,1.25fr) minmax(0,.8fr);gap:clamp(13px,3vw,34px);align-items:center;
+  --record-color:var(--djf-accent);padding:clamp(18px,3.3vw,40px)!important;
+}
+html[data-djf-visual][data-station-network] body main .page-hero:has(>.djf-channel-art) > :not(.djf-channel-art) {grid-column:1;max-width:100%;margin-bottom:0}
+html[data-djf-visual][data-station-network] body main .page-hero:has(>.djf-channel-art) > .actions {margin-block:0}
+html[data-djf-visual][data-station-network] body main :is(.page-hero,.v26340SubHero):has(>.djf-channel-art)::after {display:none!important}
+html[data-djf-visual][data-station-network] body main .djf-channel-art {
+  display:grid;place-items:center;grid-column:2;grid-row:1/span 6;margin:0;min-width:0;min-height:180px;
+  aspect-ratio:1.85;border:1px solid color-mix(in srgb,var(--djf-accent) 66%,#51445f);
+  border-radius:17px;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--djf-accent) 22%,#16132b),#10152c 76%);
+  box-shadow:0 0 25px color-mix(in srgb,var(--djf-accent) 15%,transparent);
+}
+html[data-djf-visual][data-station-network] body main .djf-channel-art img {width:83%;height:auto;max-height:210px;object-fit:contain!important;filter:drop-shadow(0 5px 12px #0007)}
+html[data-djf-visual][data-station-network] body main .v26340SubHero:has(>.djf-channel-art) .station-page-picture {grid-column:1/-1;width:min(100%,36rem)}
+html[data-djf-visual][data-station-network] body main#main#main .djf-playlist-card {border-left:3px solid var(--playlist-accent,var(--djf-accent))!important}
+html[data-djf-visual][data-station-network] body main#main#main .djf-playlist-card :is(.eyebrow,.djf-playlist-time) {color:var(--playlist-accent,var(--djf-accent))!important}
+html[data-djf-visual][data-station-network] body main#main#main .djf-playlist-actions button {background:var(--playlist-accent,var(--djf-accent))!important;border-color:var(--playlist-accent,var(--djf-accent))!important;color:#171321!important}
+html[data-djf-visual][data-station-network] body main .djf-spotify-profile {
+  background:linear-gradient(125deg,#183b32,#101d24)!important;color:var(--djf-text)!important;border:1px solid #478566!important;border-radius:16px!important
+}
+html[data-djf-visual][data-station-network] body main#main#main .djf-spotify-profile :is(h3,h4,p,a,li,.eyebrow) {color:#d9f8e6!important}
+html[data-djf-visual][data-station-network] body main#main#main .djf-spotify-profile .djf-spotify-profile-action {background:#a6f2b9!important;color:#163324!important;border-radius:8px}
+html[data-djf-visual][data-station-network] body main :is(.home-live-bar,.hero-art) {background:#101527!important;border-color:var(--djf-border)!important;border-radius:14px!important;box-shadow:none!important}
+html[data-djf-visual][data-station-network] body main :is(.home-live-note,.home-live-status,.station-hero-photo + figcaption) {color:var(--djf-text)!important}
+html[data-djf-visual][data-station-network] body main .station-filter-status {color:var(--djf-muted)!important}
+html[data-djf-visual][data-station-network] body main#main#main :is(.djf-desk-story,.news-live-week-card) details {background:#14192b!important;border-color:var(--djf-border)!important}
+html[data-djf-visual][data-station-network] body main :is(.chartArtist,.chartTitle,.chartMeta,.v26410-song) {color:var(--djf-text)!important}
+html[data-djf-visual][data-station-network] body main :is(.chartRank,.v26400-k,.v26400-strip) {color:var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body :is(.station-photo-credits,.djf-footer-top) {color:var(--djf-muted)!important}
+@media (max-width:760px) {
+  html[data-djf-visual][data-station-network] body main :is(.page-hero,.v26340SubHero):has(>.djf-channel-art) {grid-template-columns:minmax(0,1fr)!important;gap:14px}
+  html[data-djf-visual][data-station-network] body main .djf-channel-art {grid-column:1;grid-row:auto;min-height:0;aspect-ratio:2}
+  html[data-djf-visual][data-station-network] body main :is(.hero,.page-hero,.v26340SubHero) h1 {font-size:clamp(1.85rem,7.5vw,3rem)!important}
+  html[data-djf-visual][data-station-network] body main#main#main .show-card .djf-show-logo {height:140px}
+}
+@media (prefers-reduced-motion:reduce) {
+  html[data-djf-visual][data-station-network] .show-card {transition:none!important;transform:none!important}
+}
+/* Finishing details: one colour strip across station-level panels, one show accent per channel. */
+html[data-djf-visual="station"][data-station-network] body main :is(.hero,.page-hero,.v26340SubHero,.guideHero,.archive-hero,.editorial-hero,.v26400-chartHero),
+html[data-djf-visual="station"][data-station-network] body main#main#main > :is(.hero-music-tv,#musiknyheder,#redaktionen,#musikunivers) {
+  border-top:1px solid var(--djf-border)!important;
+  background-image:var(--djf-rainbow),var(--djf-section)!important;
+  background-repeat:no-repeat!important;
+  background-size:100% 3px,100% 100%!important;
+  background-position:top left,center!important;
+  box-shadow:0 12px 32px #08071838!important;
+}
+html[data-djf-visual="station"][data-station-network] body main#main#main > #musikunivers {
+  background-image:var(--djf-rainbow),var(--djf-blue-panel)!important;
+}
+html[data-djf-visual][data-station-network] body main .v26340SubHero:has(>.djf-channel-art) > .djf-channel-art {grid-row:1}
+html[data-djf-visual][data-station-network] body main .v26400-chartHero:has(>.djf-channel-art) {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.8fr);gap:clamp(12px,2.4vw,27px);align-items:center}
+html[data-djf-visual][data-station-network] body main .v26400-chartHero:has(>.djf-channel-art)>:not(.djf-channel-art) {grid-column:1}
+html[data-djf-visual][data-station-network] body main .v26400-chartHero:has(>.djf-channel-art)>.djf-channel-art {grid-row:1/span 4}
+html[data-djf-visual][data-station-network] body main .v26400-chartHero h1 {font-size:clamp(1.95rem,4.6vw,4.3rem)!important;line-height:1.04!important;overflow-wrap:anywhere}
+html[data-djf-visual][data-station-network] body main .v26400-chartHero h1 em {color:var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body main .v26400-strip {background:transparent!important}
+html[data-djf-visual][data-station-network] body > footer > div > a {background:#202139!important;color:var(--djf-text)!important;border-color:var(--djf-border)!important}
+html[data-djf-visual][data-station-network] body > footer > div > a:is(:hover,:focus-visible) {background:var(--djf-accent)!important;color:#171321!important;border-color:var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body main .djf-desk-photo figcaption {background:#121729e8;color:var(--djf-text)!important}
+html[data-djf-visual][data-station-network] body main .djf-desk-photo figcaption a {color:var(--djf-text)!important}
+html[data-djf-visual][data-station-network] body main#main#main :is(.djf-desk-lead,.djf-desk-story) {background:var(--djf-card-bg)!important}
+html[data-djf-visual][data-station-network] body main#main#main .hero.hero-music-tv .actions .primary {background:var(--djf-accent)!important;border-color:var(--djf-accent)!important;color:#171321!important}
+html[data-djf-visual][data-station-network] body main#main#main .hero.hero-music-tv .actions .secondary {background:#202139!important;border-color:var(--djf-border)!important;color:var(--djf-text)!important}
+html[data-djf-visual][data-station-network] body main#main#main .hero.hero-music-tv .eyebrow {color:var(--djf-accent)!important}
+html[data-djf-visual][data-station-network] body .djf-footer .djf-footer-brand {color:var(--djf-text)}
+html[data-djf-visual][data-station-network] body .station-ticker-tag {color:#171321}
+html[data-djf-visual][data-station-network] body #station-ticker:not([data-mode="breaking"]) {
+  background:var(--djf-blue-panel)!important;border-color:var(--djf-border)!important
+}
+html[data-djf-visual][data-station-network] body .station-ticker-tag {background:var(--ticker-accent,var(--djf-accent))}
+@media(max-width:760px) {
+  html[data-djf-visual][data-station-network] body main .v26400-chartHero:has(>.djf-channel-art) {grid-template-columns:minmax(0,1fr)}
+  html[data-djf-visual][data-station-network] body main :is(.v26340SubHero,.v26400-chartHero):has(>.djf-channel-art)>.djf-channel-art {grid-column:1;grid-row:auto}
+}
